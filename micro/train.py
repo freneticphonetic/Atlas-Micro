@@ -1,4 +1,4 @@
-import json, random, struct
+import json, random, struct, hashlib, urllib.request, os
 from pathlib import Path
 import torch
 from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders
@@ -15,6 +15,31 @@ for n in range(1,30):
     rows.extend([(f'What is {n} plus one?',str(n+1)),(f'Repeat the number {n}.',str(n))])
 for q,a in [('Hello','Hello! How can I help?'),('Thank you','You are welcome.'),('What is my name?','I do not know your name.'),('I feel tired.','Would you like to rest?'),('Do you know everything?','No. I have limited knowledge.'),('Goodbye','Goodbye!'),('What are you?','I am Atlas Micro, an experimental language model.')]:
     rows.append((q,a))
+# SQuAD v1.1 training split, CC BY-SA 4.0 (Rajpurkar et al.).
+# Context-grounded extractive QA, not general conversational supervision.
+url='https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json'
+with urllib.request.urlopen(url,timeout=90) as response:
+    raw=response.read(50_000_001)
+assert len(raw)<=50_000_000
+data=json.loads(raw)
+external=[]
+for article in data['data']:
+    for paragraph in article['paragraphs']:
+        context=paragraph['context']
+        for qa in paragraph['qas']:
+            if not qa['answers']: continue
+            answer_text=qa['answers'][0]['text']
+            if len(context)<=650 and len(qa['question'])<=150 and len(answer_text)<=100:
+                external.append(('Context: '+context+'\nQuestion: '+qa['question'],answer_text))
+random.Random(42).shuffle(external)
+external=external[:4000]
+assert len(external)>=1000
+# Additional original conversational examples, independent of external corpus.
+for n in range(100,300):
+    rows.extend([(f'What is {n} plus one?',str(n+1)),(f'Please repeat {n}.',str(n))])
+local_count=len(rows)
+rows.extend(external)
+(out/'corpus-provenance.json').write_text(json.dumps({'source':url,'sha256':hashlib.sha256(raw).hexdigest(),'license':'CC BY-SA 4.0','attribution':'Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, Percy Liang; SQuAD (2016)','external_examples':len(external),'original_examples':local_count,'selection':'seed 42; context-grounded QA; length filtered'},indent=2))
 texts=[f'User: {q}\nAtlas: {a}' for q,a in rows]
 tok=Tokenizer(models.BPE(unk_token='[UNK]')); tok.pre_tokenizer=pre_tokenizers.ByteLevel(add_prefix_space=False); tok.decoder=decoders.ByteLevel()
 tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['[UNK]','[EOS]'],initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
@@ -22,11 +47,13 @@ tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['
 tok.add_tokens([f'[RESERVED_{i}]' for i in range(V-tok.get_vocab_size())])
 assert tok.get_vocab_size()==V
 tok.save(str(out/'tokenizer.json'))
-seq=[torch.tensor(tok.encode(s).ids+[1]) for s in texts]
+seq=[torch.tensor(tok.encode(s).ids+[1]) for s in texts if len(tok.encode(s).ids)<T]
+assert len(seq)>=1000
 m=Atlas(); opt=torch.optim.AdamW(m.parameters(),lr=0.001)
-for step in range(600):
-    batch=random.choices(seq,k=8); x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=1)
-    logits=m(x[:,:-1]); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
+for step in range(int(os.environ.get('ATLAS_STEPS','2400'))):
+    batch=random.choices(seq,k=8); x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
+    inputs=x[:,:-1].clamp_min(0)
+    logits=m(inputs); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
     opt.zero_grad(); loss.backward(); opt.step()
     if step%100==0: print(step,float(loss),flush=True)
 torch.save(m.state_dict(),out/'checkpoint.pt')
@@ -42,6 +69,6 @@ def answer(q):
             ids.append(i)
     return tok.decode(ids[start:])
 tests=['What kind of thing is a robin?','What is a piano?','What is 31 plus one?','Hi there!','What is my favorite color?']
-report={'parameters':sum(p.numel() for p in m.parameters()),'training_examples':len(rows),'held_out':[{'prompt':q,'output':answer(q)} for q in tests]}
+report={'parameters':sum(p.numel() for p in m.parameters()),'training_examples':len(seq),'external_examples_selected':len(external),'held_out':[{'prompt':q,'output':answer(q)} for q in tests]}
 (out/'evaluation.json').write_text(json.dumps(report,indent=2))
 print(report)
