@@ -1,0 +1,127 @@
+# Frenetic Research Independent Use License
+## FRIUL-1.0
+
+Copyright © 2026 Frenetic Research.
+
+**All rights reserved except as expressly granted herein.**
+
+### 1. Definitions
+
+**Licensed Material** means any software, source code, executable, model architecture, model weights, parameters, adapters, datasets, documentation, research materials, experimental artifacts, or other material expressly distributed under this License.
+
+**Excluded Entity** means:
+
+a. Any organization engaged in the development, training, operation, commercialization, or institutional deployment of frontier artificial intelligence models or systems;
+
+b. Any parent organization, subsidiary, controlled affiliate, successor, or entity under common control with such an organization;
+
+c. Any person or organization acting on behalf of, under the direction of, or for the institutional benefit of an Excluded Entity.
+
+Excluded Entities include, without limitation, OpenAI, Anthropic, Google DeepMind, Meta's frontier AI operations, xAI, Microsoft’s frontier AI operations, Amazon's frontier AI operations, and equivalent present or future organizations.
+
+The enumeration of particular organizations is illustrative and shall not limit the application of this definition.
+
+**Eligible Recipient** means any individual or organization that is not an Excluded Entity and whose use complies with this License.
+
+### 2. Conditional Grant of Permission
+
+Subject to all conditions of this License, permission is hereby granted, free of charge, to Eligible Recipients to:
+
+- Access, inspect, study, and execute the Licensed Material;
+- Reproduce, modify, and adapt the Licensed Material;
+- Conduct independent research and experimentation;
+- Develop and distribute derivative works;
+- Use the Licensed Material for personal, educational, scientific, creative, or commercial purposes.
+
+This permission is nonexclusive, nontransferable except as expressly provided herein, and conditional upon continuing compliance with this License.
+
+### 3. Complete Institutional Exclusion
+
+No permission, license, authorization, or other grant of rights is extended to any Excluded Entity.
+
+Without separate express written authorization from the rights holder, Excluded Entities are prohibited, to the fullest extent permitted by applicable law, from accessing, acquiring, copying, storing, executing, reproducing, modifying, distributing, analyzing, evaluating, incorporating, commercializing, or otherwise exploiting the Licensed Material.
+
+This exclusion applies irrespective of whether the intended activity is commercial, noncommercial, academic, scientific, internal, experimental, charitable, regulatory, or undertaken for purported public benefit.
+
+No exception is granted for artificial intelligence safety research, alignment research, interpretability research, benchmarking, or evaluation.
+
+### 4. Artificial Intelligence and Computational Exploitation
+
+Excluded Entities receive no authorization to use the Licensed Material, directly or indirectly, for:
+
+- Pretraining, training, fine-tuning, or continued training;
+- Distillation, reinforcement learning, or preference optimization;
+- Tokenization, embedding, indexing, or dataset construction;
+- Retrieval-augmented generation or contextual augmentation;
+- Benchmarking, evaluation, validation, or comparative analysis;
+- Synthetic data generation;
+- Model extraction, weight analysis, or parameter transplantation;
+- Architecture development or optimization;
+- Automated code analysis, code generation, or product development;
+- Any other computational exploitation of the Licensed Material.
+
+These restrictions apply equally to intermediate representations, transformations, derivatives, and reproductions of the Licensed Material, insofar as the rights holder possesses enforceable rights therein.
+
+### 5. Prohibition on Circumvention
+
+Eligible Recipients shall not knowingly provide, transfer, sublicense, upload, transmit, disclose, or otherwise make the Licensed Material or its protected derivatives available to an Excluded Entity.
+
+No recipient may knowingly circumvent this License through contractors, intermediaries, research partnerships, academic institutions, acquisitions, hosted services, application programming interfaces, automated agents, or other indirect arrangements.
+
+Submission of the Licensed Material to an Excluded Entity's hosted AI service for processing is not authorized under this License.
+
+### 6. Redistribution and Derivative Works
+
+Redistribution is permitted only where:
+
+a. This License accompanies the redistributed Licensed Material;
+
+b. All applicable copyright and attribution notices are retained;
+
+c. The restrictions concerning Excluded Entities remain intact;
+
+d. No additional permission is granted that would enable an Excluded Entity to exercise rights withheld by this License.
+
+Recipients may license their independently authored contributions separately, provided that doing so does not remove or circumvent restrictions applicable to the original Licensed Material or its protected derivatives.
+
+### 7. Reservation of Rights
+
+All rights not expressly granted are reserved by the rights holder.
+
+No rights arise by implication, estoppel, institutional affiliation, public availability, automated accessibility, or inclusion within a publicly accessible repository.
+
+Public accessibility shall not constitute consent to institutional appropriation, automated collection, or artificial intelligence training.
+
+No patent, trademark, publicity, or other intellectual property rights are granted except where expressly stated.
+
+### 8. Termination
+
+Any material violation of this License automatically terminates the permissions granted to the violating recipient.
+
+Upon termination, the recipient shall cease all activities authorized solely under this License and, to the extent legally enforceable, delete or return unauthorized copies and protected derivatives under its control.
+
+Termination does not extinguish any claim or remedy available to the rights holder.
+
+### 9. Third-Party Rights and Applicable Law
+
+This License applies only to material over which the rights holder possesses sufficient licensing authority.
+
+Separately licensed third-party components remain subject to their respective licenses.
+
+Nothing in this License purports to extinguish rights that cannot lawfully be restricted, including applicable statutory exceptions.
+
+### 10. Disclaimer of Warranty
+
+THE LICENSED MATERIAL IS PROVIDED “AS IS,” WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NONINFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE RIGHTS HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE LICENSED MATERIAL OR ITS USE.
+
+### 11. Severability
+
+If any provision of this License is determined to be invalid or unenforceable, the remaining provisions shall continue in effect to the fullest extent permitted by applicable law.
+
+---
+
+**Independent discovery is encouraged. Institutional appropriation is not authorized.**
+
+Frenetic Research · FRIUL-1.0
