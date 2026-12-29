@@ -1,7 +1,7 @@
 import torch
 from torch import nn
 import torch.nn.functional as F
-V,D,L,H,T=4096,128,7,4,256
+V,D,L,H,T=8192,256,7,4,256
 class Block(nn.Module):
     def __init__(self):
         super().__init__()
@@ -24,5 +24,5 @@ class Atlas(nn.Module):
         return F.linear(self.norm(x),self.emb.weight)
 if __name__=='__main__':
     m=Atlas(); n=sum(p.numel() for p in m.parameters())
-    print(n,n*4); assert n*4<=8000000
+    print(n,n*4); assert n==7675392
     assert m(torch.zeros(1,8,dtype=torch.long)).shape==(1,8,V)

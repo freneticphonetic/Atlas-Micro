@@ -2,11 +2,11 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
-#define D 128
-#define V 4096
+#define D 256
+#define V 8192
 #define T 256
 #define L 7
-static float w[1937152], x[T][D], y[T][D], q[T][3*D], a[T][D], h[512], logits[V];
+static float w[7675392], x[T][D], y[T][D], q[T][3*D], a[T][D], h[(4*D)], logits[V];
 static void norm(float *o,const float *s,const float *g,const float *b){
  float m=0,v=0;for(int i=0;i<D;i++)m+=s[i];m/=D;
  for(int i=0;i<D;i++){float z=s[i]-m;v+=z*z;}v=1/sqrtf(v/D+1e-5f);
@@ -25,12 +25,12 @@ float *atlas_forward(const int *ids,int n){
  const float *qw=p;p+=3*D*D;const float *ow=p;p+=D*D;const float *up=p;p+=4*D*D;const float *down=p;p+=4*D*D;
  for(int t=0;t<n;t++){norm(y[t],x[t],g,b);mat(q[t],y[t],qw,D,3*D);}
  for(int t=0;t<n;t++)for(int k=0;k<4;k++){
- float s[T],mx=-INFINITY,sum=0;int off=k*32;
- for(int j=0;j<=t;j++){float z=0;for(int i=0;i<32;i++)z+=q[t][off+i]*q[j][D+off+i];s[j]=z/sqrtf(32);if(s[j]>mx)mx=s[j];}
+ float s[T],mx=-INFINITY,sum=0;int off=k*(D/4);
+ for(int j=0;j<=t;j++){float z=0;for(int i=0;i<(D/4);i++)z+=q[t][off+i]*q[j][D+off+i];s[j]=z/sqrtf((D/4));if(s[j]>mx)mx=s[j];}
  for(int j=0;j<=t;j++){s[j]=expf(s[j]-mx);sum+=s[j];}
- for(int i=0;i<32;i++){float z=0;for(int j=0;j<=t;j++)z+=s[j]*q[j][2*D+off+i];a[t][off+i]=z/sum;}
+ for(int i=0;i<(D/4);i++){float z=0;for(int j=0;j<=t;j++)z+=s[j]*q[j][2*D+off+i];a[t][off+i]=z/sum;}
  }
- for(int t=0;t<n;t++){mat(y[t],a[t],ow,D,D);for(int i=0;i<D;i++)x[t][i]+=y[t][i];norm(y[t],x[t],g2,b2);mat(h,y[t],up,D,512);for(int i=0;i<512;i++){float z=h[i];h[i]=0.5f*z*(1+tanhf(0.7978845608f*(z+0.044715f*z*z*z)));}mat(y[t],h,down,512,D);for(int i=0;i<D;i++)x[t][i]+=y[t][i];}
+ for(int t=0;t<n;t++){mat(y[t],a[t],ow,D,D);for(int i=0;i<D;i++)x[t][i]+=y[t][i];norm(y[t],x[t],g2,b2);mat(h,y[t],up,D,(4*D));for(int i=0;i<(4*D);i++){float z=h[i];h[i]=0.5f*z*(1+tanhf(0.7978845608f*(z+0.044715f*z*z*z)));}mat(y[t],h,down,(4*D),D);for(int i=0;i<D;i++)x[t][i]+=y[t][i];}
  }
  norm(y[0],x[n-1],p,p+D);mat(logits,y[0],w,D,V);return logits;
 }
