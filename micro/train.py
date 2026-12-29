@@ -65,7 +65,22 @@ local_count=len(rows)
 rows.extend(external)
 rows.extend(dolly)
 (out/'corpus-provenance.json').write_text(json.dumps({'source':url,'sha256':hashlib.sha256(raw).hexdigest(),'license':'CC BY-SA 4.0','attribution':'Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, Percy Liang; SQuAD (2016)','external_examples':len(external),'original_examples':local_count,'selection':'seed 42; context-grounded QA; length filtered','dolly':{'source':dolly_url,'sha256':hashlib.sha256(dolly_raw).hexdigest(),'license':'CC BY-SA 3.0','attribution':'Databricks, Dolly 15k','training_examples':len(dolly),'held_out':len(dolly_test)},'squad_held_out':len(squad_test)},indent=2))
+# Foundational prose: TinyStories, generated English narratives (CDLA-Sharing-1.0
+# per upstream dataset card; retain source provenance for distribution review).
+story_url='https://huggingface.co/datasets/roneneldan/TinyStories/resolve/main/TinyStories-train.txt'
+# Stream a bounded prefix rather than downloading the entire multi-GB corpus.
+with urllib.request.urlopen(story_url,timeout=120) as response:
+    story_raw=response.read(12_000_000)
+story_text=story_raw.decode('utf-8',errors='ignore')
+stories=[s.strip() for s in story_text.split('<|endoftext|>')[:-1] if len(s.strip())>100]
+assert len(stories)>=1000, len(stories)
+random.Random(44).shuffle(stories)
+story_test=stories[:100]; stories=stories[100:]
+prov=json.loads((out/'corpus-provenance.json').read_text())
+prov['tinystories']={'source':story_url,'prefix_sha256':hashlib.sha256(story_raw).hexdigest(),'bytes_read':len(story_raw),'training_stories':len(stories),'validation_stories':len(story_test),'attribution':'Ronen Eldan and Yuanzhi Li, TinyStories (2023)','license':'See upstream dataset card; verify before redistribution','selection':'bounded prefix; complete stories only'}
+(out/'corpus-provenance.json').write_text(json.dumps(prov,indent=2))
 texts=[f'User: {q}\nAtlas: {a}' for q,a in rows]
+texts.extend(stories)
 tok=Tokenizer(models.BPE(unk_token='[UNK]')); tok.pre_tokenizer=pre_tokenizers.ByteLevel(add_prefix_space=False); tok.decoder=decoders.ByteLevel()
 tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['[UNK]','[EOS]'],initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
 # Reserve unused vocabulary slots; mask them at generation.
@@ -85,15 +100,51 @@ for ids,labels in seq: buckets.setdefault((len(ids)-1)//16,[]).append((ids,label
 groups=list(buckets.values())
 group_weights=[len(g) for g in groups]
 assert len(seq)>=1000
-m=Atlas(); opt=torch.optim.AdamW(m.parameters(),lr=0.001)
-for step in range(int(os.environ.get('ATLAS_STEPS','4800'))):
+m=Atlas()
+# Small normal initialization for tied embeddings and linear projections.
+for module in m.modules():
+    if isinstance(module,(torch.nn.Embedding,torch.nn.Linear)):
+        torch.nn.init.normal_(module.weight,mean=0.0,std=0.02)
+opt=torch.optim.AdamW(m.parameters(),lr=0.001)
+# Causal next-token pretraining on contiguous prose windows.
+prose=[]
+for story in stories:
+    ids=tok.encode(story).ids+[1]
+    for start in range(0,len(ids)-1,127):
+        chunk=ids[start:start+128]
+        if len(chunk)>=32: prose.append(torch.tensor(chunk))
+assert len(prose)>=1000
+print('pretraining stories',len(stories),'windows',len(prose),flush=True)
+for step in range(int(os.environ.get('ATLAS_PRETRAIN_STEPS','4000'))):
+    batch=random.choices(prose,k=8)
+    x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
+    logits=m(x[:,:-1].clamp_min(0))
+    loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
+    opt.zero_grad(); loss.backward()
+    torch.nn.utils.clip_grad_norm_(m.parameters(),1.0)
+    opt.step()
+    if step%100==0: print('pretrain',step,float(loss.detach()),flush=True)
+# Independent prose validation before instruction tuning.
+def prose_nll():
+    vals=[]
+    with torch.no_grad():
+        for story in story_test:
+            ids=tok.encode(story).ids[:128]
+            if len(ids)<2: continue
+            z=m(torch.tensor([ids[:-1]]))[0]
+            vals.append(float(torch.nn.functional.cross_entropy(z,torch.tensor(ids[1:]))))
+    return sum(vals)/len(vals)
+pretrain_validation=prose_nll()
+print('pretraining validation NLL',pretrain_validation,flush=True)
+opt=torch.optim.AdamW(m.parameters(),lr=0.0003)
+for step in range(int(os.environ.get('ATLAS_STEPS','2400'))):
     group=random.choices(groups,weights=group_weights,k=1)[0]
     batch=random.choices(group,k=8)
     x=torch.nn.utils.rnn.pad_sequence([b[0] for b in batch],batch_first=True,padding_value=0)
     y=torch.nn.utils.rnn.pad_sequence([b[1] for b in batch],batch_first=True,padding_value=-100)
     inputs=x[:,:-1].clamp_min(0)
     logits=m(inputs); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),y[:,1:].flatten())
-    opt.zero_grad(); loss.backward(); opt.step()
+    opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(m.parameters(),1.0); opt.step()
     if step%100==0: print(step,float(loss.detach()),flush=True)
 torch.save(m.state_dict(),out/'checkpoint.pt')
 with open(out/'weights.bin','wb') as f:
@@ -123,6 +174,6 @@ def heldout_loss(pairs):
             logits=m(torch.tensor([ids[:-1]]))[0,len(prefix)-1:]
             losses.append(float(torch.nn.functional.cross_entropy(logits,torch.tensor(response))))
     return {'examples':len(losses),'mean_response_nll':sum(losses)/max(1,len(losses))}
-report={'parameters':sum(p.numel() for p in m.parameters()),'training_examples':len(seq),'external_examples_selected':len(external),'held_out':[evaluate(q,e) for q,e in tests],'dolly_validation':heldout_loss(dolly_test),'squad_validation':heldout_loss(squad_test)}
+report={'parameters':sum(p.numel() for p in m.parameters()),'training_examples':len(seq),'external_examples_selected':len(external),'held_out':[evaluate(q,e) for q,e in tests],'pretraining_stories':len(stories),'pretraining_windows':len(prose),'pretraining_validation_nll':pretrain_validation,'post_tuning_prose_nll':prose_nll(),'dolly_validation':heldout_loss(dolly_test),'squad_validation':heldout_loss(squad_test)}
 (out/'evaluation.json').write_text(json.dumps(report,indent=2))
 print(report)
