@@ -3,7 +3,7 @@ from pathlib import Path
 import torch
 from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders
 from model import Atlas,V,T
-torch.manual_seed(42); random.seed(42); torch.set_num_threads(2)
+torch.manual_seed(42); random.seed(42); torch.set_num_threads(min(4,len(os.sched_getaffinity(0)) if hasattr(os,'sched_getaffinity') else (os.cpu_count() or 2)))
 out=Path('out'); out.mkdir(exist_ok=True)
 # Original, synthetic research examples; hold out distinct entities and phrasing.
 facts=[('a robin','a bird'),('a violin','an instrument'),('a rose','a flower'),('a whale','a mammal'),('a bicycle','a vehicle'),('a cedar','a tree'),('a carrot','a vegetable'),('a trout','a fish')]
@@ -47,11 +47,19 @@ tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['
 tok.add_tokens([f'[RESERVED_{i}]' for i in range(V-tok.get_vocab_size())])
 assert tok.get_vocab_size()==V
 tok.save(str(out/'tokenizer.json'))
-seq=[torch.tensor(tok.encode(s).ids+[1]) for s in texts if len(tok.encode(s).ids)<T]
+seq=[]
+for s in texts:
+    ids=tok.encode(s).ids+[1]
+    if len(ids)<=T: seq.append(torch.tensor(ids))
+buckets={}
+for ids in seq: buckets.setdefault((len(ids)-1)//16,[]).append(ids)
+groups=list(buckets.values())
+group_weights=[len(g) for g in groups]
 assert len(seq)>=1000
 m=Atlas(); opt=torch.optim.AdamW(m.parameters(),lr=0.001)
 for step in range(int(os.environ.get('ATLAS_STEPS','2400'))):
-    batch=random.choices(seq,k=8); x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
+    group=random.choices(groups,weights=group_weights,k=1)[0]
+    batch=random.choices(group,k=8); x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
     inputs=x[:,:-1].clamp_min(0)
     logits=m(inputs); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
     opt.zero_grad(); loss.backward(); opt.step()
