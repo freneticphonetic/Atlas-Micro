@@ -1,0 +1,30 @@
+name: Atlas Micro train and verify
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'micro/**'
+      - '.github/workflows/atlas-micro.yml'
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: micro
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install tokenizers
+      - run: python model.py
+      - run: python train.py
+      - run: cc -std=c99 -O2 -Wall -Wextra infer.c -lm -o infer
+      - run: python verify.py
+      - run: cp infer out/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-micro-fp32
+          path: micro/out/
