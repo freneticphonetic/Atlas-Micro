@@ -1,0 +1,41 @@
+name: Import Atlas Tiny release candidate
+on:
+  push:
+    paths:
+      - '.github/workflows/import-atlas.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and extract archive
+        run: |
+          python3 - <<'PY'
+          import zipfile, pathlib, stat
+          archive = 'Atlas_Tiny_v0.1.7_FRIUL-1.0_Release_Candidate.zip'
+          with zipfile.ZipFile(archive) as z:
+              assert z.testzip() is None
+              files = [i for i in z.infolist() if not i.is_dir()]
+              paths = [pathlib.PurePosixPath(i.filename) for i in files]
+              for i,p in zip(files,paths):
+                  assert not p.is_absolute() and '..' not in p.parts and not stat.S_ISLNK(i.external_attr >> 16)
+                  assert '.git' not in p.parts and '.github' not in p.parts
+              strip = len({p.parts[0] for p in paths}) == 1 and all(len(p.parts)>1 for p in paths)
+              for i,p in zip(files,paths):
+                  target = pathlib.Path(*p.parts[int(strip):])
+                  target.parent.mkdir(parents=True,exist_ok=True)
+                  target.write_bytes(z.read(i))
+              print(f'Imported {len(files)} files')
+          PY
+          test -f LICENSE || test -f LICENSE.md || test -f LICENSE.txt
+      - name: Commit extracted release
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Extract Atlas Tiny v0.1.7 FRIUL-1.0 release candidate"
+          git push origin HEAD:main
