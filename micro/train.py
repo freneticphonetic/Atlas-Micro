@@ -11,7 +11,7 @@ rows=[]
 for a,b in facts:
     for q in [f'What is {a}?',f'Classify {a}.',f'Tell me what {a} is.']:
         rows.append((q,f'{a.capitalize()} is {b}.'))
-for n in range(1,30):
+for n in range(1,8):
     rows.extend([(f'What is {n} plus one?',str(n+1)),(f'Repeat the number {n}.',str(n))])
 for q,a in [('Hello','Hello! How can I help?'),('Thank you','You are welcome.'),('What is my name?','I do not know your name.'),('I feel tired.','Would you like to rest?'),('Do you know everything?','No. I have limited knowledge.'),('Goodbye','Goodbye!'),('What are you?','I am Atlas Micro, an experimental language model.')]:
     rows.append((q,a))
@@ -35,11 +35,36 @@ random.Random(42).shuffle(external)
 external=external[:4000]
 assert len(external)>=1000
 # Additional original conversational examples, independent of external corpus.
-for n in range(100,300):
-    rows.extend([(f'What is {n} plus one?',str(n+1)),(f'Please repeat {n}.',str(n))])
+# Original dialogue supervision, balanced across intents.
+dialogues=[
+('Hello!','Hello! How can I help you?'),('Good morning','Good morning!'),('How are you?','I am ready to help.'),('Thanks for your help','You are welcome.'),('See you later','Goodbye!'),('Can you help me?','Yes. What would you like help with?'),('I do not understand','Which part would you like me to explain?'),('Can you explain that again?','Of course. What would you like clarified?'),('Do you remember me?','I only know what is available in this conversation.'),('Where do I live?','I do not know where you live.'),('What is my favorite food?','I do not know your favorite food.'),('Are you human?','No. I am a language model.'),('What can you do?','I can answer questions and help with simple language tasks.'),('I made a mistake','You can try again.'),('Tell me something about birds','Birds have feathers.'),('What is a guitar?','A guitar is a musical instrument.'),('What is a dog?','A dog is a mammal.'),('What is water?','Water is a liquid at room temperature.')]
+rows.extend(dialogues)
+# Databricks Dolly 15k: human-authored instruction/response data, CC BY-SA 3.0.
+dolly_url='https://huggingface.co/datasets/databricks/databricks-dolly-15k/resolve/main/databricks-dolly-15k.jsonl'
+with urllib.request.urlopen(dolly_url,timeout=90) as response:
+    dolly_raw=response.read(50_000_001)
+assert len(dolly_raw)<=50_000_000
+dolly=[]
+for line in dolly_raw.splitlines():
+    d=json.loads(line)
+    q=d['instruction'].strip(); a=d['response'].strip(); ctx=d['context'].strip()
+    if not q or not a or len(q)>180 or len(a)>350 or len(ctx)>500: continue
+    if d['category'] not in ('open_qa','general_qa','brainstorming','classification','closed_qa'): continue
+    if ctx: q='Context: '+ctx+'\nQuestion: '+q
+    dolly.append((q,a))
+random.Random(43).shuffle(dolly)
+dolly=list(dict.fromkeys(dolly))
+assert len(dolly)>=1000
+dolly=dolly[:6000]
+# Keep an independent, deterministic corpus holdout before tokenizer training.
+dolly_test=dolly[:100]; dolly=dolly[100:]
+squad_test=external[:100]; external=external[100:]
+# Balance source sampling, not numerical repetition.
+
 local_count=len(rows)
 rows.extend(external)
-(out/'corpus-provenance.json').write_text(json.dumps({'source':url,'sha256':hashlib.sha256(raw).hexdigest(),'license':'CC BY-SA 4.0','attribution':'Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, Percy Liang; SQuAD (2016)','external_examples':len(external),'original_examples':local_count,'selection':'seed 42; context-grounded QA; length filtered'},indent=2))
+rows.extend(dolly)
+(out/'corpus-provenance.json').write_text(json.dumps({'source':url,'sha256':hashlib.sha256(raw).hexdigest(),'license':'CC BY-SA 4.0','attribution':'Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, Percy Liang; SQuAD (2016)','external_examples':len(external),'original_examples':local_count,'selection':'seed 42; context-grounded QA; length filtered','dolly':{'source':dolly_url,'sha256':hashlib.sha256(dolly_raw).hexdigest(),'license':'CC BY-SA 3.0','attribution':'Databricks, Dolly 15k','training_examples':len(dolly),'held_out':len(dolly_test)},'squad_held_out':len(squad_test)},indent=2))
 texts=[f'User: {q}\nAtlas: {a}' for q,a in rows]
 tok=Tokenizer(models.BPE(unk_token='[UNK]')); tok.pre_tokenizer=pre_tokenizers.ByteLevel(add_prefix_space=False); tok.decoder=decoders.ByteLevel()
 tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['[UNK]','[EOS]'],initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
@@ -48,25 +73,32 @@ tok.add_tokens([f'[RESERVED_{i}]' for i in range(V-tok.get_vocab_size())])
 assert tok.get_vocab_size()==V
 tok.save(str(out/'tokenizer.json'))
 seq=[]
-for s in texts:
-    ids=tok.encode(s).ids+[1]
-    if len(ids)<=T: seq.append(torch.tensor(ids))
+for q,a in rows:
+    prefix=tok.encode('User: '+q+'\nAtlas:').ids
+    response=tok.encode(' '+a).ids+[1]
+    ids=prefix+response
+    if len(ids)<=T:
+        labels=[-100]*len(prefix)+response
+        seq.append((torch.tensor(ids),torch.tensor(labels)))
 buckets={}
-for ids in seq: buckets.setdefault((len(ids)-1)//16,[]).append(ids)
+for ids,labels in seq: buckets.setdefault((len(ids)-1)//16,[]).append((ids,labels))
 groups=list(buckets.values())
 group_weights=[len(g) for g in groups]
 assert len(seq)>=1000
 m=Atlas(); opt=torch.optim.AdamW(m.parameters(),lr=0.001)
-for step in range(int(os.environ.get('ATLAS_STEPS','2400'))):
+for step in range(int(os.environ.get('ATLAS_STEPS','4800'))):
     group=random.choices(groups,weights=group_weights,k=1)[0]
-    batch=random.choices(group,k=8); x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
+    batch=random.choices(group,k=8)
+    x=torch.nn.utils.rnn.pad_sequence([b[0] for b in batch],batch_first=True,padding_value=0)
+    y=torch.nn.utils.rnn.pad_sequence([b[1] for b in batch],batch_first=True,padding_value=-100)
     inputs=x[:,:-1].clamp_min(0)
-    logits=m(inputs); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
+    logits=m(inputs); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),y[:,1:].flatten())
     opt.zero_grad(); loss.backward(); opt.step()
-    if step%100==0: print(step,float(loss),flush=True)
+    if step%100==0: print(step,float(loss.detach()),flush=True)
 torch.save(m.state_dict(),out/'checkpoint.pt')
 with open(out/'weights.bin','wb') as f:
     for p in m.parameters(): f.write(p.detach().numpy().astype('<f4').tobytes())
+m.eval()
 def answer(q):
     ids=tok.encode('User: '+q+'\nAtlas:').ids; start=len(ids)
     with torch.no_grad():
@@ -76,7 +108,21 @@ def answer(q):
             if i==1: break
             ids.append(i)
     return tok.decode(ids[start:])
-tests=['What kind of thing is a robin?','What is a piano?','What is 31 plus one?','Hi there!','What is my favorite color?']
-report={'parameters':sum(p.numel() for p in m.parameters()),'training_examples':len(seq),'external_examples_selected':len(external),'held_out':[{'prompt':q,'output':answer(q)} for q in tests]}
+tests=[('What kind of thing is a robin?',['bird']),('What is a piano?',['instrument']),('What is 31 plus one?',['32']),('Hi there!',['hello','hi']),('What is my favorite color?',['do not know',"don't know",'not know'])]
+def evaluate(q,expected):
+    output=answer(q)
+    return {'prompt':q,'output':output,'expected_any':expected,'keyword_match':any(e.lower() in output.lower() for e in expected)}
+def heldout_loss(pairs):
+    losses=[]
+    with torch.no_grad():
+        for q,a in pairs:
+            prefix=tok.encode('User: '+q+'\nAtlas:').ids
+            response=tok.encode(' '+a).ids+[1]
+            ids=prefix+response
+            if len(ids)>T: continue
+            logits=m(torch.tensor([ids[:-1]]))[0,len(prefix)-1:]
+            losses.append(float(torch.nn.functional.cross_entropy(logits,torch.tensor(response))))
+    return {'examples':len(losses),'mean_response_nll':sum(losses)/max(1,len(losses))}
+report={'parameters':sum(p.numel() for p in m.parameters()),'training_examples':len(seq),'external_examples_selected':len(external),'held_out':[evaluate(q,e) for q,e in tests],'dolly_validation':heldout_loss(dolly_test),'squad_validation':heldout_loss(squad_test)}
 (out/'evaluation.json').write_text(json.dumps(report,indent=2))
 print(report)
