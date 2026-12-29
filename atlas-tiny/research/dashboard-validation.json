@@ -1,0 +1,22 @@
+{
+  "http": "passed",
+  "request_authorization": "passed",
+  "cli_parity": "passed",
+  "original_response": ", let part of a browser experiment.",
+  "step_reconstruction": "passed",
+  "sealed_mutation_blocked": true,
+  "candidate_gate": "passed",
+  "successor_response": "there.",
+  "selected_and_historical_snapshot_inspection": "passed",
+  "journal_and_export": "passed",
+  "source_state_unchanged": true,
+  "static_id_contract": "passed",
+  "ui_live_backend_dom_contract": "PASS dashboard DOM contract, live Python HTTP calls: sealed birth, inference reconstruction, Explorer, successor, draft, preflight, pending review, accept, historical inspection, audit, console, unchanged birth.",
+  "birth_original_sha256sum": "passed",
+  "original_node_engine_regression": "passed",
+  "inspection_csv_byte_identical": "passed",
+  "python_workbench_regression": "passed",
+  "python_observatory_regression": "passed",
+  "python_catalog_regression": "passed",
+  "real_browser_or_physical_device_qa": "not performed; no local browser binary available"
+}

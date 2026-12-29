@@ -1,0 +1,24 @@
+{
+  "original_output": ", let part of a browser experiment.",
+  "first_step_probability": 0.8935254982741228,
+  "first_step_logit": -0.8921500460023468,
+  "first_step_draw": 0.2523451747838408,
+  "inspected_components": 32,
+  "inspected_predictions": 138,
+  "corrected_output": "there.",
+  "candidate_review_gating": "passed",
+  "protected_probe_gating": "passed",
+  "draft_recovery": "passed",
+  "historical_run_replay": "passed",
+  "interruption_recovery": "passed",
+  "workspace_lock": "passed",
+  "tamper_detection": "passed",
+  "journal": {
+    "recovery_snapshots": 9,
+    "events": 104,
+    "recorded_runs": 7,
+    "unfinished_operation_sequences": [],
+    "chain_tip": "1b33f66f808bac2d06cca57e1faf9e6a8456d95ebf63fda5a7d3733ad1186c90"
+  },
+  "all_tests": "passed"
+}

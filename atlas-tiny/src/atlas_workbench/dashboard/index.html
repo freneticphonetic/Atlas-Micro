@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="atlas-token" content="__ATLAS_TOKEN__">
+<title>Atlas · Development Workbench</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<div class="app">
+<aside class="rail">
+  <div class="brand">
+    <svg viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="27" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M32 5 Q45 12 46 25 M55 18 Q52 35 39 45 M55 46 Q41 51 24 46 M32 59 Q20 51 18 39 M8 46 Q10 28 25 18 M8 18 Q24 13 40 18" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="32" cy="32" r="13" fill="none" stroke="currentColor" stroke-width="1.7"/>
+      <circle cx="32" cy="32" r="5" fill="currentColor"/><circle cx="34" cy="30" r="1.5" fill="#0c1317"/>
+    </svg>
+    <div><strong>ATLAS</strong><small>DEVELOPMENT LAB</small></div>
+  </div>
+  <nav aria-label="Workbench sections">
+    <button data-page="overview" class="nav active"><span>01</span>Overview</button>
+    <button data-page="models" class="nav"><span>02</span>Model catalog</button>
+    <button data-page="inference" class="nav"><span>03</span>Inference</button>
+    <button data-page="explorer" class="nav"><span>04</span>Explorer</button>
+    <button data-page="data" class="nav"><span>05</span>Data / tokenizer</button>
+    <button data-page="training" class="nav"><span>06</span>Training / review</button>
+    <button data-page="audit" class="nav"><span>07</span>Audit / recovery</button>
+    <button data-page="console" class="nav"><span>08</span>CLI console</button>
+  </nav>
+  <div class="rail-foot"><span class="dot"></span> LOCAL PYTHON WORKBENCH<br><small id="appVersion">Connecting…</small></div>
+</aside>
+<main>
+  <header class="topbar">
+    <div class="context"><label for="modelSelect">ACTIVE MODEL / WORKSPACE</label><select id="modelSelect" aria-label="Active model"><option value="">Loading…</option></select></div>
+    <div class="topactions"><span id="modelState" class="pill">Connecting</span><button id="refresh" class="subtle">Refresh</button></div>
+  </header>
+  <div id="notice" class="notice hidden" role="status" aria-live="polite"></div>
+  <div id="busy" class="busy hidden" role="status"><span class="spinner"></span><span id="busyText">Working…</span><small>Python command in progress. Do not close the server.</small></div>
+  <section id="overview" class="page">
+    <div class="heading"><div><p class="eyebrow">01 / SYSTEM OVERVIEW</p><h1>Development workbench</h1><p>Inspect, experiment, verify. Preserve every accepted version.</p></div><span class="pill good">Offline · Python</span></div>
+    <div id="emptyOverview" class="panel hidden"><h2>Begin with a model</h2><p>Initialize the catalog to register the historical Atlas Tiny checkpoint, or open an existing anonymous workspace.</p><div class="actions"><button id="initCatalog" class="primary">Initialize model catalog</button><button id="initWorkspace">Initialize anonymous workspace</button></div></div>
+    <div id="overviewContent">
+      <div class="metrics" id="overviewMetrics"></div>
+      <div class="grid two">
+        <article class="panel"><div class="panelhead"><h2>Selected checkpoint</h2><span id="overviewSeal" class="pill">—</span></div><div id="overviewCheckpoint"></div><div class="actions"><button data-goto="inference" class="primary">Run inference</button><button data-goto="explorer">Open Explorer</button></div></article>
+        <article class="panel"><h2>Network geometry</h2><div class="network"><div><b>Tokenizer</b><small>Input state</small></div><i>→</i><div><b id="networkEmbed">Embedding</b><small>Weights E</small></div><i>→</i><div><b id="networkProjection">Projection</b><small>Weights W</small></div><i>→</i><div><b>Sampling</b><small>Next token</small></div></div><p class="muted">Factorized bigram. No attention or conversational history. Dimensions reflect the selected checkpoint.</p><div class="actions"><button data-goto="training">Development & review</button><button data-goto="audit">Journal</button></div></article>
+      </div>
+      <article class="panel"><div class="panelhead"><h2>Recent inference runs</h2><button id="overviewRuns">Reload</button></div><div id="recentRuns" class="stack"></div></article>
+    </div>
+    <article class="panel heritage"><div><p class="eyebrow">HERITAGE / ATLAS TINY</p><h2>Explorer, reimagined.</h2><p>The original browser explorer and training workbench inspired the network inspection and corrective-training views here. The original birth checkpoint and exact history remain preserved; the dashboard uses the Python workbench for every model operation.</p></div><button data-goto="explorer">Explore the selected model</button></article>
+  </section>
+
+  <section id="models" class="page hidden">
+    <div class="heading"><div><p class="eyebrow">02 / MODEL LINEAGE</p><h1>Model catalog</h1><p>Independent model identities and versions. Sealed checkpoints are not editable.</p></div><button id="reloadModels">Reload catalog</button></div>
+    <div id="modelsEmpty" class="panel hidden"><p>No model catalog is initialized.</p><button id="modelsInitCatalog" class="primary">Initialize catalog</button></div>
+    <div id="modelCards" class="modelgrid"></div>
+    <div class="grid two">
+      <article class="panel"><h2>Create successor</h2><p>Start from the selected sealed version. Its checkpoint and tests are copied independently.</p><form id="successorForm"><label>New version label<input id="versionLabel" required placeholder="0.1.0"></label><button class="primary" type="submit">Create successor</button></form></article>
+      <article class="panel"><h2>Fork selected model</h2><p>New identity with the selected accepted checkpoint and copied probe suite.</p><form id="forkForm"><label>Model name<input id="forkName" required placeholder="atlas-experiment"></label><label>Version<input id="forkVersion" required placeholder="0.0.1"></label><button type="submit">Create fork</button></form></article>
+      <article class="panel"><h2>Train a fresh model</h2><p>New identity, independent vocabulary and actual weights learned from a local corpus.</p><form id="freshForm"><div class="fields"><label>Model name<input id="freshName" required placeholder="atlas-independent"></label><label>Version<input id="freshVersion" required placeholder="0.0.1"></label></div><label>Corpus file path<input id="freshCorpus" required placeholder="/path/to/corpus.txt"></label><label>Source / provenance<input id="freshSource" required placeholder="Documented source"></label><div class="fields"><label>Rank<input id="freshRank" type="number" min="1" max="1024" value="32" required></label><label>Tokenizer<select id="freshTokenizer"><option>ascii-word</option><option>unicode-word</option><option>character</option></select></label><label>Normalization<select id="freshNormalization"><option>lower</option><option>casefold</option><option>none</option></select></label></div><button type="submit">Create independent model</button></form></article>
+      <article class="panel"><h2>Seal selected version</h2><p>Bind the version to its accepted checkpoint. This is irreversible within the workbench; create a successor for further edits.</p><form id="sealForm"><label>Review note<textarea id="sealNote" required placeholder="Verified behavior and test evidence"></textarea></label><button type="submit" class="warn">Seal version</button></form><div class="divider"></div><h2>Export checkpoint</h2><form id="exportForm"><label>New output directory<input id="exportPath" required placeholder="generated/export-v1"></label><button type="submit">Export accepted checkpoint</button></form></article>
+    </div>
+    <article class="panel"><h2>Catalog verification</h2><button id="verifyCatalog">Verify all versions</button><pre id="catalogResult" class="output">No verification run yet.</pre></article>
+  </section>
+
+  <section id="inference" class="page hidden">
+    <div class="heading"><div><p class="eyebrow">03 / OBSERVED COMPUTATION</p><h1>Inference laboratory</h1><p>Every run uses the selected Python checkpoint and is recorded.</p></div></div>
+    <div class="grid split">
+      <article class="panel"><h2>Prompt and response</h2><form id="inferForm"><label>Checkpoint<select id="inferRevision"><option value="">Selected checkpoint</option></select></label><label>Prompt<textarea id="prompt" placeholder="Enter a seed prompt…" rows="3"></textarea></label><div class="fields"><label>Seed<input id="seed" type="number" min="0" max="4294967295" value="42" required></label><label>Token budget<input id="budget" type="number" min="1" max="4096" value="36" required></label></div><button type="submit" class="primary">Generate and record</button></form><div id="inferResult" class="response"><span class="muted">No inference run selected.</span></div><div id="runMeta" class="muted mono"></div><h3>Initial next-token probabilities</h3><div id="initialProbs"></div><h3>Observed generation steps</h3><div id="traceSteps" class="steps"></div><div class="actions"><button id="replayRun" disabled>Replay exact run</button><button id="openStep" disabled>Inspect selected step</button></div><pre id="replayResult" class="output hidden"></pre></article>
+      <article class="panel"><div class="panelhead"><h2>Run history</h2><button id="loadRuns">Reload</button></div><div id="runHistory" class="stack scroll-life"></div></article>
+    </div>
+    <article class="panel" id="stepPanel"><div class="panelhead"><div><h2>Network step inspector</h2><p id="stepSummary">Select a recorded token to reconstruct the forward computation.</p></div><span class="pill">Verified revision</span></div><div class="actions"><label class="inline">Ablate component<input id="ablateUnit" type="number" min="0" placeholder="Optional"></label><button id="inspectStep" disabled>Inspect / ablate</button><label class="check"><input id="allPredictions" type="checkbox">All vocabulary predictions</label></div><div id="stepMetrics" class="metrics compact"></div><div class="grid two"><div><h3>Predictions and probabilities</h3><div id="stepPredictions"></div></div><div><h3>Component contributions</h3><div id="stepComponents" class="scroll-life"></div></div></div><details><summary>Raw observed and reconstructed step</summary><pre id="stepRaw" class="output">—</pre></details></article>
+  </section>
+
+  <section id="explorer" class="page hidden">
+    <div class="heading"><div><p class="eyebrow">04 / EXPLORER</p><h1>Inside the model</h1><p>The original Explorer's purpose, now connected to every Python checkpoint.</p></div><label class="inline">Inspect revision<select id="explorerRevision"><option value="">Selected checkpoint</option></select></label></div>
+    <div class="metrics" id="explorerMetrics"></div>
+    <div class="grid two">
+      <article class="panel"><h2>Tensor geometry</h2><div id="tensorGeometry"></div><form id="weightForm"><div class="fields"><label>Tensor<select id="tensor"><option value="embedding">Embedding</option><option value="projection">Projection</option></select></label><label>Row index<input id="weightRow" type="number" min="0" value="0" required></label></div><button type="submit">Inspect actual weights</button></form><div id="weightHeatmap" class="heatmap"></div><pre id="weightRaw" class="output">Select tensor and row.</pre></article>
+      <article class="panel"><h2>Vocabulary</h2><form id="vocabForm"><label>Filter token<input id="vocabFilter" placeholder="Search token text"></label><button type="submit">Inspect vocabulary</button></form><div id="vocabResults" class="tokenlist scroll-life"></div></article>
+    </div>
+    <article class="panel"><div class="panelhead"><h2>Component utilization</h2><button id="scanUnits" class="primary">Scan actual components</button></div><p>Linear SVD basis components, not semantic neurons. Low measured effect is not proof of dormancy.</p><div id="scanResults" class="scroll-x"></div></article>
+    <div class="grid two">
+      <article class="panel"><h2>Parameter experiments</h2><p class="muted">Available only for the active, unsealed checkpoint.</p><form id="scaleForm"><div class="fields"><label>Component<input id="scaleUnit" type="number" min="0" value="0" required></label><label>Projection scale<input id="scaleFactor" type="number" min="-4" max="4" step=".1" value="0" required></label></div><label>Candidate name<input id="scaleName" value="debug-scale"></label><div class="actions"><button type="submit" value="preview">Preview scale</button><button type="submit" value="retain" class="warn">Retain pending</button></div></form><pre id="scaleResult" class="output">—</pre></article>
+      <article class="panel"><h2>Functional consolidation</h2><p class="muted">Searches the active, unsealed checkpoint; never silently changes it.</p><form id="consolidateForm"><div class="fields"><label>Minimum rank<input id="minRank" type="number" min="1" value="24" required></label><label>Max TV tolerance<input id="tolerance" type="number" min="0" max="1" step=".001" value=".01" required></label></div><label>Candidate name<input id="consolName" value="rank-consolidation"></label><div class="actions"><button type="submit" value="preview">Preview search</button><button type="submit" value="retain" class="warn">Retain passing candidate</button></div></form><pre id="consolResult" class="output">—</pre></article>
+    </div>
+    <article class="panel"><div class="panelhead"><h2>Immutable checkpoint corpus</h2><button id="loadSnapshotCorpus">View corpus</button></div><div id="snapshotCorpus" class="stack scroll-life"></div><details><summary>Full checkpoint record and fingerprints</summary><pre id="snapshotRaw" class="output">—</pre></details></article>
+  </section>
+
+  <section id="data" class="page hidden">
+    <div class="heading"><div><p class="eyebrow">05 / STAGED DEVELOPMENT INPUTS</p><h1>Data and tokenizer</h1><p>Draft edits do not change the selected weights. Train and review to retain a candidate.</p></div><span id="draftPill" class="pill">—</span></div>
+    <div class="grid two">
+      <article class="panel"><h2>Draft configuration</h2><form id="configForm"><div class="fields"><label>Rank<input id="cfgRank" type="number" min="1" max="1024" required></label><label>Smoothing<input id="cfgSmoothing" type="number" min=".00000001" max="100" step="any" required></label><label>Temperature<input id="cfgTemp" type="number" min=".00000001" max="100" step="any" required></label></div><label>Tokenizer<select id="cfgTokenizer"><option>ascii-word</option><option>unicode-word</option><option>character</option></select></label><label>Normalization<select id="cfgNormalization"><option>lower</option><option>casefold</option><option>none</option></select></label><label>Vocabulary policy<select id="cfgVocab"><option>extend</option><option>locked</option><option>rebuild</option></select></label><p class="muted">Changing tokenization/normalization requires vocabulary rebuild before training.</p><button type="submit" class="primary">Stage configuration</button></form></article>
+      <article class="panel"><h2>Tokenizer inspection</h2><form id="tokenizeForm"><label>Input text<textarea id="tokenizeText" placeholder="Try a word, punctuation or Unicode…"></textarea></label><label class="check"><input id="tokenizeDraft" type="checkbox" checked>Inspect staged tokenizer</label><button type="submit">Tokenize</button></form><div id="tokenizeResult" class="tokenlist"></div><pre id="tokenizeRaw" class="output">—</pre></article>
+      <article class="panel"><h2>Add corpus example</h2><form id="dataForm"><label>Example text<textarea id="dataText" required></textarea></label><label>Source / provenance<input id="dataSource" required></label><div class="fields"><label>Weight<input id="dataWeight" type="number" min=".001" max="1000" step="any" value="1" required></label><label>Split<select id="dataSplit"><option value="train">Training</option><option value="eval">Held-out evaluation</option></select></label></div><button type="submit">Stage example</button></form></article>
+      <article class="panel"><h2>Import local corpus</h2><form id="importForm"><label>UTF-8 file path<input id="importPath" required placeholder="/path/to/data.txt"></label><label>Source / provenance<input id="importSource" required></label><div class="fields"><label>Weight<input id="importWeight" type="number" min=".001" max="1000" step="any" value="1"></label><label>Split<select id="importSplit"><option value="train">Training</option><option value="eval">Held-out evaluation</option></select></label></div><button type="submit">Stage file contents</button></form><p class="muted">Path is local to the computer running Python, not a cloud upload.</p></article>
+    </div>
+    <article class="panel"><div class="panelhead"><h2>Staged dataset</h2><div class="actions"><button id="dataAudit">Audit dataset</button><button id="loadData">Reload draft</button></div></div><div class="fields"><label>Filter split<select id="filterSplit"><option value="">All examples</option><option>train</option><option>eval</option></select></label><label>Max displayed<input id="dataLimit" type="number" min="1" value="100"></label></div><div id="dataRows" class="stack scroll-life"></div><details><summary>Dataset audit report</summary><pre id="dataAuditResult" class="output">—</pre></details><form id="editDataForm" class="hidden inset"><h3>Edit example <small id="editDataId"></small></h3><label>Text<textarea id="editText" required></textarea></label><label>Prompt (corrections only)<input id="editPrompt"></label><label>Source<input id="editSource" required></label><div class="fields"><label>Weight<input id="editWeight" type="number" min=".001" max="1000" step="any" required></label><label>Split<select id="editSplit"><option>train</option><option>eval</option></select></label></div><div class="actions"><button type="submit">Stage edit</button><button type="button" id="cancelEdit">Cancel</button></div></form></article>
+  </section>
+
+  <section id="training" class="page hidden">
+    <div class="heading"><div><p class="eyebrow">06 / EXPERIMENTAL LEARNING</p><h1>Training and review</h1><p>Retained trials remain pending. Existing and sealed models are never overwritten.</p></div></div>
+    <div class="grid two">
+      <article class="panel"><h2>Corrective learning</h2><form id="correctForm"><label>Prompt<input id="correctPrompt" required></label><label>Desired continuations (one per line)<textarea id="correctDesired" rows="4" required></textarea></label><label>Source / provenance<input id="correctSource" required></label><label>Weight per continuation<input type="number" id="correctWeight" min=".001" max="1000" step="any" value="10" required></label><button type="submit" class="primary">Stage correction examples</button></form></article>
+      <article class="panel"><h2>Training transaction</h2><form id="trainForm"><label>Candidate name<input id="trainName" required placeholder="experiment-01"></label><div class="actions"><button type="button" id="preflight">Preflight</button><button type="submit" value="preview">Train preview</button><button type="submit" value="retain" class="primary">Retain pending candidate</button></div></form><pre id="trainingResult" class="output">Run preflight to inspect the staged inputs.</pre></article>
+    </div>
+    <article class="panel"><div class="panelhead"><h2>Revision history</h2><button id="loadHistory">Reload revisions</button></div><div id="revisionRows" class="stack scroll-life"></div><div class="divider"></div><div id="reviewPanel"><h3>Candidate review</h3><p class="muted" id="reviewSummary">Select a pending revision to review its measured impact.</p><div id="reviewMetrics" class="metrics compact"></div><pre id="reviewResult" class="output">—</pre><div class="actions"><label class="check"><input id="ackRisk" type="checkbox">Acknowledge significant changes</label><button id="acceptCandidate" class="primary" disabled>Accept candidate</button><button id="rejectCandidate" class="danger" disabled>Reject candidate</button></div></div></article>
+    <div class="grid two">
+      <article class="panel"><h2>Regression probes</h2><form id="probeForm"><label>Label<input id="probeLabel" required></label><label>Prompt<input id="probePrompt" required></label><label>Expected output alternatives (one per line)<textarea id="probeExpected" required></textarea></label><div class="fields"><label>Seed<input id="probeSeed" type="number" value="42" min="0" max="4294967295"></label><label>Tokens<input id="probeBudget" type="number" value="36" min="1" max="4096"></label></div><button type="submit">Add protected probe</button></form><div class="actions"><button id="listProbes">Reload probes</button><button id="runProbes">Run protected tests</button></div><div id="probeRows" class="stack"></div><pre id="probeResults" class="output">—</pre></article>
+      <article class="panel"><h2>Evaluation and comparison</h2><form id="evaluateForm"><label>Revision<select id="evalRevision"><option value="">Selected checkpoint</option></select></label><label>Split<select id="evalSplit"><option value="eval">Held out</option><option value="train">Training</option></select></label><button type="submit">Evaluate</button></form><form id="compareForm"><div class="fields"><label>Left revision<select id="compareLeft"></select></label><label>Right revision<select id="compareRight"></select></label></div><label>Optional prompt<input id="comparePrompt"></label><button type="submit">Compare</button></form><pre id="evalResult" class="output">—</pre></article>
+    </div>
+  </section>
+
+  <section id="audit" class="page hidden">
+    <div class="heading"><div><p class="eyebrow">07 / DEVELOPMENT EVIDENCE</p><h1>Audit and recovery</h1><p>Inspect the local record, verify integrity, recover staged drafts.</p></div></div>
+    <div class="grid two">
+      <article class="panel"><h2>Integrity verification</h2><div class="actions"><button id="verifyWorkspace" class="primary">Verify selected workspace</button><button id="recoverWorkspace" class="warn">Reconcile interruption</button></div><pre id="verifyResult" class="output">—</pre></article>
+      <article class="panel"><h2>Recovery snapshots</h2><button id="loadDrafts">Load recoverable drafts</button><div id="draftRows" class="stack scroll-life"></div><div class="actions"><label class="check"><input type="checkbox" id="restoreProbes">Restore probe suite too</label><button id="resetDraft" class="warn">Reset staged draft</button></div><pre id="draftResult" class="output">—</pre></article>
+    </div>
+    <article class="panel"><h2>Operation journal</h2><form id="auditForm"><div class="fields"><label>Command filter<input id="auditCommand" placeholder="e.g. train"></label><label>Limit<input id="auditLimit" value="20" type="number" min="1" max="10000"></label></div><button type="submit">Read journal</button></form><div id="auditRows" class="stack scroll-life"></div></article>
+  </section>
+
+  <section id="console" class="page hidden">
+    <div class="heading"><div><p class="eyebrow">08 / SCRIPTABLE INTERFACE</p><h1>CLI console</h1><p>Run any supported workbench subcommand in the active context. This is not an operating-system shell.</p></div></div>
+    <article class="panel"><form id="consoleForm"><label>Workbench command<textarea id="consoleCommand" rows="2" placeholder='infer "Hello" --trace'></textarea></label><button type="submit" class="primary">Run command</button></form><pre id="consoleResult" class="output terminal">No command run yet.</pre></article>
+    <article class="panel"><h2>Command reference</h2><p>Use any command followed by --help for exact argument syntax.</p><div id="commandList" class="stack"></div></article>
+  </section>
+  <footer>Atlas · Local developer instrument <span>Experimental models only · No production authorization</span></footer>
+</main>
+</div>
+</body>
+</html>

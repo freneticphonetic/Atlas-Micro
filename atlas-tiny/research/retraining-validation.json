@@ -1,0 +1,14 @@
+{
+  "revision": "validation-copy",
+  "architecture": "factorized bigram",
+  "rank": 32,
+  "vocabulary_size": 138,
+  "dtype": "float32",
+  "smoothing": 0.02,
+  "start_column_smoothing": 1e-08,
+  "numpy": "2.3.5",
+  "corpus_sha256": "1b1adb3e2a0a7f507b9621280e5bfcaa4c6e4516ec84fd9f1885d56d14cc1675",
+  "checkpoint_sha256": "d6be3a7be1f2b07d6995a90bff05c6dab1a1107174d21b9b3d1dfa136580f3f2",
+  "parameter_count": 8832,
+  "validation": "Standalone new-revision trainer reproduced original checkpoint exactly with original corpus, rank 32 and NumPy 2.3.5. Original files were not overwritten."
+}

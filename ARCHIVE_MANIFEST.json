@@ -1,0 +1,16 @@
+{
+  "version": "0.1.7",
+  "status": "private review candidate",
+  "history": "excluded; original retained privately",
+  "checkpoint_sha256": "d6be3a7be1f2b07d6995a90bff05c6dab1a1107174d21b9b3d1dfa136580f3f2",
+  "changed_documentation": [
+    "ROADMAP.md",
+    "AGENTS.md",
+    "MODEL_CARD.md",
+    "README.md",
+    "provenance/ORIGIN.md",
+    "research/HELLO.md"
+  ],
+  "license": "LicenseRef-FRIUL-1.0",
+  "license_file": "atlas-tiny/LICENSE"
+}

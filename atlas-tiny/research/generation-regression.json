@@ -1,0 +1,66 @@
+[
+  {
+    "prompt": "Hello",
+    "mode": "full",
+    "seed": 42,
+    "output": ", let part of a browser experiment.",
+    "acceptedBytes": 35328,
+    "peakRetainedBytes": 35328
+  },
+  {
+    "prompt": "Hello",
+    "mode": "stream",
+    "seed": 42,
+    "output": ", let part of a browser experiment.",
+    "acceptedBytes": 317952,
+    "peakRetainedBytes": 17664
+  },
+  {
+    "prompt": "Hello \ud83d\udc4b",
+    "mode": "full",
+    "seed": 42,
+    "output": ", let part of a browser experiment.",
+    "acceptedBytes": 35328,
+    "peakRetainedBytes": 35328
+  },
+  {
+    "prompt": "Hello \ud83d\udc4b",
+    "mode": "stream",
+    "seed": 42,
+    "output": ", let part of a browser experiment.",
+    "acceptedBytes": 317952,
+    "peakRetainedBytes": 17664
+  },
+  {
+    "prompt": "Hello",
+    "mode": "full",
+    "seed": 123,
+    "output": ", not a learned laboratory.",
+    "acceptedBytes": 35328,
+    "peakRetainedBytes": 35328
+  },
+  {
+    "prompt": "Hello",
+    "mode": "stream",
+    "seed": 123,
+    "output": ", not a learned laboratory.",
+    "acceptedBytes": 247296,
+    "peakRetainedBytes": 17664
+  },
+  {
+    "prompt": "Atlas",
+    "mode": "full",
+    "seed": 42,
+    "output": "is a small budget.",
+    "acceptedBytes": 35328,
+    "peakRetainedBytes": 35328
+  },
+  {
+    "prompt": "Atlas",
+    "mode": "stream",
+    "seed": 42,
+    "output": "is a small budget.",
+    "acceptedBytes": 211968,
+    "peakRetainedBytes": 17664
+  }
+]

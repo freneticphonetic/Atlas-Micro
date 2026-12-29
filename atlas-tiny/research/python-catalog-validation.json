@@ -1,0 +1,24 @@
+{
+  "birth_output": ", let part of a browser experiment.",
+  "successor_output": "there.",
+  "initial_weights_byte_identical": true,
+  "independent_files": true,
+  "birth_snapshot_unchanged": true,
+  "fresh_model_output": "bird sings...",
+  "fresh_model_parameters": 88,
+  "sealed_write_protection": "passed",
+  "same_name_version_collision_rejection": "passed",
+  "protected_probe_isolation": "passed",
+  "independent_fresh_training": "passed",
+  "fork_lineage": "passed",
+  "legacy_adoption": "passed",
+  "catalog_missing_version_detection": "passed",
+  "external_weight_tamper_detection": "passed",
+  "catalog": {
+    "models": 4,
+    "versions": 7,
+    "verified_revision_copies": 10,
+    "integrity_only": true
+  },
+  "all_tests": "passed"
+}

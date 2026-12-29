@@ -1,0 +1,15 @@
+{
+  "birth_output": ", let part of a browser experiment.",
+  "reconstruction_max_tv": 0.0,
+  "reconstruction_shared_states": 138,
+  "corrected_output": "there.",
+  "combined_target_probability": 0.8703280346604196,
+  "rank31_max_tv": 0.6563928660790219,
+  "persisted_revisions": 6,
+  "legacy_node_export_output": "there.",
+  "unicode_and_character_revisions": "passed",
+  "held_out_vocabulary_isolation": "passed",
+  "integrity_rejection": "passed",
+  "interactive_shell": "passed",
+  "all_tests": "passed"
+}

@@ -1,0 +1,33 @@
+ATLAS TINY — v0.1.7
+Unified graphical development dashboard and Python CLI
+
+From the archive's atlas-tiny/ directory:
+  python3 -m pip install -r requirements.txt
+  python3 scripts/dashboard.py
+
+Open http://127.0.0.1:8765/ in a browser on the same device.
+Initialize the catalog, select the sealed historical Atlas Tiny, inspect it
+or create an independent successor. The Explorer is part of the dashboard.
+The GUI and CLI share the exact Python backend and review gates.
+
+For direct CLI development:
+  python3 scripts/workbench.py catalog-init   # only if not already initialized
+  python3 scripts/workbench.py model-list
+  python3 scripts/workbench.py --model atlas-tiny@fixture-v1 shell
+
+Read docs/DASHBOARD.md, docs/MODEL_CATALOG.md, docs/OBSERVATORY.md and
+docs/PYTHON_WORKBENCH.md. The local server is not a public deployment.
+Existing CLI catalogs and anonymous workspaces remain compatible. To use
+one at a different path, pass --catalog or --workspace to the dashboard.
+Back up the entire closed catalog and any workspaces. No test-created
+successor or training data is bundled. Local seals are experimental records,
+not signed authorization or OS-level weight protection.
+
+Original birth checkpoint, engine, provenance and inspection CSVs are unchanged.
+Separate browser applications have been retired from the current repository.
+Their original code remains in the private historical repository.
+
+This candidate is a source snapshot without the original Git bundle.
+Verify archive contents: sha256sum -c SHA256SUMS
+
+Distribution license: Frenetic Research Independent Use License (FRIUL-1.0; LicenseRef-FRIUL-1.0). See atlas-tiny/LICENSE in the archive. Original project materials only; third-party rights remain intact. Publication pending separate approval.

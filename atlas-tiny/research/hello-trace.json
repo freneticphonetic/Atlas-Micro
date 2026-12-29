@@ -1,0 +1,278 @@
+{
+  "revision": "fixture-v1",
+  "prompt": "Hello",
+  "seed": 42,
+  "temperature": 0.65,
+  "trace": [
+    {
+      "step": 1,
+      "input": "hello",
+      "selected": ",",
+      "probability": 0.893525498274121,
+      "observed_training_pair_count": 2,
+      "rng_value": 0.2523451747838408,
+      "top5": [
+        {
+          "token": ",",
+          "probability": 0.893525498274121
+        },
+        {
+          "token": "<end>",
+          "probability": 0.0009051646754421306
+        },
+        {
+          "token": "eliza",
+          "probability": 0.0008559425651878934
+        },
+        {
+          "token": "atlas",
+          "probability": 0.0008531363800771095
+        },
+        {
+          "token": "by",
+          "probability": 0.0008512883043744727
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "input": ",",
+      "selected": "let",
+      "probability": 0.19040146785520962,
+      "observed_training_pair_count": 1,
+      "rng_value": 0.08812504541128874,
+      "top5": [
+        {
+          "token": "not",
+          "probability": 0.4814176199028009
+        },
+        {
+          "token": "let",
+          "probability": 0.19040146785520962
+        },
+        {
+          "token": "this",
+          "probability": 0.19040146785520962
+        },
+        {
+          "token": "by",
+          "probability": 0.0026999130212680155
+        },
+        {
+          "token": "evidence",
+          "probability": 0.0025541654337607423
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "input": "let",
+      "selected": "part",
+      "probability": 0.007805506063760246,
+      "observed_training_pair_count": 0,
+      "rng_value": 0.5772811982315034,
+      "top5": [
+        {
+          "token": "when",
+          "probability": 0.009042088444605485
+        },
+        {
+          "token": "question",
+          "probability": 0.009042088444605459
+        },
+        {
+          "token": "retained",
+          "probability": 0.00904208844460541
+        },
+        {
+          "token": "model",
+          "probability": 0.008130652855306017
+        },
+        {
+          "token": "can",
+          "probability": 0.007863928610506471
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "input": "part",
+      "selected": "of",
+      "probability": 0.7513635468790223,
+      "observed_training_pair_count": 1,
+      "rng_value": 0.22255426598712802,
+      "top5": [
+        {
+          "token": "of",
+          "probability": 0.7513635468790223
+        },
+        {
+          "token": ".",
+          "probability": 0.0020032055011852535
+        },
+        {
+          "token": "<end>",
+          "probability": 0.0019999638220126095
+        },
+        {
+          "token": "happens",
+          "probability": 0.001954949922969891
+        },
+        {
+          "token": "avoids",
+          "probability": 0.001948370359937041
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "input": "of",
+      "selected": "a",
+      "probability": 0.9282176151816156,
+      "observed_training_pair_count": 2,
+      "rng_value": 0.37566019711084664,
+      "top5": [
+        {
+          "token": "a",
+          "probability": 0.9282176151816156
+        },
+        {
+          "token": "its",
+          "probability": 0.0017373654936422645
+        },
+        {
+          "token": "each",
+          "probability": 0.0013224041905327275
+        },
+        {
+          "token": "<end>",
+          "probability": 0.0008173372286575866
+        },
+        {
+          "token": "another",
+          "probability": 0.0007194770023370259
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "input": "a",
+      "selected": "browser",
+      "probability": 0.032018296211408864,
+      "observed_training_pair_count": 1,
+      "rng_value": 0.02566390484571457,
+      "top5": [
+        {
+          "token": "tensor",
+          "probability": 0.2503338600848713
+        },
+        {
+          "token": "small",
+          "probability": 0.09048750404002742
+        },
+        {
+          "token": "model",
+          "probability": 0.05046701433047854
+        },
+        {
+          "token": "local",
+          "probability": 0.04470692702305875
+        },
+        {
+          "token": "memory",
+          "probability": 0.044462690216278446
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "input": "browser",
+      "selected": "experiment",
+      "probability": 0.8326178380925634,
+      "observed_training_pair_count": 1,
+      "rng_value": 0.4472812858875841,
+      "top5": [
+        {
+          "token": "experiment",
+          "probability": 0.8326178380925634
+        },
+        {
+          "token": "performs",
+          "probability": 0.05571415686948301
+        },
+        {
+          "token": "baseline",
+          "probability": 0.000997273574848615
+        },
+        {
+          "token": "local",
+          "probability": 0.0009829808454762433
+        },
+        {
+          "token": "next",
+          "probability": 0.0009617775997870872
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "input": "experiment",
+      "selected": ".",
+      "probability": 0.7563400484324776,
+      "observed_training_pair_count": 1,
+      "rng_value": 0.1184600037522614,
+      "top5": [
+        {
+          "token": ".",
+          "probability": 0.7563400484324776
+        },
+        {
+          "token": "compares",
+          "probability": 0.04105792899043832
+        },
+        {
+          "token": "inspectable",
+          "probability": 0.04105792899043832
+        },
+        {
+          "token": "<end>",
+          "probability": 0.0020237903932210526
+        },
+        {
+          "token": "arrive",
+          "probability": 0.001844795039201031
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "input": ".",
+      "selected": "<end>",
+      "probability": 0.9989799812014386,
+      "observed_training_pair_count": 38,
+      "rng_value": 0.8738137057516724,
+      "top5": [
+        {
+          "token": "<end>",
+          "probability": 0.9989799812014386
+        },
+        {
+          "token": "arrive",
+          "probability": 9.953138017034939e-06
+        },
+        {
+          "token": "its",
+          "probability": 9.029409148310782e-06
+        },
+        {
+          "token": "atlas",
+          "probability": 8.559217579275181e-06
+        },
+        {
+          "token": "eliza",
+          "probability": 8.530105082789202e-06
+        }
+      ]
+    }
+  ]
+}

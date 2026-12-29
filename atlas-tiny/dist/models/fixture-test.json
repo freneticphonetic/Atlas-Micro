@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "transport": "shard",
+      "mode": "stream",
+      "output": "is a small budget .",
+      "acceptedBytes": 211968,
+      "peak": 17664,
+      "events": 47
+    },
+    {
+      "transport": "shard",
+      "mode": "full",
+      "output": "is a small budget .",
+      "acceptedBytes": 35328,
+      "peak": 35328,
+      "events": 17
+    },
+    {
+      "transport": "range",
+      "mode": "stream",
+      "output": "is a small budget .",
+      "acceptedBytes": 211968,
+      "peak": 17664,
+      "events": 47
+    },
+    {
+      "transport": "range",
+      "mode": "full",
+      "output": "is a small budget .",
+      "acceptedBytes": 35328,
+      "peak": 35328,
+      "events": 17
+    }
+  ],
+  "deduplication": "passed",
+  "cache": "passed",
+  "cancel": "passed",
+  "rangeRejection": "passed"
+}
