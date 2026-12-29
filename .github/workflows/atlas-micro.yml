@@ -18,7 +18,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - run: pip install tokenizers
+      - run: python -m pip install 'tokenizers==0.21.4' 'numpy==2.2.6'
+      - run: python -c "from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders; import numpy; print(numpy.__version__)"
       - run: python model.py
       - run: python train.py
       - run: cc -std=c99 -O2 -Wall -Wextra infer.c -lm -o infer
