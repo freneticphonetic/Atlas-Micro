@@ -30,7 +30,9 @@ jobs:
                   target.write_bytes(z.read(i))
               print(f'Imported {len(files)} files')
           PY
-          test -f LICENSE || test -f LICENSE.md || test -f LICENSE.txt
+          test -f atlas-tiny/LICENSE
+          grep -Fq 'FRIUL-1.0' atlas-tiny/LICENSE
+          sha256sum -c SHA256SUMS
       - name: Commit extracted release
         run: |
           git config user.name 'github-actions[bot]'
