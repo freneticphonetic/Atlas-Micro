@@ -28,9 +28,10 @@ jobs:
           mkdir -p /tmp/site/model
           cp -a docs/. /tmp/site/
           rm -f /tmp/site/model/weights.bin
-          python micro/export_reference.py "$root" /tmp/site/model/weights.bin > /tmp/site/model/manifest.json
-          test "$(stat -c%s /tmp/site/model/weights.bin)" = 130625536
-          cp "$root/tokenizer.json" /tmp/site/model/
+          cp "$root"/*.safetensors "$root"/model.safetensors.index.json "$root"/SHA256SUMS "$root"/config.json "$root"/tokenizer.json "$root"/migration-report.json /tmp/site/model/
+          (cd /tmp/site/model && sha256sum -c SHA256SUMS)
+          python micro/export_reference.py "$root" /tmp/reference.bin > /tmp/site/model/manifest.json
+          test "$(stat -c%s /tmp/reference.bin)" = 130625536
           cp micro/inference-reference.mjs /tmp/site/
           python - <<'PY'
           from pathlib import Path
@@ -53,8 +54,32 @@ jobs:
           const ready=(async()=>{
             const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error(path+' '+r.status);return r;};
             const m=await (await get('model/manifest.json')).json();
-            const [binary,tok]=await Promise.all([get('model/weights.bin').then(r=>r.arrayBuffer()),get('model/tokenizer.json').then(r=>r.arrayBuffer())]);
+            const tok=await get('model/tokenizer.json').then(r=>r.arrayBuffer());
             const sha=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+            const sums=Object.fromEntries((await (await get('model/SHA256SUMS')).text()).trim().split(/\\n/).map(line=>{const [hash,name]=line.trim().split(/\\s+/);return [name,hash];}));
+            const tensors=new Map();
+            const names=Object.keys(sums).filter(n=>/^model-.*[.]safetensors$/.test(n)).sort();
+            if(names.length!==8)throw Error('Expected eight model shards');
+            for(const [i,name] of names.entries()){
+              $('details').textContent='Verifying model shard '+(i+1)+' / 8…';
+              const b=await get('model/'+name).then(r=>r.arrayBuffer());
+              if(await sha(b)!==sums[name])throw Error('Shard checksum mismatch: '+name);
+              const n=Number(new DataView(b).getBigUint64(0,true));
+              if(n<2||n>b.byteLength-8)throw Error('Invalid shard header');
+              const header=JSON.parse(new TextDecoder().decode(new Uint8Array(b,8,n)));
+              for(const [key,v] of Object.entries(header)){
+                if(key==='__metadata__')continue;
+                const [a,z]=v.data_offsets;
+                if(v.dtype!=='F32'||a<0||z<a||8+n+z>b.byteLength||z-a!==4*v.shape.reduce((x,y)=>x*y,1)||tensors.has(key))throw Error('Invalid tensor '+key);
+                tensors.set(key,new Uint8Array(b,8+n+a,z-a));
+              }
+            }
+            const order=['emb.weight','pos.weight'];
+            for(let i=0;i<9;i++)for(const k of ['n1.weight','n1.bias','n2.weight','n2.bias','qkv.weight','o.weight','up.weight','down.weight'])order.push('blocks.'+i+'.'+k);
+            order.push('norm.weight','norm.bias');
+            const binary=new ArrayBuffer(130625536),flat=new Uint8Array(binary);let offset=0;
+            for(const k of order){const v=tensors.get(k);if(!v)throw Error('Missing tensor '+k);flat.set(v,offset);offset+=v.length;tensors.delete(k);}
+            if(offset!==flat.length||tensors.size)throw Error('Tensor layout mismatch');
             if(binary.byteLength!==130625536||await sha(binary)!==m.sha256||await sha(tok)!==m.tokenizer_sha256)throw Error('Model integrity mismatch');
             const meta=loadFlat(new Float32Array(binary)),spec=JSON.parse(new TextDecoder().decode(tok));
             $('details').textContent='Verified final 32M · 32,656,384 parameters · step 2400';
