@@ -2,6 +2,7 @@ import csv, hashlib, io, json, random, re, time, urllib.request
 from pathlib import Path
 import os
 from collections import Counter
+import xml.etree.ElementTree as ET
 out=Path("corpus-out"); out.mkdir(exist_ok=True)
 target=int(os.environ.get("BOOKS","500"))
 assert 100<=target<=2000
@@ -13,8 +14,8 @@ def fetch(url,limit):
 catalog="https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv"
 raw=fetch(catalog,80_000_000)
 rows=list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))))
-pool=[r for r in rows if r.get("Rights","").strip().casefold().rstrip(".")=="public domain in the usa" and r.get("Language")=="en" and r.get("Type")=="Text" and re.search(r"\b(fiction|drama|short stories|novels|literature)\b",r.get("Subjects",""),re.I)]
-print("Catalog rows",len(rows),"eligible books",len(pool),"rights",Counter(r.get("Rights") for r in rows).most_common(5),flush=True)
+pool=[r for r in rows if r.get("Language")=="en" and r.get("Type")=="Text" and re.search(r"\b(fiction|drama|short stories|novels|literature)\b",r.get("Subjects",""),re.I)]
+print("Catalog rows",len(rows),"candidate books",len(pool),"columns",list(rows[0]),flush=True)
 random.Random(42).shuffle(pool)
 seen=set(); manifest=[]; pairs=set(); failures=[]
 with (out/"prose.jsonl").open("w") as prose,(out/"dialogue.jsonl").open("w") as dialog:
@@ -26,6 +27,11 @@ with (out/"prose.jsonl").open("w") as prose,(out/"dialogue.jsonl").open("w") as 
         urls=[f"{base}/{ident}-0.txt",f"{base}/{ident}.txt",f"https://aleph.gutenberg.org/cache/epub/{ident}/pg{ident}.txt"]
         try:
             time.sleep(2)
+            metadata_url=f"https://www.gutenberg.org/ebooks/{ident}.rdf"
+            metadata=fetch(metadata_url,2_000_000)
+            root=ET.fromstring(metadata)
+            rights=[(e.text or "").strip() for e in root.iter("{http://purl.org/dc/terms/}rights")]
+            if not any(v.casefold().rstrip(".")=="public domain in the usa" for v in rights): raise ValueError(f"public-domain rights not confirmed: {rights}")
             errors=[]
             for url in urls:
                 try:
@@ -59,7 +65,7 @@ with (out/"prose.jsonl").open("w") as prose,(out/"dialogue.jsonl").open("w") as 
             if not a or not bp or a==bp or (a,bp) in pairs: continue
             pairs.add((a,bp)); count+=1
             dialog.write(json.dumps({"prompt":a,"response":bp,"book":ident,"split":split,"quality":"heuristic"})+"\n")
-        manifest.append({"id":ident,"title":r["Title"],"authors":r.get("Authors"),"rights":r["Rights"],"url":url,"sha256":hashlib.sha256(b).hexdigest(),"words":len(words),"dialogue_pairs":count,"split":split})
+        manifest.append({"id":ident,"title":r["Title"],"authors":r.get("Authors"),"rights":rights,"rights_source":metadata_url,"rights_sha256":hashlib.sha256(metadata).hexdigest(),"url":url,"sha256":hashlib.sha256(b).hexdigest(),"words":len(words),"dialogue_pairs":count,"split":split})
         print(len(manifest),r["Title"],count,flush=True)
 (out/"manifest.json").write_text(json.dumps({"catalog":catalog,"catalog_sha256":hashlib.sha256(raw).hexdigest(),"books":manifest,"failures":failures,"dialogue_pairs":len(pairs)},indent=2))
 print("Collected",len(manifest),"of",target,"books;",len(pairs),"dialogue pairs;",len(failures),"failures",flush=True)
