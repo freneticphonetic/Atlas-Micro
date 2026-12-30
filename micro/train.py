@@ -1,9 +1,13 @@
-import json, random, struct, hashlib, urllib.request, os
+import json, random, struct, hashlib, urllib.request, os, time
 from pathlib import Path
 import torch
 from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders
 from model import Atlas,V,T
-torch.manual_seed(42); random.seed(42); torch.set_num_threads(min(4,len(os.sched_getaffinity(0)) if hasattr(os,'sched_getaffinity') else (os.cpu_count() or 2)))
+torch.manual_seed(42); random.seed(42)
+threads=int(os.environ.get('ATLAS_THREADS',min(4,len(os.sched_getaffinity(0)) if hasattr(os,'sched_getaffinity') else (os.cpu_count() or 2))))
+assert threads>0
+torch.set_num_threads(threads)
+started=time.monotonic()
 out=Path('out'); out.mkdir(exist_ok=True)
 # Original, synthetic research examples; hold out distinct entities and phrasing.
 facts=[('a robin','a bird'),('a violin','an instrument'),('a rose','a flower'),('a whale','a mammal'),('a bicycle','a vehicle'),('a cedar','a tree'),('a carrot','a vegetable'),('a trout','a fish')]
@@ -131,8 +135,9 @@ for module in m.modules():
 opt=torch.optim.AdamW(m.parameters(),lr=0.001)
 # Causal next-token pretraining on contiguous prose windows.
 prose=[]
-for story in stories:
-    ids=tok.encode(story).ids+[1]
+for offset in range(0,len(stories),256):
+  for encoding in tok.encode_batch(stories[offset:offset+256]):
+    ids=encoding.ids+[1]
     for start in range(0,len(ids)-1,127):
         chunk=ids[start:start+128]
         if len(chunk)>=32: prose.append(torch.tensor(chunk))
@@ -178,17 +183,17 @@ for step in range(pretrain_start,pretrain_total):
     x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
     logits=m(x[:,:-1].clamp_min(0))
     loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
-    opt.zero_grad(); loss.backward()
+    opt.zero_grad(set_to_none=True); loss.backward()
     torch.nn.utils.clip_grad_norm_(m.parameters(),1.0)
     opt.step()
     if step%100==0: print('pretrain',step,float(loss.detach()),flush=True)
     if (step+1)%200==0: save_resume(out/'pretrain-resume.pt','pretrain',step+1,opt)
 # Independent prose validation before instruction tuning.
+prose_eval=[e.ids[:128] for e in tok.encode_batch(story_test)]
 def prose_nll():
     vals=[]
     with torch.no_grad():
-        for story in story_test:
-            ids=tok.encode(story).ids[:128]
+        for ids in prose_eval:
             if len(ids)<2: continue
             z=m(torch.tensor([ids[:-1]]))[0]
             vals.append(float(torch.nn.functional.cross_entropy(z,torch.tensor(ids[1:]))))
@@ -203,17 +208,22 @@ else:
     save_resume(out/'foundation-resume.pt','pretrain',pretrain_total,opt)
     (out/'foundation-metrics.json').write_text(json.dumps({'prose_nll':pretrain_validation,'pretrain_steps':pretrain_total}))
 print('pretraining validation NLL',pretrain_validation,flush=True)
+eval_cache={}
 def heldout_loss(pairs):
+    key=tuple(pairs)
+    if key not in eval_cache:
+        prefixes=tok.encode_batch(['User: '+q+'\nAtlas:' for q,a in pairs])
+        responses=tok.encode_batch([' '+a for q,a in pairs])
+        eval_cache[key]=[(p.ids,r.ids+[1]) for p,r in zip(prefixes,responses)]
     losses=[]
     with torch.no_grad():
-        for q,a in pairs:
-            prefix=tok.encode('User: '+q+'\nAtlas:').ids
-            response=tok.encode(' '+a).ids+[1]
+        for prefix,response in eval_cache[key]:
             ids=prefix+response
             if len(ids)>T: continue
             logits=m(torch.tensor([ids[:-1]]))[0,len(prefix)-1:]
             losses.append(float(torch.nn.functional.cross_entropy(logits,torch.tensor(response))))
-    return {'examples':len(losses),'mean_response_nll':sum(losses)/max(1,len(losses))}
+    if not losses: raise RuntimeError('Empty validation set')
+    return {'examples':len(losses),'mean_response_nll':sum(losses)/len(losses)}
 opt=torch.optim.AdamW(m.parameters(),lr=0.0001)
 best=float('inf')
 accepted=False
@@ -259,12 +269,12 @@ for step in range(mixed_start,mixed_total):
         loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
     else:
         logits=m(inputs); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),y[:,1:].flatten())
-    opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(m.parameters(),1.0); opt.step()
+    opt.zero_grad(set_to_none=True); loss.backward(); torch.nn.utils.clip_grad_norm_(m.parameters(),1.0); opt.step()
     if step%100==0: print(step,float(loss.detach()),flush=True)
     if (step+1)%200==0:
         assess(step+1)
         save_resume(out/'latest-resume.pt','mixed',step+1,opt)
-assess(mixed_total)
+if not history or history[-1]['step']!=mixed_total: assess(mixed_total)
 save_resume(out/'latest-resume.pt','mixed',mixed_total,opt)
 m.load_state_dict(torch.load(out/('best.pt' if accepted else 'foundation.pt'),weights_only=True))
 torch.save(m.state_dict(),out/'checkpoint.pt')
@@ -287,3 +297,4 @@ def evaluate(q,expected):
 report={'parameters':sum(p.numel() for p in m.parameters()),'training_examples':len(seq),'external_examples_selected':len(external),'held_out':[evaluate(q,e) for q,e in tests],'pretraining_stories':len(stories),'pretraining_windows':len(prose),'pretraining_validation_nll':pretrain_validation,'post_tuning_prose_nll':prose_nll(),'dolly_validation':heldout_loss(dolly_test),'squad_validation':heldout_loss(squad_test)}
 (out/'evaluation.json').write_text(json.dumps(report,indent=2))
 print(report)
+(out/'performance.json').write_text(json.dumps({'elapsed_seconds':time.monotonic()-started,'threads':threads,'pretrain_steps_this_run':pretrain_total-pretrain_start,'mixed_steps_this_run':mixed_total-mixed_start},indent=2))
