@@ -9,7 +9,13 @@ const floats=new Float32Array(binary.buffer,binary.byteOffset,binary.byteLength/
 const meta=loadFlat(floats),tests=JSON.parse(fs.readFileSync(fixtures,'utf8'));
 const records=[];
 for(const test of tests.cases){
-  const z=forward(test.ids),target=test.logits;
+  loadFlat(floats);
+  const cold=forward(test.ids);
+  loadFlat(floats);
+  let z;
+  for(let n=1;n<=test.ids.length;n++)z=forward(test.ids.slice(0,n));
+  if(z.some((v,i)=>v!==cold[i]))throw Error('Incremental prefix cache differs from cold forward');
+  const target=test.logits;
   if(z.length!==target.length)throw Error('vocabulary mismatch');
   let max=0;
   for(let i=0;i<z.length;i++){
