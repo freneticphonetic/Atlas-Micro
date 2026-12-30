@@ -1,0 +1,15 @@
+{
+  "id": "34378",
+  "title": "Hans Brinker; Or, The Silver Skates",
+  "authors": "Dodge, Mary Mapes, 1830-1905; Cooke, Edna, 1889-1975 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34378.rdf",
+  "rights_sha256": "cf122e579d13d7fbbd0ecc4320a934160dd59e60dfa46d9dcc2a76f3aa33a5bd",
+  "url": "https://www.gutenberg.org/cache/epub/34378/pg34378.txt",
+  "sha256": "d66440cb0524af88d9ea3bc8d049a64fe551082cf12212fda56340161f39f3a3",
+  "words": 83801,
+  "dialogue_pairs": 86,
+  "split": "train"
+}

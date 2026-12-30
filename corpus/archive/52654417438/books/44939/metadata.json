@@ -1,0 +1,15 @@
+{
+  "id": "44939",
+  "title": "Children of the Soil",
+  "authors": "Sienkiewicz, Henryk, 1846-1916; Curtin, Jeremiah, 1835-1906 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44939.rdf",
+  "rights_sha256": "9aecd0052baa46b2224834f9e216c16cf4b8424f08056cdecbcac194e16f6a57",
+  "url": "https://www.gutenberg.org/cache/epub/44939/pg44939.txt",
+  "sha256": "1101926a644f9eeee03b304d19ddf87ccac68a91b648f3b390452eac4eb988d9",
+  "words": 261211,
+  "dialogue_pairs": 468,
+  "split": "train"
+}

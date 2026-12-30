@@ -1,0 +1,15 @@
+{
+  "id": "46292",
+  "title": "Selina: Her Hopeful Efforts and Her Livelier Failures",
+  "authors": "Martin, George Madden, 1866-1946; Williams, H. D. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46292.rdf",
+  "rights_sha256": "a0f4a5254cb8ff1e8c728686fd535569df0a26aea7a9dbfb9bffbaf4b1a67a2b",
+  "url": "https://www.gutenberg.org/cache/epub/46292/pg46292.txt",
+  "sha256": "562e4fcc5a19d673b49e23abd58f00696c462e7f524af0707f1be0709de1fe83",
+  "words": 88415,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

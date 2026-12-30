@@ -1,0 +1,15 @@
+{
+  "id": "6412",
+  "title": "Nature's Serial Story",
+  "authors": "Roe, Edward Payson, 1838-1888",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6412.rdf",
+  "rights_sha256": "889048922f77ec62c06cbeffebbba35ce92d2ca73e022da71ab5e4d482541f31",
+  "url": "https://www.gutenberg.org/cache/epub/6412/pg6412.txt",
+  "sha256": "5c76b22cfef87ff1eb3534d337aab95cd21caea6295620139ae390f506e5e316",
+  "words": 153838,
+  "dialogue_pairs": 44,
+  "split": "validation"
+}

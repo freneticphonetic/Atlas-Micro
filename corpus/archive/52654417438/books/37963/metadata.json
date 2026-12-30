@@ -1,0 +1,15 @@
+{
+  "id": "37963",
+  "title": "Miss Arnott's Marriage",
+  "authors": "Marsh, Richard, 1857-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37963.rdf",
+  "rights_sha256": "9edb1406ed537e7535f29e364b05e95de1ca727e28b573ebe3d0b8b0c7912c7f",
+  "url": "https://www.gutenberg.org/cache/epub/37963/pg37963.txt",
+  "sha256": "528c8de69405ae37483bad48e0ec977fa3e3939fb4ffd1c5f4329a8866e9607a",
+  "words": 86891,
+  "dialogue_pairs": 311,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "18721",
+  "title": "The Victim: A Romance of the Real Jefferson Davis",
+  "authors": "Dixon, Thomas, Jr., 1864-1946; Marchand, J. N. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18721.rdf",
+  "rights_sha256": "fb99208fd901157cba7442661a04418d4d6deb90cc5125e7481170c11e226c6c",
+  "url": "https://www.gutenberg.org/cache/epub/18721/pg18721.txt",
+  "sha256": "102a36ba2e3f622358e58798415ceec24a7caf91d8914b86d4a71a7f66fa7507",
+  "words": 134420,
+  "dialogue_pairs": 468,
+  "split": "train"
+}

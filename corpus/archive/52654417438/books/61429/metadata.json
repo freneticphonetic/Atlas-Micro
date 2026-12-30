@@ -1,0 +1,15 @@
+{
+  "id": "61429",
+  "title": "The Heart of a Dog",
+  "authors": "Terhune, Albert Payson, 1872-1942; Kirmse, Marguerite, 1885-1954 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61429.rdf",
+  "rights_sha256": "6fe95086225c4048ae69202b8866fd4e79473bd79d73f935b956d0d16f1f7947",
+  "url": "https://www.gutenberg.org/cache/epub/61429/pg61429.txt",
+  "sha256": "3fc04574eb9a364f18252147afe3f381a75e3126429481ee27b6e98244667d94",
+  "words": 59972,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

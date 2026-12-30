@@ -1,0 +1,15 @@
+{
+  "id": "4594",
+  "title": "Home Lights and Shadows",
+  "authors": "Arthur, T. S. (Timothy Shay), 1809-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4594.rdf",
+  "rights_sha256": "dc706b3b3f52ac7ac3ae2d0f40d474fc89776c4cf4cb750b3e8f3fa77c259dea",
+  "url": "https://www.gutenberg.org/cache/epub/4594/pg4594.txt",
+  "sha256": "73b7059830d8c02407fc71f54ec9f1d024dce960b614273544e3fa12deaee968",
+  "words": 69121,
+  "dialogue_pairs": 222,
+  "split": "train"
+}

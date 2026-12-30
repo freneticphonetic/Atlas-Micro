@@ -1,0 +1,15 @@
+{
+  "id": "105",
+  "title": "Persuasion",
+  "authors": "Austen, Jane, 1775-1817",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/105.rdf",
+  "rights_sha256": "f2e2b323b546246544a1de9c570d80302bfe3b90a0deaf0efe42ec2159dd3594",
+  "url": "https://www.gutenberg.org/cache/epub/105/pg105.txt",
+  "sha256": "7365e47089a3d63c64b011342bd00e2375cc51ee642dcf9af5aaba75cfd771bc",
+  "words": 83335,
+  "dialogue_pairs": 16,
+  "split": "validation"
+}

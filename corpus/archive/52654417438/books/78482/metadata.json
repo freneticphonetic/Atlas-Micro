@@ -1,0 +1,15 @@
+{
+  "id": "78482",
+  "title": "The discovery of Damaris",
+  "authors": "Le Feuvre, Amy, 1861-1929",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78482.rdf",
+  "rights_sha256": "96df85acad1e9bb1e8212d2a3fe9d1ad5462e2b68e187f08bdbac5c2cd29f750",
+  "url": "https://www.gutenberg.org/cache/epub/78482/pg78482.txt",
+  "sha256": "fbd50ccab7bfe239ff3de9ac2bf493f82461e3f72148bb89cc597edf0a0f10d0",
+  "words": 66545,
+  "dialogue_pairs": 59,
+  "split": "train"
+}

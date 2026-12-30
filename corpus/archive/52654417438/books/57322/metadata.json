@@ -1,0 +1,15 @@
+{
+  "id": "57322",
+  "title": "The Bellman Book of Fiction, 1906-1919",
+  "authors": "Edgar, William C. (William Crowell), 1856-1932 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57322.rdf",
+  "rights_sha256": "95691213cf6f6b3d7c84b5f8de94cce9c0c5b93b1456db49e7e76a79a26c4f43",
+  "url": "https://www.gutenberg.org/cache/epub/57322/pg57322.txt",
+  "sha256": "0c7d82c8454d9b1edae090ba3869762490ab1b818c4b5158873d1f13dba4be87",
+  "words": 69111,
+  "dialogue_pairs": 84,
+  "split": "train"
+}

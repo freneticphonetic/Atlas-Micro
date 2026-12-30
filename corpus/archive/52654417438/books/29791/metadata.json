@@ -1,0 +1,15 @@
+{
+  "id": "29791",
+  "title": "The Most Sentimental Man",
+  "authors": "Smith, Evelyn E., 1922-2000",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29791.rdf",
+  "rights_sha256": "e370155696a25a89448669ccf4ca1a7760015d1931d3b169a7b95b186f1787a7",
+  "url": "https://www.gutenberg.org/cache/epub/29791/pg29791.txt",
+  "sha256": "03d3b125990819c3a2f11651864c284796f4c9faffcbcf26308aa040d156f0ea",
+  "words": 4139,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

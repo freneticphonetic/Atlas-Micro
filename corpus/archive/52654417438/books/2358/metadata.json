@@ -1,0 +1,15 @@
+{
+  "id": "2358",
+  "title": "The After House",
+  "authors": "Rinehart, Mary Roberts, 1876-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2358.rdf",
+  "rights_sha256": "4867bfc8eee492b0cf11eff9976a9fa3d95000ef6d21e592a72ebd675e6023ea",
+  "url": "https://www.gutenberg.org/cache/epub/2358/pg2358.txt",
+  "sha256": "f8c5a208fec812ed8127e9f97dd29dc3103adec4af7b13d3061181b315ef03fb",
+  "words": 47992,
+  "dialogue_pairs": 431,
+  "split": "train"
+}

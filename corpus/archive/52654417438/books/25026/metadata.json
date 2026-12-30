@@ -1,0 +1,15 @@
+{
+  "id": "25026",
+  "title": "Bristol Bells: A Story of the Eighteenth Century",
+  "authors": "Marshall, Emma, 1830-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25026.rdf",
+  "rights_sha256": "6fa04ca07a65d60eed53aa80f4e1cdd199db98637e259f34f8d7649b38357576",
+  "url": "https://www.gutenberg.org/cache/epub/25026/pg25026.txt",
+  "sha256": "dbeacfe993ab8d9dd3774837f91b21b99ca52b37d24f56d1bd2a1974bc7785c4",
+  "words": 46932,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

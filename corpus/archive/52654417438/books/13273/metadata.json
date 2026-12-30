@@ -1,0 +1,15 @@
+{
+  "id": "13273",
+  "title": "Out of the Ashes",
+  "authors": "Grant, Ethel Watts Mumford, 1878-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13273.rdf",
+  "rights_sha256": "3f6b1c4707d202b4413d0b8312599d69c8607cdfc7f4e1baf3bcdb175a7984ec",
+  "url": "https://www.gutenberg.org/cache/epub/13273/pg13273.txt",
+  "sha256": "d098654046bafd510c0c2618f08926610c4cd838037eb63b26f4ba3b429d7636",
+  "words": 54922,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

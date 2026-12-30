@@ -1,0 +1,15 @@
+{
+  "id": "3230",
+  "title": "The Counterpane Fairy",
+  "authors": "Pyle, Katharine, 1863-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3230.rdf",
+  "rights_sha256": "b2e35fc301147ba8b1eb51d4480493a63c828438b4987a94e675d8b60ae15d82",
+  "url": "https://www.gutenberg.org/cache/epub/3230/pg3230.txt",
+  "sha256": "de6005afe31f6e20a6537c463204feae684797548ababa084dda6fe7cab7e386",
+  "words": 27830,
+  "dialogue_pairs": 37,
+  "split": "validation"
+}

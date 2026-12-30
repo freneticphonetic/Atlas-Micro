@@ -1,0 +1,15 @@
+{
+  "id": "48963",
+  "title": "The Viper of Milan: A Romance of Lombardy",
+  "authors": "Bowen, Marjorie, 1888-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48963.rdf",
+  "rights_sha256": "335da0b3507a91e1fd7a2e570edc96672a9c6da1a2e134ee2b8d3c93420ed3dd",
+  "url": "https://www.gutenberg.org/cache/epub/48963/pg48963.txt",
+  "sha256": "097b82a041012707fdd5f747dcba03cfd1f8623448ff663601888de459b48987",
+  "words": 96554,
+  "dialogue_pairs": 117,
+  "split": "train"
+}

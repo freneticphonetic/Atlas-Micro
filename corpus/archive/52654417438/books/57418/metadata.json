@@ -1,0 +1,15 @@
+{
+  "id": "57418",
+  "title": "A Modern Madonna",
+  "authors": "Stanley, Caroline Abbot, 1849-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57418.rdf",
+  "rights_sha256": "2a986274be47eb3d7b7d82b13fc47fa860e61c4349f4cd253d4ab18aaef773c5",
+  "url": "https://www.gutenberg.org/cache/epub/57418/pg57418.txt",
+  "sha256": "da967a45c91ee218b76a9b2b30a3e5ebbb22a5e425e1ff230515574b92dc90f4",
+  "words": 114057,
+  "dialogue_pairs": 143,
+  "split": "train"
+}

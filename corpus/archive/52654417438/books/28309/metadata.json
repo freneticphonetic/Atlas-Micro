@@ -1,0 +1,15 @@
+{
+  "id": "28309",
+  "title": "Christopher Hibbault, Roadmaker",
+  "authors": "Bryant, Marguerite, 1870-1962",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28309.rdf",
+  "rights_sha256": "1704ce80bb84c987f7b4b283a5e22b72c2a5246ad53e9350861db879d12354c1",
+  "url": "https://www.gutenberg.org/cache/epub/28309/pg28309.txt",
+  "sha256": "2996e782ef578d55b495f8584a2c4b45977d4def929c59fc8630d4be2d1edeb8",
+  "words": 109177,
+  "dialogue_pairs": 257,
+  "split": "train"
+}

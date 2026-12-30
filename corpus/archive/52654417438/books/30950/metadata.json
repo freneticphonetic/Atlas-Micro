@@ -1,0 +1,15 @@
+{
+  "id": "30950",
+  "title": "The Go Ahead Boys and the Treasure Cave",
+  "authors": "Kay, Ross",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30950.rdf",
+  "rights_sha256": "93b81b98af802c2c81a31d6cf47961f0643a46de26a86018003d08a80f664c5f",
+  "url": "https://www.gutenberg.org/cache/epub/30950/pg30950.txt",
+  "sha256": "649e0c61e56a059066eb87bd4c363ab51ed6d0c286a2745b194dac2376815eb8",
+  "words": 45531,
+  "dialogue_pairs": 467,
+  "split": "train"
+}

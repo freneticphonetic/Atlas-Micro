@@ -1,0 +1,15 @@
+{
+  "id": "27780",
+  "title": "Treasure Island",
+  "authors": "Stevenson, Robert Louis, 1850-1894; Winter, Milo, 1888-1956 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27780.rdf",
+  "rights_sha256": "8d6404c35d76c0d12e4ce9a414823fedc732772f8bcd38bc2e6e6e7b8f17af61",
+  "url": "https://www.gutenberg.org/cache/epub/27780/pg27780.txt",
+  "sha256": "3ae79165e221fcffdfe35e263ce860ece15dffda7f8ed7b9146da6566cc2f74d",
+  "words": 68833,
+  "dialogue_pairs": 51,
+  "split": "train"
+}

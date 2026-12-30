@@ -1,0 +1,15 @@
+{
+  "id": "32687",
+  "title": "The Colonists",
+  "authors": "Jones, Raymond F., 1915-1994; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32687.rdf",
+  "rights_sha256": "7eaa38ae4545ef7b9a1f07e28203d3e4f7ba69b017c6ca2babb61b457368acae",
+  "url": "https://www.gutenberg.org/cache/epub/32687/pg32687.txt",
+  "sha256": "9f42eb9544a2be0c46b463ecd46ab6edab8eb8b929a8c4244170bf4ce7521d2a",
+  "words": 16583,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

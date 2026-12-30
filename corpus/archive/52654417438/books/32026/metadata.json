@@ -1,0 +1,15 @@
+{
+  "id": "32026",
+  "title": "The World That Couldn't Be",
+  "authors": "Simak, Clifford D., 1904-1988; Gaughan, Jack, 1930-1985 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32026.rdf",
+  "rights_sha256": "69c44098eadad48c52edd0e8f8a21a8202078c44a285cd96f5724cd76fac55cd",
+  "url": "https://www.gutenberg.org/cache/epub/32026/pg32026.txt",
+  "sha256": "4dba98d1719c31f632298a3332811ea17329d30d1e7261752dc94fff2f5b92fc",
+  "words": 14403,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

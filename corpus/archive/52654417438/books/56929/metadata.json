@@ -1,0 +1,15 @@
+{
+  "id": "56929",
+  "title": "Pictures of Hellas: Five Tales of Ancient Greece",
+  "authors": "Mariager, Peder, 1827-1894; Safford, Mary J. (Mary Joanna), 1842-1916 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56929.rdf",
+  "rights_sha256": "52a0a196bc58152d1995870df2e2d94a168074bd74be3f4a744a6e7cd567a56a",
+  "url": "https://www.gutenberg.org/cache/epub/56929/pg56929.txt",
+  "sha256": "0386f26c4c8b7a0f1fbcdf3764052ba2e4d80613cfafad4a778772d6432b02de",
+  "words": 75256,
+  "dialogue_pairs": 95,
+  "split": "train"
+}

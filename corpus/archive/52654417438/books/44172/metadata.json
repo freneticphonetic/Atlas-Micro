@@ -1,0 +1,15 @@
+{
+  "id": "44172",
+  "title": "Roy Blakeley's Motor Caravan",
+  "authors": "Fitzhugh, Percy Keese, 1876-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44172.rdf",
+  "rights_sha256": "f8a38a02d0f09a1f7535c5f54c75cc7b016ae94ca5e0a51c576c39912afea959",
+  "url": "https://www.gutenberg.org/cache/epub/44172/pg44172.txt",
+  "sha256": "d614e4251b4e8d6608a8a223bfcd58eccbb0280e08e15f76d57c96fc041f860c",
+  "words": 35752,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

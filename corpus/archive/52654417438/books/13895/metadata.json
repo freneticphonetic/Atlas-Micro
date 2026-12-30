@@ -1,0 +1,15 @@
+{
+  "id": "13895",
+  "title": "Patricia",
+  "authors": "Jacobs, Caroline Emilia, 1872-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13895.rdf",
+  "rights_sha256": "85ce358c4073c5b00f55da63459af48416b8ea441a0d28cbf230dddc168e7b35",
+  "url": "https://www.gutenberg.org/cache/epub/13895/pg13895.txt",
+  "sha256": "d51213e3cb7d8e84a6de6a502bcb7d81c931f71a1adcec27b5b37f6a665202d5",
+  "words": 17446,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

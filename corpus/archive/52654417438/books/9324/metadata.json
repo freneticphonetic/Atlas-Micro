@@ -1,0 +1,15 @@
+{
+  "id": "9324",
+  "title": "Roden's Corner",
+  "authors": "Merriman, Henry Seton, 1862-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9324.rdf",
+  "rights_sha256": "67730177a3da56871533487a80ad67802af22f295cda09089162615ce4524e8d",
+  "url": "https://www.gutenberg.org/cache/epub/9324/pg9324.txt",
+  "sha256": "146aebc529903dfe1407372c39b4e7bf15a55ca88c74be8d2c405bf443f58078",
+  "words": 83554,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

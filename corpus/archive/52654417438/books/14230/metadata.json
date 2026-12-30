@@ -1,0 +1,15 @@
+{
+  "id": "14230",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 17, No. 493, June 11, 1831",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14230.rdf",
+  "rights_sha256": "0153a5834e29f61aee5a1bd913e5e2b6f2533d607cf6cd5c27035d7af2012cef",
+  "url": "https://www.gutenberg.org/cache/epub/14230/pg14230.txt",
+  "sha256": "3b431fe59496e4ca6ba27318eeeb20fc6398fb6c9a5c272a5b68508cdf8161cd",
+  "words": 12792,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

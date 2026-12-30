@@ -1,0 +1,15 @@
+{
+  "id": "23874",
+  "title": "No Man's Land",
+  "authors": "McNeile, H. C. (Herman Cyril), 1888-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23874.rdf",
+  "rights_sha256": "7d188d82c1d285c73331cb81e89ac296005f2ed22c57b47fe4d3543751999e28",
+  "url": "https://www.gutenberg.org/cache/epub/23874/pg23874.txt",
+  "sha256": "bceaae230012ccee8deb5ebaca8b49b47057172899acfdf376290e4250da2d5b",
+  "words": 75207,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

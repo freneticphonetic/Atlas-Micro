@@ -1,0 +1,15 @@
+{
+  "id": "49671",
+  "title": "Honest Wullie; and Effie Patterson's Story",
+  "authors": "Rouse, Lydia L.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49671.rdf",
+  "rights_sha256": "15fd4207adefb0755ec0269366a53a865cff8c20784c0ffe5457f128922017bf",
+  "url": "https://www.gutenberg.org/cache/epub/49671/pg49671.txt",
+  "sha256": "18486e4ebfc50aed2ad87709e5fe27a74360a353796f29d91390ca1d1516507b",
+  "words": 64667,
+  "dialogue_pairs": 51,
+  "split": "train"
+}

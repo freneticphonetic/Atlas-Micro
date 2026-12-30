@@ -1,0 +1,15 @@
+{
+  "id": "51681",
+  "title": "Amateur in Chancery",
+  "authors": "Smith, George O. (George Oliver), 1911-1981",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51681.rdf",
+  "rights_sha256": "dc291ee9928736b45739d1c5a398b66cf047df36e46ac988ad99817a5f06fc8b",
+  "url": "https://www.gutenberg.org/cache/epub/51681/pg51681.txt",
+  "sha256": "9fd88aadf771a9def92fdad212a5fb4946f1fc9217c12f73ef8eb42359616f8c",
+  "words": 4989,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

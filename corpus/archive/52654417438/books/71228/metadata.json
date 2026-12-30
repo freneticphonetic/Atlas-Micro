@@ -1,0 +1,15 @@
+{
+  "id": "71228",
+  "title": "The confessions of a well-meaning woman",
+  "authors": "McKenna, Stephen, 1888-1967",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71228.rdf",
+  "rights_sha256": "d82d8ae8682d1b3d65ab61a77dd65e7ebabe4da1505384b96900b389e4acb35e",
+  "url": "https://www.gutenberg.org/cache/epub/71228/pg71228.txt",
+  "sha256": "d53b0724303d0763df245eee759faaf1282e484c547fbf834e8f68349f87454d",
+  "words": 66150,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

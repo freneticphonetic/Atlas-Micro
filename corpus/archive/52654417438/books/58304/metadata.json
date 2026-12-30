@@ -1,0 +1,15 @@
+{
+  "id": "58304",
+  "title": "Falling in with Fortune; Or, The Experiences of a Young Secretary",
+  "authors": "Alger, Horatio, Jr., 1832-1899; Stratemeyer, Edward, 1862-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58304.rdf",
+  "rights_sha256": "2c41e4dfafc36a0d94d02705b05f2387250c95d88de3047657cd97b747f3524b",
+  "url": "https://www.gutenberg.org/cache/epub/58304/pg58304.txt",
+  "sha256": "9251b744b6c4d53ce1b5ebd3a9b1020d194948bd3161405e97ff616ec592f21c",
+  "words": 49273,
+  "dialogue_pairs": 469,
+  "split": "train"
+}

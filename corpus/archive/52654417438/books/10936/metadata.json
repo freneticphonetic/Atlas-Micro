@@ -1,0 +1,15 @@
+{
+  "id": "10936",
+  "title": "The Girl Aviators' Motor Butterfly",
+  "authors": "Burnham, Margaret",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10936.rdf",
+  "rights_sha256": "de48624d7d648bf2c1588ccb9ba683aff86567416aea7f756f17d15209bc83f8",
+  "url": "https://www.gutenberg.org/cache/epub/10936/pg10936.txt",
+  "sha256": "c6027d1a071ff68e8f297ecea178994c789c681a24b2a5afa9322f532e1be158",
+  "words": 37304,
+  "dialogue_pairs": 196,
+  "split": "train"
+}

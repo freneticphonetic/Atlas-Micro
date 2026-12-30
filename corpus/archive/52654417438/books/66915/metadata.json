@@ -1,0 +1,15 @@
+{
+  "id": "66915",
+  "title": "The Spring of a Lion",
+  "authors": "Haggard, H. Rider (Henry Rider), 1856-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66915.rdf",
+  "rights_sha256": "a4855a3f0cfe4af2b0eb2d622a5c54b7a5044f2c96fe84f295401cc3d658f273",
+  "url": "https://www.gutenberg.org/cache/epub/66915/pg66915.txt",
+  "sha256": "41c33d8c31b2a9ecf77b00923a9bfd8386a2f39d4efaec1f7dda9f5d40109606",
+  "words": 6422,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

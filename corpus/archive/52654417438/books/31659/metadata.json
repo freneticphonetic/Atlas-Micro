@@ -1,0 +1,15 @@
+{
+  "id": "31659",
+  "title": "Side-stepping with Shorty",
+  "authors": "Ford, Sewell, 1868-1946; Wilson, F. Vaux (Francis Vaux), 1874-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31659.rdf",
+  "rights_sha256": "39061f86e821316be13b8adc2ba86be81a4834d84ab3283a9b098a5e39e30629",
+  "url": "https://www.gutenberg.org/cache/epub/31659/pg31659.txt",
+  "sha256": "03dd7c1650bc916aeadbd5273d91303bb1f143942da4b720acdf191afb5cd6ba",
+  "words": 76677,
+  "dialogue_pairs": 153,
+  "split": "train"
+}

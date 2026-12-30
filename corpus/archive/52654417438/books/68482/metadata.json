@@ -1,0 +1,15 @@
+{
+  "id": "68482",
+  "title": "Mad Anthony's scouts; or, The rangers of Kentucky",
+  "authors": "Ellis, Edward Sylvester, 1840-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68482.rdf",
+  "rights_sha256": "43f0a8882c4df2491f4a38d2ce206f9ac9bd8530bde1c81b9eda1cf858b69abb",
+  "url": "https://www.gutenberg.org/cache/epub/68482/pg68482.txt",
+  "sha256": "47c0b35b211646ae2070a7ff072913a5bac84fb500727abe6c0e85c71f7dbd95",
+  "words": 31558,
+  "dialogue_pairs": 53,
+  "split": "train"
+}

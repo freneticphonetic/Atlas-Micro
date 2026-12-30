@@ -1,0 +1,15 @@
+{
+  "id": "34415",
+  "title": "For the Allinson Honor",
+  "authors": "Bindloss, Harold, 1866-1945; Cuneo, Cyrus, 1879-1916 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34415.rdf",
+  "rights_sha256": "6e9721509d0476fe2a30a589a4db6fe47c96455db111fb23af7f81e30f06c8c0",
+  "url": "https://www.gutenberg.org/cache/epub/34415/pg34415.txt",
+  "sha256": "e78c6f876e0c84412091b2b89bff715ce84f34fe13100f0435897ccf934a56d3",
+  "words": 95684,
+  "dialogue_pairs": 82,
+  "split": "validation"
+}

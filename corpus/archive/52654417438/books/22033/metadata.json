@@ -1,0 +1,15 @@
+{
+  "id": "22033",
+  "title": "Plotting in pirate seas",
+  "authors": "Rolt-Wheeler, Francis, 1876-1960; Federer, C. A. (Charles A.), 1837-1908 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22033.rdf",
+  "rights_sha256": "e1bb0bb31ba61779abc1a7613c2d8524a2a9c4d5d93cc918e3021a6207e51c07",
+  "url": "https://www.gutenberg.org/cache/epub/22033/pg22033.txt",
+  "sha256": "99deed79a4eefcfd2aa1409581ba79403906e15041775b1269c4527c9b58201d",
+  "words": 56494,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

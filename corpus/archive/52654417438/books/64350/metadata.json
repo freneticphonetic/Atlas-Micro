@@ -1,0 +1,15 @@
+{
+  "id": "64350",
+  "title": "Among the Scented Ones",
+  "authors": "Wells, Basil, 1912-2003",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64350.rdf",
+  "rights_sha256": "5a5f60609c41c2aadf99e461c6d30ea9a6e3f32ad950e0d10d2acc9cf0ea0bed",
+  "url": "https://www.gutenberg.org/cache/epub/64350/pg64350.txt",
+  "sha256": "4856daa87459b9aa0c488ed71cf79672b1fd8b7a7f9a2583d217c24a22d0c4d9",
+  "words": 5961,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

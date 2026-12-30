@@ -1,0 +1,15 @@
+{
+  "id": "6257",
+  "title": "Donovan Pasha, and Some People of Egypt \u2014 Volume 2",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6257.rdf",
+  "rights_sha256": "d7c7499d45b5169251ce1944ff40f0fa8c58aa479dc5b7f73997ad2af517b34c",
+  "url": "https://www.gutenberg.org/cache/epub/6257/pg6257.txt",
+  "sha256": "789d203ea8690515cf2217ca346ef9af65e8e433b7aa666f7bc6cb7b33fecaa6",
+  "words": 20460,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

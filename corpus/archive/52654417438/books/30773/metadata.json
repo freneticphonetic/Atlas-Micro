@@ -1,0 +1,15 @@
+{
+  "id": "30773",
+  "title": "Dead Man's Planet",
+  "authors": "Samachson, Joseph, 1906-1980; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30773.rdf",
+  "rights_sha256": "52544351e36858a6c8988ba065b548ec8577bdafed60fbf58566c178759b31d2",
+  "url": "https://www.gutenberg.org/cache/epub/30773/pg30773.txt",
+  "sha256": "f6c3b43d3ebf1a8bbfa44f2ef1b1f9acf48d96b9b24da12d890c80a8d4a49305",
+  "words": 4550,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "21687",
+  "title": "The Youngest Girl in the Fifth: A School Story",
+  "authors": "Brazil, Angela, 1869-1947; Davis, Stanley [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21687.rdf",
+  "rights_sha256": "71c2d20cb926efaf08a8fafe53e1c97fbd6b10dac8d788d7a676cc46760820f4",
+  "url": "https://www.gutenberg.org/cache/epub/21687/pg21687.txt",
+  "sha256": "d0394b792285b4382d439483eba6337600629fd2d2db1a4bedd58f5dd2517139",
+  "words": 72821,
+  "dialogue_pairs": 135,
+  "split": "train"
+}

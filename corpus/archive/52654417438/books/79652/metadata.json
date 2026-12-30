@@ -1,0 +1,15 @@
+{
+  "id": "79652",
+  "title": "All's fair",
+  "authors": "Humphreys, Ray, 1893-1973; Fisk, Harry T., 1887-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79652.rdf",
+  "rights_sha256": "8540517d6e0fbd1ee587547a88d5852f04494b961676c6bab0c343037abe308d",
+  "url": "https://www.gutenberg.org/cache/epub/79652/pg79652.txt",
+  "sha256": "b6725d4ef44706a0c5a06481d7f39ed37afde574975e39f4c8436454e3bb274e",
+  "words": 4884,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

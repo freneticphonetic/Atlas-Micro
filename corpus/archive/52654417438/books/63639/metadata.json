@@ -1,0 +1,15 @@
+{
+  "id": "63639",
+  "title": "Graham's Magazine, Vol. XVIII, No. 1, January 1841",
+  "authors": "Various; Graham, George R., 1813-1894 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63639.rdf",
+  "rights_sha256": "1088e341fd3074c9599e24047d1e6f2294f9cd8ea3e71aebca8978468daba7e6",
+  "url": "https://www.gutenberg.org/cache/epub/63639/pg63639.txt",
+  "sha256": "f933215de0a73f1b0daa94a8fbfcff5afa4b0af57d54078f60b63b0a61d0b880",
+  "words": 44255,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

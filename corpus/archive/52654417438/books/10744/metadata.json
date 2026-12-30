@@ -1,0 +1,15 @@
+{
+  "id": "10744",
+  "title": "Men, Women, and Ghosts",
+  "authors": "Phelps, Elizabeth Stuart, 1844-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10744.rdf",
+  "rights_sha256": "c3faf250fb5a8085a0a721bbed3b27408a37adfec9b071d5395bd17648de4278",
+  "url": "https://www.gutenberg.org/cache/epub/10744/pg10744.txt",
+  "sha256": "ae0e175ed47ffd9485ee4a4acb86857f08dfa26d672211e546e672532a405cce",
+  "words": 82022,
+  "dialogue_pairs": 85,
+  "split": "train"
+}

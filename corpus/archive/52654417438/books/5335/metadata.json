@@ -1,0 +1,15 @@
+{
+  "id": "5335",
+  "title": "Raspberry Jam",
+  "authors": "Wells, Carolyn, 1862-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5335.rdf",
+  "rights_sha256": "e74314cb6ca20ad53a5db40bab66e55f7646399be236f4554abcc7ce4d82f84a",
+  "url": "https://www.gutenberg.org/cache/epub/5335/pg5335.txt",
+  "sha256": "1403542e67d93ee5b1e7468a1a0262bf34c02df3ca39ba294c3d884daeadde35",
+  "words": 60484,
+  "dialogue_pairs": 158,
+  "split": "train"
+}

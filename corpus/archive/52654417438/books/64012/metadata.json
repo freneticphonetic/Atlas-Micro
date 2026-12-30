@@ -1,0 +1,15 @@
+{
+  "id": "64012",
+  "title": "Puck's Broom\r\nThe wonderful adventures of George Henry & his dog Alexander who went to seek their fortunes in the Once upon a time land",
+  "authors": "Browne, E. Gordon (Edgar Gordon), 1871-; Nixon, K. (Kathleen), 1894-1988 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64012.rdf",
+  "rights_sha256": "4dbb2b90ca95424a61c288ae320fc84d70f94b55c57c49f8c146d1bff1eb9810",
+  "url": "https://www.gutenberg.org/cache/epub/64012/pg64012.txt",
+  "sha256": "99dbf7fdbdeee8e693cec334197059558095304ddae59648dbdac8726a84e564",
+  "words": 33937,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

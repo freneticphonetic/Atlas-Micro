@@ -1,0 +1,15 @@
+{
+  "id": "45721",
+  "title": "By order of the company",
+  "authors": "Johnston, Mary, 1870-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45721.rdf",
+  "rights_sha256": "8f1f4613841d4dcec696a5d105e159a841c475bc620c7b6cb622debb26c853fa",
+  "url": "https://www.gutenberg.org/cache/epub/45721/pg45721.txt",
+  "sha256": "2bf57e9db85a8da8a278a2e1f693eef7eaec231ce7fb9d45aa26a85e006168ec",
+  "words": 115921,
+  "dialogue_pairs": 57,
+  "split": "train"
+}

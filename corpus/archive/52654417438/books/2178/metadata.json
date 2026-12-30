@@ -1,0 +1,15 @@
+{
+  "id": "2178",
+  "title": "By Shore and Sedge",
+  "authors": "Harte, Bret, 1836-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2178.rdf",
+  "rights_sha256": "15c504562d2b64bab1a1b19d490e68af3e33a16ea21b78b1f4f8549434639bf8",
+  "url": "https://www.gutenberg.org/cache/epub/2178/pg2178.txt",
+  "sha256": "95e7b254ca69219797b57cda50211639f88e0f52c2b372e7dd18818e055f832d",
+  "words": 40887,
+  "dialogue_pairs": 53,
+  "split": "train"
+}

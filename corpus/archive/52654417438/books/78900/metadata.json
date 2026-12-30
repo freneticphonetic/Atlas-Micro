@@ -1,0 +1,15 @@
+{
+  "id": "78900",
+  "title": "Salt of the Earth",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78900.rdf",
+  "rights_sha256": "177c8526ac3d864d4f3c11f696ab9f2c5a766b06faf4c71f34c18a8611a084f2",
+  "url": "https://www.gutenberg.org/cache/epub/78900/pg78900.txt",
+  "sha256": "47cbe54cf9bb77b96d8bf055434901803cb281a33e50340cbd5dff97639a1724",
+  "words": 7060,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

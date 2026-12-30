@@ -1,0 +1,15 @@
+{
+  "id": "59747",
+  "title": "Young Medicine Man",
+  "authors": "Kroll, Francis Lynde, 1904-1973; Geer, Charles, 1922-2008 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59747.rdf",
+  "rights_sha256": "62d1506c4af97b643376bc25baa0c17ca290c92ce636c8fddacbe9b61a0d9914",
+  "url": "https://www.gutenberg.org/cache/epub/59747/pg59747.txt",
+  "sha256": "aef719db694933d1e5e9975c62e6f3cfc44df79e9f95ac9097a8ff382959c329",
+  "words": 31764,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

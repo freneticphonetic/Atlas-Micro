@@ -1,0 +1,15 @@
+{
+  "id": "15766",
+  "title": "The Claverings",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15766.rdf",
+  "rights_sha256": "c9406b89c365ffca78b8aed1e00f80335830ea69186d21d5fcb4efc5b1dbcfa0",
+  "url": "https://www.gutenberg.org/cache/epub/15766/pg15766.txt",
+  "sha256": "4c6a483914064030dee16c3dfe408590fddc2f6538b660db6748708fbdf3831d",
+  "words": 206323,
+  "dialogue_pairs": 346,
+  "split": "train"
+}

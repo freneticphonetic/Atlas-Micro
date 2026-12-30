@@ -1,0 +1,15 @@
+{
+  "id": "3756",
+  "title": "Indiscretions of Archie",
+  "authors": "Wodehouse, P. G. (Pelham Grenville), 1881-1975",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3756.rdf",
+  "rights_sha256": "37b2042009e34ad46779d5a121801b0271d4375f157728fbc66a5fd1ae94391f",
+  "url": "https://www.gutenberg.org/cache/epub/3756/pg3756.txt",
+  "sha256": "86119d4436d5f3c2712a73ce44bbc6b84d2f4d0788e8a70b1ad344e6ae225d3c",
+  "words": 73114,
+  "dialogue_pairs": 422,
+  "split": "train"
+}

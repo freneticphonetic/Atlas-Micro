@@ -1,0 +1,15 @@
+{
+  "id": "19197",
+  "title": "How Freckle Frog Made Herself Pretty",
+  "authors": "Herr, Charlotte B. (Charlotte Bronte), 1875-1963",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19197.rdf",
+  "rights_sha256": "2aa75029b77304598f6d6e6b1b373973f236f2b2ecbbb37f3aed2845bd8bc8e3",
+  "url": "https://www.gutenberg.org/cache/epub/19197/pg19197.txt",
+  "sha256": "bb47987a3acd5fc14a6b191aefc78e76ef24668135c80dae79c151f91f655e59",
+  "words": 1848,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

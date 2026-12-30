@@ -1,0 +1,15 @@
+{
+  "id": "8883",
+  "title": "A Love Story",
+  "authors": "Christie, William Harvey, 1808-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8883.rdf",
+  "rights_sha256": "69daa33d3030f5b45a3b0b538751f53cae408e1ac56cf50933f07bec621c8ada",
+  "url": "https://www.gutenberg.org/cache/epub/8883/pg8883.txt",
+  "sha256": "220512ae2583a7f9782c7d43e94481b1b93bb940d672d8c205ac87083721c737",
+  "words": 83634,
+  "dialogue_pairs": 8,
+  "split": "validation"
+}

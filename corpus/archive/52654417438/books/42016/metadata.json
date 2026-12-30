@@ -1,0 +1,15 @@
+{
+  "id": "42016",
+  "title": "The Purple Flame\nA Mystery Story for Girls",
+  "authors": "Snell, Roy J. (Roy Judson), 1878-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42016.rdf",
+  "rights_sha256": "d93aef32a3c8a4e032793c7944f87c1af21be1684ddbe7cdfc3442eb041149f7",
+  "url": "https://www.gutenberg.org/cache/epub/42016/pg42016.txt",
+  "sha256": "3321c60fdaae8fe232dae7256c6df5f8e0d126776adf78867b75d655bda133fd",
+  "words": 41333,
+  "dialogue_pairs": 57,
+  "split": "train"
+}

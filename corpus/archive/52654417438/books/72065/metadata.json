@@ -1,0 +1,15 @@
+{
+  "id": "72065",
+  "title": "The little merchant",
+  "authors": "Optic, Oliver, 1822-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72065.rdf",
+  "rights_sha256": "22b03b9a801408237090ed8fb26e7c13937c752af4b42875e1216103c41ad644",
+  "url": "https://www.gutenberg.org/cache/epub/72065/pg72065.txt",
+  "sha256": "0b83eb2581e3b620bdf3881418523fe0a43398526ec9cb4ea27e0d142e5f62fb",
+  "words": 5621,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

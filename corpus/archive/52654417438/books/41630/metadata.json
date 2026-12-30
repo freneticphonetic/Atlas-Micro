@@ -1,0 +1,15 @@
+{
+  "id": "41630",
+  "title": "The Story of Geronimo",
+  "authors": "Kjelgaard, Jim, 1910-1959; Wilson, Charles Banks [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41630.rdf",
+  "rights_sha256": "5e3b11c1503096fd89075199d1753df5e4df3e6b8c6226769f4e296cb98dde8c",
+  "url": "https://www.gutenberg.org/cache/epub/41630/pg41630.txt",
+  "sha256": "67f663ab1683743c1006982607e5ba25bcfe68a68f34d19095991b4263e6a9e6",
+  "words": 27224,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

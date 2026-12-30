@@ -1,0 +1,15 @@
+{
+  "id": "39453",
+  "title": "Kit Musgrave's Luck",
+  "authors": "Bindloss, Harold, 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39453.rdf",
+  "rights_sha256": "c8dcbd848a8158d0f09dc57c2dc31cf81fae796aca1524cda80132ff1615411f",
+  "url": "https://www.gutenberg.org/cache/epub/39453/pg39453.txt",
+  "sha256": "e5fd04ccd92c00d990133716a4ecc98f2b41e07c3c4b603776a8d9bc10ddaa6e",
+  "words": 79917,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

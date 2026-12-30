@@ -1,0 +1,15 @@
+{
+  "id": "48291",
+  "title": "Strange Stories of the Great Valley: The Adventures of a Boy Pioneer",
+  "authors": "Grosvenor, Abbie Johnston, 1865-1948; Merrill, Frank T., 1848-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48291.rdf",
+  "rights_sha256": "9a60c952acca45b934fba113b9115ec9481a6f42a33095e06c6d3b0af5e75161",
+  "url": "https://www.gutenberg.org/cache/epub/48291/pg48291.txt",
+  "sha256": "e0d8da7908ae3ff497f9eb0c99a53b208466a470ae0be77e1dd3b2bea01b4a2e",
+  "words": 45060,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54733",
+  "title": "The Manatitlans\r\nor, A record of recent scientific explorations in the Andean La Plata, S. A.",
+  "authors": "Smile, R. Elton",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54733.rdf",
+  "rights_sha256": "45a3721bc3eae4ccaca116ab087264ca2271cb829663446da10ca0f5de2d13c0",
+  "url": "https://www.gutenberg.org/cache/epub/54733/pg54733.txt",
+  "sha256": "f3dca754500aa3085e9b24ae07f9c9b6c8341d7ce1603918f32a28246608a7a6",
+  "words": 143907,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

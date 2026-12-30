@@ -1,0 +1,15 @@
+{
+  "id": "66186",
+  "title": "The collected works of Henrik Ibsen, Vol. 02 (of 11)",
+  "authors": "Ibsen, Henrik, 1828-1906; Archer, William, 1856-1924 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66186.rdf",
+  "rights_sha256": "92058578e2097091f2509817ac9a39b190d6076f30b529bd1d477f72b8d66425",
+  "url": "https://www.gutenberg.org/cache/epub/66186/pg66186.txt",
+  "sha256": "1609a0d985f3754e6936ba94180d19ce1151cde7fec0812bbe7c082a34e98d91",
+  "words": 63598,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

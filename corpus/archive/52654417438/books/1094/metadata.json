@@ -1,0 +1,15 @@
+{
+  "id": "1094",
+  "title": "Tamburlaine the Great \u2014 Part 1",
+  "authors": "Marlowe, Christopher, 1564-1593; Dyce, Alexander, 1798-1869 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1094.rdf",
+  "rights_sha256": "8ebf11d7b96f6b2811212eca8b68ddd00bfa2cd62c685806da7fd3f00c2291ec",
+  "url": "https://www.gutenberg.org/cache/epub/1094/pg1094.txt",
+  "sha256": "aadaccec272ccdd460a164f750080c39b58e9958f1764709867cdac7c129523c",
+  "words": 24800,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

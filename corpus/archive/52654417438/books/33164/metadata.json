@@ -1,0 +1,15 @@
+{
+  "id": "33164",
+  "title": "Joseph in the Snow, and The Clockmaker. In Three Volumes. Vol. III.",
+  "authors": "Auerbach, Berthold, 1812-1882; Wallace, Grace, Lady, 1804-1878 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33164.rdf",
+  "rights_sha256": "ea4b3d8b5d000d008707c05b23e5573fbe7c08eceee2940c89d88103f0bc6c96",
+  "url": "https://www.gutenberg.org/cache/epub/33164/pg33164.txt",
+  "sha256": "a980f836e65d15dc549076c9ac702892128b881cc56d671d53af8958316e812b",
+  "words": 52210,
+  "dialogue_pairs": 88,
+  "split": "train"
+}

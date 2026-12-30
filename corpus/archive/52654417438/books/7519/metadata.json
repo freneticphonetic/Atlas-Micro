@@ -1,0 +1,15 @@
+{
+  "id": "7519",
+  "title": "The Nomad of the Nine Lives",
+  "authors": "Friebe, A. Frances (Abby Frances), 1861-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7519.rdf",
+  "rights_sha256": "9e39904792063bdd7080c035eeff9b89519f99bbaa617b63e937ae5111203d5a",
+  "url": "https://www.gutenberg.org/cache/epub/7519/pg7519.txt",
+  "sha256": "f0e76f27d85c38f91711df512dbd744d1d85dbe5ada9aee6930023d5bb2df1e4",
+  "words": 7957,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

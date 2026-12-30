@@ -1,0 +1,15 @@
+{
+  "id": "32530",
+  "title": "Armageddon\u20142419 A.D.",
+  "authors": "Nowlan, Philip Francis, 1888-1940; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32530.rdf",
+  "rights_sha256": "ab002267591b0b3a3f3da14d903ef6e5d35e0dafaa4e58c3a55134cb050f5566",
+  "url": "https://www.gutenberg.org/cache/epub/32530/pg32530.txt",
+  "sha256": "eb06ca25fbda6e467f9ed98968aa84019012fc7aa034b3be451b6297fa17c3a8",
+  "words": 27500,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

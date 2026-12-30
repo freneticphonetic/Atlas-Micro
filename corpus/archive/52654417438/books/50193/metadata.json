@@ -1,0 +1,15 @@
+{
+  "id": "50193",
+  "title": "The Messenger of the Black Prince",
+  "authors": "Mawhinney, Thomas A. H.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50193.rdf",
+  "rights_sha256": "0c8ca48e9aa89ce591c2f04e6ea69b8d60ed84becd0a10491b14b44021d1de65",
+  "url": "https://www.gutenberg.org/cache/epub/50193/pg50193.txt",
+  "sha256": "fdcfde1fc41f3fe9d03cc10efde6e139f06cf433ce6937d3f7448afaf3acf6c2",
+  "words": 65837,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

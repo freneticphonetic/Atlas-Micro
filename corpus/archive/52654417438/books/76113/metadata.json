@@ -1,0 +1,15 @@
+{
+  "id": "76113",
+  "title": "The horror in the burying-ground",
+  "authors": "Heald, Hazel, 1896-1961; Lovecraft, H. P. (Howard Phillips), 1890-1937; Brundage, Margaret, 1900-1976 [Illustrator]; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76113.rdf",
+  "rights_sha256": "07dc1acc153347a1d22d8aa7fc727497ecb309204124d2879e0c51c220d027e1",
+  "url": "https://www.gutenberg.org/cache/epub/76113/pg76113.txt",
+  "sha256": "bc9fb37b9a36a83acfa20d6f3e6e8557d127c3b4e7de7eaa268a5cf2caf112dd",
+  "words": 5883,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

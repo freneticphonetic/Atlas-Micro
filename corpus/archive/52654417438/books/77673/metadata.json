@@ -1,0 +1,15 @@
+{
+  "id": "77673",
+  "title": "Agar Halfi the mystic",
+  "authors": "Filkin, Roland, -1966",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77673.rdf",
+  "rights_sha256": "4b815668245791a4d3088745c4bd9b118149ee32eef5634185080b28c54620cd",
+  "url": "https://www.gutenberg.org/cache/epub/77673/pg77673.txt",
+  "sha256": "73ed50e70e659b8f95749c266a0a92802e97069a907d1ea73d99e12ad209b67a",
+  "words": 83469,
+  "dialogue_pairs": 137,
+  "split": "train"
+}

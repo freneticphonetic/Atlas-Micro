@@ -1,0 +1,15 @@
+{
+  "id": "35386",
+  "title": "The Children's Story of the War Volume 4 (of 10)\r\nThe Story of the Year 1915",
+  "authors": "Parrott, Edward, 1863-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35386.rdf",
+  "rights_sha256": "ddeb4409ba390ab6ded9f43c982e0caccc0ddb5de12ff77c6184e0c8b384980e",
+  "url": "https://www.gutenberg.org/cache/epub/35386/pg35386.txt",
+  "sha256": "b0de7c2bbee22650c42c9b38944326e808d70e07935320dcb5a9f3f4d3f16dd5",
+  "words": 126326,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

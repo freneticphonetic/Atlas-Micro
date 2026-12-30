@@ -1,0 +1,15 @@
+{
+  "id": "67311",
+  "title": "The Cruise of the Pelican",
+  "authors": "Bedford-Jones, H. (Henry), 1887-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67311.rdf",
+  "rights_sha256": "e30983ecb554caff066143c0ccf12428f8b8daa2f9472516d5a5b65ba9618153",
+  "url": "https://www.gutenberg.org/cache/epub/67311/pg67311.txt",
+  "sha256": "02541cdb22b87ed687b14359169c0c34040fa1c02b171d83824acf9f6a1c4045",
+  "words": 38117,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

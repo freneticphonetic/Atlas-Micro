@@ -1,0 +1,15 @@
+{
+  "id": "36590",
+  "title": "The English Stage: Being an Account of the Victorian Drama",
+  "authors": "Filon, Augustin, 1841-1916; Whyte, Frederic, 1867-1941 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36590.rdf",
+  "rights_sha256": "2f5c7ccc02f78da7d7833fedab857c7dc94d95e1c9e4ac87d6d75a2e133c6e1d",
+  "url": "https://www.gutenberg.org/cache/epub/36590/pg36590.txt",
+  "sha256": "e8ddbc5209cfc339e0bea13fcc7a4830e9289e19ca9394f17bd0249d0d5b6f1a",
+  "words": 80471,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "73944",
+  "title": "The green bay tree",
+  "authors": "Bromfield, Louis, 1896-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73944.rdf",
+  "rights_sha256": "499b865dfdc595f46f509581cd91ae4de0e30b34b28881d6b61fe9a0c97327cd",
+  "url": "https://www.gutenberg.org/cache/epub/73944/pg73944.txt",
+  "sha256": "31455809b24ca3a47d5f3cd8d8c9523fa061895bdf40bffbfbbe25d7579f8d7e",
+  "words": 109629,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

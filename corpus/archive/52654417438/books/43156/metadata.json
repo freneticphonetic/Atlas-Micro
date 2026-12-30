@@ -1,0 +1,15 @@
+{
+  "id": "43156",
+  "title": "Unawares: A Story of an Old French Town",
+  "authors": "Peard, Frances Mary, 1835-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43156.rdf",
+  "rights_sha256": "4c7ec9dad89b13295d68e601c57dfb9732851b736b38d529c1878228a5631a8f",
+  "url": "https://www.gutenberg.org/cache/epub/43156/pg43156.txt",
+  "sha256": "c718a05ed27f9333c05ac23e83431fe2ecd9c29dbf07895e6858a606b9e83f3d",
+  "words": 57972,
+  "dialogue_pairs": 94,
+  "split": "train"
+}

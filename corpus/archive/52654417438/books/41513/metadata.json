@@ -1,0 +1,15 @@
+{
+  "id": "41513",
+  "title": "The New Boys at Oakdale",
+  "authors": "Scott, Morgan; Scott, A. O. (Arthur Orange), 1882?-1946 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41513.rdf",
+  "rights_sha256": "9146e3a6d238860779ba7544d6a47801050a76ddf960e5d5f2c8584619a191c3",
+  "url": "https://www.gutenberg.org/cache/epub/41513/pg41513.txt",
+  "sha256": "eae318ab2863fbdcbd9b0e81e17d224709017903324a1fffc39fabb3b78c9a87",
+  "words": 51620,
+  "dialogue_pairs": 46,
+  "split": "train"
+}

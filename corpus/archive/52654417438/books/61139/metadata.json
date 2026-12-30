@@ -1,0 +1,15 @@
+{
+  "id": "61139",
+  "title": "The Madman From Earth",
+  "authors": "Laumer, Keith, 1925-1993; Smith, T. A. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61139.rdf",
+  "rights_sha256": "a3a3c3542db5c0566bf9f7bd0ceceb01d57fae4784b9b5d42e9e2fe1a3683e01",
+  "url": "https://www.gutenberg.org/cache/epub/61139/pg61139.txt",
+  "sha256": "a3c382ee86847c767a6f1430079dd40de42134e3bef1aeaba5671c549bad9801",
+  "words": 9082,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

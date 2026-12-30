@@ -1,0 +1,15 @@
+{
+  "id": "63942",
+  "title": "The Man the Tech-Men Made",
+  "authors": "Holden, Fox B., 1923-1973; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63942.rdf",
+  "rights_sha256": "5d5aecfe1fc5dff94d07bfa24eb00be90c5aba2c594c7c536459c85d2b300cbb",
+  "url": "https://www.gutenberg.org/cache/epub/63942/pg63942.txt",
+  "sha256": "48b15d8cd456b6fc878a891455f631627f04da6577375dd06c2cb37d7dc1487a",
+  "words": 24215,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

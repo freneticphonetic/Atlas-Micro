@@ -1,0 +1,15 @@
+{
+  "id": "34917",
+  "title": "The Lonely House",
+  "authors": "Streckfuss, Adolf, 1823-1895; Weber-Ditzler, Charlotte, 1877-1958 [Illustrator]; Wister, A. L. (Annis Lee), 1830-1908 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34917.rdf",
+  "rights_sha256": "8cd80f8b42ee149aca770c465fd26655a8081aaba33d4af098df0d548d8e7efd",
+  "url": "https://www.gutenberg.org/cache/epub/34917/pg34917.txt",
+  "sha256": "a451f99d95233806028031f5d17961e843fbd387adaeb59698350035655d6614",
+  "words": 52444,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

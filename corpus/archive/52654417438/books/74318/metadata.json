@@ -1,0 +1,15 @@
+{
+  "id": "74318",
+  "title": "The southern literary messenger, Vol. II., No. 11, October, 1836",
+  "authors": "Various; Poe, Edgar Allan, 1809-1849 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74318.rdf",
+  "rights_sha256": "99228f882d1ab15bb89f7d66dd26d3d1e7591f3a4e3026680340c74fc24a8989",
+  "url": "https://www.gutenberg.org/cache/epub/74318/pg74318.txt",
+  "sha256": "4688c3e0eea4f83ee81d0c9679214b42e07acf30bd90ab799f30e5ac217f4184",
+  "words": 70564,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

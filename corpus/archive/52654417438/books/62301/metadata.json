@@ -1,0 +1,15 @@
+{
+  "id": "62301",
+  "title": "Canoemates: A Story of the Florida Reef and Everglades",
+  "authors": "Munroe, Kirk, 1850-1930; Rogers, W. A. (William Allen), 1854-1931 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62301.rdf",
+  "rights_sha256": "2dcc91afd1ef07c647d41d74b58b76847c058eec4151f53a250bc09c7697f8f7",
+  "url": "https://www.gutenberg.org/cache/epub/62301/pg62301.txt",
+  "sha256": "b703ac753d656b0c3382df0374b4ff56a6e2e6ea0509fc4bb2b9d8a1ea2c63d8",
+  "words": 67673,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

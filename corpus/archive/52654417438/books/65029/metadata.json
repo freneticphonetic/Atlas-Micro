@@ -1,0 +1,15 @@
+{
+  "id": "65029",
+  "title": "Two-Legs",
+  "authors": "Ewald, Carl, 1856-1908; Bried\u00e9, J. (Johan), 1885-1980 [Illustrator]; Jacobs, Helen, 1888-1970 [Illustrator]; Teixeira de Mattos, Alexander, 1865-1921 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65029.rdf",
+  "rights_sha256": "01ec413fc1df61142908af892e773c555f7ee66ade823190d9e4d1ca4d4b51a6",
+  "url": "https://www.gutenberg.org/cache/epub/65029/pg65029.txt",
+  "sha256": "e6d7289a9eea92478487ee55da0ac934c02516bf95a820cf8877c17be52ed8c3",
+  "words": 34278,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

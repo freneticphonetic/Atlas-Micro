@@ -1,0 +1,15 @@
+{
+  "id": "37119",
+  "title": "Sea-Weeds, Shells and Fossils",
+  "authors": "Gray, Peter; Woodward, B. B. (Bernard Bolingbroke), 1816-1869",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37119.rdf",
+  "rights_sha256": "5f26275f9e5efa742679281d72e14cd962a17f78885073700ae73c78479b41d5",
+  "url": "https://www.gutenberg.org/cache/epub/37119/pg37119.txt",
+  "sha256": "36de20bc2394e9a562ed0936b5ad0766bb8946a452a9716ef9439e8a90d484e8",
+  "words": 29711,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

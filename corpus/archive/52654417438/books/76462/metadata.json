@@ -1,0 +1,15 @@
+{
+  "id": "76462",
+  "title": "The adventures of Heine",
+  "authors": "Wallace, Edgar, 1875-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76462.rdf",
+  "rights_sha256": "11dabb21db39d48c66f6a45d14f9a89a7913596af9f680c40670a22f117321f9",
+  "url": "https://www.gutenberg.org/cache/epub/76462/pg76462.txt",
+  "sha256": "1a6d53b764be563c4dc281ba4f97604660c4fec2a4f1d73445aaec1831d28e7c",
+  "words": 89678,
+  "dialogue_pairs": 102,
+  "split": "train"
+}

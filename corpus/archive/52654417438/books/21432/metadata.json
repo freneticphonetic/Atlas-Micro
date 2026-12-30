@@ -1,0 +1,15 @@
+{
+  "id": "21432",
+  "title": "Aunt Judith: The Story of a Loving Life",
+  "authors": "Beaumont, Grace",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21432.rdf",
+  "rights_sha256": "10bfd2572c77c4f080cd4c41f849e80d8f9ac21fbf8b3a096e0e756f4bdb8bca",
+  "url": "https://www.gutenberg.org/cache/epub/21432/pg21432.txt",
+  "sha256": "59259311dd8b574ff1d7e694ca9be3346f26d18bfd5eb2d512e6b7a81423e7e7",
+  "words": 46223,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

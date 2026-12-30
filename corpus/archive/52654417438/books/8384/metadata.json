@@ -1,0 +1,15 @@
+{
+  "id": "8384",
+  "title": "Pauline's Passion and Punishment",
+  "authors": "Alcott, Louisa May, 1832-1888",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8384.rdf",
+  "rights_sha256": "2883f16f39a2e033ada475d333777db4e141cbaedf062de2922cc5e224e3baea",
+  "url": "https://www.gutenberg.org/cache/epub/8384/pg8384.txt",
+  "sha256": "7252fd54ee90e0f049636e4785575f40341d49c2bc0947943e7e97c1dd9411eb",
+  "words": 16888,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

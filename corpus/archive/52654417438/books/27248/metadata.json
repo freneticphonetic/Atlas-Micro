@@ -1,0 +1,15 @@
+{
+  "id": "27248",
+  "title": "The Raid on the Termites",
+  "authors": "Ernst, Paul, 1899-1985",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27248.rdf",
+  "rights_sha256": "935f1932a69f5ec0f8ae6ef79ff3db1680a86202d52bb2b6aca1f945a09c2e74",
+  "url": "https://www.gutenberg.org/cache/epub/27248/pg27248.txt",
+  "sha256": "dedb0f3ff0e13036f9352cf9c9dfe56d7a8104e7174ce38a27562863b47ad532",
+  "words": 26228,
+  "dialogue_pairs": 1,
+  "split": "validation"
+}

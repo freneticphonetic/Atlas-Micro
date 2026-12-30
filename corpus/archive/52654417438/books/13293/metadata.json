@@ -1,0 +1,15 @@
+{
+  "id": "13293",
+  "title": "Tales of the Five Towns",
+  "authors": "Bennett, Arnold, 1867-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13293.rdf",
+  "rights_sha256": "d318fd47252900ea911550de74d335be10d403b896b51becdc7919a328d7c060",
+  "url": "https://www.gutenberg.org/cache/epub/13293/pg13293.txt",
+  "sha256": "96cbb35616b88770a4da11cc661c7d550e90dddf3d07f8c7f17420b317e9beb5",
+  "words": 50877,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

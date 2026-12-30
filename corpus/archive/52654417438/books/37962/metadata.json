@@ -1,0 +1,15 @@
+{
+  "id": "37962",
+  "title": "Plays: Lady Frederick, The Explorer, A Man of Honour",
+  "authors": "Maugham, W. Somerset (William Somerset), 1874-1965",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37962.rdf",
+  "rights_sha256": "f55920e0f3db1ec983606e207a3922c63cba2a800074969559011d584494f2fa",
+  "url": "https://www.gutenberg.org/cache/epub/37962/pg37962.txt",
+  "sha256": "564e9258cdef3f1c26c55ae61ad86e5d2950a759b9e39cabd118dc34b0d8b5e3",
+  "words": 66280,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

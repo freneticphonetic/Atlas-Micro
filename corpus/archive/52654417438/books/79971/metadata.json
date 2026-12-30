@@ -1,0 +1,15 @@
+{
+  "id": "79971",
+  "title": "Geoff the djinn",
+  "authors": "Frazee, Steve, 1909-1992; Safran, Bernard, 1924-1995 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79971.rdf",
+  "rights_sha256": "db4253af277349ff2ad53da4090e17a620f608b986909660868a219b13af80c2",
+  "url": "https://www.gutenberg.org/cache/epub/79971/pg79971.txt",
+  "sha256": "dde9782a8abc71d728921777c7542af907e343a81f5a9669781219ec0ff7951a",
+  "words": 5896,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

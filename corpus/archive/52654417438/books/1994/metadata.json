@@ -1,0 +1,15 @@
+{
+  "id": "1994",
+  "title": "Adventures Among Books",
+  "authors": "Lang, Andrew, 1844-1912",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1994.rdf",
+  "rights_sha256": "03d9c16931eb5e13322ce188c392458abbb6dfc716fc138d8ddb5d9d59a8e718",
+  "url": "https://www.gutenberg.org/cache/epub/1994/pg1994.txt",
+  "sha256": "9c0ca9df8f560ee8c0820c49d00f34ff8c85d47f55b8cb4296a82c474c882c2f",
+  "words": 72935,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

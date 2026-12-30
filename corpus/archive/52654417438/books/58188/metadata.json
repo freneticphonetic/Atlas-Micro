@@ -1,0 +1,15 @@
+{
+  "id": "58188",
+  "title": "Oswald Cray: A Novel",
+  "authors": "Wood, Henry, Mrs., 1814-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58188.rdf",
+  "rights_sha256": "a4bd1cbc4225ae2fcf7013d0c4e2135b078590b22160e16438b1fcb15d51dbb5",
+  "url": "https://www.gutenberg.org/cache/epub/58188/pg58188.txt",
+  "sha256": "f3d0c2fcc807d59b04d52dc5c231319713120e5ed0ca0ac0750dcfa03e99b167",
+  "words": 226169,
+  "dialogue_pairs": 256,
+  "split": "train"
+}

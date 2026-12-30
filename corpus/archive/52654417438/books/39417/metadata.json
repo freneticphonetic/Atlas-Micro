@@ -1,0 +1,15 @@
+{
+  "id": "39417",
+  "title": "A Gamble with Life",
+  "authors": "Hocking, Silas K. (Silas Kitto), 1850-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39417.rdf",
+  "rights_sha256": "48e712b24645527dea9a7518ba00b4e87bf3b084741558a95587ee31eeee1149",
+  "url": "https://www.gutenberg.org/cache/epub/39417/pg39417.txt",
+  "sha256": "957447cf94037d0d04511198c62aa8ee344f34c3717caef4e84da66a812ff353",
+  "words": 118414,
+  "dialogue_pairs": 319,
+  "split": "train"
+}

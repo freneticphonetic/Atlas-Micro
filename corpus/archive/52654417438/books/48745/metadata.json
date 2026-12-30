@@ -1,0 +1,15 @@
+{
+  "id": "48745",
+  "title": "Captain of the Crew",
+  "authors": "Barbour, Ralph Henry, 1870-1944; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48745.rdf",
+  "rights_sha256": "68871ce7fb9c46658b2337a1e8a4ed1d2cdf154907679f312f3d77ed3f0fe69c",
+  "url": "https://www.gutenberg.org/cache/epub/48745/pg48745.txt",
+  "sha256": "271205b816555fd085cda84fb13573bc6808079e82cd13907017a06bf812e54e",
+  "words": 66659,
+  "dialogue_pairs": 103,
+  "split": "train"
+}

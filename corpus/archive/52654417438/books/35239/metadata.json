@@ -1,0 +1,15 @@
+{
+  "id": "35239",
+  "title": "Oldfield: A Kentucky Tale of the Last Century",
+  "authors": "Banks, Nancy Huston, 1849-1934",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35239.rdf",
+  "rights_sha256": "5c35d2c363fbc3268e428d221bc4d99d679c71a0120f722b21457fc4a5404e52",
+  "url": "https://www.gutenberg.org/cache/epub/35239/pg35239.txt",
+  "sha256": "23f86d8a77894213e4115b2125b884612516eacea91136fb44894816f626bfcd",
+  "words": 107767,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

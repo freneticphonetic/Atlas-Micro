@@ -1,0 +1,15 @@
+{
+  "id": "43424",
+  "title": "Francisco, Our Little Argentine Cousin",
+  "authors": "Brooks, Eva Cannon; Goss, John, 1886-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43424.rdf",
+  "rights_sha256": "6f90d5f22238bd2070e70b8e7cee42a7d15e6f14c4e0502629c4913c3ed5b754",
+  "url": "https://www.gutenberg.org/cache/epub/43424/pg43424.txt",
+  "sha256": "45cb71a63fd5286db859c4609d04cbae6390931aad8d2c5ccae69b2292d2ec2c",
+  "words": 26062,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

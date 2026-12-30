@@ -1,0 +1,15 @@
+{
+  "id": "12007",
+  "title": "Cousin Hatty's Hymns and Twilight Stories",
+  "authors": "Crosby, William, 1818-1907 [Publisher]; Nichols, H. P. [Publisher]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12007.rdf",
+  "rights_sha256": "35ad936c148897c1ca83dda4bf6d0c70886ce498856f4c2d59f280f4fa64c2ae",
+  "url": "https://www.gutenberg.org/cache/epub/12007/pg12007.txt",
+  "sha256": "62bc858b8997246d86cc76d82c5b43eb25e501808381ae7240cdc95ed229c002",
+  "words": 7902,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "25595",
+  "title": "A Queen's Error",
+  "authors": "Curties, Henry, 1860-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25595.rdf",
+  "rights_sha256": "66a10fc10aa4ee4ac045153344c39d548858c383ff68263d99af6f45c2826463",
+  "url": "https://www.gutenberg.org/cache/epub/25595/pg25595.txt",
+  "sha256": "e51053f7ca8a3fa223255aecb6665a0a618bb4ef780b49884282b5b735a5ca7d",
+  "words": 58011,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

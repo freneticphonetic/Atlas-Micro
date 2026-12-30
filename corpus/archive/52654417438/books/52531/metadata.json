@@ -1,0 +1,15 @@
+{
+  "id": "52531",
+  "title": "Green Doors",
+  "authors": "Eliot, Ethel Cook, 1890-1972",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52531.rdf",
+  "rights_sha256": "e947caab00ca309d9a6754b0fa1daaa6c8fd1075627363e9fbd2fc276b2f2dd3",
+  "url": "https://www.gutenberg.org/cache/epub/52531/pg52531.txt",
+  "sha256": "432ad3eafa92e9976f2c95dfc14fbb1f0d9c082e544e74a6b2e2c217fb357fca",
+  "words": 78772,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

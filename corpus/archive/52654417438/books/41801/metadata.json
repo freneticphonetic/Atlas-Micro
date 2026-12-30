@@ -1,0 +1,15 @@
+{
+  "id": "41801",
+  "title": "The Diary of a Saint",
+  "authors": "Bates, Arlo, 1850-1918",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41801.rdf",
+  "rights_sha256": "b022f20e3f28dd91c20ef99f6c82f771a261dd4302535ee2ff7afe52033392f5",
+  "url": "https://www.gutenberg.org/cache/epub/41801/pg41801.txt",
+  "sha256": "c87fa13aa1f6f3ee56a1250295d4e0475c31e4f5c867484f96b20fc67f6c4a41",
+  "words": 91289,
+  "dialogue_pairs": 77,
+  "split": "train"
+}

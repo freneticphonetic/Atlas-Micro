@@ -1,0 +1,15 @@
+{
+  "id": "76903",
+  "title": "The Copper House",
+  "authors": "Regis, Julius, 1889-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76903.rdf",
+  "rights_sha256": "a50ce8505c7b93b41537659dbe1a3c636a16bf6dd2d2c07362332875d7c1b251",
+  "url": "https://www.gutenberg.org/cache/epub/76903/pg76903.txt",
+  "sha256": "73776d0399af391f975c5e9400fe14b28d966b2f9d915d6b304938979ab90844",
+  "words": 65297,
+  "dialogue_pairs": 152,
+  "split": "train"
+}

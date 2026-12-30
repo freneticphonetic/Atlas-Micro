@@ -1,0 +1,15 @@
+{
+  "id": "58880",
+  "title": "Graham's Magazine, Vol. XXXI, No. 3, September 1847",
+  "authors": "Various; Graham, George R., 1813-1894 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58880.rdf",
+  "rights_sha256": "7ee001558e86f4cf9eab15c13614a611e9eee9bcd62eda07311a06103cdbf165",
+  "url": "https://www.gutenberg.org/cache/epub/58880/pg58880.txt",
+  "sha256": "4291a8dba8743b6ba2f60deeeec2cf85f8a00fd579e512779b92cfa5acff1803",
+  "words": 48291,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "49695",
+  "title": "Motor Matt's Close Call; or, The Snare of Don Carlos",
+  "authors": "Matthews, Stanley R.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49695.rdf",
+  "rights_sha256": "747a4af12c8f4a9f4437ca06e7448e528458f002381dbcc341d211f2bea4dbaa",
+  "url": "https://www.gutenberg.org/cache/epub/49695/pg49695.txt",
+  "sha256": "2840cf0671ed04a5589504f7d273bf5aa40b950ec20148c050dfe9ecd1db38a2",
+  "words": 33097,
+  "dialogue_pairs": 117,
+  "split": "train"
+}

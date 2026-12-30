@@ -1,0 +1,15 @@
+{
+  "id": "15374",
+  "title": "St. Nicholas, Vol. 5, No. 5, March, 1878",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15374.rdf",
+  "rights_sha256": "6bb84ef57e0b66ade448ba74bcdb3e44525380cd6a700fa57cee5deca495a085",
+  "url": "https://www.gutenberg.org/cache/epub/15374/pg15374.txt",
+  "sha256": "f3063584f727f54d61b281a97534f71bf5c9598e45c7c6fbbbac904fa9da16f8",
+  "words": 49190,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

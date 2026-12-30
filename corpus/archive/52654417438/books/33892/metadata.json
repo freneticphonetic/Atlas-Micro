@@ -1,0 +1,15 @@
+{
+  "id": "33892",
+  "title": "Regina, or the Sins of the Fathers",
+  "authors": "Sudermann, Hermann, 1857-1928; Marshall, Beatrice, 1861-1944 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33892.rdf",
+  "rights_sha256": "ed6083d8bb568d4f93e6118d4b97d9aa4e367bc187c6850408f2a2569b372e02",
+  "url": "https://www.gutenberg.org/cache/epub/33892/pg33892.txt",
+  "sha256": "b82b0bbaf611053609cd7c106f24e98aaac4b52185614e0412bb90560a265564",
+  "words": 82188,
+  "dialogue_pairs": 193,
+  "split": "train"
+}

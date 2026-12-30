@@ -1,0 +1,15 @@
+{
+  "id": "62902",
+  "title": "The 13th District: A Story of a Candidate",
+  "authors": "Whitlock, Brand, 1869-1934",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62902.rdf",
+  "rights_sha256": "f62744ed6986479c992de2941826bc03f6c6ff189e4de646d94308ee2aaa64e1",
+  "url": "https://www.gutenberg.org/cache/epub/62902/pg62902.txt",
+  "sha256": "a1e19e54820c389939ddd2258d0aa3fc5b725a59b9a18ad38fdc57ade532ded8",
+  "words": 115558,
+  "dialogue_pairs": 178,
+  "split": "train"
+}

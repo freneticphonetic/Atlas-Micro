@@ -1,0 +1,13 @@
+{"prompt": "Les Miserables,", "response": "Don Quixote,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "Don Quixote,", "response": "Vanity Fair,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "Vanity Fair,", "response": "David Copperfield,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "David Copperfield,", "response": "The Cloister and the Hearth,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "The Count of Monte Cristo,", "response": "The Wandering Jew,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "The Wandering Jew,", "response": "The Memoirs of Barry Lyndon, Esq.,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "The Memoirs of Barry Lyndon, Esq.,", "response": "Treasure Island,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "Treasure Island,", "response": "The Vicar of Wakefield,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "The Vicar of Wakefield,", "response": "Pere Goriot,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "Pere Goriot,", "response": "Ivanhoe,", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "Do unto others as ye would they should do unto you.", "response": "Suffer little children to come unto me.", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "Suffer little children to come unto me.", "response": "Go and sin no more.", "book": "8686", "split": "train", "quality": "heuristic"}
+{"prompt": "Go and sin no more.", "response": "Father, forgive them, for they know not what they do.", "book": "8686", "split": "train", "quality": "heuristic"}

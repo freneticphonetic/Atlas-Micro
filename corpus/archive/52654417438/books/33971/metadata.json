@@ -1,0 +1,15 @@
+{
+  "id": "33971",
+  "title": "Witching Hill",
+  "authors": "Hornung, E. W. (Ernest William), 1866-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33971.rdf",
+  "rights_sha256": "1d6417b0e21f78534f514cecb6af3a87b9c38dcabaee276eef087a34459a4be4",
+  "url": "https://www.gutenberg.org/cache/epub/33971/pg33971.txt",
+  "sha256": "de049c4d4d9b8f4ec5f0c6dfbba882e8d36587ddb5e49fea149c19c82ceec3fd",
+  "words": 57353,
+  "dialogue_pairs": 131,
+  "split": "train"
+}

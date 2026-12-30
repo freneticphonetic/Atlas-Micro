@@ -1,0 +1,15 @@
+{
+  "id": "74287",
+  "title": "Office call",
+  "authors": "Fritch, Charles E., 1927-2012",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74287.rdf",
+  "rights_sha256": "92b570bb3214ae4f18405aec41fb7ad9fb854c2196521e86753235f4cd0a40e8",
+  "url": "https://www.gutenberg.org/cache/epub/74287/pg74287.txt",
+  "sha256": "dcd6a2f1f3a6c5ca4eb6cbf455a924a3b430973e0e69c5edfe8adba778b0d54b",
+  "words": 3111,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

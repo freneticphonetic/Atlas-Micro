@@ -1,0 +1,15 @@
+{
+  "id": "72182",
+  "title": "Hannibal's daughter",
+  "authors": "Haggard, Andrew, 1854-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72182.rdf",
+  "rights_sha256": "fdcac6ce28ec80aadf2c3428910853c4b748a7e189f69871d866a8aa450a08bc",
+  "url": "https://www.gutenberg.org/cache/epub/72182/pg72182.txt",
+  "sha256": "8954619fbaeaf396e0b6847f159940ef82d0b73f2237aad886444a88c73a38aa",
+  "words": 140175,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

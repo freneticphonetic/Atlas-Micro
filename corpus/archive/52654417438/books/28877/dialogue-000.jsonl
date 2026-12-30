@@ -1,0 +1,51 @@
+{"prompt": "Which Union?", "response": "Whose Union?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Anne was on the throne,", "response": "What Anne?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Which William and Mary?", "response": "What Georges?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Who brought these flowers, please?", "response": "I couldna say, mam.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "I couldna say, mam.", "response": "Thank you; will you be good enough to ask Mrs. M'Collop?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Can I send a message, please?", "response": "I couldna say, mam.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "I couldna say, mam.", "response": "Will you be good enough to ask Mrs. M'Collop, please?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "The Boots will tak' it at seeven o'clock, mam.", "response": "Thank you; is Fotheringay Crescent near here?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Thank you; is Fotheringay Crescent near here?", "response": "I couldna say, mam.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "I couldna say, mam.", "response": "Thank you; what is your name, please?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "I couldna say.", "response": "This vegetable is new to me, Susanna; is it perhaps sea-kail?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "This vegetable is new to me, Susanna; is it perhaps sea-kail?", "response": "I canna say, mam.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the prisoner your father, Susanna Crum?", "response": "I couldna say, my lord.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "My aunt Mary-Emma married a Lindsay,", "response": "That will do,", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "I mentioned them,", "response": "You naturally inveighed against the Scotch climate?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "That was nice, surely,", "response": "You know perfectly well that it was an insult.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it spring house-cleaning?", "response": "Na, na,", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "To St. Andrew's and Tanfield Hall.", "response": "With whom?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "With whom?", "response": "With the Friar.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Who told you so?", "response": "She herself,", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Francesca would never live in Scotland,", "response": "Not unless she were asked, of course,", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Not unless she were asked, of course,", "response": "He would never ask her.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "He would never ask her.", "response": "Not unless he thought he had a chance of an affirmative answer.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Not unless he thought he had a chance of an affirmative answer.", "response": "Her father would never allow it.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "What shall I do about it, then?", "response": "Consult me.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Consult me.", "response": "What shall _we_ do about it?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "What shall _we_ do about it?", "response": "Let Nature have her own way.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Let Nature have her own way.", "response": "I don't believe in Nature.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "It's the kilts and the pipes,", "response": "No, the history.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "No, the history.", "response": "Or Sir Walter and the literature,", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Or Sir Walter and the literature,", "response": "Or the songs and ballads,", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Pettybaw, mam; a fine toun!", "response": "Will there be apartments to let there?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Will there be apartments to let there?", "response": "I couldna say, mam.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is Inchcaldy? How far away?", "response": "About five miles, I believe, but a lovely road.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "But you weren't there,", "response": "Weren't where?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Weren't where?", "response": "Weren't there.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Weren't there.", "response": "Where?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Where?", "response": "At the station.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "At the station.", "response": "What station?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "What station?", "response": "The station in Edinburgh from which I started for the Highlands.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "The station in Edinburgh from which I started for the Highlands.", "response": "You never said that he came to see you off.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Will your hair come down?", "response": "It will and shall,", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Your egg is so close to mine that I can't breathe", "response": "Move your egg, then, I can't move mine!", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Move your egg, then, I can't move mine!", "response": "You're sitting so close, I can't stretch my wings.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "You're sitting so close, I can't stretch my wings.", "response": "Neither can I. You've got as much room as I have.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Neither can I. You've got as much room as I have.", "response": "I shall tumble if you crowd me.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "I shall tumble if you crowd me.", "response": "Go ahead and tumble, then! There is plenty of room in the sea.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "What did he do then?", "response": "Why do you say 'do'?", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "That sum would do nicely for cabs.", "response": "Penelope, you are flippant!", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Off!", "response": "Only to Edinburgh and London, to stay till the last of next week.", "book": "28877", "split": "train", "quality": "heuristic"}
+{"prompt": "Only to Edinburgh and London, to stay till the last of next week.", "response": "But we may have left Pettybaw by that time.", "book": "28877", "split": "train", "quality": "heuristic"}

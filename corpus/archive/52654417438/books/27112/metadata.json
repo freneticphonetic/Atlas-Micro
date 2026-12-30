@@ -1,0 +1,15 @@
+{
+  "id": "27112",
+  "title": "Children's Books and Their Illustrators",
+  "authors": "White, Gleeson, 1851-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27112.rdf",
+  "rights_sha256": "f66492a1ee8014bd59106ccfb569e5187c26c96c12eaefad89e2afc2fc438d44",
+  "url": "https://www.gutenberg.org/cache/epub/27112/pg27112.txt",
+  "sha256": "0802dc00b7a631c97e1c1c1d21970cbc5ed4917e49297cc8a7a7fbbdb1fa3ee9",
+  "words": 28636,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

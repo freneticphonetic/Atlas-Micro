@@ -1,0 +1,15 @@
+{
+  "id": "33304",
+  "title": "Hair-Breadth Escapes: The Adventures of Three Boys in South Africa",
+  "authors": "Adams, H. C. (Henry Cadwallader), 1817-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33304.rdf",
+  "rights_sha256": "0df2b7bde473ea4c3a7085e2b3534095a07a9d22b0096b5084680e1c3e7868f3",
+  "url": "https://www.gutenberg.org/cache/epub/33304/pg33304.txt",
+  "sha256": "5170729dc205d5d0d7d61a55b830c35240dd6c2ee4c62c4747d94ba3664aad6a",
+  "words": 99579,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

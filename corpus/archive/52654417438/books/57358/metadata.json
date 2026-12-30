@@ -1,0 +1,15 @@
+{
+  "id": "57358",
+  "title": "Hawk's Nest; or, The Last of the Cahoonshees.\r\nA Tale of the Delaware Valley and Historical Romance of 1690.",
+  "authors": "Allerton, James M. (James Martin), 1822-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57358.rdf",
+  "rights_sha256": "5359c529ab43a75a62942e21b08397cdf480fd957a1eb5ddae98f963ffc68f9d",
+  "url": "https://www.gutenberg.org/cache/epub/57358/pg57358.txt",
+  "sha256": "c7eeed4f10ecec4821b9094ae13f66958a591c9b9b198378c9fadbc021c6c601",
+  "words": 73295,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

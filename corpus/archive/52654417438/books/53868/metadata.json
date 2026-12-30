@@ -1,0 +1,15 @@
+{
+  "id": "53868",
+  "title": "Helen Ford",
+  "authors": "Alger, Horatio, Jr., 1832-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53868.rdf",
+  "rights_sha256": "bac31a664d45351297b5b2a2ef4f0713604449fd9661930f00258b8616b2b900",
+  "url": "https://www.gutenberg.org/cache/epub/53868/pg53868.txt",
+  "sha256": "4a8dfa62ab6835d1bad4f11f0f06427c9818ea28f2ed0193dbed07d24d55aa45",
+  "words": 81356,
+  "dialogue_pairs": 246,
+  "split": "train"
+}

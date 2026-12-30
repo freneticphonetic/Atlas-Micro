@@ -1,0 +1,15 @@
+{
+  "id": "11407",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 284, November 24, 1827",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11407.rdf",
+  "rights_sha256": "9964ee4055e4a2474e198609ec7f6a7c36ca451684bb0ae9cdde47f1c1979051",
+  "url": "https://www.gutenberg.org/cache/epub/11407/pg11407.txt",
+  "sha256": "ca365437a837a5963718de1cb50a2ba02e27eda108bf4a721cc45eb94efa409c",
+  "words": 12329,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

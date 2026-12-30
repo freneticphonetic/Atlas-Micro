@@ -1,0 +1,15 @@
+{
+  "id": "74237",
+  "title": "The collected works of Henrik Ibsen Vol. 10 (of 11)",
+  "authors": "Ibsen, Henrik, 1828-1906; Archer, William, 1856-1924 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74237.rdf",
+  "rights_sha256": "7e216303dab4cdee2b945f82c52a75129df1d65011ad1c24223bf60228323e84",
+  "url": "https://www.gutenberg.org/cache/epub/74237/pg74237.txt",
+  "sha256": "6693408d002b77969c63bbe3f81d30e919bca3d6f998fc7a7306e9d5bd6b71b8",
+  "words": 59665,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

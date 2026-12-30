@@ -1,0 +1,15 @@
+{
+  "id": "55956",
+  "title": "The Lost Parchment: A Detective Story",
+  "authors": "Hume, Fergus, 1859-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55956.rdf",
+  "rights_sha256": "9bd5fb86f664bc46fdfd0fe621b5dc6a274092eb99bff97a69555ad1e78301d2",
+  "url": "https://www.gutenberg.org/cache/epub/55956/pg55956.txt",
+  "sha256": "53eeb5c3c04ee1aad35662379461a165ec10d632df10a19686f03b9fc769b478",
+  "words": 83820,
+  "dialogue_pairs": 178,
+  "split": "train"
+}

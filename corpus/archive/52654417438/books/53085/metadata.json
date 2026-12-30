@@ -1,0 +1,15 @@
+{
+  "id": "53085",
+  "title": "The Nine of Hearts: A Novel",
+  "authors": "Farjeon, B. L. (Benjamin Leopold), 1833-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53085.rdf",
+  "rights_sha256": "3e7b5506fb5e3713082a1ee5d07fc9bc04088b76b3e7c4b34f39779f8dfaee92",
+  "url": "https://www.gutenberg.org/cache/epub/53085/pg53085.txt",
+  "sha256": "dd4892a7c01a8acfca971e99312b951eaa03fa7e3b7509b6d895a6333778d631",
+  "words": 45699,
+  "dialogue_pairs": 71,
+  "split": "train"
+}

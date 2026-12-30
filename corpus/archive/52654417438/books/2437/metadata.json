@@ -1,0 +1,15 @@
+{
+  "id": "2437",
+  "title": "They and I",
+  "authors": "Jerome, Jerome K. (Jerome Klapka), 1859-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2437.rdf",
+  "rights_sha256": "caac799ef3d1d45812e5ddbf1f7740262e46af447a696eb08e933103cb9ac70b",
+  "url": "https://www.gutenberg.org/cache/epub/2437/pg2437.txt",
+  "sha256": "f32c99b632a07b2409aeacbb014a8dcaf88f9dd49d6fcd6fd065c644d8b7a2a5",
+  "words": 69591,
+  "dialogue_pairs": 74,
+  "split": "train"
+}

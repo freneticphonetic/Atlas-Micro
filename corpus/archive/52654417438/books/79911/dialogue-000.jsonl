@@ -1,0 +1,5 @@
+{"prompt": "I can\u2019t help that. The prince and I want to get to Paris.", "response": "Don\u2019t we all?\u2014I mean, what\u2019s that got to do with me?", "book": "79911", "split": "train", "quality": "heuristic"}
+{"prompt": "Don\u2019t we all?\u2014I mean, what\u2019s that got to do with me?", "response": "We think you can help us.", "book": "79911", "split": "train", "quality": "heuristic"}
+{"prompt": "I would, though,", "response": "It\u2019s blackmail. What do you want?", "book": "79911", "split": "train", "quality": "heuristic"}
+{"prompt": "Bannion\u2019s cave? Where\u2019s that?", "response": "_You_ know. Up on hill. Outside town. Near woods.", "book": "79911", "split": "train", "quality": "heuristic"}
+{"prompt": "_You_ know. Up on hill. Outside town. Near woods.", "response": "Near the old ruins?", "book": "79911", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "78964",
+  "title": "Lazy Robert; or, The Colonel's servant",
+  "authors": "Leslie, Madeline, 1815-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78964.rdf",
+  "rights_sha256": "4cff1b892755080c9f21d1231f00bd5195e23dfd8bb04d5de2d47df7192f677d",
+  "url": "https://www.gutenberg.org/cache/epub/78964/pg78964.txt",
+  "sha256": "4a2fb7748be61932fdecdd5a6eca18162d09d8977a39d8d519ae8d2290e1c520",
+  "words": 11242,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

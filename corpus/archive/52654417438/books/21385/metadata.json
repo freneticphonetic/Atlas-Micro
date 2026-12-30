@@ -1,0 +1,15 @@
+{
+  "id": "21385",
+  "title": "On the Banks of the Amazon",
+  "authors": "Kingston, William Henry Giles, 1814-1880; Groome, William H. C., 1860-1914 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21385.rdf",
+  "rights_sha256": "6ecc4be2de3085663f70fb16dbe666cc822dcfa63b089c105c860335e5f5a8fa",
+  "url": "https://www.gutenberg.org/cache/epub/21385/pg21385.txt",
+  "sha256": "379a5ec2e539cb8ff0163ac36d21cb66e95f03c986199316b316f6788eb3c9bb",
+  "words": 131084,
+  "dialogue_pairs": 18,
+  "split": "train"
+}

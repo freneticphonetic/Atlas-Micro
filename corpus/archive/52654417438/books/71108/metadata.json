@@ -1,0 +1,15 @@
+{
+  "id": "71108",
+  "title": "Meadow Brook",
+  "authors": "Holmes, Mary Jane, 1825-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71108.rdf",
+  "rights_sha256": "aadce69af3a7ba9373d4316c6fb2d7d3cc5a0320c00ce3d3ab53a5617539bb00",
+  "url": "https://www.gutenberg.org/cache/epub/71108/pg71108.txt",
+  "sha256": "8c3a061643926b113a457c511d0423565a7d648de77f84662d856ed1ca84fef8",
+  "words": 116773,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

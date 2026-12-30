@@ -1,0 +1,15 @@
+{
+  "id": "2635",
+  "title": "Clarence",
+  "authors": "Harte, Bret, 1836-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2635.rdf",
+  "rights_sha256": "8b7e98c2d3329506b600bea17bde4f9233a951dd243f735b437306d287d7e457",
+  "url": "https://www.gutenberg.org/cache/epub/2635/pg2635.txt",
+  "sha256": "0fa99052d709f3a9fba0d9bea8ab08ad85f4bdc2340854e14eae64e64cae621a",
+  "words": 50616,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "35008",
+  "title": "Concerning Belinda",
+  "authors": "Brainerd, Eleanor Hoyt, 1868-1942; Fisher, Harrison, 1875-1934 [Illustrator]; Richardson, Katharine N. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35008.rdf",
+  "rights_sha256": "c3dc295970fd0ff30f6ea640626d36df2a1621fb3be3735d33a90d6fdac587cf",
+  "url": "https://www.gutenberg.org/cache/epub/35008/pg35008.txt",
+  "sha256": "c4b54b66e38a2c158dda67afd04fc618a9ef3949d11e03a375a9c2b8df3b9cf4",
+  "words": 36813,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

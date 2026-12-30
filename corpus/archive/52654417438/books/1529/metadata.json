@@ -1,0 +1,15 @@
+{
+  "id": "1529",
+  "title": "All's Well That Ends Well",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1529.rdf",
+  "rights_sha256": "231a2994e03936252b4d22dc91f0fed2527b3874d02ad7763e15a56900372f44",
+  "url": "https://www.gutenberg.org/cache/epub/1529/pg1529.txt",
+  "sha256": "481b4726d70a4625f6d4896281e37a637b8a68fd8294b2d481ddaef97804ff1c",
+  "words": 24602,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

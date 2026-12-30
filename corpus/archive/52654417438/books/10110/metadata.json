@@ -1,0 +1,15 @@
+{
+  "id": "10110",
+  "title": "The Postmaster's Daughter",
+  "authors": "Tracy, Louis, 1863-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10110.rdf",
+  "rights_sha256": "e528f9b2524841ae9b921ee1ef9953210f1c2db37345baa18430781b5fe42261",
+  "url": "https://www.gutenberg.org/cache/epub/10110/pg10110.txt",
+  "sha256": "f4b2946a490dd71aecffec02d18e367790282a724e1a563c16886df91fb75366",
+  "words": 65361,
+  "dialogue_pairs": 270,
+  "split": "train"
+}

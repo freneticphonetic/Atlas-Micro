@@ -1,0 +1,15 @@
+{
+  "id": "8596",
+  "title": "The Wheel O' Fortune",
+  "authors": "Tracy, Louis, 1863-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8596.rdf",
+  "rights_sha256": "b02ccf183307b583d356bf4187dc4acb4aabb8e2a7cbe77c0df959e61af81e38",
+  "url": "https://www.gutenberg.org/cache/epub/8596/pg8596.txt",
+  "sha256": "09643afd5aef68ec3a131393c349804e15ba36aa7e1feb3caa2531d86100e966",
+  "words": 85180,
+  "dialogue_pairs": 140,
+  "split": "train"
+}

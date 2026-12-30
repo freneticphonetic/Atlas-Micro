@@ -1,0 +1,15 @@
+{
+  "id": "67280",
+  "title": "The History of the Lady Betty Stair",
+  "authors": "Seawell, Molly Elliot, 1860-1916; Thulstrup, Thure de, 1848-1930 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67280.rdf",
+  "rights_sha256": "f4d9243158e67486154002a45563a6f1b9879b17cf98cfc9e6e47fed54e593f9",
+  "url": "https://www.gutenberg.org/cache/epub/67280/pg67280.txt",
+  "sha256": "77086e2493c9466f95fc5851824ef8d1ac416ca7fc5e7a6e6ee0cc2938c0d59d",
+  "words": 22575,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

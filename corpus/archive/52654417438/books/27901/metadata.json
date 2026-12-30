@@ -1,0 +1,15 @@
+{
+  "id": "27901",
+  "title": "Jewish Literature and Other Essays",
+  "authors": "Karpeles, Gustav, 1848-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27901.rdf",
+  "rights_sha256": "d2fcb1cdd7554d47a6db02e5b420e04195b84ab7a6ce1ca288a0c9074e592780",
+  "url": "https://www.gutenberg.org/cache/epub/27901/pg27901.txt",
+  "sha256": "4debdf7aa835333026b6e93565c176982079906eb2588fefd96a100cf5b28b5a",
+  "words": 99302,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

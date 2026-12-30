@@ -1,0 +1,15 @@
+{
+  "id": "60477",
+  "title": "Miss Peck's Adventures: The Second Part of The Conceited Pig",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60477.rdf",
+  "rights_sha256": "7a96c256f1a5536c0f8645c7352d3265131cdbf5ebb39e9bfd8cb887be5f3a0b",
+  "url": "https://www.gutenberg.org/cache/epub/60477/pg60477.txt",
+  "sha256": "efb24268dcc9db5835708e1e265c2fff55ee6088efa20458d09e0b2ddb1ca6f2",
+  "words": 6985,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

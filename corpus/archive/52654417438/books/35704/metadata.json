@@ -1,0 +1,15 @@
+{
+  "id": "35704",
+  "title": "Wonder Stories: The Best Myths for Boys and Girls",
+  "authors": "Bailey, Carolyn Sherwin, 1875-1961; Burd, C. M. (Clara Miller), 1873-1933 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35704.rdf",
+  "rights_sha256": "114ff8c50370c708e6cef7248e2273f4486940fcf8439ad9e5db2c86341201c5",
+  "url": "https://www.gutenberg.org/cache/epub/35704/pg35704.txt",
+  "sha256": "2052c2e31912dcbfee9fe4326f90bfb71a6a06cc83bfca10d83496a7da012cb5",
+  "words": 63145,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

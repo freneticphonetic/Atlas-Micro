@@ -1,0 +1,15 @@
+{
+  "id": "79591",
+  "title": "Lady Wedderburn's wish, Vol. 2 (of 3)",
+  "authors": "Grant, James, 1822-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79591.rdf",
+  "rights_sha256": "2287c7446df9414c02cf6c8ab03e20afa16b1ffe7cd7a9dd8a9a71105daf5c5a",
+  "url": "https://www.gutenberg.org/cache/epub/79591/pg79591.txt",
+  "sha256": "5e194671abf879ecc46baa21a6837665c42fb75a82f14a772553e744b695ab93",
+  "words": 59099,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

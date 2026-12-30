@@ -1,0 +1,15 @@
+{
+  "id": "57740",
+  "title": "Kingsford, Quarter",
+  "authors": "Barbour, Ralph Henry, 1870-1944; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57740.rdf",
+  "rights_sha256": "773f0e2d248b018ddd8279f8173d7d1c8aaea6e4ac5a9180ae7859c6f69208ac",
+  "url": "https://www.gutenberg.org/cache/epub/57740/pg57740.txt",
+  "sha256": "0a513ebdc416bc35606161ca606daf18b2afd0b271371adf416e256356d47c9f",
+  "words": 54664,
+  "dialogue_pairs": 210,
+  "split": "validation"
+}

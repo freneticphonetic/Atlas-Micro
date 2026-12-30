@@ -1,0 +1,15 @@
+{
+  "id": "60",
+  "title": "The Scarlet Pimpernel",
+  "authors": "Orczy, Emmuska Orczy, Baroness, 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60.rdf",
+  "rights_sha256": "fe2efd9bf6518372fa2a8f445a582711d9466f35b7ea38a145901185f3207780",
+  "url": "https://www.gutenberg.org/cache/epub/60/pg60.txt",
+  "sha256": "08cffb9e69b1e7f2aa93bfbadb7eb1d7b887e5e80728c8189e01d2b28dc72843",
+  "words": 85718,
+  "dialogue_pairs": 107,
+  "split": "train"
+}

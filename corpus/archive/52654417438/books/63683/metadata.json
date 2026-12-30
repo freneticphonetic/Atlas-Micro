@@ -1,0 +1,15 @@
+{
+  "id": "63683",
+  "title": "Color Blind",
+  "authors": "Stearns, Charles A.; Wood, Wallace, 1927-1981 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63683.rdf",
+  "rights_sha256": "38bc70593317d8efc98357f586823f7fc605ae71f65c174686c80a063a9732e9",
+  "url": "https://www.gutenberg.org/cache/epub/63683/pg63683.txt",
+  "sha256": "491b6e76a2c38053ed456b27a90072b29cc43afdb6c55b4d351d6ccb710f2bed",
+  "words": 5020,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

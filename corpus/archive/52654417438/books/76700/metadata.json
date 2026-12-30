@@ -1,0 +1,15 @@
+{
+  "id": "76700",
+  "title": "Good Friday, and other poems",
+  "authors": "Masefield, John, 1878-1967",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76700.rdf",
+  "rights_sha256": "737088b8babb746b61d4c4d5d04e55fee32d5132bada1a231a4ebe9b706be5e9",
+  "url": "https://www.gutenberg.org/cache/epub/76700/pg76700.txt",
+  "sha256": "02ef72432d0083b30739bdea0290d93e20a6c373f2174fac110ccb3daa19e4e6",
+  "words": 15282,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

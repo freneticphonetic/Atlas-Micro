@@ -1,0 +1,15 @@
+{
+  "id": "44672",
+  "title": "Stronghand; or, The Noble Revenge",
+  "authors": "Aimard, Gustave, 1818-1883; Wraxall, Lascelles, Sir, 1828-1865 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44672.rdf",
+  "rights_sha256": "29f4d98a36c695a26cfb36cfee1edba2fd4c07f1005d515a1e7261522390fc16",
+  "url": "https://www.gutenberg.org/cache/epub/44672/pg44672.txt",
+  "sha256": "11e2bd4437c9ef08835d83a2b025f94389cae36643cf17ab6c646a67b80d64e9",
+  "words": 117774,
+  "dialogue_pairs": 412,
+  "split": "train"
+}

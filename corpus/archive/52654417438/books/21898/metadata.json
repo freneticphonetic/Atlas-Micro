@@ -1,0 +1,15 @@
+{
+  "id": "21898",
+  "title": "St. Nicholas Magazine for Boys and Girls, Vol. 5, July 1878, No. 9",
+  "authors": "Dodge, Mary Mapes, 1830-1905 [Editor]; Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21898.rdf",
+  "rights_sha256": "cbd846e045036d472314a901165ed04f8c2be84b64e2f611fdc605864034f295",
+  "url": "https://www.gutenberg.org/cache/epub/21898/pg21898.txt",
+  "sha256": "8e55023d7d53264b4297d9d871dbfe0bff725afd97aa4c90ca447e58a54a95f8",
+  "words": 43892,
+  "dialogue_pairs": 46,
+  "split": "train"
+}

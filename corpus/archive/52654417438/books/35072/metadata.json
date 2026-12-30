@@ -1,0 +1,15 @@
+{
+  "id": "35072",
+  "title": "In the Mountains",
+  "authors": "Von Arnim, Elizabeth, 1866-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35072.rdf",
+  "rights_sha256": "4826a79a843e7144e05b3576c5794deb0a12b52661f9962ba8e3a4b91c264cb4",
+  "url": "https://www.gutenberg.org/cache/epub/35072/pg35072.txt",
+  "sha256": "7e85e94c826bd4ce59039be7cfb103309abe906146955bf917dde3a0c2b84c45",
+  "words": 57810,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

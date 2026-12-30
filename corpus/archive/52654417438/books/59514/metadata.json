@@ -1,0 +1,15 @@
+{
+  "id": "59514",
+  "title": "After Some Tomorrow",
+  "authors": "Reynolds, Mack, 1917-1983; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59514.rdf",
+  "rights_sha256": "05a23539c7d9f453dc6f408b2813094661fd6c2461f798bfa3ace8219648444d",
+  "url": "https://www.gutenberg.org/cache/epub/59514/pg59514.txt",
+  "sha256": "280d4f4169b7376af4497cff40d6fe7eb1d98836ec80a7e230c30f1da8153892",
+  "words": 5251,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

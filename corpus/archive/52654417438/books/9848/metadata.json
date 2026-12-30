@@ -1,0 +1,15 @@
+{
+  "id": "9848",
+  "title": "A Select Collection of Old English Plays, Volume 06",
+  "authors": "Dodsley, Robert, 1703-1764 [Compiler]; Hazlitt, William Carew, 1834-1913 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9848.rdf",
+  "rights_sha256": "470f64e202b6edc5cb0f8c4e380a3528215443c5e37fd86813b93f328c7e8c93",
+  "url": "https://www.gutenberg.org/cache/epub/9848/pg9848.txt",
+  "sha256": "e8541619990d73ce0cae1ff403a48d38fea5fba1d7f3c90d114d53cec7fbbf38",
+  "words": 108057,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

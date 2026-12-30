@@ -1,0 +1,15 @@
+{
+  "id": "25955",
+  "title": "The Bronze Eagle: A Story of the Hundred Days",
+  "authors": "Orczy, Emmuska Orczy, Baroness, 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25955.rdf",
+  "rights_sha256": "25ac7500a9fdfa637d214cddf99ff38ac6005528b1d1caf7a930d8644aacc64e",
+  "url": "https://www.gutenberg.org/cache/epub/25955/pg25955.txt",
+  "sha256": "93d690f7f3c1b6e4b15c8cc3e9444bb8cbed2b886e4a9a862791b1e9556dc069",
+  "words": 114243,
+  "dialogue_pairs": 89,
+  "split": "train"
+}

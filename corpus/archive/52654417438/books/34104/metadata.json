@@ -1,0 +1,15 @@
+{
+  "id": "34104",
+  "title": "Four Phases of Love",
+  "authors": "Heyse, Paul, 1830-1914; Kingsley, G. H. (George Henry), 1827-1892 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34104.rdf",
+  "rights_sha256": "82a1612556df35eebeaeb9240f84c44ca23ba821d6b3b8961b76224c4f0224dd",
+  "url": "https://www.gutenberg.org/cache/epub/34104/pg34104.txt",
+  "sha256": "81e0a027569b7f335409c85c15f2f0e76c55153611e4f12f78805b630bcbd3ed",
+  "words": 46695,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

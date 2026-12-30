@@ -1,0 +1,15 @@
+{
+  "id": "48911",
+  "title": "A Mine of Faults",
+  "authors": "Bain, F. W. (Francis William), 1863-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48911.rdf",
+  "rights_sha256": "d5407a73d7c4aca447358912bed78ddb3df8769473697a91900ee16caa0abd13",
+  "url": "https://www.gutenberg.org/cache/epub/48911/pg48911.txt",
+  "sha256": "d88bb4e0fd82212d91e9b175efcfd5a5c9fb3fefd9b1a9dcaaf04ff7a1af6ff2",
+  "words": 26981,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

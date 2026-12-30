@@ -1,0 +1,15 @@
+{
+  "id": "54445",
+  "title": "The Hospital Murders",
+  "authors": "Davis, Means, 1904-1999",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54445.rdf",
+  "rights_sha256": "ef432290e60d8c224003bab724768fecc05c4c97dced5da263d862ce042f5b56",
+  "url": "https://www.gutenberg.org/cache/epub/54445/pg54445.txt",
+  "sha256": "9ade70d29bc6f174773ee18344c7e2df3715b984d1d9947b5eca6eda1486e93a",
+  "words": 64321,
+  "dialogue_pairs": 205,
+  "split": "train"
+}

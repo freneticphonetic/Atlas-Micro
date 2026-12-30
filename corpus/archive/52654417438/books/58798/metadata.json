@@ -1,0 +1,15 @@
+{
+  "id": "58798",
+  "title": "The Gun Runners",
+  "authors": "Williams, Ralph, 1914-1959; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58798.rdf",
+  "rights_sha256": "17965696c21c3b5aefdbfc9b09252db5ad35b51907c97dba2f658a73e1b28b05",
+  "url": "https://www.gutenberg.org/cache/epub/58798/pg58798.txt",
+  "sha256": "68a64261ad5424fc00fccfb6c3ecb15b3fdfcc750e4bcf931562a6793d05c4ca",
+  "words": 11032,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

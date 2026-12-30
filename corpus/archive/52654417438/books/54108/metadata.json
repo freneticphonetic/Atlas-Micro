@@ -1,0 +1,15 @@
+{
+  "id": "54108",
+  "title": "Squire Arden; volume 1 of 3",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54108.rdf",
+  "rights_sha256": "fc8cb95b7b6d0168df6daea31dfee4488e52ae695a60b75d8533d93f211eb5ca",
+  "url": "https://www.gutenberg.org/cache/epub/54108/pg54108.txt",
+  "sha256": "2f5c0ff55b7237400ff2c9cc0327e96d3704c89a81a3679892fac60ae911cff4",
+  "words": 71654,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

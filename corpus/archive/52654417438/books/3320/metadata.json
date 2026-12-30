@@ -1,0 +1,15 @@
+{
+  "id": "3320",
+  "title": "Mohammed Ali and His House",
+  "authors": "M\u00fchlbach, L. (Luise), 1814-1873; Coleman, Chapman, Mrs., 1813-1891 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3320.rdf",
+  "rights_sha256": "04433f69639410754d6bab0bac507eb8b0deb35ce686dcde84e97ac988b41cf9",
+  "url": "https://www.gutenberg.org/cache/epub/3320/pg3320.txt",
+  "sha256": "0efff8d3d7a67fa36ab81aa1a36ae7732e7f3bdd4e38fc39159a89fdc71cdecc",
+  "words": 170519,
+  "dialogue_pairs": 35,
+  "split": "validation"
+}

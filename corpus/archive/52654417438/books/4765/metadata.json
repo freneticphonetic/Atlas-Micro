@@ -1,0 +1,15 @@
+{
+  "id": "4765",
+  "title": "Loyalties",
+  "authors": "Galsworthy, John, 1867-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4765.rdf",
+  "rights_sha256": "3dbe43fed74b2f96fa4b1a69d2b7b7dea32cd145d3b3d5217940e7317c1fa418",
+  "url": "https://www.gutenberg.org/cache/epub/4765/pg4765.txt",
+  "sha256": "eddd39c9a623add19ccbf08d6382fbcc7b9b92f83dd170ed1bac622a9f9b1f39",
+  "words": 20224,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

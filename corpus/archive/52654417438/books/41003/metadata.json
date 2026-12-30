@@ -1,0 +1,15 @@
+{
+  "id": "41003",
+  "title": "The Eye of Istar: A Romance of the Land of No Return",
+  "authors": "Le Queux, William, 1864-1927; Pearse, Alfred, 1855-1933 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41003.rdf",
+  "rights_sha256": "57a319bf404d853fcc9bcc81bf5914cdef38cf1889adb709b29153eb6df3ac68",
+  "url": "https://www.gutenberg.org/cache/epub/41003/pg41003.txt",
+  "sha256": "1f7b34fb34239d2fb589b752c722db5fa766e492b6afe4d0d2098995817dd625",
+  "words": 112384,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

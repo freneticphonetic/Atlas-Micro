@@ -1,0 +1,15 @@
+{
+  "id": "15099",
+  "title": "The Hoosier Schoolmaster: A Story of Backwoods Life in Indiana",
+  "authors": "Eggleston, Edward, 1837-1902; Opper, Frederick Burr, 1857-1937 [Illustrator]; Starkweather, William Edward Bloomfield, 1876-1969 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15099.rdf",
+  "rights_sha256": "9afe311ef4b6ca2a1a642039535b0528b0ed467d9acd38cd29a861f873c2fff5",
+  "url": "https://www.gutenberg.org/cache/epub/15099/pg15099.txt",
+  "sha256": "238bf51305c8e82809eb6bc238fb304d9a906411e33bd8a51a918abe7e1e29b5",
+  "words": 58700,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

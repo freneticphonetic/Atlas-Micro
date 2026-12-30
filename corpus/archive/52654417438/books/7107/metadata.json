@@ -1,0 +1,15 @@
+{
+  "id": "7107",
+  "title": "Adventures of Huckleberry Finn, Chapters 36 to the Last",
+  "authors": "Twain, Mark, 1835-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7107.rdf",
+  "rights_sha256": "3f7c1672410f14d272543b9a348fcfb5eee8d0fe2710e1c1ab9ce72d7e3ac5ba",
+  "url": "https://www.gutenberg.org/cache/epub/7107/pg7107.txt",
+  "sha256": "198fa07c02752673f83841b525b6d9328014251429480640921fcc0b0dec77b8",
+  "words": 18059,
+  "dialogue_pairs": 49,
+  "split": "train"
+}

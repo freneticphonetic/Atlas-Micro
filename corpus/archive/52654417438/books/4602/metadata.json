@@ -1,0 +1,15 @@
+{
+  "id": "4602",
+  "title": "\"The Kingdom of God Is Within You\"\r\nChristianity Not as a Mystic Religion but as a New Theory of Life",
+  "authors": "Tolstoy, Leo, graf, 1828-1910; Garnett, Constance, 1861-1946 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4602.rdf",
+  "rights_sha256": "ae41189a5fbe5c38a23ecadd50c04a146d74a87ee66972d67523535e6cd96be6",
+  "url": "https://www.gutenberg.org/cache/epub/4602/pg4602.txt",
+  "sha256": "c0feedc45bd0d9caf9315de9b46156887668c08372671e6b85a2b22cdf0b4090",
+  "words": 124007,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

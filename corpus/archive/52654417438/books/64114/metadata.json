@@ -1,0 +1,15 @@
+{
+  "id": "64114",
+  "title": "The Convict Ship, Volume 2 (of 3)",
+  "authors": "Russell, William Clark, 1844-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64114.rdf",
+  "rights_sha256": "f06d054ad319749958ca8e51678d1230ad78b771449e064ff5ada77e7e3a96e4",
+  "url": "https://www.gutenberg.org/cache/epub/64114/pg64114.txt",
+  "sha256": "2575a252bb708d2f4127d046513fe19ea11193cfc39ce5b060f075a362213766",
+  "words": 54967,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

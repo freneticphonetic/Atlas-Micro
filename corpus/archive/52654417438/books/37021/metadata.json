@@ -1,0 +1,15 @@
+{
+  "id": "37021",
+  "title": "Four Afloat: Being the Adventures of the Big Four on the Water",
+  "authors": "Barbour, Ralph Henry, 1870-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37021.rdf",
+  "rights_sha256": "094bc8b310fc1d610f182099951ca50eb951d85e019148a298a65c788b5eb5d9",
+  "url": "https://www.gutenberg.org/cache/epub/37021/pg37021.txt",
+  "sha256": "f151e9e48fbde1a555dde2fd0e6d965a27da0c03bd9799088d033940d6b800d3",
+  "words": 65371,
+  "dialogue_pairs": 282,
+  "split": "train"
+}

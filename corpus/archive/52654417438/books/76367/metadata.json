@@ -1,0 +1,15 @@
+{
+  "id": "76367",
+  "title": "The Master Craftsman",
+  "authors": "Besant, Walter, 1836-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76367.rdf",
+  "rights_sha256": "65d9c048bf3171e65d3b790bbf07a77b307fa07aeed5e35e3c3cd51e55adab26",
+  "url": "https://www.gutenberg.org/cache/epub/76367/pg76367.txt",
+  "sha256": "b1460c723867c1412ac5412d2320e7e3b9c986df30744f4cce68323082649f12",
+  "words": 94394,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

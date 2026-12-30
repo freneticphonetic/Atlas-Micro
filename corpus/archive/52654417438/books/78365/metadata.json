@@ -1,0 +1,15 @@
+{
+  "id": "78365",
+  "title": "Only a girl-wife",
+  "authors": "Lamb, Ruth, 1829-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78365.rdf",
+  "rights_sha256": "f343c7ea3b50bb6f338f8352ddd64cdd80666b093f7b4d7dbf6e9b8ccf9f02d5",
+  "url": "https://www.gutenberg.org/cache/epub/78365/pg78365.txt",
+  "sha256": "767f51ba6394758ae4b9e0da3c4e05a0d8018c07969d5e567aef518c08c659d0",
+  "words": 73072,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "72501",
+  "title": "Alden the Pony Express rider",
+  "authors": "Ellis, Edward Sylvester, 1840-1916; Prittie, Edwin John, 1879-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72501.rdf",
+  "rights_sha256": "51e530597f98b792244a12b2fa916c78cd4c4bade976819578188c190f9dd57d",
+  "url": "https://www.gutenberg.org/cache/epub/72501/pg72501.txt",
+  "sha256": "e3c4d98657b4dd93f2362ebc3c10c86872468155b600199818f3dd21ea4fedd1",
+  "words": 61956,
+  "dialogue_pairs": 139,
+  "split": "train"
+}

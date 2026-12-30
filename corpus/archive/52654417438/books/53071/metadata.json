@@ -1,0 +1,15 @@
+{
+  "id": "53071",
+  "title": "Mark the Match Boy; or, Richard Hunter's Ward",
+  "authors": "Alger, Horatio, Jr., 1832-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53071.rdf",
+  "rights_sha256": "b6736a258240771414d9d3530678132fb70d5902e49a32728cebd82c51a2fa73",
+  "url": "https://www.gutenberg.org/cache/epub/53071/pg53071.txt",
+  "sha256": "efd39209ff01b4456a852179ff996d9bf114b3685055930e58eae202611e4c10",
+  "words": 48273,
+  "dialogue_pairs": 407,
+  "split": "train"
+}

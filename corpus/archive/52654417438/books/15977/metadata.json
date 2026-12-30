@@ -1,0 +1,15 @@
+{
+  "id": "15977",
+  "title": "Frank and Fanny",
+  "authors": "Moore, Bloomfield H., Mrs., 1824-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15977.rdf",
+  "rights_sha256": "f3d0ae92bc915058d349b4147a012c63c84b06a77b65f2cc9356a0c3c405f854",
+  "url": "https://www.gutenberg.org/cache/epub/15977/pg15977.txt",
+  "sha256": "43b3dc1d28792989b9eb7c84598fff09e679ae5c02a494744e225fea61435b95",
+  "words": 11124,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

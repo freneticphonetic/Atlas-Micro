@@ -1,0 +1,15 @@
+{
+  "id": "70300",
+  "title": "Legendary & romantic tales of Indian history",
+  "authors": "Caunter, Hobart, 1794-1851",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70300.rdf",
+  "rights_sha256": "439077547a338ba0265e69decb6366003954002896aefe668cf073b373ceb960",
+  "url": "https://www.gutenberg.org/cache/epub/70300/pg70300.txt",
+  "sha256": "889d1f1125ad5109041d0dcd0b5f053e4570c145ff99c094a73d8a921516e743",
+  "words": 185000,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

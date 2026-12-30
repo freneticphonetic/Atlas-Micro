@@ -1,0 +1,15 @@
+{
+  "id": "79849",
+  "title": "The preparation",
+  "authors": "Hull, Helen R. (Helen Rose), 1888-1971",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79849.rdf",
+  "rights_sha256": "876c04f59b62b5f0959ffd7fe8f3d1cd8b38b574e56578857ad4b604a6d470f7",
+  "url": "https://www.gutenberg.org/cache/epub/79849/pg79849.txt",
+  "sha256": "6ce12d3f55a7e4967c02097d1bf63f0646fac4c1edbeb922802c7851a3357306",
+  "words": 2790,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

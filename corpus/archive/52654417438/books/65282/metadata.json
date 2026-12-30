@@ -1,0 +1,15 @@
+{
+  "id": "65282",
+  "title": "Double Identity",
+  "authors": "Farrell, Henry, 1920-2006; Fuqua, Robert, 1905-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65282.rdf",
+  "rights_sha256": "5df026f6fbaed1e07089c3f7da08212a41777e48fcbba77321e786eb868a8b13",
+  "url": "https://www.gutenberg.org/cache/epub/65282/pg65282.txt",
+  "sha256": "2ace3a5e746c7dcc9e1f47b7373abfc03155ae85ff6980dd85de5827e4b20bbc",
+  "words": 16148,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "41859",
+  "title": "The Terms of Surrender",
+  "authors": "Tracy, Louis, 1863-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41859.rdf",
+  "rights_sha256": "32f20d0dc41e0466146a29838a842960bb2927abf6128a5e5036efeb4888ba07",
+  "url": "https://www.gutenberg.org/cache/epub/41859/pg41859.txt",
+  "sha256": "7064c2f97041e1aca072e9c2cd2eca884a8b384029d36c9a2cc7e8f6ffe28ac0",
+  "words": 100861,
+  "dialogue_pairs": 256,
+  "split": "train"
+}

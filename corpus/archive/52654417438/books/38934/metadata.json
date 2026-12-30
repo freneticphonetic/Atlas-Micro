@@ -1,0 +1,15 @@
+{
+  "id": "38934",
+  "title": "The Camp Fire Girls' Larks and Pranks; Or, The House of the Open Door",
+  "authors": "Frey, Hildegard G., 1891-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38934.rdf",
+  "rights_sha256": "44cad447f5430d99cbe618f2a9d6d8b7809b6c17ec0e097ada98c10c034007a8",
+  "url": "https://www.gutenberg.org/cache/epub/38934/pg38934.txt",
+  "sha256": "8e7e02faf28fb77884819dda1d6f4358987c338db76a0b6e8126fee58c9d4413",
+  "words": 59115,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

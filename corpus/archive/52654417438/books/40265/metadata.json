@@ -1,0 +1,15 @@
+{
+  "id": "40265",
+  "title": "The Great Quest\r\nA romance of 1826, wherein are recorded the experiences of Josiah Woods of Topham, and of those others with whom he sailed for Cuba and the Gulf of Guinea",
+  "authors": "Hawes, Charles Boardman, 1889-1923; Varian, George, 1865-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40265.rdf",
+  "rights_sha256": "56b5430c88f16bfdda3d9c743bda229c5a67d9e99f32c91faf0f64ae32463be1",
+  "url": "https://www.gutenberg.org/cache/epub/40265/pg40265.txt",
+  "sha256": "48da1586703199f400b17c2c88e061dcebb6898e3ba19eddd28090625a0ecad5",
+  "words": 102516,
+  "dialogue_pairs": 135,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3990",
+  "title": "Conscience \u2014 Complete",
+  "authors": "Malot, Hector, 1830-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3990.rdf",
+  "rights_sha256": "51364e5f2e23171704aa221ddc6d7db2604f4009cfb33874c5f36a9761dce729",
+  "url": "https://www.gutenberg.org/cache/epub/3990/pg3990.txt",
+  "sha256": "9382e18f8c746ae92b52f606e87e915b13b6790ca2ba28abb176a05e370f596c",
+  "words": 86868,
+  "dialogue_pairs": 390,
+  "split": "train"
+}

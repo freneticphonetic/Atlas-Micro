@@ -1,0 +1,15 @@
+{
+  "id": "77576",
+  "title": "The writings of the Apostolic Fathers",
+  "authors": "Clement I, Pope, -100?; Hermas, active 2nd century; Ignatius, Saint, Bishop of Antioch, -110?; Papias, Saint, Bishop of Hierapolis, -120?; Polycarp, Saint, Bishop of Smyrna, 69-155; Crombie, Frederick, 1827-1889 [Translator]; Donaldson, James, Sir, 1831-1915 [Translator]; Roberts, Alexander, 1826-1901 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77576.rdf",
+  "rights_sha256": "cfd3fc93a43dfff38855e59e84da4d42fa2f6871f9dd675e041f41e15ec40e01",
+  "url": "https://www.gutenberg.org/cache/epub/77576/pg77576.txt",
+  "sha256": "2a50a9cb4e98ab58a01fc6e11df700a9ab685b638d52be954fc0a7467eb598cb",
+  "words": 157296,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "875",
+  "title": "The Duchess of Padua",
+  "authors": "Wilde, Oscar, 1854-1900",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/875.rdf",
+  "rights_sha256": "17e644ffeb282e8eb435ad18eba311cd13bf4bb7ececd0ffa058d4691038a7b3",
+  "url": "https://www.gutenberg.org/cache/epub/875/pg875.txt",
+  "sha256": "51664e8b1e457f2cd697421880e6040fa3c3c4a5373257269ee8512a3c681c2b",
+  "words": 22543,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

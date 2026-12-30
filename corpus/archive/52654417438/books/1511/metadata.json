@@ -1,0 +1,15 @@
+{
+  "id": "1511",
+  "title": "King John",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1511.rdf",
+  "rights_sha256": "dc29a123ff23164ae50eb90628bc8934a420612a141cc3189070d8816f90fa2f",
+  "url": "https://www.gutenberg.org/cache/epub/1511/pg1511.txt",
+  "sha256": "1c53d6957f2dd8bfb52b1d5c8f31713b8ceaad35f3e52da290223094a6f9137f",
+  "words": 21997,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

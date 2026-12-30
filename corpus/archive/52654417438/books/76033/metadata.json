@@ -1,0 +1,15 @@
+{
+  "id": "76033",
+  "title": "Stories about \u2014",
+  "authors": "Barker, Lady (Mary Anne), 1831-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76033.rdf",
+  "rights_sha256": "e7260917c820d922630537ff00a28e51dfb5ff6e17b1ec1e912a9f543f368337",
+  "url": "https://www.gutenberg.org/cache/epub/76033/pg76033.txt",
+  "sha256": "e7b195b349ca0b9c49dd35ce7ceac8c7f50d9138c88eca4ecc73c6aaa3dd269c",
+  "words": 54893,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

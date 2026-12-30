@@ -1,0 +1,15 @@
+{
+  "id": "75067",
+  "title": "The boys of Columbia High on the river",
+  "authors": "Forbes, Graham B.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75067.rdf",
+  "rights_sha256": "22a756f76df404e59c45dc4a2beea3c232435fca7c9ba5ddc20af6d155ea8b79",
+  "url": "https://www.gutenberg.org/cache/epub/75067/pg75067.txt",
+  "sha256": "8ad6123ad5beffecd2dce2db5fb269d75214125db4947895276b23ad995206d6",
+  "words": 48192,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

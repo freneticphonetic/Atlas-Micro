@@ -1,0 +1,15 @@
+{
+  "id": "15903",
+  "title": "Bart Stirling's Road to Success; Or, The Young Express Agent",
+  "authors": "Chapman, Allen",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15903.rdf",
+  "rights_sha256": "e9ee0aa5518ebc88ef52629109e9e5b36f020130955deb5bc111aca83fcb4f97",
+  "url": "https://www.gutenberg.org/cache/epub/15903/pg15903.txt",
+  "sha256": "762b37bf4928f79d0c601bb2e2bfb63214d4d53000d79a61d9ff2c19c752db45",
+  "words": 42822,
+  "dialogue_pairs": 159,
+  "split": "train"
+}

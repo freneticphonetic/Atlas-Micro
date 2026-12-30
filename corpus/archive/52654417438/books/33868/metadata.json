@@ -1,0 +1,15 @@
+{
+  "id": "33868",
+  "title": "The Casque's Lark; or, Victoria, the Mother of the Camps",
+  "authors": "Sue, Eug\u00e8ne, 1804-1857; De Leon, Daniel, 1852-1914 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33868.rdf",
+  "rights_sha256": "72e5c4f9f93d21dbd6f70f460df31d06a98f88301790fddf8bfa0a7eeaedb0a9",
+  "url": "https://www.gutenberg.org/cache/epub/33868/pg33868.txt",
+  "sha256": "faa8fc3c1f31adb054afa49ff80c54bf05730660c7c7f40ec9ffe6347a55b5d0",
+  "words": 78218,
+  "dialogue_pairs": 101,
+  "split": "train"
+}

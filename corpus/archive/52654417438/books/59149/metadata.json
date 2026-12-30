@@ -1,0 +1,15 @@
+{
+  "id": "59149",
+  "title": "The Elroom",
+  "authors": "Sohl, Jerry, 1913-2002; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59149.rdf",
+  "rights_sha256": "ef97c6fdfc35de6be2fec780b3f1edba1a93f3a32c854787f79b1b1637445e4a",
+  "url": "https://www.gutenberg.org/cache/epub/59149/pg59149.txt",
+  "sha256": "7c51d9e6d6ad9aed3ffb087f3778a17f0b3e103d3f81a21f4d921d38ad2e36f6",
+  "words": 3212,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

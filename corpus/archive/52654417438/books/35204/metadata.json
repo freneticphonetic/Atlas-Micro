@@ -1,0 +1,15 @@
+{
+  "id": "35204",
+  "title": "Sense of Obligation",
+  "authors": "Harrison, Harry, 1925-2012",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35204.rdf",
+  "rights_sha256": "09b497c0d37488811ed6ef3ef790af513061763fd3776d9e963523f988af4f40",
+  "url": "https://www.gutenberg.org/cache/epub/35204/pg35204.txt",
+  "sha256": "6d3d2566b1fa964a40ed273c5581b9938030b089d10cd83b7cc98952fd2242b6",
+  "words": 53340,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

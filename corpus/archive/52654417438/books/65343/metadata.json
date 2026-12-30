@@ -1,0 +1,15 @@
+{
+  "id": "65343",
+  "title": "The Ambassador's Pet",
+  "authors": "Garrett, Randall, 1927-1987; Silverberg, Robert, 1935-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65343.rdf",
+  "rights_sha256": "2f4311407c4880c83ef804930fcbf40ade82685d8e14a02de7d3dae50bf6af74",
+  "url": "https://www.gutenberg.org/cache/epub/65343/pg65343.txt",
+  "sha256": "8cb7a27b54bfb8c50e2199e4305fbe4f142df6e9ae024a37b653f61f0d212c51",
+  "words": 2003,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

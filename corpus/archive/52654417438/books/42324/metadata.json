@@ -1,0 +1,15 @@
+{
+  "id": "42324",
+  "title": "Frankenstein; or, The modern Prometheus",
+  "authors": "Shelley, Mary Wollstonecraft, 1797-1851",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42324.rdf",
+  "rights_sha256": "62e08a42150ff538dfd737d279def6eb5442bd4b584682d1b628861eff1d857e",
+  "url": "https://www.gutenberg.org/cache/epub/42324/pg42324.txt",
+  "sha256": "a94b1be5cf19ad0b9965577b86f683f8ee898bb8b0effe964bbd7421cd80abb5",
+  "words": 77965,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

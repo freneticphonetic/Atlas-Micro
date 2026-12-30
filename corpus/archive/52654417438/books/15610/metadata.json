@@ -1,0 +1,15 @@
+{
+  "id": "15610",
+  "title": "First Love, and Other Fascinating Stories of Spanish Life",
+  "authors": "Haldeman-Julius, E. (Emanuel), 1888-1951 [Editor]; Alarc\u00f3n, Pedro Antonio de, 1833-1891 [Contributor]; Est\u00e9banez Calder\u00f3n, Seraf\u00edn, 1799-1867 [Contributor]; Hartzenbusch, Juan Eugenio, 1806-1880 [Contributor]; Palacio Vald\u00e9s, Armando, 1853-1938 [Contributor]; Pardo Baz\u00e1n, Emilia, condesa de, 1852-1921 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15610.rdf",
+  "rights_sha256": "0169e70742ff850d4b21e65ddb84ddc76942804341868ae4a57635e1fe81a119",
+  "url": "https://www.gutenberg.org/cache/epub/15610/pg15610.txt",
+  "sha256": "d8ccc17d7b2c12f6d655c805f4d819b871956723e9e71dcc27a406eac9e82e4f",
+  "words": 16140,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

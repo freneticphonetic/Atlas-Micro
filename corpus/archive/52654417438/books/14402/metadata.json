@@ -1,0 +1,15 @@
+{
+  "id": "14402",
+  "title": "The tale of old Mr. Crow",
+  "authors": "Bailey, Arthur Scott, 1877-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14402.rdf",
+  "rights_sha256": "8ef22eb7821edad1637acb738ab542b5546981fef99ff61b43d2f565fadc9185",
+  "url": "https://www.gutenberg.org/cache/epub/14402/pg14402.txt",
+  "sha256": "3f32c87e6511b303990aa01aa35a31a7a6cb863c4cf2b8821f8d0dcea3d880ad",
+  "words": 14546,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

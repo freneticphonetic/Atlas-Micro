@@ -1,0 +1,15 @@
+{
+  "id": "31836",
+  "title": "Better than Play",
+  "authors": "Quiller-Couch, Mabel, 1865-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31836.rdf",
+  "rights_sha256": "2dca75e7235fd2825f70e819663926fe888d17fa81a5d038b961fb87f6089b58",
+  "url": "https://www.gutenberg.org/cache/epub/31836/pg31836.txt",
+  "sha256": "42a93d2bef71c108946d052443ba0ce00cd2c3b8d0e90d0c85a74e19060d8587",
+  "words": 39569,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

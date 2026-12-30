@@ -1,0 +1,15 @@
+{
+  "id": "10396",
+  "title": "Andy the Acrobat\r\nOr, Out with the Greatest Show on Earth",
+  "authors": "Harkness, Peter T.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10396.rdf",
+  "rights_sha256": "99effbe083fecf50ce6ab93ec75684ab193aee4818dc0bcd129aab4ad4ac0d52",
+  "url": "https://www.gutenberg.org/cache/epub/10396/pg10396.txt",
+  "sha256": "2addc1a22e74552950edba4f9d8709fccbc51347ee8a9c2f3072f4c486f56937",
+  "words": 46325,
+  "dialogue_pairs": 175,
+  "split": "train"
+}

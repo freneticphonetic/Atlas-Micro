@@ -1,0 +1,15 @@
+{
+  "id": "57451",
+  "title": "Woodcock's Little Game: A Comedy-Farce, In Two Acts",
+  "authors": "Morton, John Maddison, 1811-1891",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57451.rdf",
+  "rights_sha256": "385e77bbf8f1c7cd859eb9f3e55b1657d17b2fdd846ea3f30834a1b552058b59",
+  "url": "https://www.gutenberg.org/cache/epub/57451/pg57451.txt",
+  "sha256": "e7c97c498348463361af204b9b3d69dc69853c0a2f63425a70aeee38f334d2ff",
+  "words": 12423,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

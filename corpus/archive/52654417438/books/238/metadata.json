@@ -1,0 +1,15 @@
+{
+  "id": "238",
+  "title": "Dear Enemy",
+  "authors": "Webster, Jean, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/238.rdf",
+  "rights_sha256": "871bbf9dba74acf2ea0f0e27e28e4f730cdf2cad2cec08b0e9774e095eeac4c5",
+  "url": "https://www.gutenberg.org/cache/epub/238/pg238.txt",
+  "sha256": "f753a0b22cefbd966ec07d559f0e880356a294c469e69282b1582de2000ead95",
+  "words": 66954,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

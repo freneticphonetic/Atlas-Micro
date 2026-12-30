@@ -1,0 +1,15 @@
+{
+  "id": "69923",
+  "title": "Fuzzy-Wuzz, a little brown bear of the Sierras",
+  "authors": "Chaffee, Allen, 1884-1985; DaRu, Peter, 1883-1964 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69923.rdf",
+  "rights_sha256": "257ecc68ddd58f7f9e85f24f4357f8db9c50c72c77074a709848787e27759529",
+  "url": "https://www.gutenberg.org/cache/epub/69923/pg69923.txt",
+  "sha256": "580026ce68072b6caf933189f99913da46611475bae7c3807bf2e16731b0f971",
+  "words": 22296,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

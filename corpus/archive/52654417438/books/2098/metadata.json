@@ -1,0 +1,15 @@
+{
+  "id": "2098",
+  "title": "A Thief in the Night: A Book of Raffles' Adventures",
+  "authors": "Hornung, E. W. (Ernest William), 1866-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2098.rdf",
+  "rights_sha256": "35e48d3990fa0b0a5ce39e5cc3c49ca39809b1630691310c9c153c2db03fc105",
+  "url": "https://www.gutenberg.org/cache/epub/2098/pg2098.txt",
+  "sha256": "d222eeaef96fd449cf5ba60b1b2efd42b162ddccc53d69380d0a6360c8b5a1a9",
+  "words": 63641,
+  "dialogue_pairs": 126,
+  "split": "train"
+}

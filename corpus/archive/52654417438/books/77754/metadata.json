@@ -1,0 +1,15 @@
+{
+  "id": "77754",
+  "title": "Lefty o' the training camp",
+  "authors": "Standish, Burt L., 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77754.rdf",
+  "rights_sha256": "e5f8095f444b0c89680957a4d68d59eccf6211732c1b5a45685322a605d5141f",
+  "url": "https://www.gutenberg.org/cache/epub/77754/pg77754.txt",
+  "sha256": "845bf898d2707a1db99ec17fd39bef0617ffe1dc276cd49d43ec4f27f1a274e4",
+  "words": 57927,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

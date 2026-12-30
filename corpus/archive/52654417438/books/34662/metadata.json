@@ -1,0 +1,15 @@
+{
+  "id": "34662",
+  "title": "Willing to Die: A Novel",
+  "authors": "Le Fanu, Joseph Sheridan, 1814-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34662.rdf",
+  "rights_sha256": "b91084d5b28932527a0bc7466563bf6c0c084aae50730fcd5c93f216cd2303e7",
+  "url": "https://www.gutenberg.org/cache/epub/34662/pg34662.txt",
+  "sha256": "edda382524666d3f215ba083049ec27ee9cd63326430c9c015909ae64b437285",
+  "words": 139944,
+  "dialogue_pairs": 97,
+  "split": "train"
+}

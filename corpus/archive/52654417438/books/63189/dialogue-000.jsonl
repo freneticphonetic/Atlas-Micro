@@ -1,0 +1,4 @@
+{"prompt": "I'm not a mechanic,", "response": "Oh. Then you can't fix it.", "book": "63189", "split": "train", "quality": "heuristic"}
+{"prompt": "Steve!", "response": "Pete! What are you waiting for? Come on--get a suit!", "book": "63189", "split": "train", "quality": "heuristic"}
+{"prompt": "All set,", "response": "Good enough. Searle--are there heat suits in this room?", "book": "63189", "split": "train", "quality": "heuristic"}
+{"prompt": "What's the one thing?", "response": "I work for TPL.", "book": "63189", "split": "train", "quality": "heuristic"}

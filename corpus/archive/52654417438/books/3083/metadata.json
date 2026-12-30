@@ -1,0 +1,15 @@
+{
+  "id": "3083",
+  "title": "Original Short Stories \u2014 Volume 07",
+  "authors": "Maupassant, Guy de, 1850-1893; Henderson, A. E. [Translator]; McMaster, Albert Cohn [Translator]; Quesada, Louise Charlotte Garstin, 1864?- [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3083.rdf",
+  "rights_sha256": "0f12f28bc1823576b410c5e81ab14619d2348e8089f292591e953d3e3d6c468f",
+  "url": "https://www.gutenberg.org/cache/epub/3083/pg3083.txt",
+  "sha256": "ea535aed835b344aaeef0c520cf147b29e253086bdbae44c5bdbd4caa592bf8d",
+  "words": 38783,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

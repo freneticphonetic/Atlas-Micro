@@ -1,0 +1,15 @@
+{
+  "id": "47614",
+  "title": "When Sarah Went to School",
+  "authors": "Singmaster, Elsie, 1879-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47614.rdf",
+  "rights_sha256": "c3282d88a9cb523a4565efbe08be9264baf49bfee85cd998ed495764aeecb37b",
+  "url": "https://www.gutenberg.org/cache/epub/47614/pg47614.txt",
+  "sha256": "9eba2ad90f3f516ab35da7706dd48949d770470986779687e81510d393e0a865",
+  "words": 29383,
+  "dialogue_pairs": 71,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5793",
+  "title": "Stories of Red Hanrahan",
+  "authors": "Yeats, W. B. (William Butler), 1865-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5793.rdf",
+  "rights_sha256": "653cdf9d6a4971aac8aedac552ebfa8ae9d234fb4005d8df42cbc9e2699f2530",
+  "url": "https://www.gutenberg.org/cache/epub/5793/pg5793.txt",
+  "sha256": "84209f395ba4d90d45774a44d218b357186fec8f585a9ddb782eee89a64b2892",
+  "words": 14710,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

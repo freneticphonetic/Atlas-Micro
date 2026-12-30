@@ -1,0 +1,15 @@
+{
+  "id": "74139",
+  "title": "The woman obsession",
+  "authors": "Gault, William Campbell, 1910-1995",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74139.rdf",
+  "rights_sha256": "37afd22bf2860157b409c76b97b66d720b86d46cfc09739f51542f3dc74e94a8",
+  "url": "https://www.gutenberg.org/cache/epub/74139/pg74139.txt",
+  "sha256": "ad515c09b3b6cb4f9f5c37480c295ac979243e4a1102416e22d3887b998e5db2",
+  "words": 4020,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

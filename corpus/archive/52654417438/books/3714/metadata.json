@@ -1,0 +1,15 @@
+{
+  "id": "3714",
+  "title": "Undine",
+  "authors": "La Motte-Fouqu\u00e9, Friedrich Heinrich Karl, Freiherr de, 1777-1843; Bunnett, F. E. (Fanny Elizabeth), 1833?-1875 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3714.rdf",
+  "rights_sha256": "5a1c7ad600dc6831a7f3e8a0d5d42030b83f9b7d405efd3460cc5474e6e3e314",
+  "url": "https://www.gutenberg.org/cache/epub/3714/pg3714.txt",
+  "sha256": "4b8c1331442567b56b665c44b4b16c07e968a6219b358854353fe1c914f91091",
+  "words": 29512,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

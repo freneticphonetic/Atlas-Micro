@@ -1,0 +1,15 @@
+{
+  "id": "41332",
+  "title": "Ten Thousand a-Year. Volume 2.",
+  "authors": "Warren, Samuel, 1807-1877",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41332.rdf",
+  "rights_sha256": "a2ca52f186ae5d8c64ac882d07924eea641bc6c398143f546ba28dca6f73a86c",
+  "url": "https://www.gutenberg.org/cache/epub/41332/pg41332.txt",
+  "sha256": "9edbd7b60ab4f14068ec70540ff0abcacc39f2c4b383336dd7c798a1dc9f03ab",
+  "words": 152698,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

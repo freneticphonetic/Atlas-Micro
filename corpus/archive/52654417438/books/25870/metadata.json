@@ -1,0 +1,15 @@
+{
+  "id": "25870",
+  "title": "A World of Girls: The Story of a School",
+  "authors": "Meade, L. T., 1854-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25870.rdf",
+  "rights_sha256": "27c4ae6c21539e842c89ea9ac49dbc6430880d966622bf5cad8d91e20a4de8d0",
+  "url": "https://www.gutenberg.org/cache/epub/25870/pg25870.txt",
+  "sha256": "f557e5b68560bb6e3aeccfc454b262f16a9ce6168ad3b3217ba0c59009735330",
+  "words": 81536,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

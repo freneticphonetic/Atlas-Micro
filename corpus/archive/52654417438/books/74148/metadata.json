@@ -1,0 +1,15 @@
+{
+  "id": "74148",
+  "title": "Metipom's hostage",
+  "authors": "Barbour, Ralph Henry, 1870-1944; Schuyler, Remington, 1884-1955 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74148.rdf",
+  "rights_sha256": "8162353b347342a1c5c7fcee56db0d285795b1f5f6b39704b6fad406811e75a3",
+  "url": "https://www.gutenberg.org/cache/epub/74148/pg74148.txt",
+  "sha256": "31b2816cc832319a14768703a46eb70ff9cd1059e4cc80525d14aee0d98cc2bd",
+  "words": 56210,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

@@ -1,0 +1,152 @@
+{"prompt": "\u2019Varsity man?", "response": "No.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No.", "response": "Public school?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Public school?", "response": "Yes.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Which one?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly not.", "response": "Are you Mr. Maturin\u2019s son?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you Mr. Maturin\u2019s son?", "response": "No, my name\u2019s Theobald. You may have seen it down below.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No, my name\u2019s Theobald. You may have seen it down below.", "response": "The doctor?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "May I ask what\u2019s the matter with him?", "response": "By all means\u2014when you\u2019ve got the billet.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "So you think you could look after me, do you?", "response": "I\u2019m certain I could, sir.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir, I think so.", "response": "Why do you? Have you any experience of the kind?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Why do you? Have you any experience of the kind?", "response": "No, sir, none.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No, sir, none.", "response": "Then why do you pretend you have?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Then why do you pretend you have?", "response": "I only meant that I would do my best.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Absolutely.", "response": "What did you do when you left school?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "What did you do when you left school?", "response": "I came in for money.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I came in for money.", "response": "And then?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "And then?", "response": "I spent my money.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I spent my money.", "response": "And since then?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Think I look much older?", "response": "A bit,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Last night?", "response": "No, last week.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No, last week.", "response": "And so the advertisement was yours, as well as the telegram!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "And how are you going to get rid of your gold?", "response": "Nothing easier, my dear rabbit.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing easier, my dear rabbit.", "response": "Is your Room of Gold a roomful of sovereigns?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "When? When? When?", "response": "The sooner the better, while old Theobald\u2019s away on his honeymoon.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, then, when\u2014when?", "response": "To-morrow, if you like.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "To-morrow, if you like.", "response": "Only to look?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "We must do so, Bunny, before we leap.", "response": "Very well,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, it will fill up soon, will it?", "response": "Any minute now, sir.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Any minute now, sir.", "response": "Ah!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "At the top of the stairs.", "response": "Thank you. Then we\u2019ll work round that way to the Egyptian part.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Where the devil are you driving us?", "response": "Charing Cross, sir.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course I did.", "response": "It was to be the mere reconnoitre you pretended?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It was to be the mere reconnoitre you pretended?", "response": "There was no pretence about it, Bunny.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "There was no pretence about it, Bunny.", "response": "Then why on earth go and do what you did?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "And suppose other eyes catch sight of it?", "response": "They never must; they never shall.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you mean the cup?", "response": "I do.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I do.", "response": "Then I congratulate you.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Then I congratulate you.", "response": "Thanks.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Thanks.", "response": "Upon the recovery of your senses.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "My dear man!", "response": "No questions, Bunny; you do your part and I\u2019ll do mine.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "And what have you done with the cup?", "response": "Placed it!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Placed it!", "response": "How much for? How much for?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "_It_ cost _you!_ But what did you _get_ for it, Raffles?", "response": "Nothing, my boy.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing, my boy.", "response": "Nothing!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing!", "response": "Not a crimson cent.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Sent it to the Queen.", "response": "You haven\u2019t!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Then whom do you mean?", "response": "The Camorra!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "He is probably a member himself!", "response": "Obviously, from what he said.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "May I mix you one?", "response": "No, thanks.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No, thanks.", "response": "What\u2019s the trouble?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "What\u2019s the trouble?", "response": "We were followed.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "We were followed.", "response": "Never!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Never!", "response": "You never saw it.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "You never saw it.", "response": "But _you_ never looked round.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "But _you_ never looked round.", "response": "I have an eye at the back of each ear, Bunny.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "They were following us then!", "response": "All up Palace Gardens.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "All up Palace Gardens.", "response": "I thought you wound about coming back over the hill.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I thought you wound about coming back over the hill.", "response": "Nevertheless, one of them\u2019s in the street below at this moment.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "How can you?", "response": "He won\u2019t stay there all night.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "He won\u2019t stay there all night.", "response": "Well?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I don\u2019t let you go alone, you know.", "response": "You can\u2019t come with me in pyjamas.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "You can\u2019t come with me in pyjamas.", "response": "Now I see why you made me put them on!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "You swear?", "response": "By all my gods.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I must see him.", "response": "He gave strict orders that you should not.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "He gave strict orders that you should not.", "response": "I\u2019m his medical man, and I\u2014", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Una\u2014quistione\u2014di\u2014vita.", "response": "Or mors, eh?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "But are they?", "response": "You said they were!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "You said they were!", "response": "I said they should be.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I said they should be.", "response": "Didn\u2019t you hear them go?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "How could you?", "response": "I have been taking the _Morning Post_ for some time now.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I have been taking the _Morning Post_ for some time now.", "response": "Well?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I don\u2019t believe in that rope-ladder, Bunny, except as a blind.", "response": "Then what on earth do you believe?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Not the Rational Drink fanatic?", "response": "Yes.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "That\u2019s all I want to know.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Interviewed him!", "response": "You\u2014interviewed him?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Will he consent to a partnership?", "response": "We shall have him at our mercy. He daren\u2019t refuse.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Where on earth are you going?", "response": "Into the park,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Was that him\u2014in the hansom?", "response": "It was.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Scotland Yard?", "response": "That\u2019s our affair, my lord.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course.", "response": "And then in a cab?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "And then in a cab?", "response": "And afterwards on foot once more.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "And afterwards on foot once more.", "response": "The simplest skeleton would let you in down below.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "We don\u2019t want it\u2014", "response": "It won\u2019t take a minute\u2014", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It won\u2019t take a minute\u2014", "response": "It\u2019s madness, madness\u2014", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It\u2019s madness, madness\u2014", "response": "Then don\u2019t you wait!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you mean when she came in?", "response": "No, when I came down.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No, when I came down.", "response": "I didn\u2019t.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "An old flame?", "response": "A married woman,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "A married woman,", "response": "So I gathered.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you know who she is?", "response": "Not from Eve.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Not from Eve.", "response": "Jacques Saillard,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "So she threatened you,", "response": "I didn\u2019t say so,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I didn\u2019t say so,", "response": "And she is mated with a clown!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "And she is mated with a clown!", "response": "How she ever married him,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Southern blood?", "response": "Spanish.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Spanish.", "response": "She\u2019ll be pestering you to run off with her, old chap,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "The doctor?", "response": "It was a single ring.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It was a single ring.", "response": "The last post?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "The last post?", "response": "You know he knocks, and it\u2019s long past his time.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "What am I to say?", "response": "If it\u2019s the lady let her in.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Go?", "response": "It\u2019s that ass Theobald,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It\u2019s that ass Theobald,", "response": "On my going altogether?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I\u2019ll sit tight until you do.", "response": "Well,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Well,", "response": "Only ten days?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Mr. Maturin!", "response": "Well,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Well,", "response": "Do you think we don\u2019t know who he was?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you think we don\u2019t know who he was?", "response": "Who was he?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Shall I tell you something else?", "response": "As you like.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "You must tell her it\u2019s the short for Ralph.", "response": "But it\u2019s longer.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "But it\u2019s longer.", "response": "It\u2019s the short,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Well done, Beefy!", "response": "Hang on to him!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Hang on to him!", "response": "Good old Beefy!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Good old Beefy!", "response": "Beefy\u2019s got him!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Beefy\u2019s got him!", "response": "So have I\u2014so have I!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Who? Who?", "response": "Some fellow who came through one of your windows head-first.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Some fellow who came through one of your windows head-first.", "response": "The other Johnny, the other Johnny,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "The other Johnny, the other Johnny,", "response": "Biking past\u2014saw the light\u2014why, what have you there?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "After him, after him!", "response": "But I think he got over the wall\u2014", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "But I think he got over the wall\u2014", "response": "Come on, you chaps, come on!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "We must have them both, Beefy!", "response": "That\u2019s all very well\u2014", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "How did you hear them?", "response": "We were down having drinks\u2014game o\u2019 Nap\u2014in there.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Let me relieve you,", "response": "No, I\u2019m all right.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No, I\u2019m all right.", "response": "Then I must insist.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Your sons\u2014", "response": "My pupils.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Can\u2019t see anything of him,", "response": "It\u2019s true, then,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It\u2019s true, then,", "response": "Look at that door,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "But if he gave chase!", "response": "It wasn\u2019t like him even to let go.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "But the door\u2019s shut,", "response": "I\u2019ll have a look at it,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "One moment!", "response": "Well?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "I don\u2019t want to lose any of the fun\u2014", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I don\u2019t want to lose any of the fun\u2014", "response": "Nor must you,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "My God!", "response": "Can you turn in your own length?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Can you turn in your own length?", "response": "Not certain.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Not certain.", "response": "Then stick to it. You couldn\u2019t help it. But it\u2019s the devil of a hill!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Then stick to it. You couldn\u2019t help it. But it\u2019s the devil of a hill!", "response": "And here they come!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It\u2019s the most sporting chase I was ever in,", "response": "All my fault!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "All my fault!", "response": "My dear Bunny, I wouldn\u2019t have missed it for the world!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "That up-hill ride?", "response": "I wasn\u2019t thinking of it.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I wasn\u2019t thinking of it.", "response": "Turning your torch into a truncheon?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Turning your torch into a truncheon?", "response": "My dear Bunny! A gallant lad\u2014I hated hitting him.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "My dear Bunny! A gallant lad\u2014I hated hitting him.", "response": "I know,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you mean that you are going to the front?", "response": "If I can without coming to it.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "What have you men been doin\u2019?", "response": "Nothing, sir,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I thought you were dead.", "response": "Now you see I am not.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Now you see I am not.", "response": "But you are at your old games!", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "You\u2019re breaking my wrist!", "response": "Then stand still and tell us who we are.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "I am, sir.", "response": "And what are you doing at the front?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "But you thought it worth while, did you?", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "But you thought it worth while, did you?", "response": "I thought it necessary, sir.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "No, I\u2019ve only closed my eyes. Go on talking.", "response": "It was I who let you in for this,", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "It was I who let you in for this,", "response": "No, I\u2019m glad I came out.", "book": "707", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, but you haven\u2019t had such a good time as I have!", "response": "Perhaps not.", "book": "707", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "38759",
+  "title": "Next Door Neighbours: A Comedy; In Three Acts",
+  "authors": "Inchbald, Mrs., 1753-1821; Destouches, N\u00e9ricault, 1680-1754; Mercier, Louis-S\u00e9bastien, 1740-1814",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38759.rdf",
+  "rights_sha256": "d6cad3afc41272770c1723e2d99eedb2d1d729aa93d1217ec1e796f941fad094",
+  "url": "https://www.gutenberg.org/cache/epub/38759/pg38759.txt",
+  "sha256": "b52dcd2bb7e98af25a8933bb1751ff01b8c5452f263ff36fccdc0d1e414287cb",
+  "words": 12743,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

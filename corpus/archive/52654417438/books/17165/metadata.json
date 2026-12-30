@@ -1,0 +1,15 @@
+{
+  "id": "17165",
+  "title": "A Little Florida Lady",
+  "authors": "Paine, Dorothy C. (Dorothy Charlotte)",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17165.rdf",
+  "rights_sha256": "683b7e152339d565610c0293473d2ef3bc774182de171f5c1bd0ecfc67489797",
+  "url": "https://www.gutenberg.org/cache/epub/17165/pg17165.txt",
+  "sha256": "4e55f3b6e53c1f51d3ded1afdb8db32f01c6ed0be7ad6c483f7f3fbb408b234b",
+  "words": 42436,
+  "dialogue_pairs": 143,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3922",
+  "title": "The Red Lily \u2014 Complete",
+  "authors": "France, Anatole, 1844-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3922.rdf",
+  "rights_sha256": "f9fbef0639234182be45b2a36f0bd7e37ab9239add299e1be60131f909e11844",
+  "url": "https://www.gutenberg.org/cache/epub/3922/pg3922.txt",
+  "sha256": "e2ec4520054b316d405161837a70898996dc3e94b18ff7d6426d652610776b00",
+  "words": 76678,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

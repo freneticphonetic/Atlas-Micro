@@ -1,0 +1,15 @@
+{
+  "id": "77717",
+  "title": "Passage to anywhere",
+  "authors": "Merwin, Sam, Jr., 1910-1996; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77717.rdf",
+  "rights_sha256": "432ddda462c64690fdc7d778476a8f759a066aa47127c02c9b3c00661f6aca46",
+  "url": "https://www.gutenberg.org/cache/epub/77717/pg77717.txt",
+  "sha256": "6db202d529082400875e895e5136f49b342c88ba1fdadd5fbe61a8baa673f57c",
+  "words": 9289,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

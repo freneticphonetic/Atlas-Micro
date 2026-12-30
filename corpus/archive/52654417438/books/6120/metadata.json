@@ -1,0 +1,15 @@
+{
+  "id": "6120",
+  "title": "Soldiers Three",
+  "authors": "Kipling, Rudyard, 1865-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6120.rdf",
+  "rights_sha256": "4c9f473c19e49ee6661f9a89345f040eadeb145b1bb5f631d37aa95e6e9efb69",
+  "url": "https://www.gutenberg.org/cache/epub/6120/pg6120.txt",
+  "sha256": "f3933fb1cee81a7c0206c65824c184c07454979e32d0491ed59266ec43ffdfe4",
+  "words": 88781,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

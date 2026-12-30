@@ -1,0 +1,15 @@
+{
+  "id": "10570",
+  "title": "For Better or Worse\nShip's Company, Part 10.",
+  "authors": "Jacobs, W. W. (William Wymark), 1863-1943; Owen, Will, 1869-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10570.rdf",
+  "rights_sha256": "43977694229eb6c01ce13808c009d5a0513db0f456567029b852c3c8534b31ed",
+  "url": "https://www.gutenberg.org/cache/epub/10570/pg10570.txt",
+  "sha256": "e151af792173aecc32ae54a8b1d0e0a4d3e1b166e237e58283ca21842d48d2d0",
+  "words": 3568,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "73031",
+  "title": "The fear of living",
+  "authors": "Bordeaux, Henry, 1870-1963; Davis, Ruth Helen, 1885-1937 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73031.rdf",
+  "rights_sha256": "9436f2d89700f569cea3407459a211379676079cddb1eaf4f526d8ec32e19bf0",
+  "url": "https://www.gutenberg.org/cache/epub/73031/pg73031.txt",
+  "sha256": "88c4ff129a30f16ad7c35c73080cc86865655d8347b1f148b258bacc70bbaa8a",
+  "words": 91327,
+  "dialogue_pairs": 171,
+  "split": "train"
+}

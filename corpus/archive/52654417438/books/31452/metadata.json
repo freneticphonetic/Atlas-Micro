@@ -1,0 +1,15 @@
+{
+  "id": "31452",
+  "title": "Roy Blakeley in the Haunted Camp",
+  "authors": "Fitzhugh, Percy Keese, 1876-1950; Owen, Robert Emmett, 1878-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31452.rdf",
+  "rights_sha256": "0be047981aea88e292ebd95fadfb71c25f3a9c5e591b214f87af2b65fd15a7e1",
+  "url": "https://www.gutenberg.org/cache/epub/31452/pg31452.txt",
+  "sha256": "601a5f670ce9ba47bb06a94669da49dc52aa9d4a89148a4c2fa817dcdcef659e",
+  "words": 36567,
+  "dialogue_pairs": 138,
+  "split": "train"
+}

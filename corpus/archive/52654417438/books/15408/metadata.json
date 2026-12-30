@@ -1,0 +1,15 @@
+{
+  "id": "15408",
+  "title": "Three Lives\nStories of The Good Anna, Melanctha and The Gentle Lena",
+  "authors": "Stein, Gertrude, 1874-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15408.rdf",
+  "rights_sha256": "cbf07d1a1e93af630ffafc6a41eeefda1cf9032424f72fe875ce2151698a7e39",
+  "url": "https://www.gutenberg.org/cache/epub/15408/pg15408.txt",
+  "sha256": "1834368bb902af25466b2f3c70a446d3bce1b014b3bf279991ad15dbc5597577",
+  "words": 86123,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

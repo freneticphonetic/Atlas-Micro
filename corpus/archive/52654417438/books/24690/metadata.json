@@ -1,0 +1,15 @@
+{
+  "id": "24690",
+  "title": "Anting-Anting Stories, and Other Strange Tales of the Filipinos",
+  "authors": "Kayme, Sargent",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24690.rdf",
+  "rights_sha256": "5cbf08045c87c61dd39abddcf4c933fed1a36797bac3b6086229c07d5fb28fd2",
+  "url": "https://www.gutenberg.org/cache/epub/24690/pg24690.txt",
+  "sha256": "f24c30ba90be4f85453002a6ba54172328a715a4841d42d12654be7836c75866",
+  "words": 39864,
+  "dialogue_pairs": 27,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "40158",
+  "title": "Manners: A Novel, Vol 1",
+  "authors": "Panache, Madame, 1790?-1881",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40158.rdf",
+  "rights_sha256": "ca902859f34a42619bb72933aa117a3103c9a7201b9ca5b8efa3ec0e175a1074",
+  "url": "https://www.gutenberg.org/cache/epub/40158/pg40158.txt",
+  "sha256": "d7a64c17c9ea7f95104b8b190a2f3911c0ebc5912b9df3fcb7cc15250b8f89e6",
+  "words": 45930,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

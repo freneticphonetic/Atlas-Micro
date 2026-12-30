@@ -1,0 +1,15 @@
+{
+  "id": "40254",
+  "title": "Bert Wilson's Twin Cylinder Racer",
+  "authors": "Duffield, J. W.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40254.rdf",
+  "rights_sha256": "9f86a49135d6aae31a26cd21baede2af490767b57efd876522fe93060a4c44c9",
+  "url": "https://www.gutenberg.org/cache/epub/40254/pg40254.txt",
+  "sha256": "c55d927f7649e28b122c89c148f99d7b2c3f813c53c3ea25de9d5ec7c18077c5",
+  "words": 48585,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

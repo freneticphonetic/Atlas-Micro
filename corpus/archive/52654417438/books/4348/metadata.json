@@ -1,0 +1,15 @@
+{
+  "id": "4348",
+  "title": "Poor, Dear Margaret Kirby",
+  "authors": "Norris, Kathleen Thompson, 1880-1966",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4348.rdf",
+  "rights_sha256": "a058cb5e4efee3de2ffb3d8827f0a39b018564b0429357908a1925344b350cae",
+  "url": "https://www.gutenberg.org/cache/epub/4348/pg4348.txt",
+  "sha256": "b27034eff8682b4800699623706f37de65fefd955227efcd9261eda7ccc0eb0a",
+  "words": 101163,
+  "dialogue_pairs": 112,
+  "split": "train"
+}

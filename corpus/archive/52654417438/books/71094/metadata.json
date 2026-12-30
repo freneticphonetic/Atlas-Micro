@@ -1,0 +1,15 @@
+{
+  "id": "71094",
+  "title": "Re-creations",
+  "authors": "Hill, Grace Livingston, 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71094.rdf",
+  "rights_sha256": "06410de71b333525b6ac58a629aed0dd51c8c00a5a67e95ff310cfe0db3ffddf",
+  "url": "https://www.gutenberg.org/cache/epub/71094/pg71094.txt",
+  "sha256": "b88649392a06f3038faa723c4b457d96b4cb30816105ecee6103377b1d7bea3b",
+  "words": 101927,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

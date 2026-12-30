@@ -1,0 +1,15 @@
+{
+  "id": "25301",
+  "title": "The Adventures of Danny Meadow Mouse",
+  "authors": "Burgess, Thornton W. (Thornton Waldo), 1874-1965; Cady, Harrison, 1877-1970 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25301.rdf",
+  "rights_sha256": "6965da46c974dafb99abb1cca0ced88e3fb9b09348b031021f3e8493d03c6ddc",
+  "url": "https://www.gutenberg.org/cache/epub/25301/pg25301.txt",
+  "sha256": "dedb6edec78dd845f8c58e8f406f352c6304eb22336d788b88e9050ddd940a51",
+  "words": 15950,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

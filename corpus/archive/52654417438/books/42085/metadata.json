@@ -1,0 +1,15 @@
+{
+  "id": "42085",
+  "title": "A Bachelor Husband",
+  "authors": "Ayres, Ruby M. (Ruby Mildred), 1883-1955; Stahr, Paul, 1883-1953 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42085.rdf",
+  "rights_sha256": "0f53975f117fc800c40f813d7ef252554d83e4a91486bd1d22f801186b7e212e",
+  "url": "https://www.gutenberg.org/cache/epub/42085/pg42085.txt",
+  "sha256": "216ec21832234e24a6bfc47b57ab407db9ff0eeba21baa0cfa9b6dabe93146d7",
+  "words": 97512,
+  "dialogue_pairs": 170,
+  "split": "train"
+}

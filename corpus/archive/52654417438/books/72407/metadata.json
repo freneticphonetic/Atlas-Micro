@@ -1,0 +1,15 @@
+{
+  "id": "72407",
+  "title": "The god on the 36th floor",
+  "authors": "Kastle, Herbert D., 1924-1987; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72407.rdf",
+  "rights_sha256": "ce0d8c6a7e35452dbe3e7deb1ad680d5d259239cf0df3a7f68781ffaeb1132dc",
+  "url": "https://www.gutenberg.org/cache/epub/72407/pg72407.txt",
+  "sha256": "9676c683afea55ebe07c7b17841ecb840fc5661e74795057ece458479777e3bd",
+  "words": 5479,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

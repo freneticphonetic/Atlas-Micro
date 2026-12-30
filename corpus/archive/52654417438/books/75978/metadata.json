@@ -1,0 +1,15 @@
+{
+  "id": "75978",
+  "title": "An Armenian princess",
+  "authors": "Banks, Edgar James, 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75978.rdf",
+  "rights_sha256": "a393409d58c30c917b41f936e21baaf14debddf3ad4c6fb25bcc5a3f7523b84b",
+  "url": "https://www.gutenberg.org/cache/epub/75978/pg75978.txt",
+  "sha256": "b21c32738c01bfeeb2ed81b183cf5534b6124ba6385ee65e2c126b0784f74bb9",
+  "words": 40086,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "75327",
+  "title": "The world of the great forest",
+  "authors": "Du Chaillu, Paul B. (Paul Belloni), 1835-1903; Gleeson, Joseph M. (Joseph Michael), 1861-1917 [Illustrator]; Knight, Charles Robert, 1874-1953 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75327.rdf",
+  "rights_sha256": "5d362ef2fa2193dd3ea62265e73650ea7aedd685110658a7f2eeb421a3f5032d",
+  "url": "https://www.gutenberg.org/cache/epub/75327/pg75327.txt",
+  "sha256": "01dda7bb7444bb79cf1d10e7894ea7d85864570bdd5f9bb839b32146357bac14",
+  "words": 76980,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

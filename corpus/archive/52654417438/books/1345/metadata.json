@@ -1,0 +1,15 @@
+{
+  "id": "1345",
+  "title": "The Vicar of Tours",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Wormeley, Katharine Prescott, 1830-1908 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1345.rdf",
+  "rights_sha256": "9fba5b3253eadb79b349ee6033d405c6ed1a2c9a7cd124b484b9e631e3d5122b",
+  "url": "https://www.gutenberg.org/cache/epub/1345/pg1345.txt",
+  "sha256": "eaed11f3ddf1f2e06b2b2c12ef74d8ae2699d88aea328baaf5ffa5982f641a29",
+  "words": 25199,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

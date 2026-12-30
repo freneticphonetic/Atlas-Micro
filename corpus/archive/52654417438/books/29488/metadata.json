@@ -1,0 +1,15 @@
+{
+  "id": "29488",
+  "title": "We're Friends, Now",
+  "authors": "Hasse, Henry, 1913-1977; Varga, Mel [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29488.rdf",
+  "rights_sha256": "cc43e08ba9ca78eeb552c007075810f3ae8a24e986f9fe23b4ce8d027775292a",
+  "url": "https://www.gutenberg.org/cache/epub/29488/pg29488.txt",
+  "sha256": "0e8a50f4482f4ee1bce252e0dddf7af8f7717339f9f5c14a3e3f0b5301c205f6",
+  "words": 19638,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

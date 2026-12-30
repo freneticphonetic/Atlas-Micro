@@ -1,0 +1,15 @@
+{
+  "id": "35611",
+  "title": "The Great Return",
+  "authors": "Machen, Arthur, 1863-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35611.rdf",
+  "rights_sha256": "610a3f4a567ed000088eef6c147e899efe7cef9a814d2b33493ad3ebeefbd8ea",
+  "url": "https://www.gutenberg.org/cache/epub/35611/pg35611.txt",
+  "sha256": "9ec938fd0cb0ea175c2d2d1a9dc472fed17c4a8e0f7557e988bea38825e96b1f",
+  "words": 14112,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

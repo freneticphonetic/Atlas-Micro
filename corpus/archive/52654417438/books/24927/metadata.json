@@ -1,0 +1,15 @@
+{
+  "id": "24927",
+  "title": "A Matter of Magnitude",
+  "authors": "Sevcik, Al",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24927.rdf",
+  "rights_sha256": "a107131ad1b3e85619963480cbe4195294df1b82b355c2d51c145d51cb5fc80d",
+  "url": "https://www.gutenberg.org/cache/epub/24927/pg24927.txt",
+  "sha256": "0204f1921fbb033722331717f7424eb11d81e3d4e758329abbf58a0073f061de",
+  "words": 2018,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

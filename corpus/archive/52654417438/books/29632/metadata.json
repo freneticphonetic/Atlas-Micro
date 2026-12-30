@@ -1,0 +1,15 @@
+{
+  "id": "29632",
+  "title": "Competition",
+  "authors": "Causey, James, 1924-2003; Stone, David [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29632.rdf",
+  "rights_sha256": "ed76be8011166409051444b262e413a280ddec5d168a13e5d9a22e87714302a3",
+  "url": "https://www.gutenberg.org/cache/epub/29632/pg29632.txt",
+  "sha256": "cb311452c43cabb0b7e85cd1b886f17be7436eecb414e391676715c1763d8e8e",
+  "words": 3034,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

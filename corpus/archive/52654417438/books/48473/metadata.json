@@ -1,0 +1,15 @@
+{
+  "id": "48473",
+  "title": "Foxglove Manor: A Novel, Volume 3 (of 3)",
+  "authors": "Buchanan, Robert Williams, 1841-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48473.rdf",
+  "rights_sha256": "e3c8057051c6e13004b0e620a3f710587bc9e18a1adc66c1756fc8dacbea998c",
+  "url": "https://www.gutenberg.org/cache/epub/48473/pg48473.txt",
+  "sha256": "8258b1bd1156e25cdabafdc562486576086942d26c71782e86668eac06dc0a19",
+  "words": 31527,
+  "dialogue_pairs": 75,
+  "split": "train"
+}

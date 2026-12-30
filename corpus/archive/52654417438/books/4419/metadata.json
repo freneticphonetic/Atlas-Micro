@@ -1,0 +1,15 @@
+{
+  "id": "4419",
+  "title": "Sandra Belloni \u2014 Volume 7",
+  "authors": "Meredith, George, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4419.rdf",
+  "rights_sha256": "a1f39483cf016af3e9dd1f69ce686d8b50113b40cc85e8549bcf4d07689dc2e0",
+  "url": "https://www.gutenberg.org/cache/epub/4419/pg4419.txt",
+  "sha256": "e13d08cc0c265bf43291afed0b51d47ce14d28ce0185a3fe6da48315c84aa21d",
+  "words": 28484,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

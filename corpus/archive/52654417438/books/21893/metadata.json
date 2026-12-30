@@ -1,0 +1,15 @@
+{
+  "id": "21893",
+  "title": "Patsy",
+  "authors": "Crockett, S. R. (Samuel Rutherford), 1860-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21893.rdf",
+  "rights_sha256": "e9792cfa8d821e91354f30b779d1420fdbce089c06eb85ed549ec5dc59539402",
+  "url": "https://www.gutenberg.org/cache/epub/21893/pg21893.txt",
+  "sha256": "24cd67508e49fac92d8eec27b6a3f6b295e5aa60fe6d6722d2717e4abc7694e1",
+  "words": 101543,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6584",
+  "title": "Princess Polly's Gay Winter",
+  "authors": "Brooks, Amy",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6584.rdf",
+  "rights_sha256": "d100fbc73facadbe09eca0ad99909b637b7ea649daa53fabe12bdab6d3448f8f",
+  "url": "https://www.gutenberg.org/cache/epub/6584/pg6584.txt",
+  "sha256": "e143c293394cd2be62ef28bf770946fb73e3b3f9c61a095776a816ef0dbfa76d",
+  "words": 29985,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

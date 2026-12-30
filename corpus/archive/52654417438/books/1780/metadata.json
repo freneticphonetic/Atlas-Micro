@@ -1,0 +1,15 @@
+{
+  "id": "1780",
+  "title": "King Henry IV, Part 1",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1780.rdf",
+  "rights_sha256": "4f4e7fb06dc12c43ddc74f46874e12e6e21ea614d249eed210d57d488f8f0f1e",
+  "url": "https://www.gutenberg.org/cache/epub/1780/pg1780.txt",
+  "sha256": "77c71522f9ee6db66ebe42d8d7d9769b97d3baaf91023e5476dfb83c216ee5ce",
+  "words": 27669,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

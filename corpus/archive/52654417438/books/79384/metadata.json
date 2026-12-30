@@ -1,0 +1,15 @@
+{
+  "id": "79384",
+  "title": "Recluses",
+  "authors": "Spears, Raymond S. (Raymond Smiley), 1876-1950; Stahr, Paul, 1883-1953 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79384.rdf",
+  "rights_sha256": "a5e66388107afbb3162230f5d6fad1fad2f0439a22fdfecb73254b367c74435c",
+  "url": "https://www.gutenberg.org/cache/epub/79384/pg79384.txt",
+  "sha256": "95c2d6595aad88613a9475faa811f1841bf24a7c21a92ddc7926eae703130755",
+  "words": 4394,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "42056",
+  "title": "The Red Window",
+  "authors": "Hume, Fergus, 1859-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42056.rdf",
+  "rights_sha256": "ae898bece567d0825cbd7cbabeb95d935bcb87f469f645a6a30486c50d9ffc6f",
+  "url": "https://www.gutenberg.org/cache/epub/42056/pg42056.txt",
+  "sha256": "64eaf4a98a3be7624aca28bb47500ebc3188958ba7a8df7f9e3a20fc6f9cb8ff",
+  "words": 82492,
+  "dialogue_pairs": 252,
+  "split": "train"
+}

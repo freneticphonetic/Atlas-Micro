@@ -1,0 +1,15 @@
+{
+  "id": "68542",
+  "title": "Free, and other stories",
+  "authors": "Dreiser, Theodore, 1871-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68542.rdf",
+  "rights_sha256": "8824b647f7286dbe8651d612255d8eac01604b13b6d5fee88cfa34b493da87d9",
+  "url": "https://www.gutenberg.org/cache/epub/68542/pg68542.txt",
+  "sha256": "685269f0b7b1910a973f871f472babb49e0ef657e0bfe622050f51130616cccd",
+  "words": 103104,
+  "dialogue_pairs": 84,
+  "split": "train"
+}

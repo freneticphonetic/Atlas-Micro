@@ -1,0 +1,15 @@
+{
+  "id": "22596",
+  "title": "Measure for a Loner",
+  "authors": "Harmon, Jim, 1933-2010",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22596.rdf",
+  "rights_sha256": "9c25c9a6dcd30833c80e473033d02d45eef1eeb159145d7da5d11beb7c8d28a6",
+  "url": "https://www.gutenberg.org/cache/epub/22596/pg22596.txt",
+  "sha256": "cfe18f7470eaf2871c093f9d264dfcbbc9c758cbaa4a0cf3fa71b91ae4f5e063",
+  "words": 4890,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "64082",
+  "title": "Morley Ashton: A Story of the Sea. Volume 3 (of 3)",
+  "authors": "Grant, James, 1822-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64082.rdf",
+  "rights_sha256": "3f2af2df9f65bf9b5787fd2a694188bee1f7d61d978846c3a6f6f8aa4eb7a250",
+  "url": "https://www.gutenberg.org/cache/epub/64082/pg64082.txt",
+  "sha256": "8ae0ecb46f45995d2229082d63b5e2752dad9383ff24000720f46057807f10a2",
+  "words": 55536,
+  "dialogue_pairs": 142,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "35786",
+  "title": "She's All the World to Me",
+  "authors": "Caine, Hall, Sir, 1853-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35786.rdf",
+  "rights_sha256": "db758a0ccad344dc77388f03a2074c9340a7d3ada6330228d0e17ca17cdd35fa",
+  "url": "https://www.gutenberg.org/cache/epub/35786/pg35786.txt",
+  "sha256": "37fe62b43fc8d1c958921da2780e5f5511e6dcc65c04ea3ea7cf1385c908551d",
+  "words": 45769,
+  "dialogue_pairs": 84,
+  "split": "train"
+}

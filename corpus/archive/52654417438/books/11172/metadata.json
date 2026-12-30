@@ -1,0 +1,15 @@
+{
+  "id": "11172",
+  "title": "Abraham Lincoln: A Play",
+  "authors": "Drinkwater, John, 1882-1937; Bennett, Arnold, 1867-1931 [Author of introduction, etc.]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11172.rdf",
+  "rights_sha256": "c298bda289173b24fa7a4c6f6c5640576ead75670263dd7daa963f6868b4735d",
+  "url": "https://www.gutenberg.org/cache/epub/11172/pg11172.txt",
+  "sha256": "3faa0a051ab917e83d93cf0a086075467e92eb73c327495f9237428b6df10b6b",
+  "words": 18178,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

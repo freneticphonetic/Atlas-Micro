@@ -1,0 +1,15 @@
+{
+  "id": "65524",
+  "title": "Modern Street Ballads",
+  "authors": "Ashton, John, 1834-1911 [Compiler]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65524.rdf",
+  "rights_sha256": "0eddd52c0101bbe65ab32e340c51b224307d785c74d141a936cf762fc7f3f79a",
+  "url": "https://www.gutenberg.org/cache/epub/65524/pg65524.txt",
+  "sha256": "929d0975029b74e161011469259b23ebb02967cab733f680aafc0fd8c69ea4c7",
+  "words": 60539,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

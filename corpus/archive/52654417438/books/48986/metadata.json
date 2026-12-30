@@ -1,0 +1,15 @@
+{
+  "id": "48986",
+  "title": "Around the Camp-fire",
+  "authors": "Roberts, Charles G. D., Sir, 1860-1943; Copeland, Charles, 1858-1929 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48986.rdf",
+  "rights_sha256": "6b4ef0c31990657653d239e17870cffbc9eead25e94e2a35f85c82969ae991f1",
+  "url": "https://www.gutenberg.org/cache/epub/48986/pg48986.txt",
+  "sha256": "1336723ec13f7f45a2f30dfd49f49da794d05bbff040ae7a455ad161c17a2e29",
+  "words": 83670,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

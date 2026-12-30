@@ -1,0 +1,15 @@
+{
+  "id": "37406",
+  "title": "On the Field of Glory: An Historical Novel of the Time of King John Sobieski",
+  "authors": "Sienkiewicz, Henryk, 1846-1916; Curtin, Jeremiah, 1835-1906 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37406.rdf",
+  "rights_sha256": "308a270760d0f309ece294d56c09c15d54f65795b462e9b40830cab4ca04591c",
+  "url": "https://www.gutenberg.org/cache/epub/37406/pg37406.txt",
+  "sha256": "8c995a18da3bbd2c4cd3eb5e414f5477a0e0a7b88dfe7a26014cdcdb2bf8ab35",
+  "words": 97878,
+  "dialogue_pairs": 302,
+  "split": "train"
+}

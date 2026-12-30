@@ -1,0 +1,15 @@
+{
+  "id": "39782",
+  "title": "Brownies and Bogles",
+  "authors": "Guiney, Louise Imogen, 1861-1920; Garrett, Edmund H. (Edmund Henry), 1853-1929 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39782.rdf",
+  "rights_sha256": "4771d76159281fbe76313ffd77cba9749fde278087c1a07dd97c377c8eacff1f",
+  "url": "https://www.gutenberg.org/cache/epub/39782/pg39782.txt",
+  "sha256": "cd07b9932afee3e70c101c18f806c8878194be7eec0b51a3f85d9011d149c520",
+  "words": 24580,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

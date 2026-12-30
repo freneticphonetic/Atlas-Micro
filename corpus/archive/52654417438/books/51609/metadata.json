@@ -1,0 +1,15 @@
+{
+  "id": "51609",
+  "title": "A Fall of Glass",
+  "authors": "Lee, Stanley R., -1997; Dillon, Diane, 1933- [Illustrator]; Dillon, Leo, 1933-2012 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51609.rdf",
+  "rights_sha256": "57a2a2e2be7024549e3a7575fb2d85a0f01da8c99b6b22bfbb7a0b9dd380143d",
+  "url": "https://www.gutenberg.org/cache/epub/51609/pg51609.txt",
+  "sha256": "fe773ae5e3fb1128b0b476f220cdc83f89688661dd660ff7363ed66b9fca7226",
+  "words": 5396,
+  "dialogue_pairs": 9,
+  "split": "validation"
+}

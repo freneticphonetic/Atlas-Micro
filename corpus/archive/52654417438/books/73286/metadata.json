@@ -1,0 +1,15 @@
+{
+  "id": "73286",
+  "title": "The school-girls' treasury",
+  "authors": "Guernsey, Lucy Ellen, 1826-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73286.rdf",
+  "rights_sha256": "7f603ac1e5461ea49d18c53398665298903e1b638e1ba483a30cd94be3909d57",
+  "url": "https://www.gutenberg.org/cache/epub/73286/pg73286.txt",
+  "sha256": "74852c580671005ffaaceb741ad3d1946c77bde0b7bbbdf784a5a622f9fe449d",
+  "words": 27742,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

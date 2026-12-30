@@ -1,0 +1,15 @@
+{
+  "id": "28849",
+  "title": "Smugglers' Reef: A Rick Brant Science-Adventure Story",
+  "authors": "Goodwin, Harold L. (Harold Leland), 1914-1990",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28849.rdf",
+  "rights_sha256": "5df263d8c9a31ad79a9266a69a68b4472d50cd0960735688992444d6cf49da57",
+  "url": "https://www.gutenberg.org/cache/epub/28849/pg28849.txt",
+  "sha256": "919cea980a2b383b78712901da9ceb408f4ed75fec29faf302fdf1972331e11b",
+  "words": 54377,
+  "dialogue_pairs": 66,
+  "split": "train"
+}

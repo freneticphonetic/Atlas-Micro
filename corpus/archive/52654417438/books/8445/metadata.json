@@ -1,0 +1,15 @@
+{
+  "id": "8445",
+  "title": "Look Back on Happiness",
+  "authors": "Hamsun, Knut, 1859-1952; Wiking, Paula [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8445.rdf",
+  "rights_sha256": "b2c91d9b0f4e91039d884f8ad7d1bba597f88e5587708465696d6cdf03c763c6",
+  "url": "https://www.gutenberg.org/cache/epub/8445/pg8445.txt",
+  "sha256": "51c44b2b0e75e56755807e738a72c7dbfd5690e11bb613d09444faeac3aca483",
+  "words": 61473,
+  "dialogue_pairs": 210,
+  "split": "train"
+}

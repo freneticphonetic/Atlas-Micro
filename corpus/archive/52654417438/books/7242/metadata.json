@@ -1,0 +1,15 @@
+{
+  "id": "7242",
+  "title": "A Connecticut Yankee in King Arthur's Court, Part 1.",
+  "authors": "Twain, Mark, 1835-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7242.rdf",
+  "rights_sha256": "2a10c3aa55f910d189ef9123a447c9f13a8127a2a458c32567d8ec2170122284",
+  "url": "https://www.gutenberg.org/cache/epub/7242/pg7242.txt",
+  "sha256": "510afaa2a18896c9240bd16589b49ad578639f99461a9c13a5ac3858e8afe3a2",
+  "words": 13083,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

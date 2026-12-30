@@ -1,0 +1,15 @@
+{
+  "id": "66723",
+  "title": "Stop, You're Killing Me!",
+  "authors": "Marlowe, Stephen, 1928-2008",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66723.rdf",
+  "rights_sha256": "c1f2d01c11ebe7377e1fa772332d432126f018679fbd4c631c7786888a53d835",
+  "url": "https://www.gutenberg.org/cache/epub/66723/pg66723.txt",
+  "sha256": "e33861046e3a58b49348fd07582b9286a698eca45598964f96a1da00973da238",
+  "words": 5063,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

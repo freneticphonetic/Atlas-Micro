@@ -1,0 +1,15 @@
+{
+  "id": "16799",
+  "title": "Dangerous Ages",
+  "authors": "Macaulay, Rose, 1881-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16799.rdf",
+  "rights_sha256": "9a9eb75b5de26126d36b2a12488d0f0aac2105e58bd2b551cc286babc018a585",
+  "url": "https://www.gutenberg.org/cache/epub/16799/pg16799.txt",
+  "sha256": "3b589ae884e2f93e55544bf0417c754ec663ffdd6d90019b579d26868c0a960a",
+  "words": 64187,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

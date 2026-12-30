@@ -1,0 +1,15 @@
+{
+  "id": "23554",
+  "title": "A Chilhowee Lily\n1911",
+  "authors": "Craddock, Charles Egbert, 1850-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23554.rdf",
+  "rights_sha256": "ae1d956981d524166b991f63459505199cbd0b3290d26350f01d543f831c8fc5",
+  "url": "https://www.gutenberg.org/cache/epub/23554/pg23554.txt",
+  "sha256": "c958dec647006447eec95772fdb6142df854143e729428b04c381d3cd72c319b",
+  "words": 5650,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

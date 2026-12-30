@@ -1,0 +1,15 @@
+{
+  "id": "10762",
+  "title": "Impressions of Theophrastus Such",
+  "authors": "Eliot, George, 1819-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10762.rdf",
+  "rights_sha256": "b2724a7799c5c6a24eb59144b4d538b6c89c514bcb7cfe165fe680c5373b4788",
+  "url": "https://www.gutenberg.org/cache/epub/10762/pg10762.txt",
+  "sha256": "b076038db4a00a1d3b53bc07b0ee8075c0570912cf4a10755a32bfbae55d5a7f",
+  "words": 58165,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

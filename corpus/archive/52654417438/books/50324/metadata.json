@@ -1,0 +1,15 @@
+{
+  "id": "50324",
+  "title": "Children of the Dead End: The Autobiography of an Irish Navvy",
+  "authors": "MacGill, Patrick, 1890?-1963",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50324.rdf",
+  "rights_sha256": "c17fa1bd50655c50cfd49acd8f984c24b146be2402b279bd6dbb58470c738275",
+  "url": "https://www.gutenberg.org/cache/epub/50324/pg50324.txt",
+  "sha256": "5d89797d3f08378979a269f1399a0c99269744d8e2986625c92ddb3054becf90",
+  "words": 96321,
+  "dialogue_pairs": 120,
+  "split": "train"
+}

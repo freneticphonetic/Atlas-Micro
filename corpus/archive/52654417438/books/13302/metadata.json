@@ -1,0 +1,15 @@
+{
+  "id": "13302",
+  "title": "The Curly-Haired Hen",
+  "authors": "Vimar, A. (Auguste), 1851-1916; Hills, Nora Kathleen, 1877- [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13302.rdf",
+  "rights_sha256": "f78905cbf2e7f41bc1f68487fb95022f86687e2418648d9a9ac90db9e79f3284",
+  "url": "https://www.gutenberg.org/cache/epub/13302/pg13302.txt",
+  "sha256": "da42f7fe11205e0608daf0d2f9fbedfed7a99c5ca5a11a8686bf7d8342fa538f",
+  "words": 9812,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

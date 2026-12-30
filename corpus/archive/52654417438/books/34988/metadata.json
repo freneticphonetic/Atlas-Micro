@@ -1,0 +1,15 @@
+{
+  "id": "34988",
+  "title": "The Professor's Mystery",
+  "authors": "Hastings, Wells, 1879-1923; Hooker, Brian, 1880-1946; Booth, Hanson, 1885-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34988.rdf",
+  "rights_sha256": "e1f6b849254e5df7e3dd22646d6e9765f22359bc48e3ca462092daa7be7277c6",
+  "url": "https://www.gutenberg.org/cache/epub/34988/pg34988.txt",
+  "sha256": "668d81e0311a89ab5a6deb103b69698ec8461ce696e5f3f6a3ec667e9de5de72",
+  "words": 68931,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54686",
+  "title": "Piping hot! (Pot-bouille)",
+  "authors": "Zola, \u00c9mile, 1840-1902; Moore, George, 1852-1933 [Author of introduction, etc.]; Bellenger, Georges, 1847-1918 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54686.rdf",
+  "rights_sha256": "a22b9cfc85a78c74f8fe0ce45101debc9cee37c9f6a51404bf0e130f9a3f8a86",
+  "url": "https://www.gutenberg.org/cache/epub/54686/pg54686.txt",
+  "sha256": "b39ca5790a0cab1d298d558feeffba4e858aa7b5ce18c765dc032d2d5861c488",
+  "words": 136024,
+  "dialogue_pairs": 74,
+  "split": "train"
+}

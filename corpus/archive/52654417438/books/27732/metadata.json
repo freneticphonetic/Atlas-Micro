@@ -1,0 +1,15 @@
+{
+  "id": "27732",
+  "title": "City Crimes; Or, Life in New York and Boston",
+  "authors": "Thompson, George, 1823-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27732.rdf",
+  "rights_sha256": "208b1ee5f583eb215caac8d38a4f0ae4f758a2d196b570a8a6951db49e7b5480",
+  "url": "https://www.gutenberg.org/cache/epub/27732/pg27732.txt",
+  "sha256": "60c1277f74f7b92c6de1c567f6f0e35c276c5c6c6ba7b04a8a935bd497c45c5b",
+  "words": 112359,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

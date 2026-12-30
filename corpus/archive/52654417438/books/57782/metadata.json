@@ -1,0 +1,15 @@
+{
+  "id": "57782",
+  "title": "The Cliff-Dwellers: A Novel",
+  "authors": "Fuller, Henry Blake, 1857-1929; Thulstrup, Thure de, 1848-1930 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57782.rdf",
+  "rights_sha256": "61542b49016b00c97000ad6aa7f4faf10481f1633f05b24aa7d62e7c28a93cd8",
+  "url": "https://www.gutenberg.org/cache/epub/57782/pg57782.txt",
+  "sha256": "2d884baee35cefb2471e16f2c1ad5b2599fcda78edf9a07e912fdf3be3011798",
+  "words": 69169,
+  "dialogue_pairs": 183,
+  "split": "train"
+}

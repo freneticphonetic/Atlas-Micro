@@ -1,0 +1,15 @@
+{
+  "id": "66335",
+  "title": "Wetzel, the Scout; or, The Captives of the Wilderness",
+  "authors": "Ellis, Edward Sylvester, 1840-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66335.rdf",
+  "rights_sha256": "ba3abd7245ba98451270a7b81040d58449b924642e7d61471a15f04df662851c",
+  "url": "https://www.gutenberg.org/cache/epub/66335/pg66335.txt",
+  "sha256": "8e602a8c0b623e9d2fee532d8558cd93f39c6d4b62abad40feac7a140e332859",
+  "words": 32068,
+  "dialogue_pairs": 110,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "39238",
+  "title": "The homesteader",
+  "authors": "Micheaux, Oscar, 1884-1951; Farrow, William McKnight, 1885-1967 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39238.rdf",
+  "rights_sha256": "10ac553fb91ba354c12e9011bffdcc643d5aa7b79dfae759e3ec435de74d0b86",
+  "url": "https://www.gutenberg.org/cache/epub/39238/pg39238.txt",
+  "sha256": "6f74d2c75a9e56ded2cb8e60775d5921835ddbc6178f14589dbce26a967961bc",
+  "words": 144839,
+  "dialogue_pairs": 575,
+  "split": "train"
+}

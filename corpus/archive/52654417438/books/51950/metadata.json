@@ -1,0 +1,15 @@
+{
+  "id": "51950",
+  "title": "The Prodigal Son",
+  "authors": "Caine, Hall, Sir, 1853-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51950.rdf",
+  "rights_sha256": "a0398cc7000567a337f87b6a8d307035203a108fce377a640fd14df287504715",
+  "url": "https://www.gutenberg.org/cache/epub/51950/pg51950.txt",
+  "sha256": "e1e0bb60e7e0c263043ba320526df1f199e545072c5d37627ea5de4c55bd0aeb",
+  "words": 146565,
+  "dialogue_pairs": 546,
+  "split": "train"
+}

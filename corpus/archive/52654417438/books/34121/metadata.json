@@ -1,0 +1,15 @@
+{
+  "id": "34121",
+  "title": "Calavar; or, The Knight of The Conquest, A Romance of Mexico",
+  "authors": "Bird, Robert Montgomery, 1806-1854",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34121.rdf",
+  "rights_sha256": "60ef0b10238ad2f563b4aafc35a0aa53777a586105bdf0eaf93e5568e7c827d6",
+  "url": "https://www.gutenberg.org/cache/epub/34121/pg34121.txt",
+  "sha256": "7258b64c0e9a0c15f1570d54ef7a08df3f385d0c0f36f2d1337bdf793caf730e",
+  "words": 191258,
+  "dialogue_pairs": 11,
+  "split": "validation"
+}

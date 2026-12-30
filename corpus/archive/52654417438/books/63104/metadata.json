@@ -1,0 +1,15 @@
+{
+  "id": "63104",
+  "title": "Amid the High Hills",
+  "authors": "Fraser, Hugh, Sir, 1860-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63104.rdf",
+  "rights_sha256": "95a2397b0cd4c58e8379739cc151bde4bda8e857f79c6811123f415609281ed9",
+  "url": "https://www.gutenberg.org/cache/epub/63104/pg63104.txt",
+  "sha256": "51a566406b3b8c6b8387186f815da762b4844f2ebb5936fea983e71948dc71e3",
+  "words": 49467,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

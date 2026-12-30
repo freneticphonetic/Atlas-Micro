@@ -1,0 +1,15 @@
+{
+  "id": "38796",
+  "title": "Second String",
+  "authors": "Hope, Anthony, 1863-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38796.rdf",
+  "rights_sha256": "8868f7e27405bf3659a2093723995436e4554d3df788f425e2c0c3234c07fdec",
+  "url": "https://www.gutenberg.org/cache/epub/38796/pg38796.txt",
+  "sha256": "fdba2f6ff8c515e88dd219971a8132310228393bc48049c21a3ff7f9eb5fcc58",
+  "words": 120183,
+  "dialogue_pairs": 222,
+  "split": "train"
+}

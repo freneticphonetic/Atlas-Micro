@@ -1,0 +1,15 @@
+{
+  "id": "64473",
+  "title": "Task of Tau",
+  "authors": "Haggard, J. Harvey (John Harvey), 1912-2001; Hardison [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64473.rdf",
+  "rights_sha256": "8ec65bff199903aed8024bd7c7b16d3064f86eec8eef0f61455c804cb81a7df4",
+  "url": "https://www.gutenberg.org/cache/epub/64473/pg64473.txt",
+  "sha256": "c4585b13dad12b6973b443f921422caeb8c78aeca0c948a48b62cf7558f59f1d",
+  "words": 1757,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4434",
+  "title": "Evan Harrington \u2014 Complete",
+  "authors": "Meredith, George, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4434.rdf",
+  "rights_sha256": "629be018b39bf2032bb0171e816c1008e6632880729cbe3aead323a5b3b305b6",
+  "url": "https://www.gutenberg.org/cache/epub/4434/pg4434.txt",
+  "sha256": "5c26c3ccd5d27567952ec1a932faeea2ee10211722bc6a1609f1eff51c885997",
+  "words": 173272,
+  "dialogue_pairs": 338,
+  "split": "train"
+}

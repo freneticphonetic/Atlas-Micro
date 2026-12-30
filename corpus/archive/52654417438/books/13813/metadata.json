@@ -1,0 +1,15 @@
+{
+  "id": "13813",
+  "title": "The Common Law",
+  "authors": "Chambers, Robert W. (Robert William), 1865-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13813.rdf",
+  "rights_sha256": "ba4fcd557ef4f4fc72bec86dc605fcfb6f4adc1dc93a4f9ad4345cc09d625d9f",
+  "url": "https://www.gutenberg.org/cache/epub/13813/pg13813.txt",
+  "sha256": "77c7abdfa3f91f7fd42d4675802c92196466f360c19d72e0f11a56590891350f",
+  "words": 119453,
+  "dialogue_pairs": 871,
+  "split": "train"
+}

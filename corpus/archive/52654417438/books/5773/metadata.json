@@ -1,0 +1,15 @@
+{
+  "id": "5773",
+  "title": "Annals of a Quiet Neighbourhood",
+  "authors": "MacDonald, George, 1824-1905",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5773.rdf",
+  "rights_sha256": "43e0702f15c30bb472d65ebd0a8fd9f6c29d2e00aab115ddf0bb75d54771b8ba",
+  "url": "https://www.gutenberg.org/cache/epub/5773/pg5773.txt",
+  "sha256": "c813607c645b4fc717fa7deb2c61074fd8c9061fd9d5589c2fb2c4a190e1490e",
+  "words": 157044,
+  "dialogue_pairs": 276,
+  "split": "train"
+}

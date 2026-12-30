@@ -1,0 +1,15 @@
+{
+  "id": "2463",
+  "title": "The Prophet of Berkeley Square",
+  "authors": "Hichens, Robert, 1864-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2463.rdf",
+  "rights_sha256": "b1a5bb6113cd9f0cce5edcf0c96658bde2ee785f6e875202a81133211ab40432",
+  "url": "https://www.gutenberg.org/cache/epub/2463/pg2463.txt",
+  "sha256": "2ad3435d20a36e5d4cf00c3ce7da901fa92d89208590d5bf16530744f7208ceb",
+  "words": 77857,
+  "dialogue_pairs": 602,
+  "split": "train"
+}

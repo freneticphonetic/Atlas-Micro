@@ -1,0 +1,15 @@
+{
+  "id": "1103",
+  "title": "King Richard III",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1103.rdf",
+  "rights_sha256": "06f36f16162d8ff159873ebf9ee8d9b50d830f99afbe677f6fb7c5614b77cf52",
+  "url": "https://www.gutenberg.org/cache/epub/1103/pg1103.txt",
+  "sha256": "037c2d12cc5ecc6528fd6e760258f0012eb0f4ba4c635cb3ce21da0ec4cc0aec",
+  "words": 30758,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

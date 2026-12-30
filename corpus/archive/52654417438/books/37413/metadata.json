@@ -1,0 +1,15 @@
+{
+  "id": "37413",
+  "title": "The Duke Decides",
+  "authors": "Hill, Headon, 1857-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37413.rdf",
+  "rights_sha256": "67a1ca29a72ea23a5e7aaf19ddaf288e4a3f111492b3293526a44cfbcbb48484",
+  "url": "https://www.gutenberg.org/cache/epub/37413/pg37413.txt",
+  "sha256": "17c86116c9f3451c98b1ed5960ab537a2f587a321130fb4c21a29185c396a59e",
+  "words": 61542,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

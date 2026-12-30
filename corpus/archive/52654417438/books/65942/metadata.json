@@ -1,0 +1,15 @@
+{
+  "id": "65942",
+  "title": "Jim Long-Knife",
+  "authors": "Taylor, Florance Walton; Gringhuis, Dirk, 1918-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65942.rdf",
+  "rights_sha256": "4af128e56bd9abe4874a88f88b7413fb21b1b942a56f1821ab770fb5fd9f8152",
+  "url": "https://www.gutenberg.org/cache/epub/65942/pg65942.txt",
+  "sha256": "94b1e4c27afdca2a6b46d356a12fee1225bcef1f26aa1fda8fcecae578c138a8",
+  "words": 26858,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

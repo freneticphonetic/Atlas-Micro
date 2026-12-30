@@ -1,0 +1,15 @@
+{
+  "id": "2416",
+  "title": "The house of pride, and other tales of Hawaii",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2416.rdf",
+  "rights_sha256": "f69b05882d0e11aeff3074dfb9d84d8106c4f9e2a9d95925a986e3c13a0151f7",
+  "url": "https://www.gutenberg.org/cache/epub/2416/pg2416.txt",
+  "sha256": "f7a357550ecbc9cd2d7112523d980eb67077bb3ee863597650206d6e6955eed7",
+  "words": 30343,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

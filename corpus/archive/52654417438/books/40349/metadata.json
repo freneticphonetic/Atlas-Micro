@@ -1,0 +1,15 @@
+{
+  "id": "40349",
+  "title": "The Chase of the Ruby",
+  "authors": "Marsh, Richard, 1857-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40349.rdf",
+  "rights_sha256": "9a3195a7182faa54dbedf15a94f6052bcb60b5eaf33b01baba8f1878f29196eb",
+  "url": "https://www.gutenberg.org/cache/epub/40349/pg40349.txt",
+  "sha256": "e27cffbf9061fb87821d41dadb976f3900fac17df5ddf827f2ae2766671a5624",
+  "words": 41635,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

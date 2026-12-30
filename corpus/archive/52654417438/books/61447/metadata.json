@@ -1,0 +1,15 @@
+{
+  "id": "61447",
+  "title": "Wrecked in Port: A Novel",
+  "authors": "Yates, Edmund, 1831-1894",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61447.rdf",
+  "rights_sha256": "54449c3dbec81092ff368fd5be1c10d108c03e60c4a81906907bd2f73b669651",
+  "url": "https://www.gutenberg.org/cache/epub/61447/pg61447.txt",
+  "sha256": "ac58adcccbb259964242f3b214de0621e0a3fb0af46abd8ff751fd0ae8bc2236",
+  "words": 150046,
+  "dialogue_pairs": 72,
+  "split": "train"
+}

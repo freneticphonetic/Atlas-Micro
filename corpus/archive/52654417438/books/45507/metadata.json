@@ -1,0 +1,15 @@
+{
+  "id": "45507",
+  "title": "The Pony Rider Boys in Louisiana; or, Following the Game Trails in the Canebrake",
+  "authors": "Patchin, Frank Gee, 1861-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45507.rdf",
+  "rights_sha256": "1e6ef4998c71399b51df8de41200735429682409d2925c399d41f418949cdaf1",
+  "url": "https://www.gutenberg.org/cache/epub/45507/pg45507.txt",
+  "sha256": "62648795638f6458b69f904ec38b5eff3d7644da2e8bf7685dd4c8dc474b2f5c",
+  "words": 48417,
+  "dialogue_pairs": 306,
+  "split": "train"
+}

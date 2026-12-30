@@ -1,0 +1,15 @@
+{
+  "id": "32853",
+  "title": "In the Cards",
+  "authors": "Cogan, Alan; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32853.rdf",
+  "rights_sha256": "ac1a1a6bb94512dda96ec778b787a8a4a5ab0defc3cbf8b56ba03d9fa40a8da5",
+  "url": "https://www.gutenberg.org/cache/epub/32853/pg32853.txt",
+  "sha256": "986fd878bbceae92cd486e7714014a844034b3aac28cdff3b79cac4a51a75c91",
+  "words": 7113,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

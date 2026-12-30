@@ -1,0 +1,15 @@
+{
+  "id": "39431",
+  "title": "Young Folks' Bible in Words of Easy Reading\nThe Sweet Stories of God's Word in the Language of Childhood",
+  "authors": "Pollard, Josephine, 1834-1892; Milburn, William Henry, 1823-1903 [Author of introduction, etc.]; Barrows, John Henry, 1847-1902 [Contributor]; Swing, David, 1830-1894 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39431.rdf",
+  "rights_sha256": "0c8c01a23b486ee4e6ffa77bd0fce89cdb63fba72cb6dcae042cc79e12f49ea3",
+  "url": "https://www.gutenberg.org/cache/epub/39431/pg39431.txt",
+  "sha256": "b36219400f4514e75c6b43345682e894fd38da2c2936b529677684bc2931878b",
+  "words": 75464,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

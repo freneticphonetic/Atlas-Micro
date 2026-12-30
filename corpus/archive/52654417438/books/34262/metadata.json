@@ -1,0 +1,15 @@
+{
+  "id": "34262",
+  "title": "Octavia, the Octoroon",
+  "authors": "Lee, J. F.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34262.rdf",
+  "rights_sha256": "20d4c27c188acba7edd2ad2bc4e4de4d26fbfba36cb66b61adb963a83cfb7769",
+  "url": "https://www.gutenberg.org/cache/epub/34262/pg34262.txt",
+  "sha256": "90fb41fee6105964c56af6cfa07324f8ecc7f0febbd4c075b20b7b0ece3b1ff2",
+  "words": 22337,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

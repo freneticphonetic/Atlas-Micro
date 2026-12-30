@@ -1,0 +1,15 @@
+{
+  "id": "8499",
+  "title": "Plays: the Father; Countess Julie; the Outlaw; the Stronger",
+  "authors": "Strindberg, August, 1849-1912; Oland, Edith, 1878-1968 [Translator]; Oland, Warner, 1880-1938 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8499.rdf",
+  "rights_sha256": "dcae04355f2115df337878983812c94ca7b07e3fd15e0d68ddab48176c20f5d3",
+  "url": "https://www.gutenberg.org/cache/epub/8499/pg8499.txt",
+  "sha256": "a077080df3c1d2be154457a0a8b8dbcd9b79193bcf29cdf93244c8ebaa0b72b6",
+  "words": 41899,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "76243",
+  "title": "\u00c6sop's fables in words of one syllable",
+  "authors": "Aikin, Lucy, 1781-1864; Aesop, 621? BCE-565? BCE",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76243.rdf",
+  "rights_sha256": "726b1bb389bdba95c9974f335e598c6eaa8bd70ae13897326efcabe9fa02edca",
+  "url": "https://www.gutenberg.org/cache/epub/76243/pg76243.txt",
+  "sha256": "ba67c614744aae51c4d82670ae7eb3dbd88138996fdf0f35b2b08f019328ef6e",
+  "words": 19978,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

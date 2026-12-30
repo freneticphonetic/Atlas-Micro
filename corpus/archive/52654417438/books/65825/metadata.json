@@ -1,0 +1,15 @@
+{
+  "id": "65825",
+  "title": "Marching Sands",
+  "authors": "Lamb, Harold, 1892-1962",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65825.rdf",
+  "rights_sha256": "b5f2972d2e4b1a22eda1e5a3d1d799a04d0dff2100473eee740798abb84fda84",
+  "url": "https://www.gutenberg.org/cache/epub/65825/pg65825.txt",
+  "sha256": "f5b0a5bf502e40dc0b5c25d830477646de014fa63c0d69599aabc8b4dc95aee6",
+  "words": 65150,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

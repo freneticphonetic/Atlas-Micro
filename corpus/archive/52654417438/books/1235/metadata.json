@@ -1,0 +1,15 @@
+{
+  "id": "1235",
+  "title": "Captain Fracasse",
+  "authors": "Gautier, Th\u00e9ophile, 1811-1872",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1235.rdf",
+  "rights_sha256": "d8755d8787400d9d39736561fc17b79d3f5c4f22908036817390c0fb9eab4475",
+  "url": "https://www.gutenberg.org/cache/epub/1235/pg1235.txt",
+  "sha256": "3ded309720db6ed28812e3e29c7a102e739906c15d33a03dd8ac05de20ebced1",
+  "words": 159108,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

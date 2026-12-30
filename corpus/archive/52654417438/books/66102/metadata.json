@@ -1,0 +1,15 @@
+{
+  "id": "66102",
+  "title": "The Girl's Own Paper, Vol. XX, No. 1018, July 1, 1899",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66102.rdf",
+  "rights_sha256": "78ff9704334e795206b35b0e393a15f25c0af0abe07c9924efe8664f6a937c40",
+  "url": "https://www.gutenberg.org/cache/epub/66102/pg66102.txt",
+  "sha256": "78de2070f5b708d6bb9ba78f18d008bb59ee975a01cef400e02efbd0bf46a169",
+  "words": 18082,
+  "dialogue_pairs": 1,
+  "split": "validation"
+}

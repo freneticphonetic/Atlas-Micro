@@ -1,0 +1,15 @@
+{
+  "id": "77788",
+  "title": "The eyes of Max Carrados",
+  "authors": "Bramah, Ernest, 1868-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77788.rdf",
+  "rights_sha256": "c5f6ba3bab19cd0fabb4b7303a45ee48a0e9f7d3161c4f58f5fdead1f19528fb",
+  "url": "https://www.gutenberg.org/cache/epub/77788/pg77788.txt",
+  "sha256": "fd77309dec1ac95b59808a6d85004e7875cf8f366f7b10069296c3cc1095c782",
+  "words": 93974,
+  "dialogue_pairs": 161,
+  "split": "train"
+}

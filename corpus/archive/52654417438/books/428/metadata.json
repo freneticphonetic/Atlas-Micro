@@ -1,0 +1,15 @@
+{
+  "id": "428",
+  "title": "Frivolous Cupid",
+  "authors": "Hope, Anthony, 1863-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/428.rdf",
+  "rights_sha256": "0afe79c15e8a61ccf431fd505b3a912931adb7cc326b8bd9f25e5c8ae6bf45f5",
+  "url": "https://www.gutenberg.org/cache/epub/428/pg428.txt",
+  "sha256": "af038f6364c6236a1d9e5f67340c9fa384aa5087d972a102496e1974c2bd4928",
+  "words": 30354,
+  "dialogue_pairs": 144,
+  "split": "train"
+}

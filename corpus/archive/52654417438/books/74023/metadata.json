@@ -1,0 +1,15 @@
+{
+  "id": "74023",
+  "title": "A notched gun",
+  "authors": "Coburn, Walt, 1889-1971",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74023.rdf",
+  "rights_sha256": "2f8b5bcaf3d83c7885b3d85ec251e96bedadfccdbe78dfe18806808263c904ae",
+  "url": "https://www.gutenberg.org/cache/epub/74023/pg74023.txt",
+  "sha256": "99b5f2b11a908ece2222827cd9914da82e336b2b64bdbf84bffb598742320c9c",
+  "words": 3771,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

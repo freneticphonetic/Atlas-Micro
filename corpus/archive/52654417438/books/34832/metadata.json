@@ -1,0 +1,15 @@
+{
+  "id": "34832",
+  "title": "Voice from the Cave",
+  "authors": "Wirt, Mildred A. (Mildred Augustine), 1905-2002",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34832.rdf",
+  "rights_sha256": "c654030a986d58252aeae578ee6707274ebb77f2cffa03dff5c935df79139944",
+  "url": "https://www.gutenberg.org/cache/epub/34832/pg34832.txt",
+  "sha256": "1873d40c06174153e258fd1591333bc6597345033b04c5698f08d340ccca3509",
+  "words": 38149,
+  "dialogue_pairs": 137,
+  "split": "train"
+}

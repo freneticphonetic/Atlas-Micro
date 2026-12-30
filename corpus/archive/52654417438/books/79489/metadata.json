@@ -1,0 +1,15 @@
+{
+  "id": "79489",
+  "title": "The grandmothers",
+  "authors": "Wescott, Glenway, 1901-1987",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79489.rdf",
+  "rights_sha256": "0c2b52a05c7f06e48977d2e044ce7f63cce3d7f38d783772232b2a2725c5a66c",
+  "url": "https://www.gutenberg.org/cache/epub/79489/pg79489.txt",
+  "sha256": "c23d9a7a0c5042d97e3b446d835f90870e630697580af3cf7c022a54f5bd041c",
+  "words": 104661,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

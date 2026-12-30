@@ -1,0 +1,15 @@
+{
+  "id": "56583",
+  "title": "Patty in the City",
+  "authors": "Wells, Carolyn, 1862-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56583.rdf",
+  "rights_sha256": "5e0fdc7c24e3259219a5a73b501e488fd1451732f96dce58a04c5737db74b184",
+  "url": "https://www.gutenberg.org/cache/epub/56583/pg56583.txt",
+  "sha256": "bf6a27d19f92477cdf563c86a181a9b830b7b3e375131e0e9b8b8b7d69ec5fe5",
+  "words": 51782,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

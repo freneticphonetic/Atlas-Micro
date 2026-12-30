@@ -1,0 +1,15 @@
+{
+  "id": "77981",
+  "title": "What's life worth?",
+  "authors": "Perry, Clay, 1887-1961",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77981.rdf",
+  "rights_sha256": "6a278ec6fcb4b1a120256b5d55ba50f6735c3743f09ba86639f73bdca277834d",
+  "url": "https://www.gutenberg.org/cache/epub/77981/pg77981.txt",
+  "sha256": "c3c60ac92babfee4a9cc2f0f61533d5835f718bc2069b186a840a769881b532f",
+  "words": 5923,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

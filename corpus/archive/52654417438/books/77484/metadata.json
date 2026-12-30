@@ -1,0 +1,15 @@
+{
+  "id": "77484",
+  "title": "The isle of lies",
+  "authors": "Shiel, M. P. (Matthew Phipps), 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77484.rdf",
+  "rights_sha256": "cc040553a0d2f00914d7d104cd8a3ace14f051b22d69c22695eacb6c78e5a478",
+  "url": "https://www.gutenberg.org/cache/epub/77484/pg77484.txt",
+  "sha256": "89b134f43f2c5bf86ab893dd8397703ca020b0508bc6606c863f4a8eaf201f78",
+  "words": 74815,
+  "dialogue_pairs": 103,
+  "split": "validation"
+}

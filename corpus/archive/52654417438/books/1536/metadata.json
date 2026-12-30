@@ -1,0 +1,15 @@
+{
+  "id": "1536",
+  "title": "Timon of Athens",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1536.rdf",
+  "rights_sha256": "4ecb56d2357755cbfc141ca13aabae8c2a80476d9f3ae4c2538ceea0274b1f28",
+  "url": "https://www.gutenberg.org/cache/epub/1536/pg1536.txt",
+  "sha256": "0b7c8894077d7cdc874df678186f8bc38ff925e03fb7aed6740072e926984fb1",
+  "words": 19840,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

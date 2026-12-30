@@ -1,0 +1,15 @@
+{
+  "id": "15465",
+  "title": "Parisian Points of View",
+  "authors": "Hal\u00e9vy, Ludovic, 1834-1908; Matthews, Brander, 1852-1929 [Commentator]; Matthews, Edith Virginia Brander [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15465.rdf",
+  "rights_sha256": "2c2f8238f941e52d1588d3de0c4e02b92b21ce6fe2c180d9251f3a8b814e2251",
+  "url": "https://www.gutenberg.org/cache/epub/15465/pg15465.txt",
+  "sha256": "fdfa7bc51d8ab11ed0daad8ddbd25db1b6af590d5b90f0e43312b76187d38753",
+  "words": 38233,
+  "dialogue_pairs": 96,
+  "split": "train"
+}

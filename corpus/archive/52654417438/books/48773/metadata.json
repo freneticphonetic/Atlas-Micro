@@ -1,0 +1,15 @@
+{
+  "id": "48773",
+  "title": "Calvary: A Novel",
+  "authors": "Mirbeau, Octave, 1848-1917; Rich, Louis [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48773.rdf",
+  "rights_sha256": "dd892188c0e1f0b4366c93371038d6d116a9d446c83b7493568f05b00489708e",
+  "url": "https://www.gutenberg.org/cache/epub/48773/pg48773.txt",
+  "sha256": "f806a24a1502d52d65aee4935add367e2801cc21258fc4a7af4b0f47a1a3d049",
+  "words": 80350,
+  "dialogue_pairs": 102,
+  "split": "train"
+}

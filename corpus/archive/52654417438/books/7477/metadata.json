@@ -1,0 +1,15 @@
+{
+  "id": "7477",
+  "title": "The Book of Wonder",
+  "authors": "Dunsany, Lord, 1878-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7477.rdf",
+  "rights_sha256": "0656b6550a830b1c93c701b3d17afaafe8ab5af06a965611c471bcec2754461f",
+  "url": "https://www.gutenberg.org/cache/epub/7477/pg7477.txt",
+  "sha256": "8197fc3e8dcfcb982e86b0b8d882bac29b89ea5344d679dfd3592c5bfd729cf2",
+  "words": 22854,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6148",
+  "title": "Narrative and Miscellaneous Papers",
+  "authors": "De Quincey, Thomas, 1785-1859",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6148.rdf",
+  "rights_sha256": "5db54d632874fef776cdfb7cd400edd89706ad050df31383e10fbb99ed87309a",
+  "url": "https://www.gutenberg.org/cache/epub/6148/pg6148.txt",
+  "sha256": "c6fe3130345296ad56310da57c5fcf667681e822c78fcdcea8663c8d5d824540",
+  "words": 159710,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

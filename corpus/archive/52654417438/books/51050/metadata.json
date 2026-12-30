@@ -1,0 +1,15 @@
+{
+  "id": "51050",
+  "title": "Man's Best Friend",
+  "authors": "Smith, Evelyn E., 1922-2000; Hunter, Mel, 1927-2004 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51050.rdf",
+  "rights_sha256": "4ba727a492615d72cd5409982882c6e8e927cfd4a6f1b18c84cd3f6623cda30a",
+  "url": "https://www.gutenberg.org/cache/epub/51050/pg51050.txt",
+  "sha256": "d9891350db310e6fab2b59e7fc633589f9cf08f6305ac8fecc60fbf4bcb2bc16",
+  "words": 3780,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

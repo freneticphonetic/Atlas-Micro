@@ -1,0 +1,15 @@
+{
+  "id": "37985",
+  "title": "A Literary History of the Arabs",
+  "authors": "Nicholson, Reynold Alleyne, 1868-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37985.rdf",
+  "rights_sha256": "31f975924d06a5a0fc11c95fe2d3e3bb39e452f8f0e33d097b158c023e85d353",
+  "url": "https://www.gutenberg.org/cache/epub/37985/pg37985.txt",
+  "sha256": "f223264a5da3ffa50015583e113256637417631713415fbe7f61b161ea70dbd5",
+  "words": 185554,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

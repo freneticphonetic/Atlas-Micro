@@ -1,0 +1,15 @@
+{
+  "id": "58558",
+  "title": "Christmas at Thompson Hall",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58558.rdf",
+  "rights_sha256": "99e4329c435cdae73932681812548227397e3ba7b08ddec78c052549c5e35332",
+  "url": "https://www.gutenberg.org/cache/epub/58558/pg58558.txt",
+  "sha256": "5332146ef850fba66784ba030d0ba868967a4b212ffa9382b4fea0dc2239de04",
+  "words": 16320,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "32726",
+  "title": "Death of a B.E.M.",
+  "authors": "Livingston, Berkeley, 1909-1975",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32726.rdf",
+  "rights_sha256": "6835e91b114778e139a5a0aafa1dcc4c0562e29c20bc62e138751bb923fd1cdb",
+  "url": "https://www.gutenberg.org/cache/epub/32726/pg32726.txt",
+  "sha256": "d7eafb0ea996473c0813f471ad08cddef003ba860737c6e6561b29b5b8728e88",
+  "words": 3904,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

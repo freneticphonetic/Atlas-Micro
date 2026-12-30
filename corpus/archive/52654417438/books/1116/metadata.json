@@ -1,0 +1,15 @@
+{
+  "id": "1116",
+  "title": "The Merry Wives of Windsor",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1116.rdf",
+  "rights_sha256": "5abdad785fdbe6dedeb0d58f8b8dc1b65aab3f813265e603558d709cdb7f3e79",
+  "url": "https://www.gutenberg.org/cache/epub/1116/pg1116.txt",
+  "sha256": "dbde3426d6b840957db1144cee5fbdf4e1841516063b48f6e08af86c7c15b158",
+  "words": 22948,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "7893",
+  "title": "Hide and Seek",
+  "authors": "Collins, Wilkie, 1824-1889",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7893.rdf",
+  "rights_sha256": "0046b1aea8793becd6d4d4e0405739abc86074d7ddf1f8d73f0b8f0c6e006cdb",
+  "url": "https://www.gutenberg.org/cache/epub/7893/pg7893.txt",
+  "sha256": "ab805bfc605f573b03453b4753c76a6077f7779bc62c8511c91b4930ee19a629",
+  "words": 158290,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

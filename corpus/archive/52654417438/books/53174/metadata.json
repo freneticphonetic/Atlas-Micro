@@ -1,0 +1,15 @@
+{
+  "id": "53174",
+  "title": "\u00c6schylos Tragedies and Fragments",
+  "authors": "Aeschylus, 526 BCE-457 BCE; Plumptre, E. H. (Edward Hayes), 1821-1891 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53174.rdf",
+  "rights_sha256": "3d72a13df9a8fe57ff2d5e898e9acb9b63249aa75d91bf12333a3af607b96d4a",
+  "url": "https://www.gutenberg.org/cache/epub/53174/pg53174.txt",
+  "sha256": "6d681a1b4e8f5b299303dde409b46e89017a63ae0954f6137576b26df76e1d6d",
+  "words": 103819,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

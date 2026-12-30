@@ -1,0 +1,15 @@
+{
+  "id": "483",
+  "title": "The Conquest of Canaan",
+  "authors": "Tarkington, Booth, 1869-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/483.rdf",
+  "rights_sha256": "7e47bb93841218d3eaecccfc16882d91212e6df86d066a6273fad4357c152173",
+  "url": "https://www.gutenberg.org/cache/epub/483/pg483.txt",
+  "sha256": "7f0e4a6ad1f5c4a769bb5c80da1f1bc6d9c6c149c647ce214d7e3f34649fde3b",
+  "words": 82460,
+  "dialogue_pairs": 143,
+  "split": "train"
+}

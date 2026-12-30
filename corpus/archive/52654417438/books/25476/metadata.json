@@ -1,0 +1,15 @@
+{
+  "id": "25476",
+  "title": "Golden Deeds\nStories from History",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25476.rdf",
+  "rights_sha256": "743ced8747a36c7659d45722086697df1f0bbcd21b1625ecc14f4777505ce545",
+  "url": "https://www.gutenberg.org/cache/epub/25476/pg25476.txt",
+  "sha256": "cdcbe5072f35c37a3d345be7ebbff3c3c4702c3554a639d3bca6f8a2c03fc921",
+  "words": 3756,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

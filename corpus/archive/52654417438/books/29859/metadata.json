@@ -1,0 +1,15 @@
+{
+  "id": "29859",
+  "title": "Dave Porter At Bear Camp; Or, The Wild Man of Mirror Lake",
+  "authors": "Stratemeyer, Edward, 1862-1930; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29859.rdf",
+  "rights_sha256": "95c413b3a2dfcda1725053cf208aaeb99aac0df827b479a7e2a3fd441236069c",
+  "url": "https://www.gutenberg.org/cache/epub/29859/pg29859.txt",
+  "sha256": "cc8e87aaed50b4af5ddfdf497626507f2cd646427f7684ec27c537f1928660aa",
+  "words": 65179,
+  "dialogue_pairs": 174,
+  "split": "train"
+}

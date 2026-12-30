@@ -1,0 +1,15 @@
+{
+  "id": "27860",
+  "title": "The Message",
+  "authors": "Dawson, A. J. (Alec John), 1872-1952; Brock, H. M. (Henry Matthew), 1875-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27860.rdf",
+  "rights_sha256": "9fa95ac9aeaf3f558312ab0f03e65119d30a86f492a90bc3cabd6e2db8cc6636",
+  "url": "https://www.gutenberg.org/cache/epub/27860/pg27860.txt",
+  "sha256": "24fef25ca00fbaf53155e6dce530eae20c6ef1a4f76cf84f8d30186b643c1bf5",
+  "words": 97351,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

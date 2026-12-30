@@ -1,0 +1,15 @@
+{
+  "id": "55780",
+  "title": "The Strife of the Sea",
+  "authors": "Hains, T. Jenkins (Thornton Jenkins), 1866-1953; Ashley, Clifford W. (Clifford Warren), 1881-1947 [Illustrator]; Aylward, W. J. (William James), 1875-1956 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55780.rdf",
+  "rights_sha256": "0e719b29818ce420fc894ec2119b997cf672df164f4a6a295cbb8d914f2e08dc",
+  "url": "https://www.gutenberg.org/cache/epub/55780/pg55780.txt",
+  "sha256": "e6fedabb5f07b58ad072653756bb7ada847600987a06202aad0ba01c679a3266",
+  "words": 52496,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

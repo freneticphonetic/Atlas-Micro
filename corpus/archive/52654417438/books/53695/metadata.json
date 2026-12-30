@@ -1,0 +1,15 @@
+{
+  "id": "53695",
+  "title": "Among the River Pirates: A Skippy Dare Mystery Story",
+  "authors": "Fitzhugh, Percy Keese, 1876-1950; Fogel, Seymour, 1911-1984 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53695.rdf",
+  "rights_sha256": "54c5eafa50d93568bdb6f68711ce50c47c3af4899808e0340241c1cbedc7485f",
+  "url": "https://www.gutenberg.org/cache/epub/53695/pg53695.txt",
+  "sha256": "73c120c70bd47903dfb6fd01a96962d40d1a059f80961c68af93e0a7f88a071b",
+  "words": 38308,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

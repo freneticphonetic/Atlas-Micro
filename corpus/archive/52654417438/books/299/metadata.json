@@ -1,0 +1,15 @@
+{
+  "id": "299",
+  "title": "Tales from Two Hemispheres",
+  "authors": "Boyesen, Hjalmar Hjorth, 1848-1895",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/299.rdf",
+  "rights_sha256": "f2d6c377ad28fe09de487b421f9d2a8d55d3606ad0173f07d0a8d2fe585ca24d",
+  "url": "https://www.gutenberg.org/cache/epub/299/pg299.txt",
+  "sha256": "5894cb49c3199b96dae7552db9dfa802b85b12ae2fd5d65ab47f2c784e36bb45",
+  "words": 56753,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

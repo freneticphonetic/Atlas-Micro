@@ -1,0 +1,15 @@
+{
+  "id": "40922",
+  "title": "Pietro Ghisleri",
+  "authors": "Crawford, F. Marion (Francis Marion), 1854-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40922.rdf",
+  "rights_sha256": "4fb0fa8ed91b8991595b66b45d27185a516f2a573d8e664fcebe9260f4021c0b",
+  "url": "https://www.gutenberg.org/cache/epub/40922/pg40922.txt",
+  "sha256": "1e5a188a05c4bc1595ee0484f56b3b77e4ad5df790e30ff9d241a1774aea863f",
+  "words": 153243,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

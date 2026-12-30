@@ -1,0 +1,15 @@
+{
+  "id": "16674",
+  "title": "The Pride of Palomar",
+  "authors": "Kyne, Peter B. (Peter Bernard), 1880-1957; Ballinger, Harry Russell, 1892-1993 [Illustrator]; Cornwell, Dean, 1892-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16674.rdf",
+  "rights_sha256": "f63b1e25ceeb213d119c17e6d2d3abf94f299200366e9433088e63f88aea8562",
+  "url": "https://www.gutenberg.org/cache/epub/16674/pg16674.txt",
+  "sha256": "c25845f1b3354b68059361e56b367286d5bee7402647f6b056a9f69559e5d786",
+  "words": 97241,
+  "dialogue_pairs": 127,
+  "split": "train"
+}

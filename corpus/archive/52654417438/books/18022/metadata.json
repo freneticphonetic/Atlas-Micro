@@ -1,0 +1,15 @@
+{
+  "id": "18022",
+  "title": "Betty at Fort Blizzard",
+  "authors": "Seawell, Molly Elliot, 1860-1916; Frederick, Edmund, 1870-1949 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18022.rdf",
+  "rights_sha256": "1a948fa54a918c1a11451d975f543239faeb334c8a5a25c3885ce98f62cde33c",
+  "url": "https://www.gutenberg.org/cache/epub/18022/pg18022.txt",
+  "sha256": "c6f216f45a020a192c42f95b2d2073ab9ffbdd2afcc783e92d09bc9c29b29a0f",
+  "words": 43551,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

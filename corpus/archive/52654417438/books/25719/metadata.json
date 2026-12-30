@@ -1,0 +1,15 @@
+{
+  "id": "25719",
+  "title": "The Privateer's-Man, One hundred Years Ago",
+  "authors": "Marryat, Frederick, 1792-1848",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25719.rdf",
+  "rights_sha256": "b97b1ea6d7408f6ca90d993222bb007dd05d72c1725e8b42c7f6446a65eb2c02",
+  "url": "https://www.gutenberg.org/cache/epub/25719/pg25719.txt",
+  "sha256": "48220d975ec8b3aa3883da2cd8a1c19e85ad22913bf7f9a08f3147c390c8346d",
+  "words": 120174,
+  "dialogue_pairs": 60,
+  "split": "train"
+}

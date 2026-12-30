@@ -1,0 +1,15 @@
+{
+  "id": "21043",
+  "title": "Reginald Cruden\nA Tale of City Life",
+  "authors": "Reed, Talbot Baines, 1852-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21043.rdf",
+  "rights_sha256": "675d19cf1d648c628a4a3214268d52cd4399b0b7f391a7718f5f490cdc15cfa8",
+  "url": "https://www.gutenberg.org/cache/epub/21043/pg21043.txt",
+  "sha256": "8ddb9d26bde233fdb2faa2628b6e1be37cd9dcfc4bb1518d88c5ced9ed5a5ae3",
+  "words": 90722,
+  "dialogue_pairs": 194,
+  "split": "train"
+}

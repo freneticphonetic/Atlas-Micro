@@ -1,0 +1,15 @@
+{
+  "id": "34466",
+  "title": "Rescue Dog of the High Pass",
+  "authors": "Kjelgaard, Jim, 1910-1959; Shenton, Edward, 1895-1977 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34466.rdf",
+  "rights_sha256": "63978cbf172968bed5c5db9d41c6b38a8edf07e12fb788074cdf66bd90758b70",
+  "url": "https://www.gutenberg.org/cache/epub/34466/pg34466.txt",
+  "sha256": "4f7c4e8e404b9671e64d096d3172107ddb8a21fc04b7c096d20a986de4e4d22c",
+  "words": 24244,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

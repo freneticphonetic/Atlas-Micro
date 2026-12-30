@@ -1,0 +1,15 @@
+{
+  "id": "53306",
+  "title": "Little Prudy's Captain Horace",
+  "authors": "May, Sophie, 1833-1906",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53306.rdf",
+  "rights_sha256": "b1d487b76114719fcb664d01336032f67cec07a151daa1a83c1d242c97bca4f4",
+  "url": "https://www.gutenberg.org/cache/epub/53306/pg53306.txt",
+  "sha256": "160b0322d49b73e8332bd0b8b5f297d2ea0b5139ae28222d3604bae8ae36a4fb",
+  "words": 23745,
+  "dialogue_pairs": 42,
+  "split": "train"
+}

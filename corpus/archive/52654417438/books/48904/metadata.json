@@ -1,0 +1,15 @@
+{
+  "id": "48904",
+  "title": "Arthur Brown, The Young Captain",
+  "authors": "Kellogg, Elijah, 1813-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48904.rdf",
+  "rights_sha256": "aa50d36ed5373b92b3467995684d3ef2c86d72776703a636347daee6061b4eef",
+  "url": "https://www.gutenberg.org/cache/epub/48904/pg48904.txt",
+  "sha256": "ab894bbcece74f6fef6d6a42db8ea7bdfbb06254412b3eaf51a39970ab1ada41",
+  "words": 60246,
+  "dialogue_pairs": 133,
+  "split": "train"
+}

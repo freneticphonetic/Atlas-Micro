@@ -1,0 +1,15 @@
+{
+  "id": "1685",
+  "title": "The Mystery of the Yellow Room",
+  "authors": "Leroux, Gaston, 1868-1927; Simont [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1685.rdf",
+  "rights_sha256": "88a740ce32c2241e1dea5af41840dfa4c946ecc789cbd26b3ea47f790f226fb3",
+  "url": "https://www.gutenberg.org/cache/epub/1685/pg1685.txt",
+  "sha256": "2f2256256f6e49e6ac3d51347178f4a7fa26d8ad4677763cb3bae293b8ce40b5",
+  "words": 74094,
+  "dialogue_pairs": 159,
+  "split": "train"
+}

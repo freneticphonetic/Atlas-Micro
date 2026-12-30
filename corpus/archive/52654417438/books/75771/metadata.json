@@ -1,0 +1,15 @@
+{
+  "id": "75771",
+  "title": "The Faa's revenge, and other tales",
+  "authors": "Wilson, John Mackay, 1804-1835; Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75771.rdf",
+  "rights_sha256": "dbf2245b3fbad00da3fc7d4d6ed19cac74885c98d17b9d49d8b96d9bfbc4c204",
+  "url": "https://www.gutenberg.org/cache/epub/75771/pg75771.txt",
+  "sha256": "33286227a5ac6d24440efff20d940ff3d1a293954764d6e9b8b904fedce19996",
+  "words": 73410,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

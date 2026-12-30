@@ -1,0 +1,15 @@
+{
+  "id": "60885",
+  "title": "The Fair Rewards",
+  "authors": "Beer, Thomas, 1889-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60885.rdf",
+  "rights_sha256": "7af77eecb13d8a237abdcb791ba6fae53cb4717507414e7690445312cf14df66",
+  "url": "https://www.gutenberg.org/cache/epub/60885/pg60885.txt",
+  "sha256": "f507423ab6619477be7b3016f66bc21a5230a5392ea99c637dc459b2ce1b7a28",
+  "words": 61008,
+  "dialogue_pairs": 115,
+  "split": "train"
+}

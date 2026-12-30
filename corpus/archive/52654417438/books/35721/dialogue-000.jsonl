@@ -1,0 +1,3 @@
+{"prompt": "You wander about with a book in your hands; are you making plans?", "response": "Yes, the plan of an overture to _King Lear_.", "book": "35721", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, the plan of an overture to _King Lear_.", "response": "Who is this King Lear?", "book": "35721", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is this King Lear?", "response": "A wretched old English king,", "book": "35721", "split": "train", "quality": "heuristic"}

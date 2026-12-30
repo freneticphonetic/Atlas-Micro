@@ -1,0 +1,15 @@
+{
+  "id": "74222",
+  "title": "Demian",
+  "authors": "Hesse, Hermann, 1877-1962",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74222.rdf",
+  "rights_sha256": "1b850fc5ec7afedcd1e50e1cebeea25f8302ab3475c915e2d6b391e27152343c",
+  "url": "https://www.gutenberg.org/cache/epub/74222/pg74222.txt",
+  "sha256": "14581b562dd795490be49749fdd46be4964a06e948412c37e9f5e442dbaf0c7f",
+  "words": 52740,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

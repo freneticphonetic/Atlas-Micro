@@ -1,0 +1,15 @@
+{
+  "id": "34401",
+  "title": "The Pace That Kills: A Chronicle",
+  "authors": "Saltus, Edgar, 1855-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34401.rdf",
+  "rights_sha256": "39c509f63bb8d0c2bc02d9fbd1fde50171dff00ac39906d01ca2d69423a9004b",
+  "url": "https://www.gutenberg.org/cache/epub/34401/pg34401.txt",
+  "sha256": "3571da3aeb9335c482872c72e62f84df17507693cf4e968c1cada0babfea07cc",
+  "words": 33254,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

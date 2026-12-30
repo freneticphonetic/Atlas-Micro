@@ -1,0 +1,15 @@
+{
+  "id": "39237",
+  "title": "The Conquest: The Story of a Negro Pioneer",
+  "authors": "Micheaux, Oscar, 1884-1951",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39237.rdf",
+  "rights_sha256": "c9b99b55df03eb4f81b11e5928a107df471c90e22b05cf89f455a4f5734f1876",
+  "url": "https://www.gutenberg.org/cache/epub/39237/pg39237.txt",
+  "sha256": "f57fb65558cd71137ff297b4e83be358f67b339367ccd43411e885ca4cba200a",
+  "words": 81970,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

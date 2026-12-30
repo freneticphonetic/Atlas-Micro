@@ -1,0 +1,15 @@
+{
+  "id": "18185",
+  "title": "The Danger Mark",
+  "authors": "Chambers, Robert W. (Robert William), 1865-1933; Wenzell, A. B. (Albert Beck), 1864-1917 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18185.rdf",
+  "rights_sha256": "cbf5fe8551cfd0f87beaab7157acc90b2b27df8c1f4c3da906a757f1eb30e3ab",
+  "url": "https://www.gutenberg.org/cache/epub/18185/pg18185.txt",
+  "sha256": "da58add04125d46b2216ae97c8560defe130855a7f1ee371f5e7171b44ed8ecf",
+  "words": 126925,
+  "dialogue_pairs": 558,
+  "split": "train"
+}

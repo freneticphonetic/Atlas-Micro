@@ -1,0 +1,15 @@
+{
+  "id": "47901",
+  "title": "Motor Matt's Air Ship; or, The Rival Inventors",
+  "authors": "Matthews, Stanley R.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47901.rdf",
+  "rights_sha256": "6ae06396b0f1e56916e53b49729950e74714bffb6e85242257b06c7392716465",
+  "url": "https://www.gutenberg.org/cache/epub/47901/pg47901.txt",
+  "sha256": "0dba24c1482facb074903d8136a062b62b36490ea520e199aa70428d985e3bb5",
+  "words": 33716,
+  "dialogue_pairs": 61,
+  "split": "train"
+}

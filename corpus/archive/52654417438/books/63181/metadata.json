@@ -1,0 +1,15 @@
+{
+  "id": "63181",
+  "title": "A Japanese Nightingale",
+  "authors": "Watanna, Onoto, 1875-1954; Yeto, Genjiro, 1867-1924 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63181.rdf",
+  "rights_sha256": "66cb6a0e839a36f13d7b47857d7c8db7f82c5663e3d3a3a106b2645be4f24463",
+  "url": "https://www.gutenberg.org/cache/epub/63181/pg63181.txt",
+  "sha256": "55c1179fe456d7815215b217be83305418e40fc347ecfc296f9913fb3aa00e38",
+  "words": 32708,
+  "dialogue_pairs": 96,
+  "split": "train"
+}

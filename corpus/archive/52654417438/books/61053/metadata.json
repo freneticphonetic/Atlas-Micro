@@ -1,0 +1,15 @@
+{
+  "id": "61053",
+  "title": "Tolliver's Orbit",
+  "authors": "Fyfe, H. B. (Horace Bowne), 1918-1997; Bernklau [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61053.rdf",
+  "rights_sha256": "c29f0394005d021a275ff98b8bba21c0ed6f57c3cb154b3b549e061b4dba90b5",
+  "url": "https://www.gutenberg.org/cache/epub/61053/pg61053.txt",
+  "sha256": "08d8bc43d97268f70e3e945e6a30b748072cef62aef5d5e7024927db6a26b4f5",
+  "words": 4919,
+  "dialogue_pairs": 9,
+  "split": "validation"
+}

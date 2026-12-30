@@ -1,0 +1,15 @@
+{
+  "id": "79459",
+  "title": "Midst granite hills",
+  "authors": "Thorne, Eglanton, 1852-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79459.rdf",
+  "rights_sha256": "2d9fb576d9e06c182a76c913a8fa2180847a77367e2c7e5903546d1600f49f38",
+  "url": "https://www.gutenberg.org/cache/epub/79459/pg79459.txt",
+  "sha256": "58b65c746808f3465ea9b4e58209817809946ee60aefc709a8d90bb34c4d005d",
+  "words": 13452,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

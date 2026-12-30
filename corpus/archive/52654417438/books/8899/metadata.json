@@ -1,0 +1,15 @@
+{
+  "id": "8899",
+  "title": "Three Weeks",
+  "authors": "Glyn, Elinor, 1864-1943",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8899.rdf",
+  "rights_sha256": "8084c08cdf1325d592b3eeb7018ebd54926cf10616ace14ec9bfd3074af35418",
+  "url": "https://www.gutenberg.org/cache/epub/8899/pg8899.txt",
+  "sha256": "65240eeb32bac5e74beed42d6b0d3665d9bb94978199c69616a85c25689b47c4",
+  "words": 52186,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

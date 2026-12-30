@@ -1,0 +1,15 @@
+{
+  "id": "25620",
+  "title": "Asiatic Breezes; Or, Students on The Wing",
+  "authors": "Optic, Oliver, 1822-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25620.rdf",
+  "rights_sha256": "858608eda267a36edd6e180becffa811b230f7ca941e6e446faaab8563b94a89",
+  "url": "https://www.gutenberg.org/cache/epub/25620/pg25620.txt",
+  "sha256": "be5ba522e6edc5695dbf82a5c83c70f3b3dc4b715808117f3bd7935d920a0e9e",
+  "words": 87596,
+  "dialogue_pairs": 90,
+  "split": "train"
+}

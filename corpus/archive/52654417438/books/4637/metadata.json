@@ -1,0 +1,15 @@
+{
+  "id": "4637",
+  "title": "Angel Island",
+  "authors": "Gillmore, Inez Haynes, 1873-1970",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4637.rdf",
+  "rights_sha256": "cdae10b80c8bbf9e8bb3c85a7b9191a292a74ec6cdb4931ad9b94e36dff4d04f",
+  "url": "https://www.gutenberg.org/cache/epub/4637/pg4637.txt",
+  "sha256": "4bbd386500dfa555e1646167cc8f7b21f36772f3ab9757f9b07f7f8eaa148120",
+  "words": 61286,
+  "dialogue_pairs": 63,
+  "split": "train"
+}

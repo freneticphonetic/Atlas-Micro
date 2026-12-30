@@ -1,0 +1,15 @@
+{
+  "id": "20212",
+  "title": "Police Your Planet",
+  "authors": "Del Rey, Lester, 1915-1993",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20212.rdf",
+  "rights_sha256": "216ff7ee5836145402cf1391b8721d6784f84ec277c7afea7acc2c73a70e7da3",
+  "url": "https://www.gutenberg.org/cache/epub/20212/pg20212.txt",
+  "sha256": "b02b9da7b44adda3362bcb081c0b21bb21fbf772676da48b37d956d33b409fce",
+  "words": 44982,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

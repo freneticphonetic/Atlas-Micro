@@ -1,0 +1,15 @@
+{
+  "id": "69350",
+  "title": "The vanishers",
+  "authors": "Burks, Arthur J., 1898-1974",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69350.rdf",
+  "rights_sha256": "334d71c29f279aaf24f6b16929bfd995a990ff923c65e4a262faee01661721e5",
+  "url": "https://www.gutenberg.org/cache/epub/69350/pg69350.txt",
+  "sha256": "217cf323efff1beb6b8f6013bf698ca4f79c4d4f98cee0e399555c4f377a0303",
+  "words": 11320,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "38312",
+  "title": "The Mansion",
+  "authors": "Van Dyke, Henry, 1852-1933; Elliott, Elizabeth Shippen Green, 1871-1954 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38312.rdf",
+  "rights_sha256": "5f4959a68f78a62c13efdfada944dc0fa9df897e8d41bd1b4bb1560b1b2e95f6",
+  "url": "https://www.gutenberg.org/cache/epub/38312/pg38312.txt",
+  "sha256": "27c523caef674bc30e29de27ffdc669ef746f3b9ea97b072830386a426329334",
+  "words": 8849,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "20176",
+  "title": "The Drone\nA Play in Three Acts",
+  "authors": "Mayne, Rutherford, 1878-1967",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20176.rdf",
+  "rights_sha256": "3d8ec67823c4368859b9dc17afa33fddd843b799a67752017cdddb47c2d59001",
+  "url": "https://www.gutenberg.org/cache/epub/20176/pg20176.txt",
+  "sha256": "4bf39275e7d77b91b675d9348741953fb9893210a887d36eb394b494973de901",
+  "words": 20470,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

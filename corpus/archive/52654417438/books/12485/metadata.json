@@ -1,0 +1,15 @@
+{
+  "id": "12485",
+  "title": "The Three Brides",
+  "authors": "Yonge, Charlotte M. (Charlotte Mary), 1823-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12485.rdf",
+  "rights_sha256": "86f6e1f6b451cbd157ea25c14ce82cf785d53393ef35b9662daeaa078b36a30a",
+  "url": "https://www.gutenberg.org/cache/epub/12485/pg12485.txt",
+  "sha256": "0b4024ee3566c4395e116f8ab3daa323900c72ef02423ea19cdd22aa3ba1b63e",
+  "words": 160764,
+  "dialogue_pairs": 333,
+  "split": "train"
+}

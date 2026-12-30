@@ -1,0 +1,15 @@
+{
+  "id": "14731",
+  "title": "Hatchie, the Guardian Slave; or, The Heiress of Bellevue\r\nA Tale of the Mississippi and the South-west",
+  "authors": "Optic, Oliver, 1822-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14731.rdf",
+  "rights_sha256": "ff03e5b422f207fd8bfed62e769e89f3bded44f1c0f2bc0db982d454e9712a69",
+  "url": "https://www.gutenberg.org/cache/epub/14731/pg14731.txt",
+  "sha256": "86d2aed7595a10599623e1ec75caf3626c856ca19eda45a658adff44dd217c66",
+  "words": 91118,
+  "dialogue_pairs": 251,
+  "split": "train"
+}

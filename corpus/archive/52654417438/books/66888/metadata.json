@@ -1,0 +1,15 @@
+{
+  "id": "66888",
+  "title": "A Merry Scout",
+  "authors": "Brett, Edna Payson; Riley, Garada Clark [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66888.rdf",
+  "rights_sha256": "08938c69083f36d35f7200ce124e94fcf187bbb50861a0b9ef77654c8d7dd955",
+  "url": "https://www.gutenberg.org/cache/epub/66888/pg66888.txt",
+  "sha256": "c18e0a33435270f7fc15ad15b70cb7dc7a37d5bae03149583c69cc2a6f1126b7",
+  "words": 7060,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

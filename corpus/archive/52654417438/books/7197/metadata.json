@@ -1,0 +1,15 @@
+{
+  "id": "7197",
+  "title": "The Adventures of Tom Sawyer, Part 5.",
+  "authors": "Twain, Mark, 1835-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7197.rdf",
+  "rights_sha256": "bd47539ca665ea7ed7b8b8ce1579783d6c839145964f4ef33b9b20b59f1832e2",
+  "url": "https://www.gutenberg.org/cache/epub/7197/pg7197.txt",
+  "sha256": "cfa3ec0abb5b1f25dd2423499874cf0e02111270cbbe7e17564586762399a844",
+  "words": 8517,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

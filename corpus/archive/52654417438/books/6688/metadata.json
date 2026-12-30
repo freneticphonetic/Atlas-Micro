@@ -1,0 +1,15 @@
+{
+  "id": "6688",
+  "title": "The Mill on the Floss",
+  "authors": "Eliot, George, 1819-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6688.rdf",
+  "rights_sha256": "025a63f3ce95bd4935b58fc824e2ca893d183f255e65c3e49f0bec261748a484",
+  "url": "https://www.gutenberg.org/cache/epub/6688/pg6688.txt",
+  "sha256": "6cd9e230aa05eb249e2c42630d051325cb865d9cf05902819a57177860d7947d",
+  "words": 206494,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "507",
+  "title": "Adam Bede",
+  "authors": "Eliot, George, 1819-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/507.rdf",
+  "rights_sha256": "ea7a23553e56df9934424d64f61a2a9f6b8ceae891d11957bedc0e1626012963",
+  "url": "https://www.gutenberg.org/cache/epub/507/pg507.txt",
+  "sha256": "be0e4681617825580f2f1bff1f04f477a9af2d49b9835bcb7d9ab9eb9ef3aecb",
+  "words": 214078,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

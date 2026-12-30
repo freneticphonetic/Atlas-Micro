@@ -1,0 +1,15 @@
+{
+  "id": "31134",
+  "title": "Stories by American Authors, Volume 7",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31134.rdf",
+  "rights_sha256": "98655028143fe1d3b702cec42d39a5cb89a11f99fb495d3a3f212b5e55b61499",
+  "url": "https://www.gutenberg.org/cache/epub/31134/pg31134.txt",
+  "sha256": "35a893b1c039aafb6e2497f8c1e1e872080330a3e31599f601ccce35c92a2151",
+  "words": 42532,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

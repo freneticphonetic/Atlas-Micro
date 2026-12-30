@@ -1,0 +1,15 @@
+{
+  "id": "64293",
+  "title": "Assignment in the Dawn",
+  "authors": "Walton, Bryce, 1918-1988; Hardison [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64293.rdf",
+  "rights_sha256": "419aafc6b0948f06c594fa01ec3154e8d8ba80ea8702bc1fc92955a9ddab1683",
+  "url": "https://www.gutenberg.org/cache/epub/64293/pg64293.txt",
+  "sha256": "96fcb0e877bc0dd469e497680c2b8cbdda028847233c9643d831ae3edbce7586",
+  "words": 5949,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

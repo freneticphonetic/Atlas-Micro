@@ -1,0 +1,15 @@
+{
+  "id": "77665",
+  "title": "The man who had spiders",
+  "authors": "Aycock, Roger D., 1914-2004; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77665.rdf",
+  "rights_sha256": "037096fe0020319e26f7b9d2d1a8f7ef7188d12c3726ac6c01f4602a066413d8",
+  "url": "https://www.gutenberg.org/cache/epub/77665/pg77665.txt",
+  "sha256": "d13636e5c0af2387820ec9e7703c25359fe244a30c8aaeda2a98e0a1ad7d503a",
+  "words": 3844,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

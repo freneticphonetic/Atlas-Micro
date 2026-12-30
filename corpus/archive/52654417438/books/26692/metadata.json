@@ -1,0 +1,15 @@
+{
+  "id": "26692",
+  "title": "A Daughter of Raasay: A Tale of the '45",
+  "authors": "Raine, William MacLeod, 1871-1954; Travis, Stuart, 1868-1942 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26692.rdf",
+  "rights_sha256": "7d59d4c4c10c943ede19da7b38a0e6364bd356e782c90c6bff09b508bfa57a22",
+  "url": "https://www.gutenberg.org/cache/epub/26692/pg26692.txt",
+  "sha256": "614c0d3c4c000473fbf1e6c7595313e2e6da20862749f74587fdedb458a7f39c",
+  "words": 68856,
+  "dialogue_pairs": 109,
+  "split": "train"
+}

@@ -1,0 +1,546 @@
+{"prompt": "Always!  Only yesterday he said, 'My future sister-in-law----'", "response": "Not 'future sister-in-law,' auntie.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That'll be all right, auntie.  Good-by!", "response": "Good-by!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-by!", "response": "Good-by, Aunt Margret!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-by, Aunt Margret!", "response": "Good-by, Thora!  And remember!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, Stephen, you'll never rear that boy,", "response": "Nonsense!  Why shouldn't I?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Nonsense!  Why shouldn't I?", "response": "Whom the gods love die young, you know.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Whom the gods love die young, you know.", "response": "That's only because they never grow old,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But Magnus is like my brother, Aunt Margret.", "response": "So much the easier to make him your husband, my honey.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "So much the easier to make him your husband, my honey.", "response": "But surely it's necessary to love one's husband, auntie.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "We can't both walk in one rut, you know.", "response": "You can catch me, then,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But I asked you myself, Thora.", "response": "That was when everything had been settled and arranged, Magnus.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I didn't know at that time, Magnus.", "response": "You didn't know, Thora?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't say that, Magnus,", "response": "Why not?  Better a sour truth than a sweet lie, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No.", "response": "You will always love her?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You will always love her?", "response": "Always,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Always,", "response": "You have counted the cost, all the consequences?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Will it?", "response": "I certainly think it will.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I certainly think it will.", "response": "But will it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But will it?", "response": "It will,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly I would.", "response": "You are sure of that?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Or to any other country, or any other woman?", "response": "That is not possible, Magnus.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That is not possible, Magnus.", "response": "But if it were possible?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But if it were possible?", "response": "I would not go,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing and nobody,", "response": "Then write that,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then write that,", "response": "Write it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm not afraid, but it's of no use writing it to Thora.", "response": "Why not?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "She told you that?", "response": "She did.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean that, Magnus?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "That you will give her back her word, and speak to her for me?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That you will give her back her word, and speak to her for me?", "response": "Write your letter,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Will that be right, Thora?", "response": "It may not be right to Oscar, perhaps, or to myself----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean that I must marry Oscar?", "response": "That depends upon whether you love him.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you love him?", "response": "Don't ask me that, Magnus.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I admire and esteem him, Magnus.", "response": "But do you love him?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But do you love him?", "response": "Everybody loves Oscar.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Everybody loves Oscar.", "response": "Do you love him, Thora?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But I have given my word to you, Magnus.", "response": "I give you back your word, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But I have told him it is impossible,", "response": "He asks you again, Thora.  Here is his letter,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He asks you again, Thora.  Here is his letter,", "response": "He gave it to you to deliver?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He gave it to you to deliver?", "response": "I asked for it.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I asked for it.", "response": "And you came to speak for him?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And you came to speak for him?", "response": "I came for myself as well.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I came for myself as well.", "response": "How good you are to me, Magnus!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "By giving me Oscar's letter,", "response": "What do you want with it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You wouldn't produce it to Oscar's injury?", "response": "Many a man sharpens his axe who never uses it,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Now you must answer it,", "response": "Not yet, not immediately,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He said so?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "You will break my heart, Magnus.  I don't know what to say to you.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You will break my heart, Magnus.  I don't know what to say to you.", "response": "Write,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Write,", "response": "I cannot.  You have driven everything out of my head.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I cannot.  You have driven everything out of my head.", "response": "Then write to my dictation: 'My dear Oscar'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then write to my dictation: 'My dear Oscar'----", "response": "'My dear Oscar'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'My dear Oscar'----", "response": "'I have received the letter you sent by Magnus'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'I have received the letter you sent by Magnus'----", "response": "'Sent by Magnus'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'Sent by Magnus'----", "response": "'And I reciprocate all you say'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'And I reciprocate all you say'----", "response": "'All you say'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'To come between us'----", "response": "'Magnus has given me back my word because I do not love him'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'Magnus has given me back my word because I do not love him'----", "response": "Must I say that, Magnus?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Must I say that, Magnus?", "response": "'And because he wishes to make me happy'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'And because he wishes to make me happy'----", "response": "I cannot, Magnus, I really cannot----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I cannot, Magnus, I really cannot----", "response": "Go on, Thora.  'Therefore, if he can satisfy my father and yours'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Go on, Thora.  'Therefore, if he can satisfy my father and yours'----", "response": "'My father and yours'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'My father and yours'----", "response": "'I will marry you when and where you please, because'----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'I will marry you when and where you please, because'----", "response": "'Because '----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'Because '----", "response": "'Because I love you with all my heart and soul and strength.'", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Sign it,", "response": "Address it,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Address it,", "response": "Seal it,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you going to do with it?", "response": "Deliver it myself,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I cannot trust you, Thora,", "response": "Give it me back!  Give it me!  Give it me!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Drinking?", "response": "Nonsense, Stephen!  Magnus does not drink,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He does, undoubtedly he does,", "response": "And if Thora will take me----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Not that exactly,", "response": "Good-by, Magnus!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-by, Magnus!", "response": "Good-by!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The young lady is in her cabin.", "response": "Which?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Which?", "response": "Second to the left.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Thora!", "response": "So it is you--really you?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you come alone?", "response": "Quite alone,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No carriages in this benighted country yet, I suppose?", "response": "No, but I've brought Silvertop to take you up,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, but I've brought Silvertop to take you up,", "response": "And what is there for you?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what is there for you?", "response": "Oh, I'll walk--I love walking.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But didn't you know him, Helga?  It was Magnus Stephenson,", "response": "Magnus?  Why didn't he speak, I wonder?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He's going to declare the poll.  Shall we wait?", "response": "It might be amusing,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How well they get along,", "response": "Trust them for that,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Wonderful, wasn't it?", "response": "Yes, wasn't it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Might they not?", "response": "But now Thora ought really to play her guitar,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, that's impossible.", "response": "Why impossible?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Why impossible?", "response": "Parliament--public duties--and so forth.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Business!", "response": "Then you object to business also?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It is such a pity,", "response": "Don't torture me, Helga,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't torture me, Helga,", "response": "But is there no way out of it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But is there no way out of it?", "response": "No, no, no!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, no, no!", "response": "No way at all, Oscar?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But he had to take up the business, you know.", "response": "Certainly he had--the best business in Iceland.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly he had--the best business in Iceland.", "response": "Helga seems to think it is a little beneath him, Aunt Margret.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Auntie,", "response": "Depends upon circumstances, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Clever?--a girl who can't darn a stocking or boil a potato!", "response": "But see how she can talk, auntie.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Isn't Helga beautiful, Aunt Margret?", "response": "Perhaps,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But what's the use?  Beauty fills the eye, but not the belly.", "response": "Auntie Margret, what plain things you say!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Thora!", "response": "I'm coming,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm coming,", "response": "What about the great surprise?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What about the great surprise?", "response": "Presently!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Whatever has come over her?", "response": "Don't you see?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't you see?", "response": "Why, no--what is it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, no--what is it?", "response": "How stupid these clever boys can he!  I could tell you in three words.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How stupid these clever boys can he!  I could tell you in three words.", "response": "Tell me, then--tell me.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Tell me, then--tell me.", "response": "Thora is jealous.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Thora is jealous.", "response": "You don't mean that?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And how are you getting on here?", "response": "I?  Oh--pretty well, I think.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I?  Oh--pretty well, I think.", "response": "You like the work?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I hear that Helga has come home,", "response": "Oh, yes, Helga has come home,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, yes, Helga has come home,", "response": "They say she is handsome.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Not yet?", "response": "Nothing definite, I mean--no precise date.  I don't know why, but----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Not ready?", "response": "I'm not going, I can't skate,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, if you really wish it,", "response": "Really, truly!  And I'll have tea ready for you at five o'clock.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you laughing at, Helga?", "response": "I don't know,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You couldn't!", "response": "I could!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Let us go home,", "response": "Take off my skates then,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And now let us have a dance to celebrate the happy event!", "response": "No, no, no,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oscar, who is to be best man?", "response": "Well, really, to tell you the truth, I hadn't--that is to say----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, really, to tell you the truth, I hadn't--that is to say----", "response": "Why not Magnus?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Thora!  Thora!  Well, I declare!  The girl is still sleeping!", "response": "On her wedding-day, too.  Thora!  Thora!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Let us talk of it to-morrow,", "response": "No, no, now,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Somebody outside wishes to see you, Thora.", "response": "Is it perhaps----?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it perhaps----?", "response": "Yes, dear,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What a magnificent rug!", "response": "Is it a good one?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, not a great deal.  I bought it in the Northlands.", "response": "Then it was to get this that you went there?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then it was to get this that you went there?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "In the winter, too--such a long, cold journey!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "In the winter, too--such a long, cold journey!", "response": "I am strong, Thora--I never feel the cold.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Will you?", "response": "Indeed I will.  But we are going south, you know.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Indeed I will.  But we are going south, you know.", "response": "I know.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I know.", "response": "To England and France--perhaps to Italy.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what do you think--Helga is going with us,", "response": "Helga!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Helga!", "response": "Didn't Anna tell you?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Didn't Anna tell you?", "response": "Is Helga to go with you to Italy?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And you have been doing that while we----", "response": "I wanted to do something for you, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I was so glad you were in the cathedral.", "response": "It was beautiful,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It was beautiful,", "response": "You have no feeling against Oscar now?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Helga, for mercy's sake, Helga!", "response": "Yes, dear, don't let us have an accident on our wedding-day.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What a day it has been!", "response": "Hasn't it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Hasn't it?", "response": "Well, I can always say I had a wonderful wedding-day, can't I?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Twenty-two, but one of the best of them is dead.", "response": "That's the way of it always.  Good night!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That's the way of it always.  Good night!", "response": "Good night!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Mother!", "response": "Well?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "Do you think she is so very happy?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you think she is so very happy?", "response": "Our Thora?  God knows, my son!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How plump she has grown!", "response": "She has certainly filled out on the trip,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "She has certainly filled out on the trip,", "response": "Hasn't she?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Hasn't she?", "response": "Nonsense!  Let us talk of something serious,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "An absolute hell if half one hears is true,", "response": "Well, yes--yes, that's so, too,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "After all I suppose you are glad to be back, Thora?", "response": "Very, very glad,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "There's something in what Helga says, certainly.", "response": "Then you, also, Oscar----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, Thora, how lucky you were not to marry Magnus!", "response": "Do you think so?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But what a time you've been away!", "response": "Haven't we?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Haven't we?", "response": "Six months come Tuesday week,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Still I can not understand how he made it pay for everything.", "response": "No, it isn't easy to understand that, is it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, it isn't easy to understand that, is it?", "response": "Venice!  Rome!  Monte Carlo!  How you must have enjoyed your journey!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Venice!  Rome!  Monte Carlo!  How you must have enjoyed your journey!", "response": "Oscar did--every day of it.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oscar did--every day of it.", "response": "And you, Thora?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is Thora quite well?", "response": "As well as can be expected under the circumstances,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "As well as can be expected under the circumstances,", "response": "And is Oscar kind to her?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And is Oscar kind to her?", "response": "Kind?  Oscar, kind?  Why should you ask that, Magnus?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Kind?  Oscar, kind?  Why should you ask that, Magnus?", "response": "She looks so pale, so depressed.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What was that, Thora?", "response": "He asked if I wasn't sorry that Helga had gone with us on our journey.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He asked if I wasn't sorry that Helga had gone with us on our journey.", "response": "And are you?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And are you?", "response": "Sometimes--perhaps it is foolish--but sometimes I think I am.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It isn't Oscar's fault.  Helga is so selfish.", "response": "Yes, she takes after somebody else in that way, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, she takes after somebody else in that way, Thora.", "response": "She was always taking Oscar away from me when we were on our journey.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "She was always taking Oscar away from me when we were on our journey.", "response": "But your journey is over now, and he must mend his manners.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You think she is trying to get hold of Oscar?", "response": "I think she has got hold of him.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I think she has got hold of him.", "response": "You mustn't say that about your husband, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean with Oscar----", "response": "Yes, with Oscar--you are going to be the mother of his child.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, with Oscar--you are going to be the mother of his child.", "response": "Will that make any difference?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean that when my baby is born Oscar will come back to me?", "response": "Certainly I do.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly I do.", "response": "And that he will never go away from me any more?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then Helga mustn't go either.", "response": "But Helga is so useful, so necessary.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Himself?  He, himself?", "response": "----from his own mouth, on the very eve of your marriage.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "----from his own mouth, on the very eve of your marriage.", "response": "On the eve of his marriage to me, he told you----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, no, no, it is not true.", "response": "He will always love me.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He will always love me.", "response": "It is not true, it is not true.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, it is not possible.", "response": "It is, it is--you know it is.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What have you done to her?  What have you said? Thora!  Thora!", "response": "I will kill the child.  I will kill it, I will kill it!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How is she now?", "response": "No better,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is that she?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I am happy to congratulate you.  A girl--a beautiful child.", "response": "But Thora?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I'll go, mother,", "response": "Goodness!  Is that you, Magnus?  When did you come?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Goodness!  Is that you, Magnus?  When did you come?", "response": "About eleven o'clock last night.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "About eleven o'clock last night.", "response": "Then you were here before Oscar?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then you were here before Oscar?", "response": "Golden Mane gallops fast, mother.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Golden Mane gallops fast, mother.", "response": "And what have you been doing in the kitchen?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what have you been doing in the kitchen?", "response": "Carrying the wood and boiling the water for Margret Neilsen.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Carrying the wood and boiling the water for Margret Neilsen.", "response": "Then you must go to bed now--you'll be sleepy.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, a lamb has come to-night, Magnus,", "response": "God bless it, and the little mother as well,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Bring her to me.  Tell Aunt Margret to bring her immediately.", "response": "By and by, dear, by and by.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But she'll want to take her,", "response": "Trust her for that, if she's a mother,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Trust her for that, if she's a mother,", "response": "But will it be safe?  Is she quite herself again?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But will it be safe?  Is she quite herself again?", "response": "We'll chance her,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Has Oscar seen her yet?", "response": "Not yet,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Not yet,", "response": "But he has come back, hasn't he?  Didn't you tell me he had come back?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What a deal of trouble I am to everybody!", "response": "Trouble?  We don't call that trouble.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What has happened?", "response": "Baby has opened her eyes,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Sometimes they do,", "response": "Never grey?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Never grey?", "response": "Not that I know of,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Mother, do you not think Oscar has slept long enough now?", "response": "Doctor Olesen said he was to sleep until to-morrow,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How is she now?", "response": "Still a little weak, but getting stronger every hour,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Still a little weak, but getting stronger every hour,", "response": "And the child?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And the child?", "response": "She's got it in bed with her, and wishes you to come and see them.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "She's got it in bed with her, and wishes you to come and see them.", "response": "I'll come at once.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then what do you say to 'Elin'?", "response": "Beautiful!  Anna, Aunt Margret, listen.  Say it again, Oscar.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Beautiful!  Anna, Aunt Margret, listen.  Say it again, Oscar.", "response": "'Elin.'", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'Elin.'", "response": "Isn't it lovely as Oscar says it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, dear?", "response": "Last night--when I was so ill--didn't I say----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Last night--when I was so ill--didn't I say----", "response": "Hush!  That's all over.  We'll not speak of it any more.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I will.", "response": "Ask the Governor.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Ask the Governor.", "response": "The Governor?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Any news from Monte Car--I mean Copenhagen?", "response": "Nothing yet, but I am in daily fear of something happening.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing yet, but I am in daily fear of something happening.", "response": "Whatever happens I shall never forget that you did that for me, Oscar.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No one, Stephen, no one,", "response": "It seems so cruel, so dreadfully cruel,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It seems so cruel, so dreadfully cruel,", "response": "But it's all for Thora's own good, mother,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But it's all for Thora's own good, mother,", "response": "I know, Oscar, I know, yet it's cruel for all that.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then Anna must do it herself,", "response": "No, no, don't ask me,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, dear me!  Oh, dear me!  I shall feel like a thief,", "response": "Or like a murderer,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is that you, Magnus?", "response": "Yes, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, Thora.", "response": "Have you seen my little Elin?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you seen my little Elin?", "response": "I'm looking at her now, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm looking at her now, Thora.", "response": "Isn't she beautiful?  Isn't she a darling?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Isn't she beautiful?  Isn't she a darling?", "response": "She's like a little angel, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I'll keep watch on her, Thora.", "response": "If she should slip anywhere----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "If she should slip anywhere----", "response": "I'll keep watch on her all her life, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, Thora?", "response": "Why don't you marry and have a little Elin of your own, you know?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "People think him heavy and stupid, but he'll startle them some day,", "response": "Is it to be plaited as usual?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Hush!", "response": "I should be sorry for Oscar, but still----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is baby?", "response": "Presently, dear, presently,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Presently, dear, presently,", "response": "Where is she?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is she?", "response": "Lie quiet, Thora.  You shall hear everything by and by.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Lie quiet, Thora.  You shall hear everything by and by.", "response": "But tell me where is my little Elin, Anna?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "There now, you are exciting yourself already, Thora.", "response": "Have you stolen my child away from me?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you stolen my child away from me?", "response": "Oh, dear!  Oh, dear!  What things you are saying, Thora.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Aunt Margret has gone, Thora,", "response": "Gone!  And my baby--has she gone too?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What does Helga say?", "response": "Helga?  Oh, Helga?  Helga says I must go,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Helga?  Oh, Helga?  Helga says I must go,", "response": "So do I,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Wait,", "response": "Another time,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oscar,", "response": "Then you were listening?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then you were listening?", "response": "I was.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "May I ask why you listened?", "response": "Because I could not do otherwise.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Because I could not do otherwise.", "response": "How so?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How so?", "response": "I had given my word to be here when wanted.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I had given my word to be here when wanted.", "response": "To my wife?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "To my wife?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You ask me what right?", "response": "I do.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I do.", "response": "I loved Thora Neilsen.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That's a lie, Oscar Stephenson.", "response": "Strong!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And if I refuse, by what right will you command me?", "response": "By the right I acquired when I gave Thora up to you,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Helloa!  Helloa!", "response": "Is it worth while to waken her?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It's Oscar,", "response": "Good-by, Thora!  We'll be back this evening.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You took my advice, didn't you?", "response": "I did.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I did.", "response": "And what did the Governor say?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "So things are to remain as they are?", "response": "As they are,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "As they are,", "response": "And what about Magnus himself?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what about Magnus himself?", "response": "Magnus is at the farm.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Magnus is at the farm.", "response": "But if he should come back while everybody is away?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But if he should come back while everybody is away?", "response": "He can not come back to-day--his guests will keep him busy.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He can not come back to-day--his guests will keep him busy.", "response": "But if he should in spite of everything?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Sure to be,", "response": "Is that a steamer out there--out by the head?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is that a steamer out there--out by the head?", "response": "Undoubtedly it is a steamer,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Undoubtedly it is a steamer,", "response": "The 'Laura' is a day late--she was due to arrive yesterday.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The 'Laura' is a day late--she was due to arrive yesterday.", "response": "Then it's the 'Laura' to a certainty.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And his wives?", "response": "Yes, and his wives,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly I should,", "response": "What?  And share your husband with another woman?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What?  And share your husband with another woman?", "response": "That's nothing.  Women do the same in these days, you know.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "There's one curious point about the patriarchs,", "response": "And what's that?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And can't he?", "response": "I ask you,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And the man who gives you that may have you body and soul, perhaps?", "response": "Body and soul,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Do it, Oscar, do it, and I'll love you,", "response": "As we are commanded to love one another?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Better--that is to say--well, perhaps not so very well to-day, Magnus.", "response": "Her child has been given back to her?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And leave my honey alone?  Not I,", "response": "But I want to rest myself and I can't rest unless you are resting.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But I want to rest myself and I can't rest unless you are resting.", "response": "If you really think you'll sleep better----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "If you really think you'll sleep better----", "response": "I'm sure I shall,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What has happened?", "response": "Thora's lost,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Thora's lost,", "response": "Lost?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Naturally, you know your father's handwriting?", "response": "I do,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I do,", "response": "And of course you are familiar with his signature.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And of course you are familiar with his signature.", "response": "I am.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I am.", "response": "Will you be good enough to say if this is your father's signature?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, she's fast asleep, bless her!", "response": "Is that her breathing?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, yes, that will do,", "response": "You'll be as quiet as a mouse, and I'll make lots of noises.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You'll be as quiet as a mouse, and I'll make lots of noises.", "response": "Yes, yes, yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Thora?", "response": "Have _I_ seen anything of Thora?  You must be dreaming, Anna dear.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Have _I_ seen anything of Thora?  You must be dreaming, Anna dear.", "response": "Then she has gone, and I was right after all,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then she has gone, and I was right after all,", "response": "Can it be possible?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then she has been here?", "response": "She's here now--she's up-stairs this very minute.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "She's here now--she's up-stairs this very minute.", "response": "Oh, thank the Lord----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I went there first,", "response": "And to the lake?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And to the lake?", "response": "I went there next.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I went there next.", "response": "And the jetty?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "There's one chance left--she may have tried to follow her husband,", "response": "So far, and without a horse?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm afraid I'm too tired to go back to-night,", "response": "Then stay--stay by all means,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then stay--stay by all means,", "response": "And you?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And you?", "response": "I must go home in any case--there's Thora,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I must go home in any case--there's Thora,", "response": "Your mother will look after her,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what do you see in this?", "response": "This?  Oh, dear!  Oh, dear!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "This?  Oh, dear!  Oh, dear!", "response": "What's amiss, mother?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What's amiss, mother?", "response": "Cold water runs between my skin and my flesh.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Cold water runs between my skin and my flesh.", "response": "Is it as bad as that, old lady?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it as bad as that, old lady?", "response": "Don't ask me--don't ask me!  You have a brother, haven't you?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't ask me--don't ask me!  You have a brother, haven't you?", "response": "And if I have, what about him?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing but to work with you and to conquer the world with you----", "response": "Helga!  Helga!  Helga!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Helga!  Helga!  Helga!", "response": "Oscar!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is she here?", "response": "She?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "We must go back immediately,", "response": "Bring the horses round instantly,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "May I speak to you, sir?", "response": "Well--perhaps for a moment--come in,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But are you sure of what you say?  Is this story true?", "response": "I have seen the paper myself,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I have seen the paper myself,", "response": "And it is signed in my name?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oscar Stephenson,", "response": "Oscar?  Your brother?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oscar?  Your brother?", "response": "Yes, sir--and the money was paid to him in Paris.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And this document, you tell me, is at present in Iceland?", "response": "It is, sir--two officers of the law brought it here from Copenhagen.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It is, sir--two officers of the law brought it here from Copenhagen.", "response": "Officers of the law, you say?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You have talked with these men yourself, no doubt?", "response": "The Sheriff brought them to see me,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The Sheriff brought them to see me,", "response": "The Sheriff, too!  The Sheriff of all men!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The Sheriff, too!  The Sheriff of all men!", "response": "He is to bring the two men here to-morrow morning.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He is to bring the two men here to-morrow morning.", "response": "So he is to bring them here to-morrow morning!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I did,", "response": "And without consulting me to denounce the forger?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I can not contradict it, father.  What Magnus has told you is true.", "response": "True?  You say it is _true_?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It is lost,", "response": "Lost?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Lost?", "response": "It was to pay the debts I had already contracted.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It was to pay the debts I had already contracted.", "response": "Was that at Monte Carlo?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Was that at Monte Carlo?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Were you mad?", "response": "Sometimes I think I was--I must have been.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "In that case we presume your Excellency will be prepared to honor it?", "response": "Certainly,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The bill shall be met immediately.", "response": "How soon, your Excellency--a week, a fortnight?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Should I call upon you there, or would you prefer to come here to me?", "response": "I will come to you,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I will come to you,", "response": "Good!  When shall it be?  Will to-morrow at twelve be convenient?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Good!  When shall it be?  Will to-morrow at twelve be convenient?", "response": "Any time will be convenient to me.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Six months--nearly seven,", "response": "And what have you been doing?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what have you been doing?", "response": "Nothing.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing.", "response": "Lucky chap!  Nothing at all?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What's that?", "response": "Starving.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Not a copy,", "response": "Or perhaps you can remember some of them?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Or perhaps you can remember some of them?", "response": "Not one.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you mean that I am to be turned out?", "response": "It ain't my fault, sir, and I'm very sorry.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You have, sir?", "response": "Shamefully, Jenny, yet she has forgiven me again and again.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yet you have changed a great deal, Helga.", "response": "Grown older, have I?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Grown older, have I?", "response": "Grown lovelier and more beautiful than ever.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How long have you been in London?", "response": "A month--a month to-morrow,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And Finsen is doing all this for you?", "response": "Well, yes, so to speak, I suppose I must say that.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, yes, so to speak, I suppose I must say that.", "response": "Is he to pay your expenses?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "About me?", "response": "It's nearly a year since I saw you last.  What have you been doing?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you wish me to do, Helga?", "response": "To meet me in Finsen's office at eleven o'clock to-morrow morning.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "To meet me in Finsen's office at eleven o'clock to-morrow morning.", "response": "But I vowed I could never set foot in the place again.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You will be there, will you not?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I know, I know!", "response": "You had a certain duty to me, you know, after what had passed----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You had a certain duty to me, you know, after what had passed----", "response": "Hush, dear, hush!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Hush, dear, hush!", "response": "But I'm willing to believe it was the fault of other people.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Hurrah!", "response": "Hur-a!  Hur-a!  Hur-a-a--", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, what do you intend to do?", "response": "I intend to go hack,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I intend to go hack,", "response": "Back to Iceland?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Back to Iceland?", "response": "Yes--to my mother and my child.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And you will go to the Riviera?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And you said you would die in a ditch first.", "response": "Would you still be disposed to take your chance with them?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Would you still be disposed to take your chance with them?", "response": "Why not?  My father is Minister now--there ought to be no difficulty.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Why not?  My father is Minister now--there ought to be no difficulty.", "response": "And you would be prepared to pay me the money at once?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you going?", "response": "Certainly.  And you?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly.  And you?", "response": "Not yet--Neils is winning splendidly.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It is quite true, sir,", "response": "Why should you?  The season isn't at an end yet.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But I'm penniless--don't you understand me?--penniless.", "response": "Come this way.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, Oscar.", "response": "Then let us go back to London--to our own world, our own work, Helga.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then let us go back to London--to our own world, our own work, Helga.", "response": "I should like to--dearly like to.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I should like to--dearly like to.", "response": "Then why not?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I know!  Oh, I know!", "response": "If I could only repay him somehow!  But I have nothing!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "If I could only repay him somehow!  But I have nothing!", "response": "You have your jewels, Helga.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That's better,", "response": "Another pack of cards, please!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But aren't you going to give us our revenge, sir?", "response": "This is mine,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Jim!  Jim Cobb, you bone-lazy thing, come up an' see an old friend.", "response": "Don't disturb him now!  Another time!  I'm tired.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You look hale in spite of everything, Anna.", "response": "And you, too, Rector!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Any new trouble in town lately?", "response": "The Factor is down at last, poor fellow.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The Factor is down at last, poor fellow.", "response": "You mean that he's----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean that he's----", "response": "Bankrupt, and about to be sold up--business, office, everything.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Bankrupt, and about to be sold up--business, office, everything.", "response": "Poor Margret Neilsen!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Poor Margret Neilsen!", "response": "What about the child?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then you haven't heard what happened about Thora.", "response": "Thora?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It wasn't Neils, Anna.  It was Oscar.", "response": "Oscar?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, poor thing!  She didn't know what was to happen.", "response": "'I wouldn't part with her to anybody in the world hut Anna,' she said.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "'I wouldn't part with her to anybody in the world hut Anna,' she said.", "response": "I always said Margret Neilsen was as good as gold.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Trouble?", "response": "Give the child to Maria and come into the house, mother.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Maggie shall come and waken you in the morning, darling,", "response": "Shall she come in here, gran'ma?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But now it's late, and good little girls must be as quiet as mice.", "response": "Yes, gran'ma", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Same as Maggie's mother?", "response": "Maggie's mother was only a sheep, darling.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Maggie's mother was only a sheep, darling.", "response": "Oh!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And will Maggie come in the morning?", "response": "Yes, dearest.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, dearest.", "response": "Good night, gran'ma.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Good night, gran'ma.", "response": "Good night, my own darling.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Good night, my own darling.", "response": "Goo--nigh--gran'--ma.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Not very lately, Captain,", "response": "You'll see changes, then,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You'll see changes, then,", "response": "No doubt, no doubt!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No doubt, no doubt!", "response": "The new Constitution has worked wonders for Iceland, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The new Constitution has worked wonders for Iceland, sir.", "response": "Worked wonders, has it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "One of them is living at Thingvellir still.", "response": "Living still, is he?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Living still, is he?", "response": "If you call it living--up to his ears in debt.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "If you call it living--up to his ears in debt.", "response": "In debt, you say?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Died abroad, didn't he?", "response": "Shot himself in a gambling hell, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Serve him right, the scoundrel,", "response": "A scoundrel, was he?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Broke open the Governor's safe?", "response": "That's so--the old man died a pauper.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That's so--the old man died a pauper.", "response": "Died a pauper?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And is this all they say at home of Oscar Stephenson?", "response": "All?  Not a tenth of it.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "All?  Not a tenth of it.", "response": "Then his very name must be hated in Iceland?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "So that if he had lived and come back alive----", "response": "He would have been hounded out of the country, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean Oscar Stephenson?", "response": "Yes, indeed.  But can it be possible that you knew him?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, indeed.  But can it be possible that you knew him?", "response": "We talked of him on the steamer.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "His mother is alive, isn't she?", "response": "Anna?  Yes!  She's alive--that's nearly all you can say about her.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what is the Bank going to do with him?", "response": "Sell him up immediately.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He left a child behind him, didn't he?", "response": "Who, sir?  Oh, Oscar Stephenson?  He did--a girl.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Who, sir?  Oh, Oscar Stephenson?  He did--a girl.", "response": "She's living, too, isn't she?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean poor young----", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You would receive a letter from my banker in London----", "response": "We did--it came with the mail that was brought by the 'Laura.'", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you say to-morrow?", "response": "To-morrow at nine in the morning, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "So the Inn-farm must go to the hammer in any case?", "response": "It must go to the hammer in any case.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It must go to the hammer in any case.", "response": "You think there is no help for it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You think there is no help for it?", "response": "I am sure, sir--I say I am sure there is no help for it.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And the principal is----", "response": "The principal is one hundred thousand, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It is wanted for immediate purposes, Mr. Palsson.", "response": "In that case, of course--certainly--may I ask you to wait a little?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is the Sheriff in that case, Mr. Palsson?", "response": "The Sheriff of Ames, sir.  He lives at Borg.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The Sheriff of Ames, sir.  He lives at Borg.", "response": "How far is that from Thingvellir?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How far is that from Thingvellir?", "response": "Only some thirty to forty miles, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Only some thirty to forty miles, sir.", "response": "About as far as from here to there?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What has happened, sir?", "response": "She has become a great singer.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "She has become a great singer.", "response": "A singer, has she?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "A singer, has she?", "response": "A great opera-singer.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "A great opera-singer.", "response": "Then she's rich, I suppose?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He talked about his daughter, did he?", "response": "Constantly--he seemed to be always thinking of her.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Magnus?", "response": "Magnus Stephenson, and he had his mother to provide for already.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "If it wasn't selfishness, sir, what was it?", "response": "It was unselfishness--sublime unselfishness.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It was unselfishness--sublime unselfishness.", "response": "So?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It is God's truth, sir.", "response": "Who did you have it from?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you know who that was?", "response": "What do you mean?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you mean?", "response": "That was Oscar Stephenson.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That was Oscar Stephenson.", "response": "Margret Neilson, you are mad.  Oscar Stephenson is dead.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You'll put up at the Inn-farm to-night, Mr. Christiansson?", "response": "No doubt, Mr. Jonsson, no doubt.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And why not, Captain Zimsen, why not?", "response": "Hard work early and late, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Hard work early and late, sir.", "response": "Well, no man ever won the day by snoring.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Who the deuce can he be then?", "response": "Shall I tell you who my sister says he is?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Shall I tell you who my sister says he is?", "response": "Who?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Who?", "response": "Oscar Stephenson himself.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you hear it, sir?", "response": "Hear what?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You're not afraid, my lad?", "response": "Not to say afraid,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Not to say afraid,", "response": "Let us gallop, then.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "My boy, my boy! do you know the road from Borg to Thingvellir?", "response": "Yes, sir,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir,", "response": "What sort of road is it?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What sort of road is it?", "response": "Awful, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Awful, sir.", "response": "Worse than this?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Who are you, my lad?", "response": "I am Eric Arnasson.  I come from Thingvellir.  Who are you, sir?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I am Eric Arnasson.  I come from Thingvellir.  Who are you, sir?", "response": "I am a traveler, and I'm on my way there.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I am a traveler, and I'm on my way there.", "response": "Going to the sale, I suppose?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Going to the sale, I suppose?", "response": "Yes.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Then I have just come from the house you are bound for.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Then I have just come from the house you are bound for.", "response": "Are you a farm-servant at the Inn-farm?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are Gudrun and Jon Vidalin?", "response": "Farming Korastead these ten years sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Farming Korastead these ten years sir.", "response": "And Asher?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Where's old Maria?", "response": "Dead long ago.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Dead long ago.", "response": "Is there nobody left then?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is there nobody left then?", "response": "Nobody but the master and his old mother and his young daughter.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Nobody but the master and his old mother and his young daughter.", "response": "Daughter?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Daughter?", "response": "Well, everybody calls her so, but she's only his niece.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, everybody calls her so, but she's only his niece.", "response": "Is there nobody else in the house to-night?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The Sheriff is there now, sir.", "response": "Now?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Where were you going, sir?", "response": "To the auction at Thingvellir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Why so?", "response": "Because it's a Sheriff's sale, and he'll sell in any case.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Because it's a Sheriff's sale, and he'll sell in any case.", "response": "How can he sell if there's nobody to buy?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "How can he sell if there's nobody to buy?", "response": "He'll bid for somebody himself, sir, and we all know who that is.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He'll bid for somebody himself, sir, and we all know who that is.", "response": "Who?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And what do people say is the cause of the change in him?", "response": "The Bank and bad times,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Does he hate him so much then?", "response": "There was a time when I believe in my heart he would have killed him,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it all over, sir?", "response": "Yes; it was a long job, but it's over at last,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes; it was a long job, but it's over at last,", "response": "I mean,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I mean,", "response": "Quite certain.  There has never been any doubt of it that I know of.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "My son, you don't mean it.", "response": "I do!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Your cloak and boots, sir, and I'll put them to dry by the stove.", "response": "Ah yes, of course, certainly.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You must have had a terrible ride, sir.", "response": "It was pretty bad certainly,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I was--I had something to do at the end of it.", "response": "Have you come far, sir?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you come far, sir?", "response": "Altogether?  Yes, very far.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Altogether?  Yes, very far.", "response": "From Reykjavik perhaps?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "From Reykjavik perhaps?", "response": "Farther than that--from England.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Farther than that--from England.", "response": "From England!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "From England!", "response": "From London.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, sir.", "response": "Nor any of your family?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But you'll be hungry after your long ride--what can I give you to eat?", "response": "Anything at all--anything you have ready.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, yes, if that will do, sir.", "response": "I should like it above all things.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, I'm an Icelander,", "response": "What is your name?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you know, landlady, I've slept in this house before?", "response": "It must have been a long time ago then--I don't remember you.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That was my son who opened the door to you.", "response": "But you had another son--a younger son.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But you had another son--a younger son.", "response": "Yes, but--we never talk of him now, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, but--we never talk of him now, sir.", "response": "Who's portrait is that in your brooch, landlady?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's portrait is that in your brooch, landlady?", "response": "It's his--he is dead.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It's his--he is dead.", "response": "Died in disgrace, didn't he?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It didn't need softening, sir--not at the end at all events.", "response": "His father forgave him, did he?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And where were they?", "response": "In his poor father's hands.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, now that you are here, you had better lay the table,", "response": "Yes, grandma,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Your name is Elin, isn't it?", "response": "Yes, sir,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh no, sir--he died when I was quite little.", "response": "What a loss that must have been to you, my child!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "So you are not sorry your father is dead, Elin?", "response": "It wouldn't be right to say that, sir.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It wouldn't be right to say that, sir.", "response": "At all events you feel no love for him?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Didn't grandma call you Christian Christiansson?", "response": "Yes,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It's good of you to give up your room to me,", "response": "That's nothing--nothing at all,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "That's nothing--nothing at all,", "response": "And perhaps you ought to know why I'm here to-night.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And perhaps you ought to know why I'm here to-night.", "response": "Please yourself, sir--please yourself.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "She thought that, did she?", "response": "She still thinks it.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "So that was what you had to do at the end of your journey?", "response": "Yes, it was what I had to do, landlady.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "It was all my fault that his father took the mortgage.", "response": "_Your_ fault?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, never mind the condition, let me go and tell him.", "response": "My condition is that you give me the girl to adopt as my daughter.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "My condition is that you give me the girl to adopt as my daughter.", "response": "Ah!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "But I didn't think your condition would be like that, sir,", "response": "Why not?  Are you thinking of the girl or of yourself, landlady?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't say that, sir; and perhaps if it were put to him properly----", "response": "Put it yourself, landlady.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Put it yourself, landlady.", "response": "I daren't!  He might suppose that I was thinking of myself.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly she might.", "response": "After all, it would just be like going into service.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "After all, it would just be like going into service.", "response": "Just.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Just.", "response": "Only she would be a lady, not a servant?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Only she would be a lady, not a servant?", "response": "Only that.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't know what to say, sir--I really don't know what to say to you.", "response": "Say nothing to me--speak to your son, landlady.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Say nothing to me--speak to your son, landlady.", "response": "You will lend him the money to pay the interest immediately?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "You will lend him the money to pay the interest immediately?", "response": "Immediately.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He would be better without either of us, Elin,", "response": "Don't say that, grandma.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't say that, grandma.", "response": "I do say it, my child, and if you only knew how cruel the world is----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Elin, will you do me a great favor?", "response": "Oh yes, sir,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Indeed I will, sir.", "response": "Thank you!  And now you must go to bed.  Good-by, my child!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Thank you!  And now you must go to bed.  Good-by, my child!", "response": "But I'll see you in the morning, sir?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-by, sir!", "response": "Good-by, little girl, and God bless you!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you hear him?", "response": "About his mother's roof-tree?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Did he say that?", "response": "He did.  He took his pocket-book out of his breast-pocket and----", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He did.  He took his pocket-book out of his breast-pocket and----", "response": "His breast-pocket, you say?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "He must be rich,", "response": "Richer than anybody has a right to be,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "God!", "response": "If he would only lend us enough to satisfy the Sheriff in the morning!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Has he locked it?", "response": "No, I'm afraid--  No, no, he has not.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "No, I'm afraid--  No, no, he has not.", "response": "What is he doing?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What is he doing?", "response": "The candle is out--he must be in bed already.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Would it be so very wicked?", "response": "What?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "To take as much as would satisfy the Sheriff in the morning?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "To take as much as would satisfy the Sheriff in the morning?", "response": "Magnus!  I didn't mean that.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Magnus?  Oh--somewhere about,", "response": "And how's my precious Elin?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "And how's my precious Elin?", "response": "She's not up yet,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The new-comer, you know?  Not stirring yet, I suppose?", "response": "New-comer?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "New-comer?", "response": "Well, guest, friend, whatever you choose to call him.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, guest, friend, whatever you choose to call him.", "response": "What friend?", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "What friend?", "response": "Why, the friend who came last night, of course.", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "A present for Elin, perhaps,", "response": "A thousand-crown note!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "The very sum he took out of the bank!", "response": "Kiss me, my precious!", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Kiss me, my precious!", "response": "Me, too, granddaughter,", "book": "51950", "split": "train", "quality": "heuristic"}
+{"prompt": "Mother--Elin!", "response": "It's the miracle, isn't it?", "book": "51950", "split": "train", "quality": "heuristic"}

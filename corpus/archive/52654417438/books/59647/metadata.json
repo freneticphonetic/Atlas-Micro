@@ -1,0 +1,15 @@
+{
+  "id": "59647",
+  "title": "New Bodies for Old",
+  "authors": "Renard, Maurice, 1875-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59647.rdf",
+  "rights_sha256": "7d986a271a6a742b500977af90607da48313bf61b505a81e7199a7718e0ca70d",
+  "url": "https://www.gutenberg.org/cache/epub/59647/pg59647.txt",
+  "sha256": "d1fc41dec20f35e2b35b5e8279c69a74f70206082baf78200bd36e5739c0e6cd",
+  "words": 63786,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

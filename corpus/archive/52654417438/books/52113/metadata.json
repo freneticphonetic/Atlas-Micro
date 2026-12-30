@@ -1,0 +1,15 @@
+{
+  "id": "52113",
+  "title": "Fifteen Days: An Extract from Edward Colvil's Journal",
+  "authors": "Putnam, Mary Lowell, 1810-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52113.rdf",
+  "rights_sha256": "028e08890cc34a7f655b01b1c5d0d208b5becff545db359f2e27677790e8703f",
+  "url": "https://www.gutenberg.org/cache/epub/52113/pg52113.txt",
+  "sha256": "c5ae8783177b7f4371e7b492b990c7e242184927ee60e1a75395c067f51fe67f",
+  "words": 68262,
+  "dialogue_pairs": 61,
+  "split": "train"
+}

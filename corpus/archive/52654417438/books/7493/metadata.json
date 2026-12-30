@@ -1,0 +1,15 @@
+{
+  "id": "7493",
+  "title": "The Daughter of the Chieftain : the Story of an Indian Girl",
+  "authors": "Ellis, Edward Sylvester, 1840-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7493.rdf",
+  "rights_sha256": "d2f9d6d571a2085afd6331597c6ec1251fa02ad0f8e586dedac76ae0ff5fc39b",
+  "url": "https://www.gutenberg.org/cache/epub/7493/pg7493.txt",
+  "sha256": "f580805becc0137c2e7b05a6cd461278b26c745f3e20d0e471a2f1f0420a2bfe",
+  "words": 27310,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5009",
+  "title": "The Unspeakable Perk",
+  "authors": "Adams, Samuel Hopkins, 1871-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5009.rdf",
+  "rights_sha256": "8f6379e307c753b16c64db541d58fef119e3b2d0c044d52db19d37570e43c8cc",
+  "url": "https://www.gutenberg.org/cache/epub/5009/pg5009.txt",
+  "sha256": "d3357aaada00a954c910fbceb88091a5f4d9a6c285d199b422e3398b118a3606",
+  "words": 47105,
+  "dialogue_pairs": 499,
+  "split": "train"
+}

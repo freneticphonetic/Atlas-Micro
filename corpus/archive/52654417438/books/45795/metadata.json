@@ -1,0 +1,15 @@
+{
+  "id": "45795",
+  "title": "A Christmas Gift to the American Home and the Youth of America",
+  "authors": "Gravengaard, N. P. (Niels Peter), 1865-; Strandvold, Georg Sophus, 1883- [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45795.rdf",
+  "rights_sha256": "41dceb28f74aeafda066b06506a0eb27fdf4d443373213cf0c52b3fba2e532ef",
+  "url": "https://www.gutenberg.org/cache/epub/45795/pg45795.txt",
+  "sha256": "499d4893f4fadd9901d1a30a79e00f263b0b117734cf1571825ad9894a0144ab",
+  "words": 32004,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

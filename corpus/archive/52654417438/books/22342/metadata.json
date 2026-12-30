@@ -1,0 +1,15 @@
+{
+  "id": "22342",
+  "title": "Supermind",
+  "authors": "Garrett, Randall, 1927-1987; Janifer, Laurence M., 1933-2002",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22342.rdf",
+  "rights_sha256": "334f3afb48f3b6dcddbb40846d18d815ad43f27e5e73a78e35e2221e320911ad",
+  "url": "https://www.gutenberg.org/cache/epub/22342/pg22342.txt",
+  "sha256": "97afb39b6e96369b66f4506f2dd6b59de07650281ac58632958baaded95e6ba9",
+  "words": 70976,
+  "dialogue_pairs": 176,
+  "split": "train"
+}

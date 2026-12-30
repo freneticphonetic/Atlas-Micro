@@ -1,0 +1,15 @@
+{
+  "id": "65138",
+  "title": "Revolt of the Devil Star",
+  "authors": "Rocklynne, Ross, 1913-1988; Fuqua, Robert, 1905-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65138.rdf",
+  "rights_sha256": "b7a0aeb9fbad2cdc82bc5c2f6177cc990663edc3b2ac74b54ff500fb787ddc34",
+  "url": "https://www.gutenberg.org/cache/epub/65138/pg65138.txt",
+  "sha256": "4388377ac1a75982552d16f8d5611b7132993eeedd8f8163274245dcbdcebded",
+  "words": 10140,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "7059",
+  "title": "Peregrine's Progress",
+  "authors": "Farnol, Jeffery, 1878-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7059.rdf",
+  "rights_sha256": "3ae9613dbfefaab2a2b17cf551e7036ad8972755224a4663c2f4e42c2ae27195",
+  "url": "https://www.gutenberg.org/cache/epub/7059/pg7059.txt",
+  "sha256": "dd30f444d5aba7e1af741eed071e5f7c129c8767144de1f9c2a8f8edfef7ded8",
+  "words": 124929,
+  "dialogue_pairs": 929,
+  "split": "train"
+}

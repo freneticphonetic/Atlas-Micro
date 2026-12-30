@@ -1,0 +1,15 @@
+{
+  "id": "8686",
+  "title": "The Delicious Vice",
+  "authors": "Allison, Young Ewing, 1853-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8686.rdf",
+  "rights_sha256": "bdefd81f9f940bb4aa7cf926d89fbe02bceadd43a19cba8f9bdcfffc4cf233cc",
+  "url": "https://www.gutenberg.org/cache/epub/8686/pg8686.txt",
+  "sha256": "f2db3cbe935444ce1fae9ce8bd30e37ce47cd8941c456e501d31e5b1c0449ab6",
+  "words": 27928,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

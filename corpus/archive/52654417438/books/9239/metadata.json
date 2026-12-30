@@ -1,0 +1,15 @@
+{
+  "id": "9239",
+  "title": "Old News\n(From: \"The Snow Image and Other Twice-Told Tales\")",
+  "authors": "Hawthorne, Nathaniel, 1804-1864",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9239.rdf",
+  "rights_sha256": "196e5e1096eec9644ac9255f926e5c9fbffc20ddcbeb14fd38a8b785730fa493",
+  "url": "https://www.gutenberg.org/cache/epub/9239/pg9239.txt",
+  "sha256": "edb6e14f28dba69b48a94e73b2c3e9e607bd7c40b330147a5d8235022a427208",
+  "words": 9533,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

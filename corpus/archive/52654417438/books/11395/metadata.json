@@ -1,0 +1,15 @@
+{
+  "id": "11395",
+  "title": "Cheerful\u2014By Request",
+  "authors": "Ferber, Edna, 1885-1968",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11395.rdf",
+  "rights_sha256": "9597038044bb60ce3c7794ecb490665c501c25d28f2b58b77e4506f3ddf34073",
+  "url": "https://www.gutenberg.org/cache/epub/11395/pg11395.txt",
+  "sha256": "b0c21e30a615c9627176ef866439dd5c1870c0656332b30d8db0896318d28713",
+  "words": 86107,
+  "dialogue_pairs": 144,
+  "split": "train"
+}

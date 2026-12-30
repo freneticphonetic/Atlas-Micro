@@ -1,0 +1,15 @@
+{
+  "id": "67089",
+  "title": "The Master Rogue: The Confessions of a Croesus",
+  "authors": "Phillips, David Graham, 1867-1911; Grant, Gordon, 1875-1962 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67089.rdf",
+  "rights_sha256": "3981d0452f867e3b6e3566347e01f4a53d1f81f363af1d982289b48a5f8c5c88",
+  "url": "https://www.gutenberg.org/cache/epub/67089/pg67089.txt",
+  "sha256": "1a997bdd425241096ce64e5af1e17056031fa618c8f9992f0933144db3565e52",
+  "words": 45032,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

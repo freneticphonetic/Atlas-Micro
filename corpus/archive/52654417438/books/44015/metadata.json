@@ -1,0 +1,15 @@
+{
+  "id": "44015",
+  "title": "The Fatal Dowry",
+  "authors": "Massinger, Philip, 1583-1640; Field, Nathaniel, 1587-1620?; Lockert, Charles Lacy, 1888- [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44015.rdf",
+  "rights_sha256": "fe65e1aff23e9b3eae47dde3ab39890f821ee514466035451871b114ed10d031",
+  "url": "https://www.gutenberg.org/cache/epub/44015/pg44015.txt",
+  "sha256": "a4d1fd8f9eda853f1312096d0b75faff3c6f140c548598a8166fba8805d65502",
+  "words": 55094,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

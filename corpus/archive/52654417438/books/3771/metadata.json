@@ -1,0 +1,15 @@
+{
+  "id": "3771",
+  "title": "Cynthia's Revels; Or, The Fountain of Self-Love",
+  "authors": "Jonson, Ben, 1573?-1637",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3771.rdf",
+  "rights_sha256": "a6826afc87c6c74874c7d971c38d8bcafc2829660915ee38ecfa08bf062c5136",
+  "url": "https://www.gutenberg.org/cache/epub/3771/pg3771.txt",
+  "sha256": "aacc0b57d5a1742e450ac4ded58f4696c42dca47b273c05e77b467fb9da979b0",
+  "words": 54299,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

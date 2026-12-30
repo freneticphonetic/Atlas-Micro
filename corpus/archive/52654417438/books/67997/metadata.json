@@ -1,0 +1,15 @@
+{
+  "id": "67997",
+  "title": "The Prodigal Pro Tem",
+  "authors": "Bartlett, Frederick Orin, 1876-1945; Christy, Howard Chandler, 1873-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67997.rdf",
+  "rights_sha256": "14f15eaf0b38b642cf6d1b1011e7cd535badef9e6a51cbaf4af1d156b5de2918",
+  "url": "https://www.gutenberg.org/cache/epub/67997/pg67997.txt",
+  "sha256": "77e83c5f0150c5b06eab5c1058ceff82acd89e146b60631d3b8463a7fbc8ccbd",
+  "words": 59078,
+  "dialogue_pairs": 593,
+  "split": "train"
+}

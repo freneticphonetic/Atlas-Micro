@@ -1,0 +1,15 @@
+{
+  "id": "72224",
+  "title": "The Cornhill Magazine (vol. XLII, no. 250 new series, April 1917)",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72224.rdf",
+  "rights_sha256": "63cc550d554f8f0789abeba4965d0e6d7d2add5fef050efada48307f0b88d6bc",
+  "url": "https://www.gutenberg.org/cache/epub/72224/pg72224.txt",
+  "sha256": "7a059264c9d5de70063469e1c5c8325aff6fda5ecf93418aef35f9d3a4f18deb",
+  "words": 46781,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

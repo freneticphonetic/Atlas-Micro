@@ -1,0 +1,15 @@
+{
+  "id": "75702",
+  "title": "The melody of death",
+  "authors": "Wallace, Edgar, 1875-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75702.rdf",
+  "rights_sha256": "b292fe4bf17bea9687b905061b300e86611ad8ac7e29d643fcadfc3229c95b98",
+  "url": "https://www.gutenberg.org/cache/epub/75702/pg75702.txt",
+  "sha256": "3b079fc00b26d50db6891589e92297f706ffb8059a36ad1c6b64e032e38c9e4a",
+  "words": 46521,
+  "dialogue_pairs": 105,
+  "split": "train"
+}

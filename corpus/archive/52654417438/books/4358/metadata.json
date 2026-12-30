@@ -1,0 +1,15 @@
+{
+  "id": "4358",
+  "title": "The Sea Fairies",
+  "authors": "Baum, L. Frank (Lyman Frank), 1856-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4358.rdf",
+  "rights_sha256": "15a83ae57cef554266d78f0f52f2b3576880554f899a3c65b0b5312f8a0acd76",
+  "url": "https://www.gutenberg.org/cache/epub/4358/pg4358.txt",
+  "sha256": "9d6e5194c98cc2edf08fb79bd824728ca03537db509c51339fe0431f0be4c2f8",
+  "words": 42723,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

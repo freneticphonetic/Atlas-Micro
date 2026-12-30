@@ -1,0 +1,15 @@
+{
+  "id": "47534",
+  "title": "The Posthumous Papers of the Pickwick Club, v. 1 (of 2)",
+  "authors": "Dickens, Charles, 1812-1870; Aldin, Cecil, 1870-1935 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47534.rdf",
+  "rights_sha256": "efe18e5689a5f881318165b6d54d415256a1a64c44d87342befe28081e57ecad",
+  "url": "https://www.gutenberg.org/cache/epub/47534/pg47534.txt",
+  "sha256": "b537d370bf0daaa733d335d885fed0f47a79c0f2044cca97f9ca2f15f119fbb4",
+  "words": 147500,
+  "dialogue_pairs": 512,
+  "split": "validation"
+}

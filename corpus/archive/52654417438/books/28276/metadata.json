@@ -1,0 +1,15 @@
+{
+  "id": "28276",
+  "title": "The End of the Rainbow",
+  "authors": "MacGregor, Mary Esther Miller, 1876-1961",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28276.rdf",
+  "rights_sha256": "e9b52ead3b5fbd141bd81e2edfc9b62eca0fc6e38b01bfb4f462c0fb62fc46e3",
+  "url": "https://www.gutenberg.org/cache/epub/28276/pg28276.txt",
+  "sha256": "db5b9ad04a2c1ccc01ee30bee1ca08eb5cf1c7728b86d09f12c1419e0c23a6a2",
+  "words": 86136,
+  "dialogue_pairs": 27,
+  "split": "train"
+}

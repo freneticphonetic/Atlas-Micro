@@ -1,0 +1,15 @@
+{
+  "id": "4411",
+  "title": "The Ordeal of Richard Feverel \u2014 Volume 6",
+  "authors": "Meredith, George, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4411.rdf",
+  "rights_sha256": "dfb28f0a8745546b5982b6e1efd3bf753788a2de5d721a765fba2e8732cbcb04",
+  "url": "https://www.gutenberg.org/cache/epub/4411/pg4411.txt",
+  "sha256": "17dd0e7af1b76c5b0383eea0370ab7bc6f5d9583e972b694d346a0b5690d3997",
+  "words": 30934,
+  "dialogue_pairs": 78,
+  "split": "train"
+}

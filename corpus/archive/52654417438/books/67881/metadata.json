@@ -1,0 +1,15 @@
+{
+  "id": "67881",
+  "title": "Hilda Strafford: A California Story",
+  "authors": "Harraden, Beatrice, 1864-1936; Pape, Eric, 1870-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67881.rdf",
+  "rights_sha256": "3867665b1718c5ab6e180e9f4b6e7918a9de2c3ceb1b62835d2dbc286d82e511",
+  "url": "https://www.gutenberg.org/cache/epub/67881/pg67881.txt",
+  "sha256": "5792f1544659705c90143d714c47f243e7351d27a991cb69da3a9cbc7b659dfa",
+  "words": 23767,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

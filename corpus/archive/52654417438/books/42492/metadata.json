@@ -1,0 +1,15 @@
+{
+  "id": "42492",
+  "title": "Lady Eureka; or, The Mystery: A Prophecy of the Future. Volume 2",
+  "authors": "Williams, Robert Folkestone, 1805?-1872",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42492.rdf",
+  "rights_sha256": "1049d386f82dfb40e697cbe9bb9fe51f59313fbc2c52e8ab19e951502f2f8372",
+  "url": "https://www.gutenberg.org/cache/epub/42492/pg42492.txt",
+  "sha256": "4dc52b5e9c17cb0f346558782932215af71296d4177668f9d6ada3cf7226c56e",
+  "words": 58720,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "367",
+  "title": "The Country of the Pointed Firs",
+  "authors": "Jewett, Sarah Orne, 1849-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/367.rdf",
+  "rights_sha256": "181ea2a9315a40f8c64438f4677e1a80a500771b670819b7355c870e90baf3ed",
+  "url": "https://www.gutenberg.org/cache/epub/367/pg367.txt",
+  "sha256": "ff48b61ae482871dd66a319b657278d56a900e536646cb037e0c7f84c877229b",
+  "words": 42343,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

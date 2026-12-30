@@ -1,0 +1,15 @@
+{
+  "id": "1449",
+  "title": "The Valley of the Moon",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1449.rdf",
+  "rights_sha256": "d74590b3acc99771e8cf46a6f6a8a20d0680b6b5169c69cd3f487d04f369e144",
+  "url": "https://www.gutenberg.org/cache/epub/1449/pg1449.txt",
+  "sha256": "1b97ad21c972856ff9a4a8bf6bef769497f990c68baa0f1fe9bfda45df6ea53e",
+  "words": 166775,
+  "dialogue_pairs": 191,
+  "split": "train"
+}

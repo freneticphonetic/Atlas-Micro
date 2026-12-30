@@ -1,0 +1,15 @@
+{
+  "id": "59967",
+  "title": "On Angels' Wings",
+  "authors": "Greene, Mrs. (Louisa Lilias), 1833-1891",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59967.rdf",
+  "rights_sha256": "2cf4f1f9f253cdaa6ad4916c6bd1c1eb585a340f73d5ff8ccb55cd1de3ebe27c",
+  "url": "https://www.gutenberg.org/cache/epub/59967/pg59967.txt",
+  "sha256": "8706369b98299daf4e5a163526501307503c238f753c97643fcea63290336e19",
+  "words": 59164,
+  "dialogue_pairs": 100,
+  "split": "train"
+}

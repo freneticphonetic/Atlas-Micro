@@ -1,0 +1,15 @@
+{
+  "id": "38191",
+  "title": "The Boyhood of Great Inventors",
+  "authors": "Robertson, A. Fraser",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38191.rdf",
+  "rights_sha256": "4f6b0746a3e16c44eb7a95949c90b6bdcc1a67647f814c47caae465b367071b1",
+  "url": "https://www.gutenberg.org/cache/epub/38191/pg38191.txt",
+  "sha256": "aa1e452dc0b4ea2161868a1c81640cc9e9e86dc600497f879c4c1708cd11ca2a",
+  "words": 31509,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

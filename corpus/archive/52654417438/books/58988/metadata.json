@@ -1,0 +1,15 @@
+{
+  "id": "58988",
+  "title": "Character Sketches of Romance, Fiction, and the Drama, Vol. 4\r\nA Revised American Edition of the Reader's Handbook",
+  "authors": "Brewer, Ebenezer Cobham, 1810-1897; Harland, Marion, 1830-1922 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58988.rdf",
+  "rights_sha256": "3253c03479904d1529d5b89d089005a4b3ccc44c261e458d0e027b87c685daae",
+  "url": "https://www.gutenberg.org/cache/epub/58988/pg58988.txt",
+  "sha256": "dcae63b00da921ee66ead35296b0df5c5b0e851e5200b3e0af2dd7c8bdf2ec2a",
+  "words": 199000,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

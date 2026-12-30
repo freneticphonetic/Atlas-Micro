@@ -1,0 +1,31 @@
+{"prompt": "Any gold?", "response": "Never _is_ any gold.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Never _is_ any gold.", "response": "Any money?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Any money?", "response": "Never _is_ any money.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Never _is_ any money.", "response": "Any jewelry?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Any jewelry?", "response": "Copper bracelets. Who wants copper bracelets?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Copper bracelets. Who wants copper bracelets?", "response": "Pearl beads, gone dull.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Pearl beads, gone dull.", "response": "Fine cloth wrappings--coarse cloth--all rotted through.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Fine cloth wrappings--coarse cloth--all rotted through.", "response": "Clay pots, every one broken.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Clay pots, every one broken.", "response": "Bones, bones, bones. Ashes, ashes, ashes.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Bones, bones, bones. Ashes, ashes, ashes.", "response": "The oak must be five or six, perhaps seven or eight hundred years old.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "The oak must be five or six, perhaps seven or eight hundred years old.", "response": "Stuff buried when it was an acorn isn't much account now.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Could we signal the stockade?", "response": "We'll be made into broth if we do,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't see any,", "response": "Nary glimpse. Watch the crows. Show yer passport. They're there,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Yas, sir, nex' time, Mars'er Dob', yas, sir.", "response": "Well, then, why didn't you come this time?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "The niggers'll steal it 'fore sun-up.", "response": "Why?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Why?", "response": "Watch and see,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "'Nough?", "response": "'Nough,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Guilty or not guilty?", "response": "Not guilty.", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "You must pay a fine of twelve and one-half cents,", "response": "'Ain't got 'n' money,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "'Ain't got 'n' money,", "response": "Perhaps your friends can pay it for you,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Perhaps your friends can pay it for you,", "response": "'Ain't got 'n' friends,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "'Ain't got 'n' friends,", "response": "The cobbler has friends,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "I--want--my--knife!", "response": "Hav'n't you got your knife?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Hav'n't you got your knife?", "response": "No!", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "No!", "response": "Who has it?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "The French came earliest,", "response": "When?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "When?", "response": "About a hundred years ago,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "About a hundred years ago,", "response": "What did they do?", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Bad wind,", "response": "More cold,", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "More cold,", "response": "Here comes the rain!", "book": "48291", "split": "train", "quality": "heuristic"}
+{"prompt": "Big stones were beaver houses,", "response": "Little black stones were beaver heads,", "book": "48291", "split": "train", "quality": "heuristic"}

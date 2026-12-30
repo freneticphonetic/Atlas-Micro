@@ -1,0 +1,15 @@
+{
+  "id": "53675",
+  "title": "The Story of the Gravelys: A Tale for Girls",
+  "authors": "Saunders, Marshall, 1861-1947; Burgess, H. [Illustrator]; Eckerson, M. (Margaret), 1883- [Illustrator]; Fosbery, E., 1874-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53675.rdf",
+  "rights_sha256": "665bace1c0c375932596bb7ddfdae0b71f91e75ec5f2c6de460538ed4dcf9cce",
+  "url": "https://www.gutenberg.org/cache/epub/53675/pg53675.txt",
+  "sha256": "c35c39eca255962fc031f24e1d054c7ffee1d6b3c982e4ad8d4e8fb8c707713f",
+  "words": 53459,
+  "dialogue_pairs": 250,
+  "split": "train"
+}

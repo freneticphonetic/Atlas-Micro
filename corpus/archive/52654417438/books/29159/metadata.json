@@ -1,0 +1,15 @@
+{
+  "id": "29159",
+  "title": "Acid Bath",
+  "authors": "Garson, Bill, 1917-2000; Vestal, Herman B., 1916-2007 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29159.rdf",
+  "rights_sha256": "fb72450167d0c38e9860cb4924bbd2f84fe456ca7a20f34bfb390e9a75d5a6be",
+  "url": "https://www.gutenberg.org/cache/epub/29159/pg29159.txt",
+  "sha256": "70fb754f91e8c554d0309ba65a65439158ce72efb891b683b65f260e62510b93",
+  "words": 4906,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

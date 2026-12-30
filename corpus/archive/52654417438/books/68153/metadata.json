@@ -1,0 +1,15 @@
+{
+  "id": "68153",
+  "title": "The step on the stair",
+  "authors": "Green, Anna Katharine, 1846-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68153.rdf",
+  "rights_sha256": "8a2a3f63504cada8f8686c7f4a3bc5ef5d55dd8e26bb31991e20ab4c53e17ad6",
+  "url": "https://www.gutenberg.org/cache/epub/68153/pg68153.txt",
+  "sha256": "81660fd9d9df322ac4234810dfcf6d0f7354421bf74e8ee09a223e054c2fbf79",
+  "words": 107461,
+  "dialogue_pairs": 166,
+  "split": "train"
+}

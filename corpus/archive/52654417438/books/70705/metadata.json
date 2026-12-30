@@ -1,0 +1,15 @@
+{
+  "id": "70705",
+  "title": "The collected works of Henrik Ibsen, Vol. 06 (of 11)",
+  "authors": "Ibsen, Henrik, 1828-1906; Archer, William, 1856-1924 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70705.rdf",
+  "rights_sha256": "540e2384221bc6a99ab1600524ecb6bc64bb63a80a09a8cfbe671f2b2611edfc",
+  "url": "https://www.gutenberg.org/cache/epub/70705/pg70705.txt",
+  "sha256": "7340c3d164ad9303df29008b9d4b31d2150c34a7ac5dd67c408399a9a74e7762",
+  "words": 68166,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

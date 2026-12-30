@@ -1,0 +1,15 @@
+{
+  "id": "48521",
+  "title": "The Price of Blood: An Extravaganza of New York Life in 1807",
+  "authors": "Pyle, Howard, 1853-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48521.rdf",
+  "rights_sha256": "adfc54a9a1d8aec6406b7bcd9d16b2a703dfbdacbd01932ca7865b96036b8b58",
+  "url": "https://www.gutenberg.org/cache/epub/48521/pg48521.txt",
+  "sha256": "966c0cc69f987ea6f04f06cc0c638363bfe04ef7e8a364d1bfe33be2f3be2e9f",
+  "words": 15323,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

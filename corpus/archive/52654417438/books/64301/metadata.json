@@ -1,0 +1,15 @@
+{
+  "id": "64301",
+  "title": "Golden Fleece: The American Adventures of a Fortune Hunting Earl",
+  "authors": "Phillips, David Graham, 1867-1911; Fisher, Harrison, 1875-1934 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64301.rdf",
+  "rights_sha256": "5062432381d775b6712d901b483d46961f3ee98e22edf4eeeabcba1dafbf744b",
+  "url": "https://www.gutenberg.org/cache/epub/64301/pg64301.txt",
+  "sha256": "fae452931a45cc2fae689111fa560050e424775f79f18d2b24c2666b13501184",
+  "words": 63722,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

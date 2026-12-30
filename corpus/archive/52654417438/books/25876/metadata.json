@@ -1,0 +1,15 @@
+{
+  "id": "25876",
+  "title": "The House with the Green Shutters",
+  "authors": "Brown, George Douglas, 1869-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25876.rdf",
+  "rights_sha256": "3ef073873b796a27a8a97bd9a6865bf3e784748c6a315fb8fabfc6f9bfefd1df",
+  "url": "https://www.gutenberg.org/cache/epub/25876/pg25876.txt",
+  "sha256": "0ec1f70c74fea197d20997c490734db80be51a02cd9ccc9c380630004bdb9b8a",
+  "words": 89003,
+  "dialogue_pairs": 57,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "33834",
+  "title": "Air Service Boys Over the Rhine; Or, Fighting Above the Clouds",
+  "authors": "Beach, Charles Amory; Herbert, Robert Gaston, 1873-1954 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33834.rdf",
+  "rights_sha256": "bc904e68586bd96f166f3a7b8576506fc5a58ec04a8d77c19a3fde362f51af2f",
+  "url": "https://www.gutenberg.org/cache/epub/33834/pg33834.txt",
+  "sha256": "50a20939a790221bb7f2f4319ca59ff80442d59c89e7a9423d84c2e8d6920a68",
+  "words": 44847,
+  "dialogue_pairs": 77,
+  "split": "train"
+}

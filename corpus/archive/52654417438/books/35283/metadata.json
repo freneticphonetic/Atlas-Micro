@@ -1,0 +1,15 @@
+{
+  "id": "35283",
+  "title": "Riven Bonds. Vol. I.\nA Novel, in Two Volumes",
+  "authors": "Werner, E., 1838-1918; Ness, Bertha [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35283.rdf",
+  "rights_sha256": "213720a543d12a3134b47cf7132661eefa1dbbe0d48250a32b97e275af5d1704",
+  "url": "https://www.gutenberg.org/cache/epub/35283/pg35283.txt",
+  "sha256": "49c3fe7b02476b433b118072b91cb47236b873d8332a40a51de2e28f030e6221",
+  "words": 40930,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "11988",
+  "title": "The Human Chord",
+  "authors": "Blackwood, Algernon, 1869-1951",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11988.rdf",
+  "rights_sha256": "a13a4dc01b43966b9fa9cb28aecf2d8d3a412c9c29af6c0016d30bc18e8d7b89",
+  "url": "https://www.gutenberg.org/cache/epub/11988/pg11988.txt",
+  "sha256": "7261d195e71501df1fd038fbe5c5ff315d1c708c830d95de8761e33d13f1d8f0",
+  "words": 58341,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

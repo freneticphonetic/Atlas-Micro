@@ -1,0 +1,15 @@
+{
+  "id": "16090",
+  "title": "The Exiles and Other Stories",
+  "authors": "Davis, Richard Harding, 1864-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16090.rdf",
+  "rights_sha256": "71d0d90792465f191fe185e1d2fe2a2f819ca9c6401f47640b1472d721cf46d4",
+  "url": "https://www.gutenberg.org/cache/epub/16090/pg16090.txt",
+  "sha256": "66b514440faa373e9eca763da0960c35c3d223f5c01de7279da20b6e482fc51a",
+  "words": 73603,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

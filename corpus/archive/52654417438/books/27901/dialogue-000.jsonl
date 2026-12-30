@@ -1,0 +1,22 @@
+{"prompt": "Book of Diversions, The", "response": "Book of Samuel,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Book of Samuel,", "response": "Book of Songs", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Commentaries on Aristotle", "response": "Commentary on Ecclesiastes", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Contemplation of the World", "response": "Contributions to History and Literature", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Counsel and Instruction to King Dom Pedro", "response": "Court Secrets", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Flaming Sword, The,", "response": "Flea Song", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Foundation of the Universe, The,", "response": "Foundation of the World, The,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Foundation of the World, The,", "response": "Fount of Life, The,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "History and Literature of the Israelites", "response": "History of Synagogue Poetry", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "History of Synagogue Poetry", "response": "History of the Jews in England", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "History of the Jews in England", "response": "History of the National Poetry of the Hebrews", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Israel Defended", "response": "Israelites on Mount Horeb, The,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Magic Flute, The,", "response": "Magic Wreath, The,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Praise of Women,", "response": "Praise unto the Righteous,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Praise unto the Righteous,", "response": "Prince and the Dervish, The,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Samson and the Philistines", "response": "Samsonschool", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Shields of Heroes,", "response": "Shulammith,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Source of Life, The", "response": "South, the,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Touchstone", "response": "Tower of Victory", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "War of Wealth and Wisdom, The,", "response": "Water Song", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Women of Israel, The", "response": "Women's Shield,", "book": "27901", "split": "train", "quality": "heuristic"}
+{"prompt": "Women's Shield,", "response": "World as Will and Idea, The,", "book": "27901", "split": "train", "quality": "heuristic"}

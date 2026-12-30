@@ -1,0 +1,15 @@
+{
+  "id": "76102",
+  "title": "Illustrations of political economy, Volume 9 (of 9)",
+  "authors": "Martineau, Harriet, 1802-1876",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76102.rdf",
+  "rights_sha256": "bc1ba4d646bd74d357a9968a10951b7e1d80f52500da91baf836a9c95b1dd88a",
+  "url": "https://www.gutenberg.org/cache/epub/76102/pg76102.txt",
+  "sha256": "e097d78003cdc0867466e745dce942ff772178eaae5f5e81cdd6542e3733af32",
+  "words": 73780,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

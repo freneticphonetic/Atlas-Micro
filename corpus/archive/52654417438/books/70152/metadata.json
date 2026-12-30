@@ -1,0 +1,15 @@
+{
+  "id": "70152",
+  "title": "The Hungry Tiger of Oz",
+  "authors": "Thompson, Ruth Plumly, 1893-1976; Neill, John R. (John Rea), 1877-1943 [Illustrator]; Baum, L. Frank (Lyman Frank), 1856-1919 [Other]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70152.rdf",
+  "rights_sha256": "b77b88e356992bf9267e2b23330a8ffb4a716da2c7c192533740267615e49538",
+  "url": "https://www.gutenberg.org/cache/epub/70152/pg70152.txt",
+  "sha256": "1a20c8858d47f29cc498b29766a5bd99fcd6591eef6eee98f78d8e40168c3757",
+  "words": 40243,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

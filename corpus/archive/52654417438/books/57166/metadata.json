@@ -1,0 +1,15 @@
+{
+  "id": "57166",
+  "title": "Just a girl",
+  "authors": "Garvice, Charles, 1850-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57166.rdf",
+  "rights_sha256": "f2126d13af48b54aca4db77d533aff02d76ccd04389c2c81148a42ae37c2bc08",
+  "url": "https://www.gutenberg.org/cache/epub/57166/pg57166.txt",
+  "sha256": "0c95df103183d500dfaaca43cbb3e3fd76b55f705ed0fd99a722ff75c474c7f1",
+  "words": 143181,
+  "dialogue_pairs": 133,
+  "split": "train"
+}

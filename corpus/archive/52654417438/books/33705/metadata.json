@@ -1,0 +1,15 @@
+{
+  "id": "33705",
+  "title": "In Paradise: A Novel. Vol. II",
+  "authors": "Heyse, Paul, 1830-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33705.rdf",
+  "rights_sha256": "fbdcc9a6d61d38787901f2254c8160f04ae4f53cbd02154f20da32cb327d6f45",
+  "url": "https://www.gutenberg.org/cache/epub/33705/pg33705.txt",
+  "sha256": "4d696528c1ab0123bbffbabf7ae1d58adf15cd1e373f8a85e727bae3d2ec881c",
+  "words": 120319,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "56563",
+  "title": "Her Sailor: A Love Story",
+  "authors": "Saunders, Marshall, 1861-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56563.rdf",
+  "rights_sha256": "341f02f30e024d53a7207546a1856750cac6f9a7df8427bc98dbd315d251e607",
+  "url": "https://www.gutenberg.org/cache/epub/56563/pg56563.txt",
+  "sha256": "a95b9d39ef68bdac990ea530c6b96c4a224bf2ed77e850a04b78ab6788850776",
+  "words": 60569,
+  "dialogue_pairs": 200,
+  "split": "train"
+}

@@ -1,0 +1,3 @@
+{"prompt": "Jim, why didn't you tell me!", "response": "Carpenter, how was I to know where you were? Who can ever find you?", "book": "51546", "split": "train", "quality": "heuristic"}
+{"prompt": "Carpenter, how was I to know where you were? Who can ever find you?", "response": "I know Jim. Jim, you work so hard!", "book": "51546", "split": "train", "quality": "heuristic"}
+{"prompt": "I know Jim. Jim, you work so hard!", "response": "Yes!", "book": "51546", "split": "train", "quality": "heuristic"}

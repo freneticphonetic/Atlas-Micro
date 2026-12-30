@@ -1,0 +1,15 @@
+{
+  "id": "6009",
+  "title": "The Valley of Vision : A Book of Romance and Some Half-Told Tales",
+  "authors": "Van Dyke, Henry, 1852-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6009.rdf",
+  "rights_sha256": "5941b5a3fb4d7632b69b9fa944ec6dda2e9b3c39bcd481051f5de9efa23392e2",
+  "url": "https://www.gutenberg.org/cache/epub/6009/pg6009.txt",
+  "sha256": "954ddb7cb757bf7da2d7f7e269e7fda1ce70ae179865b6188e38685968630f11",
+  "words": 50729,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

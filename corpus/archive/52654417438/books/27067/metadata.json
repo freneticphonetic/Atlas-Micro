@@ -1,0 +1,15 @@
+{
+  "id": "27067",
+  "title": "The Fixed Period",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27067.rdf",
+  "rights_sha256": "2d9589193b4339272e0a0ba416589330f597b9d424ca4776fb8970ba4c64846d",
+  "url": "https://www.gutenberg.org/cache/epub/27067/pg27067.txt",
+  "sha256": "fde30c10dff48f07735c2e0cc4febaf981cc855119a35c91881e5dbf8c6f4525",
+  "words": 68317,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

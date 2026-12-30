@@ -1,0 +1,15 @@
+{
+  "id": "40406",
+  "title": "Mary Seaham: A Novel. Volume 2 of 3",
+  "authors": "Grey, Mrs. (Elizabeth Caroline), 1798-1869",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40406.rdf",
+  "rights_sha256": "335ed2624bd317fd74c6498a0621f7bb240f394271eeb7d916876e31c1e6c71c",
+  "url": "https://www.gutenberg.org/cache/epub/40406/pg40406.txt",
+  "sha256": "31f749fa80bebd4a5afa5b77352e2230fb5d4c362e95f65bdf8fa53aa301421b",
+  "words": 50272,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

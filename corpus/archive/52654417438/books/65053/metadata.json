@@ -1,0 +1,15 @@
+{
+  "id": "65053",
+  "title": "Meet Me in Tomorrow",
+  "authors": "Geier, Chester S., 1921-1990; Raymond, Ramon [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65053.rdf",
+  "rights_sha256": "4b0cba47f68772399f30b9936d682b47af2c14f67948150fd774dd9947ca5eeb",
+  "url": "https://www.gutenberg.org/cache/epub/65053/pg65053.txt",
+  "sha256": "693fb3e9763aa88f8915450188b633ecd016e7cf73932f4fe7848badd514a23b",
+  "words": 6995,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

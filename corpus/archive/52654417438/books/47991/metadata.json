@@ -1,0 +1,15 @@
+{
+  "id": "47991",
+  "title": "Erchie, My Droll Friend",
+  "authors": "Munro, Neil, 1864-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47991.rdf",
+  "rights_sha256": "f4347b8b23e4f2c1f44f35271aa75e29ff2787666568833e1d10e51814b90cba",
+  "url": "https://www.gutenberg.org/cache/epub/47991/pg47991.txt",
+  "sha256": "741ab6d83cf8eb24416dd7ff56b6b10329e0041e4d882c8c86fe61eac20eeaae",
+  "words": 49989,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

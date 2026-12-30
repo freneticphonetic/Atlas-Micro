@@ -1,0 +1,15 @@
+{
+  "id": "21971",
+  "title": "A Son of the Sun",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21971.rdf",
+  "rights_sha256": "ffa4b6bb99589746e695db0549512b8aceda0eee3a34c3d19077758477655f63",
+  "url": "https://www.gutenberg.org/cache/epub/21971/pg21971.txt",
+  "sha256": "efdd1f75c3ae23d27185fcf664a921baaebddec231199c908d743d8228469674",
+  "words": 56677,
+  "dialogue_pairs": 78,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "23669",
+  "title": "Summit",
+  "authors": "Reynolds, Mack, 1917-1983",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23669.rdf",
+  "rights_sha256": "9efa50364f88890608f3f8d7010e83aa0a7be046f2a4052ac70a518e1d2dd308",
+  "url": "https://www.gutenberg.org/cache/epub/23669/pg23669.txt",
+  "sha256": "ec6f6e380fcea368898440f09aa2328e98bc670602419001aa706d454b6453eb",
+  "words": 1810,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "56080",
+  "title": "The Fever of Life",
+  "authors": "Hume, Fergus, 1859-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56080.rdf",
+  "rights_sha256": "08c6d451239aba262013ae898b3916e13da19e053bfbcd97076f15eb90df6233",
+  "url": "https://www.gutenberg.org/cache/epub/56080/pg56080.txt",
+  "sha256": "1ba5c26c59bf6ad8c4ebf24fd691f2bca1411f826ff6b45c27f6ae5d5efb2ed1",
+  "words": 89681,
+  "dialogue_pairs": 427,
+  "split": "train"
+}

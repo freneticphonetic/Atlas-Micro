@@ -1,0 +1,15 @@
+{
+  "id": "58945",
+  "title": "The master of St. Benedict's, Vol. 2 (of 2)",
+  "authors": "St. Aubyn, Alan",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58945.rdf",
+  "rights_sha256": "10e31a9ff77d12cb0e6786f3c423427b4cfd5c3a3b5fa03ced645e9aed8e7364",
+  "url": "https://www.gutenberg.org/cache/epub/58945/pg58945.txt",
+  "sha256": "a2f817071211e0f9bed957d375fae5f029fcf416cb59b30fbab40de6e3f21491",
+  "words": 35015,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

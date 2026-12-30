@@ -1,0 +1,15 @@
+{
+  "id": "62081",
+  "title": "The Timber Pirate",
+  "authors": "Jenkins, Charles Christopher",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62081.rdf",
+  "rights_sha256": "0d2f2abeaab3a4366139cfaf9b78e1ff0b91046d5558727e1724c366f3e0a467",
+  "url": "https://www.gutenberg.org/cache/epub/62081/pg62081.txt",
+  "sha256": "b8d0c9e21fa33469abe526f6f636f43e4cfb127bafb87ea3b3b5e9d7c8c14b9e",
+  "words": 87532,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

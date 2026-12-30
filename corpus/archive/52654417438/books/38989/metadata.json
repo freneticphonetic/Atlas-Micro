@@ -1,0 +1,15 @@
+{
+  "id": "38989",
+  "title": "Laid up in Lavender",
+  "authors": "Weyman, Stanley John, 1855-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38989.rdf",
+  "rights_sha256": "9ab87a512c162b1643e912c5c9974e369752774ad988753d34c120e5952cbaae",
+  "url": "https://www.gutenberg.org/cache/epub/38989/pg38989.txt",
+  "sha256": "74a4664ab7b8e09ce26d5ef8f36bb3f7a81b7fa5c6899d8457a7d4df49fbd4ed",
+  "words": 88297,
+  "dialogue_pairs": 80,
+  "split": "train"
+}

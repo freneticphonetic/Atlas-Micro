@@ -1,0 +1,15 @@
+{
+  "id": "31288",
+  "title": "The Conscript: A Story of the French war of 1813",
+  "authors": "Erckmann-Chatrian",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31288.rdf",
+  "rights_sha256": "a8e19556ddeba8e6a4814da5f5d22e0e63c569c7b53d1e5c8bb57fe15efa6c91",
+  "url": "https://www.gutenberg.org/cache/epub/31288/pg31288.txt",
+  "sha256": "5d392c5ac8fbf46c39cb77edffc9591b698a6e786f4c56a1c300a7caf79aa733",
+  "words": 59659,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

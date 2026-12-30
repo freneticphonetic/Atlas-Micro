@@ -1,0 +1,15 @@
+{"prompt": "What question?", "response": "Is Miss McCarty your secretary?", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "And you need more?", "response": "Yes. I have hidden expenses.", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes. I have hidden expenses.", "response": "Like what?", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "I said you wouldn't believe me.", "response": "So you did,", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "So you did,", "response": "Shall we order?", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "I hope so,", "response": "Well it doesn't,", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "Except for one?", "response": "Yes. One. Just one. And soon that one....", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes. One. Just one. And soon that one....", "response": "One what? Is it an animal?", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "One what? Is it an animal?", "response": "Yes, an animal.", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, an animal.", "response": "How could he expect an animal to come to a restaurant?", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "How could he expect an animal to come to a restaurant?", "response": "As man is an animal.", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "As man is an animal.", "response": "Then it's a man?", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "Then it's a man?", "response": "Yes, a man.", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "Too late,", "response": "No!", "book": "72407", "split": "train", "quality": "heuristic"}
+{"prompt": "No!", "response": "You must be dismissed, Der.", "book": "72407", "split": "train", "quality": "heuristic"}

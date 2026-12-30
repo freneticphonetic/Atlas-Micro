@@ -1,0 +1,15 @@
+{
+  "id": "65853",
+  "title": "The Driver",
+  "authors": "Garrett, Garet, 1878-1954",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65853.rdf",
+  "rights_sha256": "a20e9c703b5ec73b6b309604b55af677941b82a4cec63e48723a93b3e8c25dbb",
+  "url": "https://www.gutenberg.org/cache/epub/65853/pg65853.txt",
+  "sha256": "728318dd1661daebfb011627b9a08109c9c45c476504eb6ca50a3e7d095e9e29",
+  "words": 67920,
+  "dialogue_pairs": 142,
+  "split": "train"
+}

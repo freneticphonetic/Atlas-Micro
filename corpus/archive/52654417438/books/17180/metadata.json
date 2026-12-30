@@ -1,0 +1,15 @@
+{
+  "id": "17180",
+  "title": "The Riddle of the Frozen Flame",
+  "authors": "Hanshew, Mary E.; Hanshew, Thomas W., 1857-1914; DeMaris, Walter, 1877-1947 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17180.rdf",
+  "rights_sha256": "07f2e00699b45796300ef8659d443566e614b53ade4d4b4f48899a231e1ea000",
+  "url": "https://www.gutenberg.org/cache/epub/17180/pg17180.txt",
+  "sha256": "3370e1b212c06e1c70f6762442d6a2b91e6329661c0776207cbd8fde5c452beb",
+  "words": 63805,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

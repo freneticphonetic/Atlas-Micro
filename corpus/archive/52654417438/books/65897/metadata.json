@@ -1,0 +1,15 @@
+{
+  "id": "65897",
+  "title": "The Girl's Own Paper, Vol. VIII, No. 369, January 22, 1887",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65897.rdf",
+  "rights_sha256": "091b3690ede333307b239ead399777fa6287d1046a4db28cde343c9103feabd6",
+  "url": "https://www.gutenberg.org/cache/epub/65897/pg65897.txt",
+  "sha256": "829c7c79a95ad2ecf3bbf7e5de31172069c060a5e14b288f9c73a11750b23338",
+  "words": 23520,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

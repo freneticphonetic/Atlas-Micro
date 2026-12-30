@@ -1,0 +1,15 @@
+{
+  "id": "20693",
+  "title": "The Jungle Baby",
+  "authors": "Farrow, G. E. (George Edward), 1862-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20693.rdf",
+  "rights_sha256": "3653226e6f479ad39dc25d571b393f7a0fe0d46f14a86decc8116b52d2320919",
+  "url": "https://www.gutenberg.org/cache/epub/20693/pg20693.txt",
+  "sha256": "491cae891982972e9a80af151028e2c69f05ba551755ea405017182abd9fd096",
+  "words": 1873,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

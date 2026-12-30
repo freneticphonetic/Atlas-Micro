@@ -1,0 +1,15 @@
+{
+  "id": "61168",
+  "title": "The Man in the Brown Suit",
+  "authors": "Christie, Agatha, 1890-1976",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61168.rdf",
+  "rights_sha256": "f005ff2def21131c2391c72bf4280dbbf460fcc672151d202a9d4394ce88f4ee",
+  "url": "https://www.gutenberg.org/cache/epub/61168/pg61168.txt",
+  "sha256": "b283b37446534e87bd58c5088261eda517817fa6d7757d2b8c7dc2288728120b",
+  "words": 75235,
+  "dialogue_pairs": 229,
+  "split": "train"
+}

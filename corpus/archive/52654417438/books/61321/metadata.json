@@ -1,0 +1,15 @@
+{
+  "id": "61321",
+  "title": "New Year's Day (The 'Seventies)",
+  "authors": "Wharton, Edith, 1862-1937; Caswell, Edward C., 1879-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61321.rdf",
+  "rights_sha256": "87daf379f5d81fc05da4a0f5d5788b1423a95186eda4a0894e21ee3fdfd86fe4",
+  "url": "https://www.gutenberg.org/cache/epub/61321/pg61321.txt",
+  "sha256": "f26b424a5305df4913132432655ba822d02fa9a2207b75e72760b266d8bec531",
+  "words": 21201,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

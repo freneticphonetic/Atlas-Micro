@@ -1,0 +1,15 @@
+{
+  "id": "29726",
+  "title": "The Strollers",
+  "authors": "Isham, Frederic Stewart, 1866-1922; Fisher, Harrison, 1875-1934 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29726.rdf",
+  "rights_sha256": "f1615c1fe94538b873e3260bcbbeb46020a794e160dd66dbc5c0810dde2bd405",
+  "url": "https://www.gutenberg.org/cache/epub/29726/pg29726.txt",
+  "sha256": "6612a7177c5f3c5921f64819591ef64849321529bb98a13d8ccc04e4d6f30d8d",
+  "words": 111017,
+  "dialogue_pairs": 228,
+  "split": "train"
+}

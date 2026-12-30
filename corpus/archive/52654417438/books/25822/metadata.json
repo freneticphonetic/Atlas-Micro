@@ -1,0 +1,15 @@
+{
+  "id": "25822",
+  "title": "Illustrated Science for Boys and Girls",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25822.rdf",
+  "rights_sha256": "2d1d7341bdf67f6a3cd6f52123f3a2f068922ae76a2c769fcbf6ba5dc74eac75",
+  "url": "https://www.gutenberg.org/cache/epub/25822/pg25822.txt",
+  "sha256": "f5e8eaedf1a9c4e9b93191ba648ded413fa89aae82da5ca0f3956b53ba622b02",
+  "words": 38451,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

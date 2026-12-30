@@ -1,0 +1,15 @@
+{
+  "id": "26185",
+  "title": "Lippincott's Magazine, November 1885",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26185.rdf",
+  "rights_sha256": "bebcac49efabf7f6165f2f6994b6385fe4cb85f87970f55eeecca51f99bb2c9f",
+  "url": "https://www.gutenberg.org/cache/epub/26185/pg26185.txt",
+  "sha256": "1c6284f2d87c8d114a2f4840f187e093d37a0c302a99b58d2b3ece85ac6fade4",
+  "words": 70055,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

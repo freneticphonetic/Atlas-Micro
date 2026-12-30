@@ -1,0 +1,15 @@
+{
+  "id": "21382",
+  "title": "Son Philip",
+  "authors": "Fenn, George Manville, 1831-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21382.rdf",
+  "rights_sha256": "90410eca3161eefb315e028bc7638741100df99bef7bc915cbefa7bd17374ec3",
+  "url": "https://www.gutenberg.org/cache/epub/21382/pg21382.txt",
+  "sha256": "d173865c620ce4fe5881c2e4c9317aaffcdc6a318d678fd89c50a1c54ddefbb1",
+  "words": 12741,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

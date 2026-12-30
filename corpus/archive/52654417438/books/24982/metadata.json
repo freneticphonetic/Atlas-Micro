@@ -1,0 +1,15 @@
+{
+  "id": "24982",
+  "title": "The Continental Monthly, Vol. 3, No. 1 January 1863\nDevoted To Literature And National Policy",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24982.rdf",
+  "rights_sha256": "8f6cf555f6fa36803ca5a1b781113f4e0809ae0990c885a1f1e76b52e38176b8",
+  "url": "https://www.gutenberg.org/cache/epub/24982/pg24982.txt",
+  "sha256": "152526b16a06c417a2db40ca1c24ee9f29d0922dd9e38b88d01dcd1b73559bfe",
+  "words": 82363,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

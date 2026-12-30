@@ -1,0 +1,15 @@
+{
+  "id": "78269",
+  "title": "The princess and the tiger",
+  "authors": "Goethe, Johann Wolfgang von, 1749-1832; Haldeman-Julius, E. (Emanuel), 1888-1951 [Editor]; Boylan, R. Dillon (Richard Dillon), 1805?-1888 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78269.rdf",
+  "rights_sha256": "9316dfc848fff9067db051166240985a487701b0d1e76ea5c5eab58b5ea78b01",
+  "url": "https://www.gutenberg.org/cache/epub/78269/pg78269.txt",
+  "sha256": "1df595fcf244ddf14371e5128db5e2118a0f9e01b2df3b6e1103932ff530d509",
+  "words": 8410,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

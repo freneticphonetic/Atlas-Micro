@@ -1,0 +1,15 @@
+{
+  "id": "68776",
+  "title": "Glenarvon, Volume 3 (of 3)",
+  "authors": "Lamb, Caroline, Lady, 1785-1828",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68776.rdf",
+  "rights_sha256": "38b1e6515d6b4bf1b378868cfce87a4abf29726176730a20ccca86fbe5037397",
+  "url": "https://www.gutenberg.org/cache/epub/68776/pg68776.txt",
+  "sha256": "c272cedfd95f88d7d9b796d952de872aa7cc51e37aa5070f9b0e6b56ff06e867",
+  "words": 47610,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1774",
+  "title": "Love's Labour's Lost",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1774.rdf",
+  "rights_sha256": "a7b55b0000ca9a5ba63ac5b97cc2e342505ba13eb97c1e3a903aaf0b3d5e6d0b",
+  "url": "https://www.gutenberg.org/cache/epub/1774/pg1774.txt",
+  "sha256": "f0f392aa46e6b30c5ba1c6c41dbf8739ca264226a0d9aeb9e192d6eb7bd5ec56",
+  "words": 24824,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,11 @@
+{"prompt": "About a week, sir,", "response": "Really!", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Really!", "response": "Why should you be surprised, sir?", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Never, sir.", "response": "Indeed! Have you yet honoured the Upper Rooms?", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Indeed! Have you yet honoured the Upper Rooms?", "response": "Yes, sir, I was there last Monday.", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir, I was there last Monday.", "response": "Have you been to the theatre?", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you been to the theatre?", "response": "Yes, sir, I was at the play on Tuesday.", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir, I was at the play on Tuesday.", "response": "To the concert?", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "To the concert?", "response": "Yes, sir, on Wednesday.", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir, on Wednesday.", "response": "And are you altogether pleased with Bath?", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "And are you altogether pleased with Bath?", "response": "Yes--I like it very well.", "book": "70731", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes--I like it very well.", "response": "Now I must give one smirk, and then we may be rational again.", "book": "70731", "split": "train", "quality": "heuristic"}

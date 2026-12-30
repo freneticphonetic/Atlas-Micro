@@ -1,0 +1,15 @@
+{
+  "id": "46226",
+  "title": "Niobe, All Smiles: A Farcical Comedy in Three Acts",
+  "authors": "Paulton, Harry, 1842-1917; Ordonneau, Maurice, 1854-1916; Paulton, Edward A. (Edward Antonio), 1866-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46226.rdf",
+  "rights_sha256": "3acde1e7d113ac51fb6ade7a3d8495d6d1a45fdf881d4c8005e239fa3263c814",
+  "url": "https://www.gutenberg.org/cache/epub/46226/pg46226.txt",
+  "sha256": "b6f573a50d50fdca4ac60cca8f159094632b10d3521044bc4f19004fa449c446",
+  "words": 23442,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

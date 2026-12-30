@@ -1,0 +1,6 @@
+{"prompt": "Don\u2019t you say \u2019twill rain,", "response": "Don\u2019t you say it now, and them just comin\u2019. Oh! There you go!", "book": "79849", "split": "train", "quality": "heuristic"}
+{"prompt": "Don\u2019t you say it now, and them just comin\u2019. Oh! There you go!", "response": "\u2019Twill rain, \u2019twill rain!", "book": "79849", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, back again!", "response": "Ye-es, I am. I came to ask if you was over this morning to the boat.", "book": "79849", "split": "train", "quality": "heuristic"}
+{"prompt": "Ye-es, I am. I came to ask if you was over this morning to the boat.", "response": "Yes.", "book": "79849", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "She did come!", "book": "79849", "split": "train", "quality": "heuristic"}
+{"prompt": "She did come!", "response": "Yes. Got in early. Quarter to nine.", "book": "79849", "split": "train", "quality": "heuristic"}

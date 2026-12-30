@@ -1,0 +1,15 @@
+{
+  "id": "78631",
+  "title": "Tippecanoe and cougars two",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78631.rdf",
+  "rights_sha256": "2e95c76bace5bd49796ab81dc142703c4185c766479f3c507b2416386ea06361",
+  "url": "https://www.gutenberg.org/cache/epub/78631/pg78631.txt",
+  "sha256": "0b616bdb812b458dbc227dc0f7d71204f10ab42a46fca5e49f10fba32f264118",
+  "words": 8096,
+  "dialogue_pairs": 71,
+  "split": "train"
+}

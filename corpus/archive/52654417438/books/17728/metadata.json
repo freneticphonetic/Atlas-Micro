@@ -1,0 +1,15 @@
+{
+  "id": "17728",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 577, July 7, 1827",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17728.rdf",
+  "rights_sha256": "7e63fc9b6d6696c2b2b637d0a1d890ddce1dd84669006a9c938da0e2ab31e308",
+  "url": "https://www.gutenberg.org/cache/epub/17728/pg17728.txt",
+  "sha256": "6e8eeb62465c49a0c43ca94a297c58a58fbc2ab01d9a983ec02008ad639d97f8",
+  "words": 13677,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "34207",
+  "title": "The Joy of Living (Es lebe das Leben): A Play in Five Acts",
+  "authors": "Sudermann, Hermann, 1857-1928; Wharton, Edith, 1862-1937 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34207.rdf",
+  "rights_sha256": "883c6e413eebcd0cfc689ad7052c14d437e66e4e4905e379d75f8a4e58e81c68",
+  "url": "https://www.gutenberg.org/cache/epub/34207/pg34207.txt",
+  "sha256": "5b488760f32b04684df774d0e8746cda18d7b025a5e53a1c4dff66b8bca9f108",
+  "words": 24201,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

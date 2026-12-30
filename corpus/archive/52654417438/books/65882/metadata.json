@@ -1,0 +1,15 @@
+{
+  "id": "65882",
+  "title": "The Battle of Dorking",
+  "authors": "Chesney, George Tomkyns, 1830-1895; Powell, G. H. (George Herbert), 1856-1924 [Author of introduction, etc.]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65882.rdf",
+  "rights_sha256": "0773ec2e96d247a9dd92fe369c949207df12ff1ef559693590a6532daacfe3f6",
+  "url": "https://www.gutenberg.org/cache/epub/65882/pg65882.txt",
+  "sha256": "fa0eb67a9dd8cda917f4c72e3f9628cdd2e8ca5aaeb05bb79ae97be4b3077f16",
+  "words": 24177,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

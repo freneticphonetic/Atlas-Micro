@@ -1,0 +1,15 @@
+{
+  "id": "77348",
+  "title": "The sign of the cross",
+  "authors": "Guernsey, Lucy Ellen, 1826-1899; Orr, Nathaniel [Engraver]; Thwaites, W. H. (William H.) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77348.rdf",
+  "rights_sha256": "abd06e00e0176482672ebec190c5b68b3afcffe3af455989526000d69f206009",
+  "url": "https://www.gutenberg.org/cache/epub/77348/pg77348.txt",
+  "sha256": "9f51be7420c62007a16cc96febff87e1b998106a9f3e4b5aa4fa88c624781391",
+  "words": 70419,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "14889",
+  "title": "The Meadow-Brook Girls Under Canvas; Or, Fun and Frolic in the Summer Camp",
+  "authors": "Aldridge, Janet",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14889.rdf",
+  "rights_sha256": "c1f7b559c44dec8fb750ecbd55c50cc59e7d092a132ed322f89edfcab1c9ce6b",
+  "url": "https://www.gutenberg.org/cache/epub/14889/pg14889.txt",
+  "sha256": "faa07fdde47397263d4ea09a4e81c142e1fef65763c7832df5573a305dd3edcb",
+  "words": 52455,
+  "dialogue_pairs": 175,
+  "split": "train"
+}

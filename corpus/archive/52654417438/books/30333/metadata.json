@@ -1,0 +1,15 @@
+{
+  "id": "30333",
+  "title": "Daddy's Girl",
+  "authors": "Meade, L. T., 1854-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30333.rdf",
+  "rights_sha256": "a00105fca2d63a26af2f12bf9c91c92b43c75079789ea26a45a735b7d57b5337",
+  "url": "https://www.gutenberg.org/cache/epub/30333/pg30333.txt",
+  "sha256": "8ab76609ef6ba2ef02ad717c64fdf975e04d21fb1cee696fb34b2d810210c181",
+  "words": 75577,
+  "dialogue_pairs": 245,
+  "split": "train"
+}

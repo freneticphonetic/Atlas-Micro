@@ -1,0 +1,15 @@
+{
+  "id": "78896",
+  "title": "A fifth day in Mary Carrow's school",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78896.rdf",
+  "rights_sha256": "b8cfd0cc84d5f3389a3ce71865baf8499de75062bec4efbe1e3a555ca6515c81",
+  "url": "https://www.gutenberg.org/cache/epub/78896/pg78896.txt",
+  "sha256": "2a5833eccf315019aab3bf783776f379d44689c36cf7ebe491c0477cb75e2b13",
+  "words": 11503,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

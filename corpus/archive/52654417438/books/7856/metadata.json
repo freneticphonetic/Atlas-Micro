@@ -1,0 +1,15 @@
+{
+  "id": "7856",
+  "title": "The Cheerful Cricket and Others",
+  "authors": "Marks, Jeannette Augustus, 1875-1964",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7856.rdf",
+  "rights_sha256": "42ba13edc8a684473a4e4cfeeff88aebaeb6fe470305102052de258d7e067a47",
+  "url": "https://www.gutenberg.org/cache/epub/7856/pg7856.txt",
+  "sha256": "66046793dc56b8e0c1b1e6ce3d7fcb50127fda6495c55e0818ceda189dc64d0b",
+  "words": 8636,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3466",
+  "title": "The Foreigner: A Tale of Saskatchewan",
+  "authors": "Connor, Ralph, 1860-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3466.rdf",
+  "rights_sha256": "0c8589016ac982df00ef88078d8372345299da7a4c982092bded3dfb759aa0e4",
+  "url": "https://www.gutenberg.org/cache/epub/3466/pg3466.txt",
+  "sha256": "bfec57ca9986a131052553ad011ad073e7d8fea4136b1f6a6389b1fc5352a420",
+  "words": 86456,
+  "dialogue_pairs": 189,
+  "split": "train"
+}

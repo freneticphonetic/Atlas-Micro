@@ -1,0 +1,15 @@
+{
+  "id": "9217",
+  "title": "The Lily's Quest (From \"Twice Told Tales\")",
+  "authors": "Hawthorne, Nathaniel, 1804-1864",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9217.rdf",
+  "rights_sha256": "fa77ad5a4688e7b054bd375b49292f033473b771318c75f38f6445d1cce482f8",
+  "url": "https://www.gutenberg.org/cache/epub/9217/pg9217.txt",
+  "sha256": "f786194d9447d48f979efafb91cca4095cb86ea16499b910477da9856fbb6095",
+  "words": 2616,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3916",
+  "title": "Serge Panine \u2014 Volume 03",
+  "authors": "Ohnet, Georges, 1848-1918",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3916.rdf",
+  "rights_sha256": "f45eb344fc26b9ed49275d2be700aea97fac95ab5ad8e9b3cee1a03c6e6e5a46",
+  "url": "https://www.gutenberg.org/cache/epub/3916/pg3916.txt",
+  "sha256": "aba26b545381dd5bb6d710297d719c6404a92a4a29bec5e7d8ea601a58814506",
+  "words": 19209,
+  "dialogue_pairs": 35,
+  "split": "train"
+}

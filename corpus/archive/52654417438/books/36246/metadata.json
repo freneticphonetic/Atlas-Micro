@@ -1,0 +1,15 @@
+{
+  "id": "36246",
+  "title": "Told in the Hills: A Novel",
+  "authors": "Ryan, Marah Ellis, 1866-1934",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36246.rdf",
+  "rights_sha256": "f889fa30568714d5eef9c688686b723b96f51aeae2ebf2eafc928c5e9f924061",
+  "url": "https://www.gutenberg.org/cache/epub/36246/pg36246.txt",
+  "sha256": "24cb9cc4e844c9be93b98af17640c6d49bf017bddb5cef8adebc84d7cb0b2cd8",
+  "words": 100829,
+  "dialogue_pairs": 107,
+  "split": "train"
+}

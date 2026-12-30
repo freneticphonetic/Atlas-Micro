@@ -1,0 +1,15 @@
+{
+  "id": "2511",
+  "title": "The History of Henry Esmond, Esq., a Colonel in the Service of Her Majesty Queen Anne",
+  "authors": "Thackeray, William Makepeace, 1811-1863",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2511.rdf",
+  "rights_sha256": "7d7c01205aed03e9e83084745ecb9eb8e4b44531abda788bf7c038f2276f943c",
+  "url": "https://www.gutenberg.org/cache/epub/2511/pg2511.txt",
+  "sha256": "cfb9b1d3ea2c3f6927d37e9a5ba937ec7c117455d26d7e65890f27d0c765c6f4",
+  "words": 188515,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

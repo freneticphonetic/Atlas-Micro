@@ -1,0 +1,15 @@
+{
+  "id": "32425",
+  "title": "Maurice Tiernay, Soldier of Fortune",
+  "authors": "Lever, Charles, 1806-1872; McCormick, A. D. (Arthur David), 1860-1943 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32425.rdf",
+  "rights_sha256": "32a88f55d55f2c14a3189d80f6207591b42c0d78ee5642055fff0906d89b90d4",
+  "url": "https://www.gutenberg.org/cache/epub/32425/pg32425.txt",
+  "sha256": "af2f94ab368a4e2a5a5d665fd0f9b59fc751a53212bbeb2014ea9ef147cadf47",
+  "words": 199249,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "60614",
+  "title": "Rat in the Skull",
+  "authors": "Phillips, Rog, 1909-1965; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60614.rdf",
+  "rights_sha256": "4c23ac03ed0e03932368fab6acec90c99f563f2eaa1cf6c68d4199673ebb7126",
+  "url": "https://www.gutenberg.org/cache/epub/60614/pg60614.txt",
+  "sha256": "ba357b80fcd3b75f51ee503d97d3d13983b26e6ba77ebbc4f8ba741c1866b234",
+  "words": 8835,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

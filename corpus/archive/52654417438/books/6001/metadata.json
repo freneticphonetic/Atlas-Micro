@@ -1,0 +1,15 @@
+{
+  "id": "6001",
+  "title": "Polly of Pebbly Pit",
+  "authors": "Roy, Lillian Elizabeth, 1868-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6001.rdf",
+  "rights_sha256": "91d0886f260f58ce9d6b22d990e59dadb80f8768664ce33a5d5c9980b17b2dca",
+  "url": "https://www.gutenberg.org/cache/epub/6001/pg6001.txt",
+  "sha256": "3a4a6e0c1bcf88cf3993e90f02f72ff9cc6e8224e7bf0fc611afdd242ce64180",
+  "words": 61053,
+  "dialogue_pairs": 74,
+  "split": "train"
+}

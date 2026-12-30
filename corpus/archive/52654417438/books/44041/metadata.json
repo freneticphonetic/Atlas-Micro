@@ -1,0 +1,15 @@
+{
+  "id": "44041",
+  "title": "The Mystery of Arnold Hall",
+  "authors": "Persons, Helen M.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44041.rdf",
+  "rights_sha256": "59cf0da254f80765d723e5285b840bc2ef727dc7ce50a8fc01f4d8f68266e3bb",
+  "url": "https://www.gutenberg.org/cache/epub/44041/pg44041.txt",
+  "sha256": "9e824c711d74a6d83b75a4e30162bfed969451d4229120a6196fe9f88c770a83",
+  "words": 50520,
+  "dialogue_pairs": 189,
+  "split": "train"
+}

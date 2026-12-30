@@ -1,0 +1,15 @@
+{
+  "id": "51435",
+  "title": "The Business, As Usual",
+  "authors": "Sharkey, Jack, 1931-1992",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51435.rdf",
+  "rights_sha256": "a1334c88c90655177374304e9ae486c75203362e1eee204be1f76f00d367716b",
+  "url": "https://www.gutenberg.org/cache/epub/51435/pg51435.txt",
+  "sha256": "f2047ebc8a6edae423a5eebb4d489f85cd0e9195e519a29efb84e12f12a97329",
+  "words": 2602,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "26619",
+  "title": "Minnie's Pet Lamb",
+  "authors": "Leslie, Madeline, 1815-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26619.rdf",
+  "rights_sha256": "84d09edfee04cc58f67a4efe726ac2e80af2ade61ffc535848fddf494779b250",
+  "url": "https://www.gutenberg.org/cache/epub/26619/pg26619.txt",
+  "sha256": "6be90a2976133f5bc2619c26f19d49b0f63deceec5b7a1f1609d82a51b1a9321",
+  "words": 11384,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

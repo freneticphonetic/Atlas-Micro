@@ -1,0 +1,15 @@
+{
+  "id": "10735",
+  "title": "Christmas Eve on Lonesome and Other Stories",
+  "authors": "Fox, John, Jr., 1862-1919; Yohn, F. C. (Frederick Coffay), 1875-1933 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10735.rdf",
+  "rights_sha256": "f65f2df2a74f11685052ec29c3e4f0d1a0f827ac9a260cceb377697791b3ac38",
+  "url": "https://www.gutenberg.org/cache/epub/10735/pg10735.txt",
+  "sha256": "775b686b628b526b8b48c432956d19b69290f985311adad523e1984b601ece13",
+  "words": 19461,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

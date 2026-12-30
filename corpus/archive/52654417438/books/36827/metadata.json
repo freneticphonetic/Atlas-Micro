@@ -1,0 +1,15 @@
+{
+  "id": "36827",
+  "title": "The Vulture Maiden [Die Geier-Wally.]",
+  "authors": "Hillern, Wilhelmine von, 1836-1916; Bell, Clara, 1834-1927 [Translator]; Poynter, E. Frances (Eleanor Frances) [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36827.rdf",
+  "rights_sha256": "8affdde415a0bfc16ea4a593289a6e7d4de814c590fa8ac76ad24dd228c066cd",
+  "url": "https://www.gutenberg.org/cache/epub/36827/pg36827.txt",
+  "sha256": "8a22a9f66d448f63d8e1cc95b4139cd2a13eafafda35a698e6b7197a98d9d853",
+  "words": 61066,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

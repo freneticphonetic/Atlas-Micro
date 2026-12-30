@@ -1,0 +1,15 @@
+{
+  "id": "7711",
+  "title": "\"My Novel\" \u2014 Volume 10",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7711.rdf",
+  "rights_sha256": "101dab4b7cc0c1a3a793aeaf419ba5bf0c2de86afe795c6e9444ec8523587ecf",
+  "url": "https://www.gutenberg.org/cache/epub/7711/pg7711.txt",
+  "sha256": "b7c27e7775df069bee09c4fc283936ad96fe8a10b2a9f8895bf9f3b1838d549d",
+  "words": 41072,
+  "dialogue_pairs": 25,
+  "split": "validation"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "67087",
+  "title": "Mopsa the Fairy",
+  "authors": "Ingelow, Jean, 1820-1897; Curtis, Dora, 1875-1920 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67087.rdf",
+  "rights_sha256": "513bc7ebbcf6d877b8cfb0d5fc2940cbcaa464dd4e218832355873f8dfb57948",
+  "url": "https://www.gutenberg.org/cache/epub/67087/pg67087.txt",
+  "sha256": "cbbc010ab8e3e0b99b5b8eedd04e9bb69412d7a573346006dd52d70c4e1af8c0",
+  "words": 42420,
+  "dialogue_pairs": 42,
+  "split": "train"
+}

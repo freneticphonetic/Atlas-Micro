@@ -1,0 +1,15 @@
+{
+  "id": "14089",
+  "title": "Homestead on the Hillside",
+  "authors": "Holmes, Mary Jane, 1825-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14089.rdf",
+  "rights_sha256": "7dbe426144883825addd727f906cb7eeeb370c52796dc6d028820eb3b1fb6009",
+  "url": "https://www.gutenberg.org/cache/epub/14089/pg14089.txt",
+  "sha256": "3a475905ed1828f518d6896cc5e9c85a9adb128ff5aab55fbc1ce81a66f9b3cc",
+  "words": 66365,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

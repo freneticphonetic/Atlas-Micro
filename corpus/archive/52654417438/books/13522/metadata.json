@@ -1,0 +1,15 @@
+{
+  "id": "13522",
+  "title": "Superseded",
+  "authors": "Sinclair, May, 1863-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13522.rdf",
+  "rights_sha256": "de36ddfbba90c89d0de615fa5fdd32f81c935aac22e1088b0caaf4c69290ebf2",
+  "url": "https://www.gutenberg.org/cache/epub/13522/pg13522.txt",
+  "sha256": "bca74be426c2ad180c154b7154ec0b5e6dfc2fab7d9505cf2abb7909dfac3b65",
+  "words": 27817,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

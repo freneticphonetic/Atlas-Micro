@@ -1,0 +1,15 @@
+{
+  "id": "1923",
+  "title": "The Poisoned Pen",
+  "authors": "Reeve, Arthur B. (Arthur Benjamin), 1880-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1923.rdf",
+  "rights_sha256": "262aff7f5bb87f645675a6419a7e392761e5711b1c14b7213dcf48787c39eafb",
+  "url": "https://www.gutenberg.org/cache/epub/1923/pg1923.txt",
+  "sha256": "5c968b9ae7f511885dff8921d929d33be1b44eab8a2ba0f2088b5c3fd7955fbd",
+  "words": 103960,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

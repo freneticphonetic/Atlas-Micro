@@ -1,0 +1,15 @@
+{
+  "id": "3497",
+  "title": "The Swiss Twins",
+  "authors": "Perkins, Lucy Fitch, 1865-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3497.rdf",
+  "rights_sha256": "ce982b2fe7af8bb2bda92fc5cd3a007536fbcb0100018750bffb9017bbca8026",
+  "url": "https://www.gutenberg.org/cache/epub/3497/pg3497.txt",
+  "sha256": "d2d6720080f2401c5a926c2547f9eb7a41a01b31387a1eb7625d1b92aa1e39b2",
+  "words": 17405,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

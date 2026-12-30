@@ -1,0 +1,15 @@
+{
+  "id": "36000",
+  "title": "The Boy Scouts Under Fire in Mexico",
+  "authors": "Goldfrap, John Henry, 1879-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36000.rdf",
+  "rights_sha256": "cf97624c746598200e26bb3816fc22f423bf40e729a82daf8a95bb5002fbe4f8",
+  "url": "https://www.gutenberg.org/cache/epub/36000/pg36000.txt",
+  "sha256": "b6160031c3009722c040bd8779a5982f86381105e27a20a90a311ab000726925",
+  "words": 61611,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

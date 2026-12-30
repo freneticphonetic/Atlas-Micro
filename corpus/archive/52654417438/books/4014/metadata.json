@@ -1,0 +1,15 @@
+{
+  "id": "4014",
+  "title": "Ars\u00e8ne Lupin",
+  "authors": "Leblanc, Maurice, 1864-1941; Jepson, Edgar, 1863-1938 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4014.rdf",
+  "rights_sha256": "988b8b1d567f8756e0123dc0368f3e9c823d5fc1ba2c4c2586d965571675e56b",
+  "url": "https://www.gutenberg.org/cache/epub/4014/pg4014.txt",
+  "sha256": "07b8310e006ff9c264f250f57b22f8b0cb36cf77ee551ad8ac1350082af94953",
+  "words": 69369,
+  "dialogue_pairs": 328,
+  "split": "train"
+}

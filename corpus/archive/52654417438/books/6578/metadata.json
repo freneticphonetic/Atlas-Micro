@@ -1,0 +1,15 @@
+{
+  "id": "6578",
+  "title": "The Man on the Box",
+  "authors": "MacGrath, Harold, 1871-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6578.rdf",
+  "rights_sha256": "03c19233a6af8b60ef4a077985ba553731b83442c3dbd0b182f38728602663f8",
+  "url": "https://www.gutenberg.org/cache/epub/6578/pg6578.txt",
+  "sha256": "c25a9826430e5d4f18aeaa7fe59b7096f0d17e8cce67254ab6c13cadcc47292c",
+  "words": 67851,
+  "dialogue_pairs": 184,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "41115",
+  "title": "Solomon and Solomonic Literature",
+  "authors": "Conway, Moncure Daniel, 1832-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41115.rdf",
+  "rights_sha256": "8e4678966fdf391b6eb27222418d0cf28aea2f587bc8e9a54e155867e920a0f4",
+  "url": "https://www.gutenberg.org/cache/epub/41115/pg41115.txt",
+  "sha256": "0bc4f3b50bbb91163503561478e95cc4f19693e146334af8594fe17f8ee5fd32",
+  "words": 70579,
+  "dialogue_pairs": 15,
+  "split": "validation"
+}

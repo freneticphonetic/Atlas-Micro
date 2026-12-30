@@ -1,0 +1,15 @@
+{
+  "id": "14755",
+  "title": "Father Stafford",
+  "authors": "Hope, Anthony, 1863-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14755.rdf",
+  "rights_sha256": "7d75a560b6786a96ae4952c8eb2d0a6500f4ced8245e4abf36122b01516a1a56",
+  "url": "https://www.gutenberg.org/cache/epub/14755/pg14755.txt",
+  "sha256": "b38dae0ad21fb6f3a95006fc22fa6497c04e2ab33bfafc8b01f411737668f4f2",
+  "words": 46021,
+  "dialogue_pairs": 568,
+  "split": "train"
+}

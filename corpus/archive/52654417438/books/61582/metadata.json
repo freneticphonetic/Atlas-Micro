@@ -1,0 +1,15 @@
+{
+  "id": "61582",
+  "title": "Flaming Youth",
+  "authors": "Adams, Samuel Hopkins, 1871-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61582.rdf",
+  "rights_sha256": "6e0ae74affce8a35a1491275e830edee45ac1e3443763bb142c23fa2ffe7a1e0",
+  "url": "https://www.gutenberg.org/cache/epub/61582/pg61582.txt",
+  "sha256": "46f9cf036dedd271f9c95ad655e7779555caae9784f61b8c514253f941c6db82",
+  "words": 85596,
+  "dialogue_pairs": 854,
+  "split": "train"
+}

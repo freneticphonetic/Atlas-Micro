@@ -1,0 +1,15 @@
+{
+  "id": "65126",
+  "title": "An Eel by the Tail",
+  "authors": "Lang, Allen Kim, 1928-; Fuqua, Robert, 1905-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65126.rdf",
+  "rights_sha256": "f7bd986393a455fd2c4fd1bd1f5c8f659ab7e1e149267b43016e0ce85704cfa7",
+  "url": "https://www.gutenberg.org/cache/epub/65126/pg65126.txt",
+  "sha256": "d5f790a0ebb815911c6c04931d297691eea2bf7a31bc46ba2a88136db3dcdde4",
+  "words": 3884,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

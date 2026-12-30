@@ -1,0 +1,15 @@
+{
+  "id": "22205",
+  "title": "In Direst Peril",
+  "authors": "Murray, David Christie, 1847-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22205.rdf",
+  "rights_sha256": "3f68c7d33da6ce9266d59e1b91f50ece41f4e204ad49d3c1a7eab2c90b0a12ec",
+  "url": "https://www.gutenberg.org/cache/epub/22205/pg22205.txt",
+  "sha256": "79e159acfd88687926cab506f6b3fd95b813cec6936ba46a924987dce1ee5a32",
+  "words": 87832,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

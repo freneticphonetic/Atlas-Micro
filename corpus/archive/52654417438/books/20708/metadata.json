@@ -1,0 +1,15 @@
+{
+  "id": "20708",
+  "title": "A son of the city",
+  "authors": "Seely, Herman Gastrell; Arting, Fred J., 1875-1922 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20708.rdf",
+  "rights_sha256": "24ecade34e80ce4053733c4b557bf7d5130c614660ee2c2a9c1c61803ef78c0a",
+  "url": "https://www.gutenberg.org/cache/epub/20708/pg20708.txt",
+  "sha256": "3850aa7a32e4f3b992f180ab9cc165cf82554e59904299f4d30f439e0afe038c",
+  "words": 71775,
+  "dialogue_pairs": 153,
+  "split": "validation"
+}

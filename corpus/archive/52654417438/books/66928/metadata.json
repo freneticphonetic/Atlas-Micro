@@ -1,0 +1,15 @@
+{
+  "id": "66928",
+  "title": "The Ranger Boys and Their Reward",
+  "authors": "LaBelle, Claude A.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66928.rdf",
+  "rights_sha256": "a5cb8ee88fd7a4b6e98a9be1062c246b54fa2c98cf4f091238d845a0f31d5530",
+  "url": "https://www.gutenberg.org/cache/epub/66928/pg66928.txt",
+  "sha256": "f5cd4508342b10311c6d58cffd49b078c8cb264542bfda29b8138c0e63c8072b",
+  "words": 52860,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "79739",
+  "title": "A conquest of two worlds",
+  "authors": "Hamilton, Edmond, 1904-1977; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79739.rdf",
+  "rights_sha256": "b08e7ab101b8392ad8f7a139ec1acc51948cc9f48e8ef2a89e48e8bf68a48f82",
+  "url": "https://www.gutenberg.org/cache/epub/79739/pg79739.txt",
+  "sha256": "dd0e9c874131988ee8a2b39a9aa32f1ec0444c9d3fafa3bdf9fe0c69ac836405",
+  "words": 11668,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

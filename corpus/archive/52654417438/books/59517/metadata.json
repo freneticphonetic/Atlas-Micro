@@ -1,0 +1,15 @@
+{
+  "id": "59517",
+  "title": "Sink or Swim; or, Harry Raymond's Resolve",
+  "authors": "Alger, Horatio, Jr., 1832-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59517.rdf",
+  "rights_sha256": "6cf8edf4cfa284986bc6710f2e56709b5b5a8f80395a0e82b59ada4e3aad4f5d",
+  "url": "https://www.gutenberg.org/cache/epub/59517/pg59517.txt",
+  "sha256": "bd62c674a9955b87e6a1e7a3468a586ade206df6804f8095c562d1e1feb2acee",
+  "words": 63856,
+  "dialogue_pairs": 411,
+  "split": "train"
+}

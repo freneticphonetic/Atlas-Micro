@@ -1,0 +1,15 @@
+{
+  "id": "65127",
+  "title": "Menace From Vega",
+  "authors": "Garrett, Randall, 1927-1987; Silverberg, Robert, 1935-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65127.rdf",
+  "rights_sha256": "39faa3bf3859afe298b1b9c6d389a565800e66a31acb4b46df914c5c3b619542",
+  "url": "https://www.gutenberg.org/cache/epub/65127/pg65127.txt",
+  "sha256": "bc09a29ecfe67da58be6b89364bfbcf886dc4c1148e1d492197e137844d35d86",
+  "words": 4114,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

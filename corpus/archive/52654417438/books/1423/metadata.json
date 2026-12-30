@@ -1,0 +1,15 @@
+{
+  "id": "1423",
+  "title": "No Thoroughfare",
+  "authors": "Dickens, Charles, 1812-1870; Collins, Wilkie, 1824-1889",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1423.rdf",
+  "rights_sha256": "02ea4d160e7c349c0084e0720683f59d35477916b4999e844196c395cb5edcd4",
+  "url": "https://www.gutenberg.org/cache/epub/1423/pg1423.txt",
+  "sha256": "54228c5bdbc8eb7b6cef66d390381a3a1bf7afd0165e5245d333f7b81ac5b486",
+  "words": 47662,
+  "dialogue_pairs": 75,
+  "split": "train"
+}

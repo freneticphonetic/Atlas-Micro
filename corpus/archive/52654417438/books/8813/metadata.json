@@ -1,0 +1,15 @@
+{
+  "id": "8813",
+  "title": "Complete Prose Works\nSpecimen Days and Collect, November Boughs and Goodbye My Fancy",
+  "authors": "Whitman, Walt, 1819-1892",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8813.rdf",
+  "rights_sha256": "6e7e1be7d8043c4268b6b0b86baf42a391ec8dde0f6a50ba48ae5b8956ad2c73",
+  "url": "https://www.gutenberg.org/cache/epub/8813/pg8813.txt",
+  "sha256": "a79e5b85d854a1560a08792217ee40ae30a7279c827e568aef19944b93d66b37",
+  "words": 233966,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

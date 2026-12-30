@@ -1,0 +1,15 @@
+{
+  "id": "72131",
+  "title": "Fairyland planet",
+  "authors": "Silletto, John; Kluga, Richard [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72131.rdf",
+  "rights_sha256": "4dcc400fc554a897028281995652f748319ea78f3dbdeddf53c7872f6e2513c2",
+  "url": "https://www.gutenberg.org/cache/epub/72131/pg72131.txt",
+  "sha256": "577a8d54752ea1b9e7cba1362a2d239e98c5f676e1af6a17a865d94c4449833b",
+  "words": 11282,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

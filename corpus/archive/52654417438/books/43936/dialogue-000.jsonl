@@ -1,0 +1,75 @@
+{"prompt": "Who is Aunt Em?", "response": "She is my aunt who lives in Kansas, where I came from.", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Is your name Dorothy, my dear?", "response": "Yes,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "Then you must go to the City of Emeralds. Perhaps Oz will help you.", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Then you must go to the City of Emeralds. Perhaps Oz will help you.", "response": "Where is this City?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "You must be a great sorceress.", "response": "Why?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Good day,", "response": "Did you speak?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you speak?", "response": "Certainly,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is the Emerald City?", "response": "Why, don't you know?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "What is that?", "response": "No,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "We must go and search for water,", "response": "Why do you want water?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "What was that?", "response": "I cannot imagine,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And why is that?", "response": "I will tell you my story, and then you will know.", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "He is my dog, Toto,", "response": "Is he made of tin, or stuffed?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Is he made of tin, or stuffed?", "response": "Neither. He's a--a--a meat dog,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Perhaps you have heart disease,", "response": "It may be,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you brains?", "response": "I suppose so. I've never looked to see,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you think Oz could give me courage?", "response": "Just as easily as he could give me brains,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Just as easily as he could give me brains,", "response": "Or give me a heart,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Or give me a heart,", "response": "Or send me back to Kansas,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "They are the Kalidahs!", "response": "Quick!", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And then I should get no brains,", "response": "And I should get no courage,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And I should get no heart,", "response": "And I should never get back to Kansas,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is he?", "response": "Over there in the river,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you sure he will not bite us?", "response": "I will not let him,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "A Lion!", "response": "Oh, no;", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, no;", "response": "Really?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are you all going?", "response": "To the Emerald City,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "To the Emerald City,", "response": "Oh, indeed!", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, indeed!", "response": "Why not?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Why do you wish to see the terrible Oz?", "response": "I want him to give me some brains,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And I want him to send me back to Kansas,", "response": "Where is Kansas?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you wish in the Emerald City?", "response": "We came here to see the Great Oz,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you really going to look upon the face of Oz the Terrible?", "response": "Of course,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "But you were strong enough to kill the wicked Witch of the East,", "response": "That just happened,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "What must I do?", "response": "Kill the wicked Witch of the West,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Kill the wicked Witch of the West,", "response": "But I cannot!", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Why should I do this for you?", "response": "Because you are wise and powerful, and no one else can help me,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "If you indeed desire a heart, you must earn it.", "response": "How?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "But suppose we cannot?", "response": "Then I shall never have courage,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Then I shall never have courage,", "response": "And I shall never have brains,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And I shall never have brains,", "response": "And I shall never have a heart,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't you suppose we could rescue them?", "response": "We can try,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Are any of your people tinsmiths?", "response": "Oh, yes; some of us are very good tinsmiths,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "We must go back to Oz, and claim his promise.", "response": "Yes,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "And I shall get my brains,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And I shall get my brains,", "response": "And I shall get my courage,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "What! are you back again?", "response": "Do you not see us?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you not see us?", "response": "But I thought you had gone to visit the Wicked Witch of the West.", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "But I thought you had gone to visit the Wicked Witch of the West.", "response": "We did visit her,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "We did visit her,", "response": "And she let you go again?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And she let you go again?", "response": "She could not help it, for she is melted,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "We have come to claim our promise, O Oz.", "response": "What promise?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And you promised to give me brains,", "response": "And you promised to give me a heart,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And you promised to give me a heart,", "response": "And you promised to give me courage,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "You've had plenty of time already,", "response": "We shan't wait a day longer,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "We shan't wait a day longer,", "response": "You must keep your promises to us!", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "I thought Oz was a great Head,", "response": "And I thought Oz was a lovely Lady,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And I thought Oz was a lovely Lady,", "response": "And I thought Oz was a terrible Beast,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And I thought Oz was a terrible Beast,", "response": "And I thought Oz was a Ball of Fire,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "And aren't you?", "response": "Not a bit of it, my dear; I'm just a common man.", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "I was born in Omaha--", "response": "Why, that isn't very far from Kansas!", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Very well; I will give you that sort of courage to-morrow,", "response": "How about my heart?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Come in,", "response": "I have come for my heart.", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Come in,", "response": "I have come for my courage,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "I have come for my courage,", "response": "Very well,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Drink.", "response": "What is it?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Come back!", "response": "I can't come back, my dear,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Is there no one who can help me?", "response": "Glinda might,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Glinda might,", "response": "Who is Glinda?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "You must have been thinking again,", "response": "I have,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "When shall we start?", "response": "Are you going?", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, my!", "response": "Go on,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "But couldn't you be mended?", "response": "Oh, yes; but one is never so pretty after being mended, you know,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, yes; but one is never so pretty after being mended, you know,", "response": "I suppose not,", "book": "43936", "split": "train", "quality": "heuristic"}
+{"prompt": "Am I really wonderful?", "response": "You are unusual,", "book": "43936", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "79691",
+  "title": "Shorty goes loco",
+  "authors": "Humphreys, Ray, 1893-1973",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79691.rdf",
+  "rights_sha256": "a38bf1ffb4ab8b50dbb8d83009e005c65369f304d25603dfeecc62d0927327a6",
+  "url": "https://www.gutenberg.org/cache/epub/79691/pg79691.txt",
+  "sha256": "a706b4a99a5478538019fd1625a9413c16a5bdc6da947ad12dc802f881ff9d90",
+  "words": 3602,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

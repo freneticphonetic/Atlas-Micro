@@ -1,0 +1,15 @@
+{
+  "id": "22897",
+  "title": "The Ideal",
+  "authors": "Weinbaum, Stanley G. (Stanley Grauman), 1902-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22897.rdf",
+  "rights_sha256": "9eaf2163ae8a91dbe7a817c3b5271a7560259305315864167f9e9570308942f9",
+  "url": "https://www.gutenberg.org/cache/epub/22897/pg22897.txt",
+  "sha256": "bff082d4ff69a8569d73003918080776f506c11581ee40a61549a3a393acca22",
+  "words": 7895,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

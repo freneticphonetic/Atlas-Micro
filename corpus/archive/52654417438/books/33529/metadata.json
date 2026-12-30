@@ -1,0 +1,15 @@
+{
+  "id": "33529",
+  "title": "The Return of Tharn",
+  "authors": "Browne, Howard, 1907-1999",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33529.rdf",
+  "rights_sha256": "81059a8ed3fcfd5a31fe11a4d9252d1f426b8f9cfcb255ae3dd00c884d00db55",
+  "url": "https://www.gutenberg.org/cache/epub/33529/pg33529.txt",
+  "sha256": "d4ff01feef63fa42d4282bac6de65418c3dfca26f9615ffdbeacbb04cf64da6b",
+  "words": 69851,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

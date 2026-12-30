@@ -1,0 +1,15 @@
+{
+  "id": "11476",
+  "title": "Husbandry\nDeep Waters, Part 6.",
+  "authors": "Jacobs, W. W. (William Wymark), 1863-1943; Owen, Will, 1869-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11476.rdf",
+  "rights_sha256": "492862abe4563e5e40b3f64346379a4d906d8f750fd6e7412b066d45a43cba42",
+  "url": "https://www.gutenberg.org/cache/epub/11476/pg11476.txt",
+  "sha256": "8ccf1e2f7d053221774e52206ef7b0948bce6fb36a59f1cab58efc2511131cd8",
+  "words": 5131,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

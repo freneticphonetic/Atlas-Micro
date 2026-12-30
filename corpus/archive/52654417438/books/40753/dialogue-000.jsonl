@@ -1,0 +1,5 @@
+{"prompt": "Are they rabbits?", "response": "No, not rabbits, either,", "book": "40753", "split": "validation", "quality": "heuristic"}
+{"prompt": "Polly wants a cracker!", "response": "What is in the attic?", "book": "40753", "split": "validation", "quality": "heuristic"}
+{"prompt": "Don't forget the windows,", "response": "Never fear,", "book": "40753", "split": "validation", "quality": "heuristic"}
+{"prompt": "That is all true,", "response": "Why, the chrysanthemum-window, of course,", "book": "40753", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why, the chrysanthemum-window, of course,", "response": "There were yellow, red, and white ones,", "book": "40753", "split": "validation", "quality": "heuristic"}

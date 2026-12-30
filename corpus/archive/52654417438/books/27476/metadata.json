@@ -1,0 +1,15 @@
+{
+  "id": "27476",
+  "title": "The Sign of the Spider",
+  "authors": "Mitford, Bertram, 1855-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27476.rdf",
+  "rights_sha256": "20bec76414238616efe08a11b557ae5659a1d694b7bd8d4828dd5717f1f94bc5",
+  "url": "https://www.gutenberg.org/cache/epub/27476/pg27476.txt",
+  "sha256": "26d07552773bc7e73dd114a0bf3113ae23c82b679b075539dc10b053edebb06d",
+  "words": 88537,
+  "dialogue_pairs": 54,
+  "split": "validation"
+}

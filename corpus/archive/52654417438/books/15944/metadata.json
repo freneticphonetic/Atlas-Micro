@@ -1,0 +1,15 @@
+{
+  "id": "15944",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 277, October 13, 1827",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15944.rdf",
+  "rights_sha256": "2bf3adfbfe299cef650d42f673ae012e1a8e754c908406c4cd33ebebbf4caaa2",
+  "url": "https://www.gutenberg.org/cache/epub/15944/pg15944.txt",
+  "sha256": "d4ffb1eb36d909fc99470c4d9e0f2313d7020f4b63ec42d7b6a7fcaea5adafb2",
+  "words": 12930,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

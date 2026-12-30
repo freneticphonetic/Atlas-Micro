@@ -1,0 +1,15 @@
+{
+  "id": "33234",
+  "title": "Shadows of Flames: A Novel",
+  "authors": "Rives, Am\u00e9lie, 1863-1945; Dewey, Alfred James, 1874-1958 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33234.rdf",
+  "rights_sha256": "62e82f408edb5ce5af35933ca6ff4ae2dcecb5f94d476ee98286903322aaf1b0",
+  "url": "https://www.gutenberg.org/cache/epub/33234/pg33234.txt",
+  "sha256": "58afcd0ae335eb76b2cc92fb6a212031c518569e0a5bf3f0d9bc67ee80992771",
+  "words": 217459,
+  "dialogue_pairs": 389,
+  "split": "train"
+}

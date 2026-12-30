@@ -1,0 +1,15 @@
+{
+  "id": "15774",
+  "title": "Ishmael; Or, In the Depths",
+  "authors": "Southworth, Emma Dorothy Eliza Nevitte, 1819-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15774.rdf",
+  "rights_sha256": "6107e39128f54533d183a4822e90680ba1227c87a33f8454f8b900d95e143173",
+  "url": "https://www.gutenberg.org/cache/epub/15774/pg15774.txt",
+  "sha256": "f462b7de7ec7798922886fab1d350d94eb72814df7781e35c480233ae7c59281",
+  "words": 218023,
+  "dialogue_pairs": 461,
+  "split": "validation"
+}

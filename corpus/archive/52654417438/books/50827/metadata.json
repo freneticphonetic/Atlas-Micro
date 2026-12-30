@@ -1,0 +1,15 @@
+{
+  "id": "50827",
+  "title": "Orphans of the Void",
+  "authors": "Shaara, Michael, 1929?-1988; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50827.rdf",
+  "rights_sha256": "3050d1850a17a67baf5a49949b3438fc833f5d42a7a1842b469e0b0db396bc1d",
+  "url": "https://www.gutenberg.org/cache/epub/50827/pg50827.txt",
+  "sha256": "bc9976b5d1da4c2b1a32e44f460d3eb3b44fc487faf43b7198c9d972d12a3385",
+  "words": 7128,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

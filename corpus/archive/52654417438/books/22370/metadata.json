@@ -1,0 +1,15 @@
+{
+  "id": "22370",
+  "title": "A Little Maid of Old Philadelphia",
+  "authors": "Curtis, Alice Turner, 1860-1958; Cooke, Edna, 1889-1975 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22370.rdf",
+  "rights_sha256": "13fccaddf09c10e0722719cbbe6ba57a20c433a9b101336766bc3d7f0eb5d442",
+  "url": "https://www.gutenberg.org/cache/epub/22370/pg22370.txt",
+  "sha256": "04bdd66413c646d33e5c6ddc4a12e55aa0dd546a552ecea63f26714d3615418f",
+  "words": 37827,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

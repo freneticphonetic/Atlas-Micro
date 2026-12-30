@@ -1,0 +1,15 @@
+{
+  "id": "45801",
+  "title": "The House of Defence v. 2",
+  "authors": "Benson, E. F. (Edward Frederic), 1867-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45801.rdf",
+  "rights_sha256": "eff49b86fde3c6c77762c13e4faf36d0b838d116829dd55ad1bfb336b17ee80d",
+  "url": "https://www.gutenberg.org/cache/epub/45801/pg45801.txt",
+  "sha256": "c2ae21f880f21f112f97b0a70d305906f31afb44eef7f98e58ed9fd707b29657",
+  "words": 43836,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

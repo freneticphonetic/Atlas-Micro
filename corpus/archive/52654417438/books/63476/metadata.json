@@ -1,0 +1,15 @@
+{
+  "id": "63476",
+  "title": "A Man of the Moors",
+  "authors": "Sutcliffe, Halliwell, 1870-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63476.rdf",
+  "rights_sha256": "550eecf0bb68ddcff8b2f649b6e38b4c7990809dd92a464261afa57f5d80dd86",
+  "url": "https://www.gutenberg.org/cache/epub/63476/pg63476.txt",
+  "sha256": "d0ef563e9a267ab267ba5e37edf747fafaa48c79eed7228ada6f4e42808ce80b",
+  "words": 96386,
+  "dialogue_pairs": 74,
+  "split": "train"
+}

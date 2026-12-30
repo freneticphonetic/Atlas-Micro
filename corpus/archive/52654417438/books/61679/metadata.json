@@ -1,0 +1,15 @@
+{
+  "id": "61679",
+  "title": "The Girl Scouts' Motor Trip",
+  "authors": "Lavell, Edith",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61679.rdf",
+  "rights_sha256": "cd3164eafb6bcc527df0ccf60c946dabe27010518975beef696903a48793bdfa",
+  "url": "https://www.gutenberg.org/cache/epub/61679/pg61679.txt",
+  "sha256": "c3db76b1d5feb49040c22f907564766cac43ceadff5ba76c692cb2ed6db4ba70",
+  "words": 50248,
+  "dialogue_pairs": 156,
+  "split": "train"
+}

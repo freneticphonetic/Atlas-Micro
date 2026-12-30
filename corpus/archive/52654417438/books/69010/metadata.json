@@ -1,0 +1,15 @@
+{
+  "id": "69010",
+  "title": "Lafitte, a play in prologue and four acts",
+  "authors": "Rutland, Lucile; Ayres, Lucie Lev\u00e9que",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69010.rdf",
+  "rights_sha256": "37cea35ce3173f9933ebf70746dacb41a46b991c37f0540b834d99c3d69eed2c",
+  "url": "https://www.gutenberg.org/cache/epub/69010/pg69010.txt",
+  "sha256": "00886be5e92ca9d5a2f7651a14f6dcb8cec1ce304f9660c50af6dde0af4ea82f",
+  "words": 24718,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "33444",
+  "title": "Sulamith: A Romance of Antiquity",
+  "authors": "Kuprin, A. I. (Aleksandr Ivanovich), 1870-1938; Guerney, Bernard Guilbert, 1894-1979 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33444.rdf",
+  "rights_sha256": "14e6c11333a1f3eee1f4943091d340b1cab851626d886a7516daa975a1653427",
+  "url": "https://www.gutenberg.org/cache/epub/33444/pg33444.txt",
+  "sha256": "efa40d782ba2c4893371ed8c1b2c381c3fd40ef1b688d18d4f539033025c19c8",
+  "words": 21397,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

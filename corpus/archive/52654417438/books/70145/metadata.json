@@ -1,0 +1,15 @@
+{
+  "id": "70145",
+  "title": "The marrying monster",
+  "authors": "Stamm, Claus",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70145.rdf",
+  "rights_sha256": "21051663b4863d45fe806340d9c17c3418e208877fafd9762a9ea7cac37b79a1",
+  "url": "https://www.gutenberg.org/cache/epub/70145/pg70145.txt",
+  "sha256": "eecbace1da2970e40584ed2d9b349661fe54bfe6227fb237621e661efcb04ca5",
+  "words": 2592,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

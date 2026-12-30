@@ -1,0 +1,15 @@
+{
+  "id": "70172",
+  "title": "Catherine's coquetries",
+  "authors": "Debans, Camille, 1832-1919; Mead, Leon, 1861-1927 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70172.rdf",
+  "rights_sha256": "52be630b5c049c4feef34f09d33fd6dbb9a9fc79840539b575213c92592c536c",
+  "url": "https://www.gutenberg.org/cache/epub/70172/pg70172.txt",
+  "sha256": "ef518b63c513ae6802931dc1c9136d4fe38db1ef2601d6f85e50a770c2f274b3",
+  "words": 41856,
+  "dialogue_pairs": 272,
+  "split": "train"
+}

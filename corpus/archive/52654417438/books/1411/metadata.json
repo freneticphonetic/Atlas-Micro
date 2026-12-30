@@ -1,0 +1,15 @@
+{
+  "id": "1411",
+  "title": "Domestic Peace",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Bell, Clara, 1834-1927 [Translator]; Marriage, Ellen, 1865-1946 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1411.rdf",
+  "rights_sha256": "ff27137e2d8974acca09014f358837bb164bd8cb229afe44c09ee311353525e1",
+  "url": "https://www.gutenberg.org/cache/epub/1411/pg1411.txt",
+  "sha256": "d30b6801361ea8c7f1724355db084db8447a49ae9a4dd8fa264ba8ef5735c02f",
+  "words": 13443,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

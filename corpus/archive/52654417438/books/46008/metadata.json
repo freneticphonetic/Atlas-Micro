@@ -1,0 +1,15 @@
+{
+  "id": "46008",
+  "title": "The Room with the Tassels",
+  "authors": "Wells, Carolyn, 1862-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46008.rdf",
+  "rights_sha256": "74c6de48c1cbe6dda891b40af8c7f2dba641953634a37e65c45635425115328f",
+  "url": "https://www.gutenberg.org/cache/epub/46008/pg46008.txt",
+  "sha256": "7bfa17d0fdcc969638b3ee5f6c72c69eba3d626c89336ad2d2a0e8d773b1ea0d",
+  "words": 60441,
+  "dialogue_pairs": 89,
+  "split": "train"
+}

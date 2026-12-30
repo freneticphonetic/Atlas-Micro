@@ -1,0 +1,15 @@
+{
+  "id": "31782",
+  "title": "The Poniard's Hilt; Or, Karadeucq and Ronan. A Tale of Bagauders and Vagres",
+  "authors": "Sue, Eug\u00e8ne, 1804-1857; De Leon, Daniel, 1852-1914 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31782.rdf",
+  "rights_sha256": "2e6ba40fc781e681c8e1894b82b9957f9295ee40bcf3366a06804820457683b6",
+  "url": "https://www.gutenberg.org/cache/epub/31782/pg31782.txt",
+  "sha256": "bb74d39cea83208faa896676e0a40cd315a83036427c0ff49eb2a0ff63175fbf",
+  "words": 83316,
+  "dialogue_pairs": 182,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "13298",
+  "title": "The California Birthday Book\r\nProse and Poetical Selections from the Writings of Living California Authors with a Brief Biographical Sketch of each",
+  "authors": "James, George Wharton, 1858-1923 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13298.rdf",
+  "rights_sha256": "3719b0a38c91d0945561039808be7a0acc3a0de0a5885e889b9f12efa6b2f781",
+  "url": "https://www.gutenberg.org/cache/epub/13298/pg13298.txt",
+  "sha256": "e640b2c3d52529675b1adf752256612a7be2920c6d070c691479695935731f58",
+  "words": 53215,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

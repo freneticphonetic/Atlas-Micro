@@ -1,0 +1,15 @@
+{
+  "id": "10121",
+  "title": "The Literature of Arabia\r\nWith Critical and Biographical Sketches by Epiphanius Wilson",
+  "authors": "Wilson, Epiphanius, 1845-1916 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10121.rdf",
+  "rights_sha256": "82ff0e57c7b719b38d386575b7aff5b515a2abb84386c53f194fcb6667588b03",
+  "url": "https://www.gutenberg.org/cache/epub/10121/pg10121.txt",
+  "sha256": "f48cff33682e06260038ff74b080f913a278d7b0555e1b38e1bed0f18b72fda2",
+  "words": 49321,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

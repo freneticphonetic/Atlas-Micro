@@ -1,0 +1,3 @@
+{"prompt": "GOOD FRUIT.", "response": "HE DRINKS.", "book": "39926", "split": "train", "quality": "heuristic"}
+{"prompt": "HE DRINKS.", "response": "NOT A DROP MORE, Daniel.", "book": "39926", "split": "train", "quality": "heuristic"}
+{"prompt": "HE DRINKS!", "response": "THE DRUMMER BOY.", "book": "39926", "split": "train", "quality": "heuristic"}

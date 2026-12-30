@@ -1,0 +1,15 @@
+{
+  "id": "19323",
+  "title": "The Wit and Humor of America, Volume V. (of X.)",
+  "authors": "Wilder, Marshall P. (Marshall Pinckney), 1859-1915 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19323.rdf",
+  "rights_sha256": "922e66fa70f20fd68c421c4ec59cb5150cdd4db6e7f3a52b2b1f0db0b156f0de",
+  "url": "https://www.gutenberg.org/cache/epub/19323/pg19323.txt",
+  "sha256": "56913ae4d5d2e0d66b9cca32d154cb1b56c4c424defca5321447e8d65398e9df",
+  "words": 52272,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

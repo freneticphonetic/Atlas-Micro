@@ -1,0 +1,15 @@
+{
+  "id": "27910",
+  "title": "Under the Ensign of the Rising Sun: A Story of the Russo-Japanese War",
+  "authors": "Collingwood, Harry, 1851-1922; Lumley, Savile, 1876-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27910.rdf",
+  "rights_sha256": "5931252108be72eba38684ab64dc772e92e9f6f1823bd6fa9fe5ad2e98a7625e",
+  "url": "https://www.gutenberg.org/cache/epub/27910/pg27910.txt",
+  "sha256": "711ac2d15daa2035a3b1debfd1961ba6ce2630c105f716b644c494d4641cd1b4",
+  "words": 106346,
+  "dialogue_pairs": 4,
+  "split": "validation"
+}

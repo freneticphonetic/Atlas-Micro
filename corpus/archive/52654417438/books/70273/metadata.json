@@ -1,0 +1,15 @@
+{
+  "id": "70273",
+  "title": "The boy who brought Christmas",
+  "authors": "Morgan, Alice (Fiction writer); Jackson, John Edwin, 1876-1950 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70273.rdf",
+  "rights_sha256": "3b5d2f8b70d510e1f80d779700093bc81b3bd9902f9b8a4f5f83f377bd9da3d0",
+  "url": "https://www.gutenberg.org/cache/epub/70273/pg70273.txt",
+  "sha256": "1439b924556595ec345dab34cfade975613eaf48456d60eebd99e2a53e1476b6",
+  "words": 19834,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

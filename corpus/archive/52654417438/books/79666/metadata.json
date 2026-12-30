@@ -1,0 +1,15 @@
+{
+  "id": "79666",
+  "title": "The Crookshaven murder",
+  "authors": "Morrison, Alexander, 1894-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79666.rdf",
+  "rights_sha256": "95b432d4b696191df8d34197848e0d4e8f8615cf7f55851a951bbe81e09c4bbe",
+  "url": "https://www.gutenberg.org/cache/epub/79666/pg79666.txt",
+  "sha256": "e90947be993a416812665c7edd665b84c98bfc7745e5c859214a107c9d27d0e2",
+  "words": 74385,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

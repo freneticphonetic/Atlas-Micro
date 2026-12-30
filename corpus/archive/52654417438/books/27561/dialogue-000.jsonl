@@ -1,0 +1,20 @@
+{"prompt": "How far is it to the river?", "response": "Two long days' travel.", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Two long days' travel.", "response": "What kind of birds bear the plumes?", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "What kind of birds bear the plumes?", "response": "The blue heron, and the pink and white egret.", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "The blue heron, and the pink and white egret.", "response": "What are the plumes worth?", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "What are the plumes worth?", "response": "Five dollars an ounce for perfect ones.", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Five dollars an ounce for perfect ones.", "response": "Whew, it will be just like finding money.", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Strike, boy, strike, you're getting too close,", "response": "Oh, golly,", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Chris is right,", "response": "Good to eat, Massa Charley?", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Good to eat, Massa Charley?", "response": "I have eaten some that were equal to the finest turkey.", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Go ahead and give your orders, lad; we will carry them out.", "response": "Then I'll deputize Chris to see if he can't get us some fresh fish,", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "You know dat stuff we used puttin' dem boats together?", "response": "A quick drying glue,", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "How did you get here?", "response": "The canoe struck a log, capsized, and sank.  I swam ashore.", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "The canoe struck a log, capsized, and sank.  I swam ashore.", "response": "What became of the fellow in the boat with you?", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "What became of the fellow in the boat with you?", "response": "Drowned, I guess,", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "I've solved it,", "response": "Solved what?", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are you, Walt?", "response": "Here,", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "My ideas exactly,", "response": "It's the only sensible thing to do,", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Hallo in there,", "response": "Go ahead,", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Jackals are dead,", "response": "Who killed them?", "book": "27561", "split": "train", "quality": "heuristic"}
+{"prompt": "Who killed them?", "response": "Crocodiles,", "book": "27561", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "64223",
+  "title": "Jewel sowers: a novel",
+  "authors": "Allonby, Edith, 1875-1905",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64223.rdf",
+  "rights_sha256": "81a99c89beb5c1f17069befe12c6bfb932e1e42689d50e6d0388c577be26ab93",
+  "url": "https://www.gutenberg.org/cache/epub/64223/pg64223.txt",
+  "sha256": "f01d040984f6d213a87332d03cc2c2324b2ba7111f8e1bdce2c75ce734519892",
+  "words": 88536,
+  "dialogue_pairs": 536,
+  "split": "train"
+}

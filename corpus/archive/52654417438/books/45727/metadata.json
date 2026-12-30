@@ -1,0 +1,15 @@
+{
+  "id": "45727",
+  "title": "The Boy Aviators with the Air Raiders: A Story of the Great World War",
+  "authors": "Goldfrap, John Henry, 1879-1917; Wrenn, Charles L. (Charles Lewis), 1880-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45727.rdf",
+  "rights_sha256": "25057cadbd941d6235c5117e1d78333b304a37e5e82da0ba50db336f8742ce56",
+  "url": "https://www.gutenberg.org/cache/epub/45727/pg45727.txt",
+  "sha256": "39e6b3149adc076e2f4dd30d950e8ecb2192278b7ec95b3a3dcb358e9c55e0b7",
+  "words": 57531,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

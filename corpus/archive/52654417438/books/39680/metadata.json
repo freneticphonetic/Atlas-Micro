@@ -1,0 +1,15 @@
+{
+  "id": "39680",
+  "title": "A Commonplace Book of Thoughts, Memories, and Fancies.\n2nd ed.",
+  "authors": "Jameson, Mrs. (Anna), 1794-1860",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39680.rdf",
+  "rights_sha256": "6c49ce4d0cd65a5a33d06e00df4ff6d3ce23f707f1e61cdd582f8edf3ae22244",
+  "url": "https://www.gutenberg.org/cache/epub/39680/pg39680.txt",
+  "sha256": "f72053d2423010592e2e74055a8363f9279374052c8bca672aa2c1226d55527b",
+  "words": 70874,
+  "dialogue_pairs": 2,
+  "split": "validation"
+}

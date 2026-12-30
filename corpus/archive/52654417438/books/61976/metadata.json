@@ -1,0 +1,15 @@
+{
+  "id": "61976",
+  "title": "\"Shadrach\"",
+  "authors": "Bond, Nelson S., 1908-2006; Lynch, Don (Artist) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61976.rdf",
+  "rights_sha256": "8ca57082c78074267dfeea9ab718381fd9135fb161f4cf457b80a3b73c390a02",
+  "url": "https://www.gutenberg.org/cache/epub/61976/pg61976.txt",
+  "sha256": "ad12876213b44b02c3bc649204266fab0cfefb1e0c2f4b072d0b2f7eba9fa872",
+  "words": 9621,
+  "dialogue_pairs": 7,
+  "split": "validation"
+}

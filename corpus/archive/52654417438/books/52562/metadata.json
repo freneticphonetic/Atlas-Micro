@@ -1,0 +1,15 @@
+{
+  "id": "52562",
+  "title": "The Unbidden Guest",
+  "authors": "Hornung, E. W. (Ernest William), 1866-1921; Boothby, Ben, 1870-1956 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52562.rdf",
+  "rights_sha256": "d31b9fac7422d347ec88abad04f4543a71466ae823454b55dabf7078e82ce9de",
+  "url": "https://www.gutenberg.org/cache/epub/52562/pg52562.txt",
+  "sha256": "7187054b6b37d6dec0f795c75a13d62f21ef4a19c44aaf179e0b96bff4fd8130",
+  "words": 58698,
+  "dialogue_pairs": 448,
+  "split": "validation"
+}

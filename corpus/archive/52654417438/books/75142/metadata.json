@@ -1,0 +1,15 @@
+{
+  "id": "75142",
+  "title": "Merrylips",
+  "authors": "Dix, Beulah Marie, 1876-1970; Cooper, Anne [Illustrator]; Merrill, Frank T., 1848-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75142.rdf",
+  "rights_sha256": "86b3d1e4c934e0663cc915a1c437d73d8d0d1660d53d4d9cb71df824b125cfdf",
+  "url": "https://www.gutenberg.org/cache/epub/75142/pg75142.txt",
+  "sha256": "2cc05be3f8e4bea68adc1cef51718703385d6d4e1e0457f7efc2c54904ccc501",
+  "words": 64630,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

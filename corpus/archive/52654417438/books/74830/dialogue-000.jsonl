@@ -1,0 +1,10 @@
+{"prompt": "But, captain", "response": "Io sono the Kantoon de cette ship.", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "Io sono the Kantoon de cette ship.", "response": "But, Kantoon, I see no chair upon which to be seated.", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "But, Kantoon, I see no chair upon which to be seated.", "response": "Quel difference? Sit upon the deck.", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "The Sacred Flint has been stolen!", "response": "The sacred what?", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "The sacred what?", "response": "The Sacred Flint, in the custody of the priest.", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "The Sacred Flint, in the custody of the priest.", "response": "Is that all?", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "Is that all?", "response": "Surely, that\u2019s enough,", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "Surely, that\u2019s enough,", "response": "What will come of it?", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "What will come of it?", "response": "The Sacred Fire may burn out.", "book": "74830", "split": "train", "quality": "heuristic"}
+{"prompt": "The Sacred Fire may burn out.", "response": "I can understand that,", "book": "74830", "split": "train", "quality": "heuristic"}

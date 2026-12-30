@@ -1,0 +1,15 @@
+{
+  "id": "67671",
+  "title": "Metzerott, Shoemaker",
+  "authors": "Woods, Katharine Pearson, 1853-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67671.rdf",
+  "rights_sha256": "b5b7f427bfadb184372b3fc58f9f944ddcb4da0377171b3852249ca041ac469c",
+  "url": "https://www.gutenberg.org/cache/epub/67671/pg67671.txt",
+  "sha256": "87a56033796a4cd4d26fabe21f38d3a522057d73a1a8c56b97e5b21811b64518",
+  "words": 107751,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

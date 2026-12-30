@@ -1,0 +1,15 @@
+{
+  "id": "26073",
+  "title": "The Metamorphoses of Ovid, Books VIII-XV",
+  "authors": "Ovid, 44 BCE-18?; Riley, Henry T. (Henry Thomas), 1816-1878 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26073.rdf",
+  "rights_sha256": "a158f1ec78ca2c8eaa9f0d41fa9913ee0a5dd590aa4a59f86273e51ad9b7fc34",
+  "url": "https://www.gutenberg.org/cache/epub/26073/pg26073.txt",
+  "sha256": "6eb477505c6e19bbefbe0d78ba5a9642f661d5cbbbc5f754bfb3e45bc611ba35",
+  "words": 139460,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

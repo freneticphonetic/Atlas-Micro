@@ -1,0 +1,15 @@
+{
+  "id": "4621",
+  "title": "The Two Wives; Or, Lost and Won",
+  "authors": "Arthur, T. S. (Timothy Shay), 1809-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4621.rdf",
+  "rights_sha256": "eaaf8d97416b86837c52f45c9c4da1aa8a325a381e49a65011a2e206eb9723f6",
+  "url": "https://www.gutenberg.org/cache/epub/4621/pg4621.txt",
+  "sha256": "878153b170f5d9a64e62a3fc936c4ab4c5556f60504df3f57f38ffadc96c5b70",
+  "words": 41526,
+  "dialogue_pairs": 142,
+  "split": "train"
+}

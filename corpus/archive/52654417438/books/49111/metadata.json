@@ -1,0 +1,15 @@
+{
+  "id": "49111",
+  "title": "Laurel Vane; or, The Girls' Conspiracy",
+  "authors": "Miller, Alex. McVeigh, Mrs., 1850-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49111.rdf",
+  "rights_sha256": "28dfbaf7d3a954a40333369563d71ad45df15c4865130ec46ae1840d59f481d9",
+  "url": "https://www.gutenberg.org/cache/epub/49111/pg49111.txt",
+  "sha256": "28e5f1fcd9bf5f9ce0e499afde578cd85fd7843a8bdf8c294f8aa55cbd3397f0",
+  "words": 83093,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "70552",
+  "title": "Righteous plague",
+  "authors": "Abernathy, Robert, 1924-1990; Poulton, Peter, 1914-1972 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70552.rdf",
+  "rights_sha256": "de5b512fa4656b33fb70c23aa9f2eebe330b3ea35eeae0bde7ea26135fc98226",
+  "url": "https://www.gutenberg.org/cache/epub/70552/pg70552.txt",
+  "sha256": "7020ff7347bd16312ed48769878da4fe00690ebd6ad98c1b9797f4fb5dc07333",
+  "words": 7375,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

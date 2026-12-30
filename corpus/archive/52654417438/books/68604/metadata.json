@@ -1,0 +1,15 @@
+{
+  "id": "68604",
+  "title": "Europe and elsewhere",
+  "authors": "Twain, Mark, 1835-1910; Paine, Albert Bigelow, 1861-1937 [Author of introduction, etc.]; Matthews, Brander, 1852-1929 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68604.rdf",
+  "rights_sha256": "fa6dd2cc25f6a5f6e01a47e6ea5827dd15a60df8ee95674b068b19a0d6abf3c4",
+  "url": "https://www.gutenberg.org/cache/epub/68604/pg68604.txt",
+  "sha256": "b9d4ad35d700972d226c57ea66b7fe0a3908ea500d24d66fda96c4782cbf2b3d",
+  "words": 113028,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

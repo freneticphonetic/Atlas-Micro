@@ -1,0 +1,15 @@
+{
+  "id": "74171",
+  "title": "Cities in the air",
+  "authors": "Hamilton, Edmond, 1904-1977; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74171.rdf",
+  "rights_sha256": "427ee2fc0647e60950bdfb0a61cac2c26166cebc1c707e61556ee8435ef542a6",
+  "url": "https://www.gutenberg.org/cache/epub/74171/pg74171.txt",
+  "sha256": "1c29f5abc1d39be24ac63fdba7351e9f69f73f2b352ec0ecec0e45face0b3f71",
+  "words": 45531,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "79910",
+  "title": "The vengeance of Sa'ik",
+  "authors": "Kline, Otis Adelbert, 1891-1946; Von Gelb, Donald [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79910.rdf",
+  "rights_sha256": "07ef1abe4947c80fb42073c5a2b4e4c0a61686ae3ce493eac113fbafd49187fd",
+  "url": "https://www.gutenberg.org/cache/epub/79910/pg79910.txt",
+  "sha256": "5286ba97765866d23c69ee15696256e16a3c2b55d7d36e40e290a30b4b209a12",
+  "words": 7589,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

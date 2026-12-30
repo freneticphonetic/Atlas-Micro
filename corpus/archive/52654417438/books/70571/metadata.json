@@ -1,0 +1,15 @@
+{
+  "id": "70571",
+  "title": "Earth needs a killer",
+  "authors": "Walton, Bryce, 1918-1988; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70571.rdf",
+  "rights_sha256": "bb939bb69e49233549c7c7cfe80489e1ea71af553c3a0ba044f8b6fd09b9e520",
+  "url": "https://www.gutenberg.org/cache/epub/70571/pg70571.txt",
+  "sha256": "c3f064f6b504f79655d3b5b50490ad0f8b001e4fa7e40734b05cf49f8b8b9393",
+  "words": 12689,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

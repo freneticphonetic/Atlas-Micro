@@ -1,0 +1,15 @@
+{
+  "id": "23301",
+  "title": "Each Man Kills",
+  "authors": "Glad, Victoria; Napoli, Vincent, 1907-1981 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23301.rdf",
+  "rights_sha256": "8a903c7e33795c249c0038a60191855e68847d944f683ef4556dd2ea38a1ef20",
+  "url": "https://www.gutenberg.org/cache/epub/23301/pg23301.txt",
+  "sha256": "e6b375f5612a9b72d4292dc8279c984e28a2637e3c153688baa4b4c4ee843351",
+  "words": 6655,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

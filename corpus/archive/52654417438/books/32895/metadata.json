@@ -1,0 +1,15 @@
+{
+  "id": "32895",
+  "title": "A Veldt Vendetta",
+  "authors": "Mitford, Bertram, 1855-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32895.rdf",
+  "rights_sha256": "ed0e292f3f0ee671ba6f17743061a3b735c1e8984ea5b91dd9215dde001c3144",
+  "url": "https://www.gutenberg.org/cache/epub/32895/pg32895.txt",
+  "sha256": "559c3f5362a8d38d50f333b1fe8e21cf72fbec743cc4289be952640aff47e6c3",
+  "words": 66329,
+  "dialogue_pairs": 42,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "28017",
+  "title": "Otherwise Phyllis",
+  "authors": "Nicholson, Meredith, 1866-1947; Gibson, Charles Dana, 1867-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28017.rdf",
+  "rights_sha256": "b5e32b8636089012156e1ee620063e28c583e4d300b657f24853bce0a6be7887",
+  "url": "https://www.gutenberg.org/cache/epub/28017/pg28017.txt",
+  "sha256": "0c07e52b465c165e630b82426e858ee150bd649aedb523dd465cfe2ddb66d993",
+  "words": 133174,
+  "dialogue_pairs": 131,
+  "split": "train"
+}

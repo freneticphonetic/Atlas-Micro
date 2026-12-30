@@ -1,0 +1,15 @@
+{
+  "id": "76827",
+  "title": "\"Us, and our charge\"",
+  "authors": "Le Feuvre, Amy, 1861-1929",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76827.rdf",
+  "rights_sha256": "7dfe3ceebb4ff83335f6090d2b15a4a3a6fc46767d574236db09935d7db05d3e",
+  "url": "https://www.gutenberg.org/cache/epub/76827/pg76827.txt",
+  "sha256": "751edb0959bf9aedbcf8c6423b084cc4712ba5bec2ca2a64e9895fb6e1c35a9f",
+  "words": 54452,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

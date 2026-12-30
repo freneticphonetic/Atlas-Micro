@@ -1,0 +1,15 @@
+{
+  "id": "1437",
+  "title": "Juana",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Wormeley, Katharine Prescott, 1830-1908 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1437.rdf",
+  "rights_sha256": "72b3e47d32c7b16dd92e88f8304d97545c1370733c0d271cef5baea75b6312f8",
+  "url": "https://www.gutenberg.org/cache/epub/1437/pg1437.txt",
+  "sha256": "cd827b60eb90a11e40951b9f37913658aa5fb1197ba6d5e4314751504b685668",
+  "words": 22043,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

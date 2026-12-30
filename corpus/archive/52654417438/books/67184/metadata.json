@@ -1,0 +1,15 @@
+{
+  "id": "67184",
+  "title": "Elsie and the Raymonds",
+  "authors": "Finley, Martha, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67184.rdf",
+  "rights_sha256": "292737216b2a61304be5e6ede147fbe892de5a1ef55b15adbe85807bce1e2807",
+  "url": "https://www.gutenberg.org/cache/epub/67184/pg67184.txt",
+  "sha256": "75aae6f1c2d86fe8ff3f84d178ee5ccbca652af64a1936d0274e27e92bfb2485",
+  "words": 69997,
+  "dialogue_pairs": 48,
+  "split": "train"
+}

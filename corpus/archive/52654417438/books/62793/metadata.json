@@ -1,0 +1,15 @@
+{
+  "id": "62793",
+  "title": "Gray Lady and the Birds: Stories of the Bird Year for Home and School",
+  "authors": "Wright, Mabel Osgood, 1859-1934; Brooks, Allan, 1869-1946 [Illustrator]; Fuertes, Louis Agassiz, 1874-1927 [Illustrator]; Gleeson, Joseph M. (Joseph Michael), 1861-1917 [Illustrator]; Horsfall, R. Bruce (Robert Bruce), 1869-1948 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62793.rdf",
+  "rights_sha256": "fc87fd560f8120dfea16d8c2f504796617908c171c46ba3512a9cd2d3b0c27d7",
+  "url": "https://www.gutenberg.org/cache/epub/62793/pg62793.txt",
+  "sha256": "3edf04bb5199df3e32e3693bb0b27b7f20fa5db057250e80a2e1f3e9b1417969",
+  "words": 121603,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

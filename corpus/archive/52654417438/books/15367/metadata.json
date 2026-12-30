@@ -1,0 +1,15 @@
+{
+  "id": "15367",
+  "title": "The magic speech flower; or, Little Luke and his animal friends",
+  "authors": "Hix, Melvin",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15367.rdf",
+  "rights_sha256": "41c296b896798ee7dec47d19b9a712a185d4d760fabd60bd879c440b932fb91c",
+  "url": "https://www.gutenberg.org/cache/epub/15367/pg15367.txt",
+  "sha256": "98d7b4f783147d8a601419a5635e081a666be76f466b787131475da0055585d2",
+  "words": 29982,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

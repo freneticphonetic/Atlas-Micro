@@ -1,0 +1,15 @@
+{
+  "id": "46125",
+  "title": "Pablo de Segovia, the Spanish Sharper",
+  "authors": "Quevedo, Francisco de, 1580-1645; Pennell, Joseph, 1857-1926 [Commentator]; Watts, Henry Edward, 1826-1904 [Editor]; Vierge, Daniel, 1851-1904 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46125.rdf",
+  "rights_sha256": "b8ad0e104ab082cd2bb905b4ed73500bb8f260a3e7778c95b7e9594ecf2f6c06",
+  "url": "https://www.gutenberg.org/cache/epub/46125/pg46125.txt",
+  "sha256": "2319b57c9477f626216c018d9ee751ebdf069ca29932a77c1328aa823816dda3",
+  "words": 66630,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

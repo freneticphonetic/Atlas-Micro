@@ -1,0 +1,15 @@
+{
+  "id": "73198",
+  "title": "The three taps",
+  "authors": "Knox, Ronald Arbuthnott, 1888-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73198.rdf",
+  "rights_sha256": "8e55facf7083121ce0169680294cf4b38276014742ee59fe6b14f3cc6884ac72",
+  "url": "https://www.gutenberg.org/cache/epub/73198/pg73198.txt",
+  "sha256": "7a6a3710116432b7fca122c369838c99fecbc4537eb6a143b76ffb2a42bf9b11",
+  "words": 67680,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

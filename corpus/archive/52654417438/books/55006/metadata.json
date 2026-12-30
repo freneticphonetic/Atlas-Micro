@@ -1,0 +1,15 @@
+{
+  "id": "55006",
+  "title": "The Sundial",
+  "authors": "White, Fred M. (Fred Merrick), 1859-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55006.rdf",
+  "rights_sha256": "7462317e8f10055d4438699e0ab6f25f282895d7e8f58faaefa14560c3492a58",
+  "url": "https://www.gutenberg.org/cache/epub/55006/pg55006.txt",
+  "sha256": "e7db0409c4cae31625ce977afa8f8b810f2569eb0a57e60659a85a680bc4e704",
+  "words": 80922,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

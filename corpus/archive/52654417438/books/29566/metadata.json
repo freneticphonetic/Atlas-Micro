@@ -1,0 +1,15 @@
+{
+  "id": "29566",
+  "title": "The Centurion's Story",
+  "authors": "Burrell, David James, 1844-1926",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29566.rdf",
+  "rights_sha256": "6fafca450c6ba556675d1c04b78c096eb6fa9354e6e8ce8cb7b62355a4cdf83d",
+  "url": "https://www.gutenberg.org/cache/epub/29566/pg29566.txt",
+  "sha256": "df14c4cd06458272dded8d03b61158b5bae224823f2958a26fe1b5e60a1b845e",
+  "words": 3295,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

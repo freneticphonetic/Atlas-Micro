@@ -1,0 +1,15 @@
+{
+  "id": "31565",
+  "title": "The Works of Balzac: A linked index to all Project Gutenberg editions",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Widger, David, 1932-2021 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31565.rdf",
+  "rights_sha256": "36095cf0168050a2c2ca1412f189a0f1e83238fd71dac32decb26a820237a96f",
+  "url": "https://www.gutenberg.org/cache/epub/31565/pg31565.txt",
+  "sha256": "7a61942fd3227d32c822825574b21c1af9a90c7a34612957431e862090ca5a7e",
+  "words": 1173,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

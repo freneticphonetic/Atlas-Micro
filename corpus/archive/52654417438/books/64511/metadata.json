@@ -1,0 +1,15 @@
+{
+  "id": "64511",
+  "title": "Black Priestess of Varda",
+  "authors": "Fennel, Erik; McWilliams, Al, 1916-1993 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64511.rdf",
+  "rights_sha256": "b99effd042eea91310bfe20a2d0311dc3aaaa6d75589d87322f2fa3e3f38abd3",
+  "url": "https://www.gutenberg.org/cache/epub/64511/pg64511.txt",
+  "sha256": "f1e44b862e217cd336eed9af7983f42cc2051dc3be6be7f06d7a3914ab3a7eff",
+  "words": 28877,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

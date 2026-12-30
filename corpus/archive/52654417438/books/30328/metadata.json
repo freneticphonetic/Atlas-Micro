@@ -1,0 +1,15 @@
+{
+  "id": "30328",
+  "title": "A Book of Cheerful Cats and Other Animated Animals",
+  "authors": "Francis, J. G. (Joseph Greene), 1849-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30328.rdf",
+  "rights_sha256": "2e88688c0848fb2b0f99e7c22f0e4e116ea548ec59a488f7cca1f58dcf9eef28",
+  "url": "https://www.gutenberg.org/cache/epub/30328/pg30328.txt",
+  "sha256": "dc854db8f34e0ef0f4f94b9a8f6163579c87c7fc3949e3f2fe72579d7360e894",
+  "words": 1428,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

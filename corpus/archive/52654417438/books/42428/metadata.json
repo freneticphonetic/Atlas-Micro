@@ -1,0 +1,15 @@
+{
+  "id": "42428",
+  "title": "Adrienne Toner: A Novel",
+  "authors": "Sedgwick, Anne Douglas, 1873-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42428.rdf",
+  "rights_sha256": "068ab31b552a5749c3d83b40e572b6eb1f4ad595e1ce859373625455040c51c0",
+  "url": "https://www.gutenberg.org/cache/epub/42428/pg42428.txt",
+  "sha256": "61b925bb59a708849126d6602b5db625f6f54801a1316e7ad5520abede0c5603",
+  "words": 102068,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

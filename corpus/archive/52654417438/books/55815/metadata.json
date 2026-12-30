@@ -1,0 +1,15 @@
+{
+  "id": "55815",
+  "title": "Peggy Plays Off-Broadway",
+  "authors": "Hughes, Virginia, 1925-; Leone, Sergio (Illustrator) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55815.rdf",
+  "rights_sha256": "04aea49c1d126db542109ef1170df22622da11e1ca6e781193190512a3b60f71",
+  "url": "https://www.gutenberg.org/cache/epub/55815/pg55815.txt",
+  "sha256": "c78e4867ba7dc2ed9f0824b0fb9983f112c5c0eec603495782d827f721bcec66",
+  "words": 42799,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

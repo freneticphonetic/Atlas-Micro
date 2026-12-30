@@ -1,0 +1,15 @@
+{
+  "id": "46609",
+  "title": "The Book-Lovers' Anthology",
+  "authors": "Leonard, R. M. (Robert Maynard) [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46609.rdf",
+  "rights_sha256": "718a40eba314eb1e63c8b096e0f0836fd740e851dc8b2697502ec363e8d3bebb",
+  "url": "https://www.gutenberg.org/cache/epub/46609/pg46609.txt",
+  "sha256": "fb916bb2fee63452ee13ffe9de46f29fc3328ed0d6414c2f8a01b07d25464ec7",
+  "words": 138868,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

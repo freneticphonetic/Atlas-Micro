@@ -1,0 +1,15 @@
+{
+  "id": "71783",
+  "title": "Sunshine and shadow, or, Paul Burton's surprise",
+  "authors": "Moore, Julia A., 1847-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71783.rdf",
+  "rights_sha256": "3b04eb60c168e8597ef9483a985de7566db3e599d27c90a37a6ce412bac331fc",
+  "url": "https://www.gutenberg.org/cache/epub/71783/pg71783.txt",
+  "sha256": "f670e8ca26f551025e65cedb56f9a126f3c259eae2f4a422babd92780d5a8ab3",
+  "words": 20027,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

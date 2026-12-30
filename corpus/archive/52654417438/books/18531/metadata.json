@@ -1,0 +1,15 @@
+{
+  "id": "18531",
+  "title": "Timothy's Quest\nA Story for Anybody, Young or Old, Who Cares to Read It",
+  "authors": "Wiggin, Kate Douglas Smith, 1856-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18531.rdf",
+  "rights_sha256": "0bbfb3b1af4cafab6ab47b3eebb6923c456f3e99d82586ddfa42f4084fa033a7",
+  "url": "https://www.gutenberg.org/cache/epub/18531/pg18531.txt",
+  "sha256": "15d123ca64551e871eee391ecf249e25267d32fdcccab9ee91315bfc228d7a2a",
+  "words": 38644,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

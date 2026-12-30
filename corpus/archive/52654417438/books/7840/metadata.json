@@ -1,0 +1,15 @@
+{
+  "id": "7840",
+  "title": "The Female Gamester: A Tragedy",
+  "authors": "Howard, Gorges Edmond, 1715-1786",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7840.rdf",
+  "rights_sha256": "9bdb22ade2134c80364dc247ffb4c26bfd4e614a7c5060e63edb5b5f5a87d89f",
+  "url": "https://www.gutenberg.org/cache/epub/7840/pg7840.txt",
+  "sha256": "9eb671043a03db51b0eff7d8ca93e20e0b725e6aa414b669541397c39bf8429a",
+  "words": 18663,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "56081",
+  "title": "A Traitor in London",
+  "authors": "Hume, Fergus, 1859-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56081.rdf",
+  "rights_sha256": "ce97b393a01fcf10e41adfd5fe21f4fbcb872acd7020e3cee283e854c3c4eef7",
+  "url": "https://www.gutenberg.org/cache/epub/56081/pg56081.txt",
+  "sha256": "e37112d9d10b78b542c550f3de3948a3b4ca35022c8a67c9190f399dc5d15c6e",
+  "words": 89879,
+  "dialogue_pairs": 151,
+  "split": "train"
+}

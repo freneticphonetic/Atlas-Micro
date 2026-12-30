@@ -1,0 +1,15 @@
+{
+  "id": "36325",
+  "title": "Marjorie Dean, High School Senior",
+  "authors": "Chase, Josephine, -1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36325.rdf",
+  "rights_sha256": "0617bd7391d277ee7fa137a3154ac27e0d4cb1fb65316ca06053b6d835f5576f",
+  "url": "https://www.gutenberg.org/cache/epub/36325/pg36325.txt",
+  "sha256": "5cce8a09290eeb22341dbd3a748b3a78692822fec65ef56f05713a92730a008a",
+  "words": 73042,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

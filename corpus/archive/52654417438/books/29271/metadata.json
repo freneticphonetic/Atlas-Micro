@@ -1,0 +1,15 @@
+{
+  "id": "29271",
+  "title": "The Issahar Artifacts",
+  "authors": "Bone, Jesse F. (Jesse Franklin), 1916-2006",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29271.rdf",
+  "rights_sha256": "325223ddfe72c5116ff9a198d614036f18c58416488808d1cd546f538ba06663",
+  "url": "https://www.gutenberg.org/cache/epub/29271/pg29271.txt",
+  "sha256": "e092c02ce761cb0448f383ffcb3b7c6eadf18a4c617a4eaabb7730247464def4",
+  "words": 3789,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

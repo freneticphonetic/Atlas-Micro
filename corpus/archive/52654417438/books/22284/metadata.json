@@ -1,0 +1,15 @@
+{
+  "id": "22284",
+  "title": "The Forbidden Trail",
+  "authors": "Morrow, Honor\u00e9, 1880-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22284.rdf",
+  "rights_sha256": "20a2fbef0bc579fd73dacbc19e7672c10cb7f7d5bc16e908dab0c8182a685abd",
+  "url": "https://www.gutenberg.org/cache/epub/22284/pg22284.txt",
+  "sha256": "351af825776e28361857bc4ff9551915a578a121576fdcd418a9d2bafd2dfdd0",
+  "words": 99751,
+  "dialogue_pairs": 132,
+  "split": "train"
+}

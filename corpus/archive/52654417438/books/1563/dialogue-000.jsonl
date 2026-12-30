@@ -1,0 +1,426 @@
+{"prompt": "Yes, governor.", "response": "Get ready. I hear the car coming with Gilbert and Vaucheray.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "So you\u2019re quite sure that you saw Daubrecq the deputy?", "response": "Saw him with my own eyes, governor.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Saw him with my own eyes, governor.", "response": "And you know that he has an appointment in Paris?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And you know that he has an appointment in Paris?", "response": "He\u2019s going to the theatre.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have you the keys?", "response": "The keys of the front-door.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There are people at the villa. Look . . . a light.", "response": "It\u2019s a gas-jet, governor. The light\u2019s not moving.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Where did it come from then?", "response": "I can\u2019t say.... Is this the drawing-room?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And where is the staircase?", "response": "On the right, behind the curtain.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It\u2019s L\u00e9onard, the valet!", "response": "If he makes a fuss, I\u2019ll out him,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There\u2019s no danger, governor,", "response": "Oh, really?... So you think that shots can\u2019t be heard?...", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, really?... So you think that shots can\u2019t be heard?...", "response": "Quite impossible.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who hurt him? You, Gilbert?", "response": "No, L\u00e9onard.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, L\u00e9onard.", "response": "L\u00e9onard? Why, he was tied up!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "L\u00e9onard? Why, he was tied up!", "response": "He undid his fastenings and got hold of his revolver.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He undid his fastenings and got hold of his revolver.", "response": "The scoundrel! Where is he?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He\u2019s dead, I tell you.", "response": "It was Vaucheray . . . it was Vaucheray who did it....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And the key of the cupboard?", "response": "Vaucheray took it....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Vaucheray took it....", "response": "Did he open it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Did he open it?", "response": "And did he find what he was after?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And did he find what he was after?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What about Vaucheray?", "response": "Sorry, can\u2019t be helped!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "We are surrounded . . . and done for,", "response": "Hold your tongue,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Hold your tongue,", "response": "But they\u2019ve seen us, governor. There, they\u2019re knocking.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But they\u2019ve seen us, governor. There, they\u2019re knocking.", "response": "Hold your tongue,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have you seen the man-servant? Have they killed him?", "response": "I don\u2019t know,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I don\u2019t know,", "response": "You don\u2019t know?...", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have the gentlemen come?", "response": "Yes, you will find them in the study.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "How often have you been here?", "response": "Six times last winter,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Six times last winter,", "response": "And you have searched the house thoroughly?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He\u2019s coming back!", "response": "On foot?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "On foot?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Have we time?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have we time?", "response": "Oh, dear, yes!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Come, come, Cl\u00e9mence, did you open this stamp-box?", "response": "No, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "The same men as in the spring?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "A tall, dark man?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Did they remain in the study?", "response": "Yes, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "That will do.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir, of course I did.", "response": "And were you taught arithmetic?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And were you taught arithmetic?", "response": "Why, sir....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why, sir....", "response": "Well, you\u2019re not very good at subtraction.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, you\u2019re not very good at subtraction.", "response": "What makes you say that?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What! Why, no one ever comes to see me here! Is she young?", "response": "No.... I don\u2019t think so.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No.... I don\u2019t think so.", "response": "You don\u2019t think so!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Whom did she ask for?", "response": "M. Michel Beaumont,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "M. Michel Beaumont,", "response": "Queer. And why has she called?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Quite right. Where is she?", "response": "In the drawing-room. I\u2019ve put on the lights.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Still, she\u2019s not here now....", "response": "So I see,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Has any one telephoned?", "response": "No.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No.", "response": "Any letters?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Any letters?", "response": "Yes, one letter by the last post.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, one letter by the last post.", "response": "Where is it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Where is it?", "response": "I put it on your mantel-piece, governor, as usual.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I don\u2019t see it....", "response": "Yes.... I put it next to the flower-bowl.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.... I put it next to the flower-bowl.", "response": "There\u2019s nothing here at all.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There\u2019s nothing here at all.", "response": "You must be looking in the wrong place, governor.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You\u2019re mad! There\u2019s no way through between the two rooms.", "response": "Then who did take it, governor?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Did you look at the envelope?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Anything particular about it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, I remembered it, because it struck me as funny....", "response": "But speak, will you? Speak!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But speak, will you? Speak!", "response": "It said, \u2018_Monsieur de Beaumont, Michel_.\u2019", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It said \u2018de\u2019 Beaumont? Are you sure? And \u2018Michel\u2019 after \u2018Beaumont\u2019?", "response": "Quite certain.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Did the letter come while the woman was here?", "response": "At the same time. The porter rang at the same moment.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "At the same time. The porter rang at the same moment.", "response": "Could she see the envelope?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Could she see the envelope?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is that you?", "response": "Yes, it\u2019s I, Lupin.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What are you risking?", "response": "How do you mean, what am I risking? All my characters are false.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "How do you mean, what am I risking? All my characters are false.", "response": "Characters are always false.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Characters are always false.", "response": "And suppose M. Daubrecq finds out? Suppose he makes inquiries?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And suppose M. Daubrecq finds out? Suppose he makes inquiries?", "response": "He has made inquiries.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He has made inquiries.", "response": "Eh? What\u2019s that?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There, you see, I\u2019m done for!", "response": "The count\u2019s steward could not say enough in your praise.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The count\u2019s steward could not say enough in your praise.", "response": "He does not know me.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And next?", "response": "Next? To supply me with such food as I want.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Next? To supply me with such food as I want.", "response": "And next?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "To what?", "response": "To discovering the precious object of which I spoke to you.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "To discovering the precious object of which I spoke to you.", "response": "What\u2019s that?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What\u2019s that?", "response": "A crystal stopper.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "A man . . . a man spoke to me . . . at the fruiterer\u2019s.", "response": "By jingo! Did he want you to run away with him?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "By jingo! Did he want you to run away with him?", "response": "No, he gave me a letter....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But who is it?", "response": "M. le Marquis d\u2019Albufex.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "M. le Marquis d\u2019Albufex.", "response": "Eh?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Eh?", "response": "What am I to say, sir?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What am I to say, sir?", "response": "I\u2019m coming.... I\u2019m coming....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do you mean to say it was not the Marquis d\u2019Albufex?", "response": "No, it was one of my assistants.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, it was one of my assistants.", "response": "Then Daubrecq will come back?...", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But....", "response": "Save your breath, my man; you sha\u2019n\u2019t budge.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "_Monsieur de Beaumont, Michel._", "response": "Oh,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "After you, governor,", "response": "Won\u2019t you, though?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "In the drawer of the table by his bed.", "response": "But we had felt there already.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And I expect he\u2019ll want to take it from there again,", "response": "Very likely.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Very likely.", "response": "And suppose he finds it gone?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Certainly.", "response": "Then go and put it back, as fast as you can.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well,", "response": "What!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What!", "response": "Yes, upon my word, it\u2019s gone . . . somebody\u2019s taken it from me.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The portress\u2019 bedroom?", "response": "The portress was up.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "My son!", "response": "In my room,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It\u2019s not only I, it\u2019s Gilbert as well....", "response": "What? Gilbert? How do you know?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What? Gilbert? How do you know?", "response": "From himself?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "From himself?", "response": "From him?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Jacques....", "response": "Do not distress yourself . . . it\u2019s all right he\u2019s asleep.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The schoolboy is Gilbert, isn\u2019t he?", "response": "Yes,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "And Gilbert is your son?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And the other portrait?", "response": "My husband.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "My husband.", "response": "Your husband?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Your husband?", "response": "Yes, he died three years ago.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Victorien Mergy the deputy?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do you know the reason?", "response": "Yes, I know it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, I know it.", "response": "Gilbert, perhaps?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then he had money?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Who gave it him?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Daubrecq?", "response": "Daubrecq.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "So....", "response": "So they made terms.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes and no,", "response": "How do you know?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And the woman who came here, late one afternoon....", "response": "Was myself. I felt disheartened and wanted to see you.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Was myself. I felt disheartened and wanted to see you.", "response": "And you intercepted Gilbert\u2019s letter?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And you intercepted Gilbert\u2019s letter?", "response": "Yes, I recognized his writing on the envelope.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, I recognized his writing on the envelope.", "response": "But your little Jacques was not with you?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is that?", "response": "You must not see Daubrecq again.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You must not see Daubrecq again.", "response": "I swear it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "M. Michel Beaumont?", "response": "You are speaking to him, madame. To whom have I the honour....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You are speaking to him, madame. To whom have I the honour....", "response": "Quick, monsieur, come at once; Madame Mergy has taken poison.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And why did she make the attempt?", "response": "Her son Jacques has disappeared.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Her son Jacques has disappeared.", "response": "Carried off?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What happened next?", "response": "My husband and I carried her to her room. She was in great pain.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "My husband and I carried her to her room. She was in great pain.", "response": "How did you know my address, my name?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You think that, if she got her son back....", "response": "Oh, certainly, there would be nothing more to fear!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Can M. Daubrecq see Dr. Vernes?", "response": "M. Daubrecq is in his bedroom; and it is rather late....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "M. Daubrecq is in his bedroom; and it is rather late....", "response": "Give him my card, please.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There, he is sure to see me.", "response": "But . . .", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But it\u2019s dark in there.", "response": "Turn on the light.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Dr. Vernes?", "response": "Yes, monsieur le d\u00e9put\u00e9, Dr. Vernes, of Saint-Germain.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, monsieur le d\u00e9put\u00e9, Dr. Vernes, of Saint-Germain.", "response": "And I see that you come from Mme. Mergy. A patient of yours?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is she ill?", "response": "Mme. Mergy has taken poison.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Mme. Mergy has taken poison.", "response": "What!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, doctor.... How do you know?", "response": "Oh, as a divisional surgeon, I sometimes have to ring them up.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I have him.", "response": "Give him back.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Give him back.", "response": "No.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No.", "response": "Mme. Mergy will kill herself.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Mme. Mergy will kill herself.", "response": "No, she won\u2019t.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, she won\u2019t.", "response": "I tell you she will.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I tell you she will.", "response": "And I tell you she will not.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And I tell you she will not.", "response": "But she\u2019s tried to, once.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But she\u2019s tried to, once.", "response": "That\u2019s just the reason why she won\u2019t try again.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "That\u2019s just the reason why she won\u2019t try again.", "response": "Well, then....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, then....", "response": "No.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And that upsets you, does it . . . Lothario?", "response": "What!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Not yet.", "response": "Eh?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Eh?", "response": "I said, not yet.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I said, not yet.", "response": "But you\u2019re mad! Prasville\u2019s on his way!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But you\u2019re mad! Prasville\u2019s on his way!", "response": "He can wait. I\u2019ve not done.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why not?", "response": "There is another son.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There is another son.", "response": "Gilbert.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Gilbert.", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well?", "response": "I want you to save Gilbert.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I want you to save Gilbert.", "response": "What are you saying? I save Gilbert!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "One last word.", "response": "You\u2019re wasting your breath,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Rot! You think so, do you?", "response": "I swear it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There is.", "response": "What is it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "My name is Ars\u00e8ne Lupin.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then the answer is no?", "response": "The answer is no.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The answer is no.", "response": "You won\u2019t do anything for Gilbert?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "A lozenge?", "response": "What\u2019s that?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What\u2019s that?", "response": "Cough-drops.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Cough-drops.", "response": "What for?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What for?", "response": "For the draught you\u2019re going to feel!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The governor?", "response": "Yes, Ars\u00e8ne Lupin.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It\u2019s no use, governor,", "response": "No use? What do you mean?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No use? What do you mean?", "response": "There\u2019s news.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There\u2019s news.", "response": "What news? Speak, man!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What news? Speak, man!", "response": "Daubrecq has disappeared.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Daubrecq has disappeared.", "response": "Eh? What\u2019s that? Daubrecq disappeared?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Eh? What\u2019s that? Daubrecq disappeared?", "response": "Yes, carried off from his house, in broad daylight.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, carried off from his house, in broad daylight.", "response": "The devil! By whom?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Show the lady in,", "response": "The lady has some one with her,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The lady has some one with her,", "response": "Oh? Well, show the other person in as well.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And did they discover nothing, find nothing?", "response": "Nothing, or hardly anything.... Merely this.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing, or hardly anything.... Merely this.", "response": "What is that?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The case is somewhat puzzling, monsieur,", "response": "Yes . . . yes,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes . . . yes,", "response": "Then you have no little theory of your own upon the matter?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The Marquis d\u2019Albufex?", "response": "The Marquis d\u2019Albufex,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Goodness gracious me, by whom? By Daubrecq?", "response": "No, but by the marquis, when he gets hold of it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "We, you mean,", "response": "You!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I\u2019m afraid so.", "response": "Then....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Madness? Why? What another has done I can do.", "response": "But it\u2019s a hundred chances to one that you break your neck.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But it\u2019s a hundred chances to one that you break your neck.", "response": "Well, you see, Masher, there\u2019s one chance that I don\u2019t.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, you see, Masher, there\u2019s one chance that I don\u2019t.", "response": "But, governor....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But, governor....", "response": "That\u2019s enough, my friends. Meet me in an hour on the river-bank.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Speak,", "response": "Yes . . . yes . . .", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes . . . yes . . .", "response": "Well...?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well...?", "response": "Later . . . to-morrow....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, no!", "response": "Speak!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Speak!", "response": "Well, then . . . the paper.... I have hidden the paper....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But what, monsieur le marquis?", "response": "We\u2019ll soon find out, I\u2019ll answer for it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Shall we give him something to drink?", "response": "Yes, that\u2019s it, give him a drink.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why shouldn\u2019t they?", "response": "The house in the Square Lamartine is occupied by Prasville\u2019s men.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But they sleep next door?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Won\u2019t they hear?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Won\u2019t they hear?", "response": "No, the door is too thick.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Must I come down?", "response": "No.... I feel a little weak . . . but I shall manage.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "That\u2019s over,", "response": "Pretty long. We are a hundred and fifty yards up.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The cliff is perpendicular.", "response": "And you were able to....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The dear, good souls!", "response": "Down below, in a boat.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Down below, in a boat.", "response": "Is there a river, then?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is there a river, then?", "response": "Yes, but we won\u2019t talk, if you don\u2019t mind. It\u2019s dangerous.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ssh!", "response": "What\u2019s the matter?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What\u2019s the matter?", "response": "A noise . . . up above....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who would hit us?", "response": "No one . . . no one... it was a silly notion....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Perhaps it would be better for me to go down first.", "response": "Why?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But Daubrecq?", "response": "He is wounded. He cannot have gone home.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "They will do nothing of the sort.", "response": "How do you know?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "How do you know?", "response": "I have seen his counsel.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I have seen his counsel.", "response": "You have seen his counsel! And you told him....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The president always goes by the advice of the commission.", "response": "He will not do so this time.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He will not do so this time.", "response": "And why not?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And why not?", "response": "Because we shall bring influence to bear upon him.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Because we shall bring influence to bear upon him.", "response": "How?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "How?", "response": "By the conditional surrender of the list of the Twenty-seven!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "By the conditional surrender of the list of the Twenty-seven!", "response": "Have you it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have you it?", "response": "No, but I shall have it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are they certain that he has not been inside Daubrecq\u2019s house?", "response": "As certain as they can be.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "As certain as they can be.", "response": "Nor Daubrecq?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nor Daubrecq?", "response": "Nor Daubrecq.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nor Daubrecq.", "response": "Have you seen Prasville?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And on the study-table.", "response": "On the study-table? Why do you say that?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Suppose Daubrecq returns?", "response": "If he returns, that will be so much the better: we shall have him.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "If he returns, that will be so much the better: we shall have him.", "response": "And, if he only passes?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And, if he only passes?", "response": "In that case, the Growler and the Masher must follow him.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "In that case, the Growler and the Masher must follow him.", "response": "And if they lose sight of him?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "If not, what have I to fear?", "response": "A return of the fever.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "A return of the fever.", "response": "Nothing worse?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing worse?", "response": "No. The wound is pretty well healed.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing further?", "response": "Nothing further.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing further.", "response": "No other news?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "M. Nicole, I believe?", "response": "Yes,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "He is.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He is.", "response": "Can I speak to him?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why so?", "response": "Because there is something new.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Because there is something new.", "response": "Something serious?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Something serious?", "response": "Something very serious.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Something very serious.", "response": "Quick, speak.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Quick, speak.", "response": "Daubrecq has returned.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, he has gone.", "response": "And did he come in here, in the study?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And did he come in here, in the study?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "This morning.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "This morning.", "response": "And you did not prevent him?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And you did not prevent him?", "response": "What right had I?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What right had I?", "response": "And you left him alone?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And you left him alone?", "response": "By his positive orders, yes, we left him alone.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Did he stay long?", "response": "Twenty seconds, perhaps.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Twenty seconds, perhaps.", "response": "What! Twenty seconds? No longer?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What! Twenty seconds? No longer?", "response": "No longer.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No longer.", "response": "What time was it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What time was it?", "response": "Ten o\u2019clock.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ten o\u2019clock.", "response": "Could he have known of the Marquis d\u2019Albufex\u2019 suicide by then?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Could he have known of the Marquis d\u2019Albufex\u2019 suicide by then?", "response": "Yes. I saw the special edition of the _Paris-Midi_ in his pocket.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are you sure that there is no express letter for my two friends?", "response": "Quite sure, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Quite sure, sir.", "response": "Nor for me, M. Nicole?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nor for me, M. Nicole?", "response": "No, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But the lady has been,", "response": "What\u2019s that?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Daubrecq has been here.", "response": "Daubrecq!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Come along.", "response": "Where to?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Where to?", "response": "Gare de Lyon.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Gare de Lyon.", "response": "Are you sure?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is one of you gentlemen looking for a lady?", "response": "Yes, yes, . . . I am,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are you looking for M. Nicole?", "response": "Yes, M. Nicole and two gentlemen.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, M. Nicole and two gentlemen.", "response": "From a lady?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "From a lady?", "response": "Yes, Mme. Mergy.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, Mme. Mergy.", "response": "Is she staying at your hotel?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Was she by herself?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is the lunch which I ordered ready?", "response": "Yes, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "It\u2019s for two, isn\u2019t it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It\u2019s for two, isn\u2019t it?", "response": "Yes, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "And the champagne?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And the champagne?", "response": "Yes, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "Extra-dry?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Extra-dry?", "response": "Yes, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "But why? Why?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It\u2019s about your son.", "response": "Gilbert?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Gilbert?", "response": "Yes, Gilbert.... Here, read it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Our berths are booked. Will you come with me?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Our berths are booked. Will you come with me?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "You know my conditions for interfering?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You know my conditions for interfering?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Do you accept them?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do you accept them?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "You will marry me?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You will marry me?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Growler? A bite? You, Masher?", "response": "I could do with a mouthful, governor.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Room? Why, our berths are booked!", "response": "By whom?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "By whom?", "response": "By Jacob . . . by Daubrecq.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "By Jacob . . . by Daubrecq.", "response": "How?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What word do you mean?", "response": "Maryland, Maryland tobacco, the only tobacco that Daubrecq smokes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are you sure,", "response": "Absolutely sure.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Absolutely sure.", "response": "But Prasville is not in Paris.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Five o\u2019clock!", "response": "It\u2019s a first-rate hour,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It\u2019s a first-rate hour,", "response": "Still, if....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Lie down here, on the sofa, and take a few drops of this mixture.", "response": "What\u2019s it for?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The newspapers . . . quick!... Have you bought them?", "response": "Here they are, governor.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have you the list?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Give it me.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The wish, obviously, would lead us to make certain sacrifices.", "response": "Every sacrifice,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Will the answer be that of the government?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Will the answer be that of the government?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But this is madness! Why? Why should you?", "response": "I must remind you, Prasville, that you gave me your word....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I must remind you, Prasville, that you gave me your word....", "response": "Yes . . . yes.... I know.... But the thing is so unexpected....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes . . . yes.... I know.... But the thing is so unexpected....", "response": "Why?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why?", "response": "Why? For all sorts of reasons!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why? For all sorts of reasons!", "response": "What reasons?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well?", "response": "Well, we cannot, no, we cannot go against the decrees of justice.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The pardoning-commission has given its finding....", "response": "True, but there remains the president of the Republic.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "True, but there remains the president of the Republic.", "response": "He has refused.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He has refused.", "response": "He can reconsider his refusal.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He can reconsider his refusal.", "response": "Impossible!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why?", "response": "There\u2019s no excuse for it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then the answer is no?", "response": "No! No! A thousand times no!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No! No! A thousand times no!", "response": "In that case, there is nothing left for us to do but to go.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "In the crystal stopper, as we thought,", "response": "And where was the crystal stopper?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "So you have the list?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Show it to me.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Of course. But he must first gain his cause at the \u00c9lys\u00e9e.", "response": "There can\u2019t be any difficulty, can there?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "There can\u2019t be any difficulty, can there?", "response": "No. You saw that he gave way at once.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What do you mean?", "response": "One second.... I must give an order first.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You can have it back.", "response": "Have it back?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have it back?", "response": "And return it to Daubrecq.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And return it to Daubrecq.", "response": "To Daubrecq?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "To Daubrecq?", "response": "Unless you prefer to burn it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Unless you prefer to burn it.", "response": "What do you say?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What do you say?", "response": "I say that, if I were in your place, I would burn it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I say that, if I were in your place, I would burn it.", "response": "Why do you say that? It\u2019s ridiculous!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why do you say that? It\u2019s ridiculous!", "response": "On the contrary, it is very sensible.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "On the contrary, it is very sensible.", "response": "But why? Why?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But this one....", "response": "This one is a forgery.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "This one is a forgery.", "response": "A forgery?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then....", "response": "Then what, dear friend?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then what, dear friend?", "response": "You refuse?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You refuse?", "response": "Certainly, I am obliged to; I have no choice.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Certainly, I am obliged to; I have no choice.", "response": "You refuse to take that step?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Were you in the waiting-room, chief-inspector?", "response": "Yes, monsieur le secr\u00e9taire;-g\u00e9n\u00e9ral.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, monsieur le secr\u00e9taire;-g\u00e9n\u00e9ral.", "response": "Did you see a gentleman and a lady go out?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Did you see a gentleman and a lady go out?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Would you know the man again?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Would you know the man again?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And if he comes out, monsieur le secr\u00e9taire;-g\u00e9n\u00e9ral?", "response": "Arrest him. Here\u2019s a warrant.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well?", "response": "The warrant is in the name of Ars\u00e8ne Lupin.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The warrant is in the name of Ars\u00e8ne Lupin.", "response": "Ars\u00e8ne Lupin and the Nicole man are one and the same individual.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And don\u2019t you know where he is?", "response": "M. Vorenglade is in London, sir.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No telegram?", "response": "No, governor,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, governor,", "response": "No news of the Masher and the Growler?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No news of the Masher and the Growler?", "response": "No, governor, none.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing.", "response": "Are they going through it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are they going through it?", "response": "They are going through it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I have done no murder.... I won\u2019t die. I have done no murder....", "response": "Gilbert,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Gilbert,", "response": "Yes, yes . . . but I have done no murder.... Why should I die?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Tell my mother that I beg her forgiveness.", "response": "Your mother?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What, Gilbert?", "response": "Well, I want the governor to know that I have not lost confidence.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is it? What\u2019s happened?", "response": "He\u2019s wounded....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "But he\u2019s dead!", "response": "Get on with it . . . finish him off!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then why wasn\u2019t he arrested when he went out last night?", "response": "He did not go out.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "He did not go out.", "response": "I say, this is getting complicated!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, I\u2019m hanged! What a nerve!", "response": "What\u2019s the matter?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Certainly. But Daubrecq was not in Paris.", "response": "Oh?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh?", "response": "No. He was on his way to Paris in a motor-car.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No. He was on his way to Paris in a motor-car.", "response": "Have you a motor-car, M. Nicole?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Thereupon,", "response": "I cast about for another method.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I cast about for another method.", "response": "What method?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "How do you mean?", "response": "Why, weren\u2019t you at the execution?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why, weren\u2019t you at the execution?", "response": "I was.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The real list, I suppose?", "response": "Exactly. And I daresay you haven\u2019t got it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Exactly. And I daresay you haven\u2019t got it.", "response": "Yes, I have.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, I have.", "response": "The genuine list?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The genuine list?", "response": "The genuine, the undoubtedly genuine list.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The genuine, the undoubtedly genuine list.", "response": "With the cross of Lorraine?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "With the cross of Lorraine?", "response": "With the cross of Lorraine.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "So Daubrecq gave it up to you?", "response": "Daubrecq gives nothing up. I took it.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Daubrecq gives nothing up. I took it.", "response": "By main force, therefore?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "So it is there still?", "response": "At least, I suppose so,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "At least, I suppose so,", "response": "What! You suppose so?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is the cross of Lorraine there?", "response": "Yes, it is there,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are you convinced?", "response": "Absolutely.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Absolutely.", "response": "Then we are agreed?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then we are agreed?", "response": "We are agreed.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, to-morrow.", "response": "In that case, I shall wait here.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "In that case, I shall wait here.", "response": "Wait for what?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Wait for what?", "response": "The answer from the \u00c9lys\u00e9e.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The answer from the \u00c9lys\u00e9e.", "response": "Oh, is some one to bring you an answer?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, is some one to bring you an answer?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "You, monsieur le secr\u00e9taire;-g\u00e9n\u00e9ral.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I have changed my mind.", "response": "Is that all?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What for?", "response": "So that I may apply to another spokesman.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "So that I may apply to another spokesman.", "response": "What\u2019s the good? Gilbert is lost.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yesterday, I made a promise to a M. Nicole.", "response": "Well?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well?", "response": "You are not M. Nicole.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You are not M. Nicole.", "response": "Indeed! Then, pray, who am I?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Indeed! Then, pray, who am I?", "response": "Need I tell you?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Don\u2019t do that, my dear sir, don\u2019t do it.", "response": "And why not?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And why not?", "response": "It is not to your interest, believe me.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It is not to your interest, believe me.", "response": "Really!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh? And what is the name of that third person?", "response": "It is the name of a friend of yours.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "It is the name of a friend of yours.", "response": "What friend?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What friend?", "response": "Stanislas Vorenglade, the ex-deputy.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And whose name is?", "response": "Louis Prasville.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "No.", "response": "How do you mean, no? In that case, there is no object in....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "The forty thousand francs?", "response": "Here\u2019s your cheque.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Here\u2019s your cheque.", "response": "Good. It but remains for me to thank you, monsieur.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Good. It but remains for me to thank you, monsieur.", "response": "So the correspondence....", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Have you bought it?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have you bought it?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "At the price of Gilbert\u2019s pardon?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "At the price of Gilbert\u2019s pardon?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Is it signed?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is it signed?", "response": "Yes.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes . . . yes . . .", "response": "You\u2019re too late,", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "You\u2019re too late,", "response": "Eh? What? What do you mean?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Eh? What? What do you mean?", "response": "I mean that the letters are sold.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I mean that the letters are sold.", "response": "Sold! To whom?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Two tickets?", "response": "One for me and the other for one of my friends.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "One for me and the other for one of my friends.", "response": "One of your friends?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "And Mme. Mergy?", "response": "She and her little Jacques are living with them.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "She and her little Jacques are living with them.", "response": "Did you see her again?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Did you see her again?", "response": "I did not.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "I did not.", "response": "Really!", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What\u2019s the matter, Lupin?", "response": "The matter? Nothing.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Not at all.", "response": "What then?", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "What then?", "response": "Nothing, I tell you . . . only a memory.", "book": "1563", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing, I tell you . . . only a memory.", "response": "A pleasant memory?", "book": "1563", "split": "validation", "quality": "heuristic"}

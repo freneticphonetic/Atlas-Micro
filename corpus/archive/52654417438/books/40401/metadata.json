@@ -1,0 +1,15 @@
+{
+  "id": "40401",
+  "title": "Three Little Women's Success: A Story for Girls",
+  "authors": "Jackson, Gabrielle E. (Gabrielle Emilie), 1861-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40401.rdf",
+  "rights_sha256": "cd218e36ffe1b0f97e83790125fd5992077eb89a17595c08438ec1cd8363bf6a",
+  "url": "https://www.gutenberg.org/cache/epub/40401/pg40401.txt",
+  "sha256": "a120b187c6b0300addd8c47d197dc9d841eba12225a7e0a84f3aad56bc1edf05",
+  "words": 51028,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

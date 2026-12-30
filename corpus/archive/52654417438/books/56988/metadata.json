@@ -1,0 +1,15 @@
+{
+  "id": "56988",
+  "title": "Franciscus Columna\nThe Last Novella of Charles Nodier",
+  "authors": "Nodier, Charles, 1780-1844; Wooff, Michael [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56988.rdf",
+  "rights_sha256": "aecfa7fb3ce577997d4364cb6d4a98f5ad36c4abfc718ea41f3f64fdfa9294bf",
+  "url": "https://www.gutenberg.org/cache/epub/56988/pg56988.txt",
+  "sha256": "1eabe0c0ca96ea0fe8df5534e01c184ac4337362564622e06edf77d707eec14e",
+  "words": 8920,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

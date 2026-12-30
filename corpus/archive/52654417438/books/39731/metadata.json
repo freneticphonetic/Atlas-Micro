@@ -1,0 +1,15 @@
+{
+  "id": "39731",
+  "title": "The Marriage of Esther",
+  "authors": "Boothby, Guy, 1867-1905",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39731.rdf",
+  "rights_sha256": "a444e111389079a9dc362f916f99b34f172e0fc137cab8fb964f661a68d1cb8c",
+  "url": "https://www.gutenberg.org/cache/epub/39731/pg39731.txt",
+  "sha256": "a9b3844541ecca62dca6daa9fc195e0baed33b875428c54363390aa1a328320a",
+  "words": 59901,
+  "dialogue_pairs": 126,
+  "split": "train"
+}

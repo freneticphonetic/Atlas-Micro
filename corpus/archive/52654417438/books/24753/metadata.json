@@ -1,0 +1,15 @@
+{
+  "id": "24753",
+  "title": "Who Are Happiest? and Other Stories",
+  "authors": "Arthur, T. S. (Timothy Shay), 1809-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24753.rdf",
+  "rights_sha256": "1dbe60a059444d80c18da2faf78eaa4e2f7f08de6186dfd992b51cea41badb35",
+  "url": "https://www.gutenberg.org/cache/epub/24753/pg24753.txt",
+  "sha256": "7f89a0f1b78317387cdb3fa2cd5c78a83d5b4bc953da842998f606583027578e",
+  "words": 22051,
+  "dialogue_pairs": 100,
+  "split": "train"
+}

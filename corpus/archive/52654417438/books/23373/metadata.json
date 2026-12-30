@@ -1,0 +1,15 @@
+{
+  "id": "23373",
+  "title": "The Eagle Cliff",
+  "authors": "Ballantyne, R. M. (Robert Michael), 1825-1894",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23373.rdf",
+  "rights_sha256": "1dd78c5cd27d338e19e32334d55fb869c85a0f52676233c0772746f6236f9472",
+  "url": "https://www.gutenberg.org/cache/epub/23373/pg23373.txt",
+  "sha256": "b4838f0aac04ff531e40bede8681f2c6ad29aba4d3003f3f790a5eb7f2774d0c",
+  "words": 71188,
+  "dialogue_pairs": 83,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "79942",
+  "title": "The Fearsome Island",
+  "authors": "Kinross, Albert, 1870-1929",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79942.rdf",
+  "rights_sha256": "370191780172ba4c048b35dc4dbc68409d2018f9f8668b69e0df7f8dcc327835",
+  "url": "https://www.gutenberg.org/cache/epub/79942/pg79942.txt",
+  "sha256": "450a8b5a3ae15eafabd732270f21da0ae3ab206ac39f1bb41d47ffd52d97e438",
+  "words": 23399,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

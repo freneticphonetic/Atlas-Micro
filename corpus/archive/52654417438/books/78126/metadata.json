@@ -1,0 +1,15 @@
+{
+  "id": "78126",
+  "title": "The weird of the wanderer",
+  "authors": "Rolfe, Frederick, 1860-1913; Pirie-Gordon, C. H. C. (Charles Harry Clinton), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78126.rdf",
+  "rights_sha256": "d855586015cfd2e95f01e784fcc8be3cc8693374c14ee469c957e22f2b672629",
+  "url": "https://www.gutenberg.org/cache/epub/78126/pg78126.txt",
+  "sha256": "5b1694583d1454e4aa97fb536a347b23e405125da42913fdd9fdd6413529a90a",
+  "words": 80523,
+  "dialogue_pairs": 16,
+  "split": "validation"
+}

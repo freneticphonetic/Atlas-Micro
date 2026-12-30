@@ -1,0 +1,15 @@
+{
+  "id": "7648",
+  "title": "Ernest Maltravers \u2014 Volume 09",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7648.rdf",
+  "rights_sha256": "c878b83700eb40886db3b072242c26436b0a9eb6241e621691aa8d1ad4af0923",
+  "url": "https://www.gutenberg.org/cache/epub/7648/pg7648.txt",
+  "sha256": "2993314ef04138b3b876182f3c1b62ab37b214c6e71e34510bad4c93826f0335",
+  "words": 14922,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

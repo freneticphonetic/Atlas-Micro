@@ -1,0 +1,15 @@
+{
+  "id": "61686",
+  "title": "So Big",
+  "authors": "Ferber, Edna, 1885-1968",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61686.rdf",
+  "rights_sha256": "7607eaf5d12909310fce90e01ab41aec519d386cc10d79cc1984ad1877e19a93",
+  "url": "https://www.gutenberg.org/cache/epub/61686/pg61686.txt",
+  "sha256": "243ced5716a61e6a1200eacb81f455a30ebdaba348c5c8dd2ee131c39a5abc8c",
+  "words": 90711,
+  "dialogue_pairs": 155,
+  "split": "train"
+}

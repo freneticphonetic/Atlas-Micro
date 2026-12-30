@@ -1,0 +1,15 @@
+{
+  "id": "21765",
+  "title": "The Metamorphoses of Ovid, Books I-VII",
+  "authors": "Ovid, 44 BCE-18?; Riley, Henry T. (Henry Thomas), 1816-1878 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21765.rdf",
+  "rights_sha256": "0b40f32fa5b7834423bd7909fd7b40c411b94adc8134ea4d20fc2a274097d879",
+  "url": "https://www.gutenberg.org/cache/epub/21765/pg21765.txt",
+  "sha256": "aa2ddc510fb57f7b5fffcb166144928422d28605e8273ca2ddd4c906df2e172c",
+  "words": 125333,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

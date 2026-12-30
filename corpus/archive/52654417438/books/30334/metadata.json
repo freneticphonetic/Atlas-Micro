@@ -1,0 +1,15 @@
+{
+  "id": "30334",
+  "title": "Ultima Thule",
+  "authors": "Reynolds, Mack, 1917-1983; Schoenherr, John, 1935-2010 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30334.rdf",
+  "rights_sha256": "3d2419a4be5dcb23b7e8b42675860a15be7bdeb1e9478185f11f6a05f0349a9e",
+  "url": "https://www.gutenberg.org/cache/epub/30334/pg30334.txt",
+  "sha256": "eb08fe7cb3e8f55e155b099e6bdc38c92d3f192baf8bf9f404147d62ceca0c16",
+  "words": 26024,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

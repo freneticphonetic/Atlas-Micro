@@ -1,0 +1,15 @@
+{
+  "id": "39162",
+  "title": "Kipps: The Story of a Simple Soul",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39162.rdf",
+  "rights_sha256": "018080d34880ca58f989cfbec885335d3676eae415d7dcfac07d319929a37c84",
+  "url": "https://www.gutenberg.org/cache/epub/39162/pg39162.txt",
+  "sha256": "837a14e3513c2a4373266c49a610e974f9e46913a198cdc481ea918e4f933301",
+  "words": 110380,
+  "dialogue_pairs": 376,
+  "split": "train"
+}

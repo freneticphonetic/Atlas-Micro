@@ -1,0 +1,15 @@
+{
+  "id": "78706",
+  "title": "Such a happy day",
+  "authors": "Shaw, Catharine",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78706.rdf",
+  "rights_sha256": "3878ddb6b1fbc7c10a2d0aeb84c30cf089ac16fdceacdc05c4b1639984dd11a6",
+  "url": "https://www.gutenberg.org/cache/epub/78706/pg78706.txt",
+  "sha256": "98b3f28b87092aaae244d4ca878ec3ad579413f844e4e43de19f3385caa1edd0",
+  "words": 14672,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

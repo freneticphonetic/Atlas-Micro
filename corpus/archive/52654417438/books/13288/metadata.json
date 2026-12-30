@@ -1,0 +1,15 @@
+{
+  "id": "13288",
+  "title": "A Great Success",
+  "authors": "Ward, Humphry, Mrs., 1851-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13288.rdf",
+  "rights_sha256": "51e6e41a08168492062e6a8137c88f8a5b3fae305140da1ad59fcf5a3110fd5a",
+  "url": "https://www.gutenberg.org/cache/epub/13288/pg13288.txt",
+  "sha256": "3e50e5a00eecfaff1478a73777422110dc1a478ec862274f6d97fa0415569af7",
+  "words": 31759,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

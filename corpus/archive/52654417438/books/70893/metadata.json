@@ -1,0 +1,15 @@
+{
+  "id": "70893",
+  "title": "The abandoned farm, and Connie's mistake",
+  "authors": "Holmes, Mary Jane, 1825-1907; Grant, Gordon, 1875-1962 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70893.rdf",
+  "rights_sha256": "32c4239040b65d913ddd7d427dd5302022363e7e08f61c494735754eb30f0f71",
+  "url": "https://www.gutenberg.org/cache/epub/70893/pg70893.txt",
+  "sha256": "f8a867e469c8cff5c7afe27edbe6ef9a39372e57afd9fef804a54b6f1c45d0fa",
+  "words": 82053,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

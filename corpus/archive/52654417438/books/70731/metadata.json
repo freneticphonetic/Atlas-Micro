@@ -1,0 +1,15 @@
+{
+  "id": "70731",
+  "title": "A history of English literature",
+  "authors": "Albert, Edward, 1890-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70731.rdf",
+  "rights_sha256": "59bec6be01f8627a11073fb2ca7b8c073bfec57e2c92a4763fe281caf86e71de",
+  "url": "https://www.gutenberg.org/cache/epub/70731/pg70731.txt",
+  "sha256": "c1ab21e8a95257fd13e7b094ebaf88aa63e20da5a1081883ae58fc5cfedc16a0",
+  "words": 212327,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

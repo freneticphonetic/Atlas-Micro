@@ -1,0 +1,15 @@
+{
+  "id": "63791",
+  "title": "For a Night of Love",
+  "authors": "Zola, \u00c9mile, 1840-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63791.rdf",
+  "rights_sha256": "eb62f6cd90a4f61150316ce8f96059170af715f592a96536e0816df87de1ebf8",
+  "url": "https://www.gutenberg.org/cache/epub/63791/pg63791.txt",
+  "sha256": "bb172d3a6919c21e5982f4113a74dcf6b3bf2ab88d595442fbaf9876d512cfbd",
+  "words": 8409,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

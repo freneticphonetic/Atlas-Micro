@@ -1,0 +1,15 @@
+{
+  "id": "7465",
+  "title": "Richard of Jamestown : a Story of the Virginia Colony",
+  "authors": "Otis, James, 1848-1912",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7465.rdf",
+  "rights_sha256": "18be21fe37f94210b5befc61308533ea074f6a8d9fff25fae457b4fed864599b",
+  "url": "https://www.gutenberg.org/cache/epub/7465/pg7465.txt",
+  "sha256": "d1cd784604b6149494e0864d4098813962b9a6272f1fa7a59659a04dbdf1fdf1",
+  "words": 30726,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

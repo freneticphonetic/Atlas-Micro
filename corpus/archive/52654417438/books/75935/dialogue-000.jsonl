@@ -1,0 +1,5 @@
+{"prompt": "Life is sweet, brother.", "response": "Do you think so?", "book": "75935", "split": "train", "quality": "heuristic"}
+{"prompt": "In sickness, Jasper?", "response": "There's the sun and the stars, brother.", "book": "75935", "split": "train", "quality": "heuristic"}
+{"prompt": "There's the sun and the stars, brother.", "response": "In blindness, Jasper?", "book": "75935", "split": "train", "quality": "heuristic"}
+{"prompt": "Ode on Intimations of Immortality", "response": "Ode to a Nightingale", "book": "75935", "split": "train", "quality": "heuristic"}
+{"prompt": "Ode to a Nightingale", "response": "Ode to the West Wind", "book": "75935", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "29594",
+  "title": "Red, White, Blue Socks.  Part Second\nBeing the Second Book of the Series",
+  "authors": "Barrow, Sarah L.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29594.rdf",
+  "rights_sha256": "7db5c13a653e7d025ca8e2a74c1535b1250ad9a1c4b18ddd180e3062fe03540b",
+  "url": "https://www.gutenberg.org/cache/epub/29594/pg29594.txt",
+  "sha256": "74bf68cb1a8ccfadf2294cfa60dd81be6ed790841fa2d5de9e43025e1b579858",
+  "words": 14511,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

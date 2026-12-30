@@ -1,0 +1,15 @@
+{
+  "id": "25453",
+  "title": "How the Fairy Violet Lost and Won Her Wings",
+  "authors": "Ker, Marianne L. B.; Martin, J. A. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25453.rdf",
+  "rights_sha256": "4d942964d3cec593ba5cffc66126d97d44356bb2ed60e2243148c69b07a3eab2",
+  "url": "https://www.gutenberg.org/cache/epub/25453/pg25453.txt",
+  "sha256": "0c349d2f222ab10548f59bf6e140708c561e3cbac023e1fdab90cf6db5ba3cdd",
+  "words": 6470,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

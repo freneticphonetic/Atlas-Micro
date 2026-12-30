@@ -1,0 +1,15 @@
+{
+  "id": "12776",
+  "title": "Dave Darrin at Vera Cruz: Fighting with the U.S. Navy in Mexico",
+  "authors": "Hancock, H. Irving (Harrie Irving), 1868-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12776.rdf",
+  "rights_sha256": "c09dcd4f113da912a311ee4d6963e49d25ef499d1c69f872406110a1cc65428c",
+  "url": "https://www.gutenberg.org/cache/epub/12776/pg12776.txt",
+  "sha256": "4885a0eb80131287006fedfd71b1453af1d8c2d14af7be6c66629ae8f2c5e4f9",
+  "words": 47177,
+  "dialogue_pairs": 121,
+  "split": "train"
+}

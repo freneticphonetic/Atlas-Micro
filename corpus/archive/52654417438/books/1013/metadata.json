@@ -1,0 +1,15 @@
+{
+  "id": "1013",
+  "title": "The First Men in the Moon",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1013.rdf",
+  "rights_sha256": "28e56a4cb152db354319ea67b3cc8f513afc458d8366ca9b9821ec9ae2d0eefa",
+  "url": "https://www.gutenberg.org/cache/epub/1013/pg1013.txt",
+  "sha256": "cbda0134b58a4aa0bfeba6886e71eae5c4080b720edfdc2d9f6e6d0ea6a238c4",
+  "words": 68390,
+  "dialogue_pairs": 182,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "51102",
+  "title": "The Sentimentalists",
+  "authors": "Leinster, Murray, 1896-1975",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51102.rdf",
+  "rights_sha256": "4c109844bfc94793e86a5cb7a2635dfb07e27cfc1a0fa731457f07dbf759dd14",
+  "url": "https://www.gutenberg.org/cache/epub/51102/pg51102.txt",
+  "sha256": "d2057e23be1a916bb96245b47939f9e4ad7ccf898356e8ec1584b4c2c9883ff2",
+  "words": 15778,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

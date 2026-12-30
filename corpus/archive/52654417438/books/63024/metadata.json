@@ -1,0 +1,15 @@
+{
+  "id": "63024",
+  "title": "Dick Merriwell's Fighting Chance; Or, The Split in the Varsity",
+  "authors": "Standish, Burt L., 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63024.rdf",
+  "rights_sha256": "6ea51b3cbc4a1fddfb08a9dc7b9fe094c55f346ad0657e7630f07e1d9329f311",
+  "url": "https://www.gutenberg.org/cache/epub/63024/pg63024.txt",
+  "sha256": "f75a3a6875ef1d7ee8c686b42a48597764f60adc9e4043c6da0a73e491080e97",
+  "words": 80047,
+  "dialogue_pairs": 53,
+  "split": "train"
+}

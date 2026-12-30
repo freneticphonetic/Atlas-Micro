@@ -1,0 +1,15 @@
+{
+  "id": "62516",
+  "title": "Agatha's Aunt",
+  "authors": "Smith, Harriet L. (Harriet Lummis), 1866-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62516.rdf",
+  "rights_sha256": "94e94d91c7fe04372f4cfb04d2a09c77870a3d0e1bf4c6cff26921d062b89577",
+  "url": "https://www.gutenberg.org/cache/epub/62516/pg62516.txt",
+  "sha256": "156105aa0a868da2f9f46c87f4a6a4bf7dbd645bf9392d7141f2beb28ddd8f99",
+  "words": 65148,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

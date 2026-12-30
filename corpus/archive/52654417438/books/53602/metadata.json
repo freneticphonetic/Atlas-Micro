@@ -1,0 +1,15 @@
+{
+  "id": "53602",
+  "title": "A Taxicab Tangle; or, The Mission of the Motor Boys",
+  "authors": "Matthews, Stanley R. [Adapter]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53602.rdf",
+  "rights_sha256": "52a8cea4fe0c426614746fa684346fc6d5592a989517e7010485314d50f4dfc1",
+  "url": "https://www.gutenberg.org/cache/epub/53602/pg53602.txt",
+  "sha256": "659f2ff5d4a0a23aa79ef592da6dd5e3b2ac2fa50394527d118adeacd56422ba",
+  "words": 32297,
+  "dialogue_pairs": 105,
+  "split": "train"
+}

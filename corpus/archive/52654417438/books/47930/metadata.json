@@ -1,0 +1,15 @@
+{
+  "id": "47930",
+  "title": "Brought Forward",
+  "authors": "Cunninghame Graham, R. B. (Robert Bontine), 1852-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47930.rdf",
+  "rights_sha256": "fbc05a7675a9abc96c3aa945c2c39e44d9b6ef8db535407e22cd08ae0b5ab1ab",
+  "url": "https://www.gutenberg.org/cache/epub/47930/pg47930.txt",
+  "sha256": "edea5a1ba82da212aabfb1b42aad14560d170c37f6943d9af8dbc0b6a6667723",
+  "words": 39726,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

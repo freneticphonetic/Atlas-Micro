@@ -1,0 +1,15 @@
+{
+  "id": "54919",
+  "title": "The Romance of War; or, The Highlanders in Spain, Volume 2 (of 3)",
+  "authors": "Grant, James, 1822-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54919.rdf",
+  "rights_sha256": "88c1dbc397f83be539fbd21a911d48a99e2755df2205a0dff32c4000f803ebd6",
+  "url": "https://www.gutenberg.org/cache/epub/54919/pg54919.txt",
+  "sha256": "1cab4e01e0f6e1fd228ef8253f6cb505728557f76b510b3ef280a4c7adcf9b93",
+  "words": 76541,
+  "dialogue_pairs": 49,
+  "split": "train"
+}

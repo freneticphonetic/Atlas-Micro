@@ -1,0 +1,15 @@
+{
+  "id": "29503",
+  "title": "The Hated",
+  "authors": "Pohl, Frederik, 1919-2013; Francis, Dick [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29503.rdf",
+  "rights_sha256": "943ffde85672aad0506f940a2435ca5115a50e55085be3c4ca42b26a5037e8d8",
+  "url": "https://www.gutenberg.org/cache/epub/29503/pg29503.txt",
+  "sha256": "14b4164c15cf08409f76c25c7bcc9b43cf7b6cbbe58290f13236e1ace6132ae6",
+  "words": 4071,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

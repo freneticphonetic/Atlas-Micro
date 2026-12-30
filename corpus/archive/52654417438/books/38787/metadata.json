@@ -1,0 +1,15 @@
+{
+  "id": "38787",
+  "title": "Harper's New Monthly Magazine, Vol III, No 13, 1851",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38787.rdf",
+  "rights_sha256": "955a5f2e4939dc424d7ce749fced3bf0afa6abd2f271cc23afa1a14eea1bc3ff",
+  "url": "https://www.gutenberg.org/cache/epub/38787/pg38787.txt",
+  "sha256": "39f68a010316b9b6ac2fb36c47659db2fcc78f34c35654d8bc480dfe5154ceb0",
+  "words": 139483,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

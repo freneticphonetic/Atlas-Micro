@@ -1,0 +1,15 @@
+{
+  "id": "46107",
+  "title": "The German Lieutenant, and Other Stories",
+  "authors": "Strindberg, August, 1849-1912; Field, Claud, 1863-1941 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46107.rdf",
+  "rights_sha256": "ab6d75eae5a56f2427e58919b71c7fbce8d2eca4336884bdb95a9668f0b82e23",
+  "url": "https://www.gutenberg.org/cache/epub/46107/pg46107.txt",
+  "sha256": "84af935042f2f31c3df2f9e41e68997fe28e92930c65dc2232b31da1f8ace850",
+  "words": 60198,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

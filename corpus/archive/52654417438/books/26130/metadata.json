@@ -1,0 +1,15 @@
+{
+  "id": "26130",
+  "title": "Stories of the Saints by Candle-Light",
+  "authors": "Barclay, Vera C. (Vera Charlesworth), 1893-1989",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26130.rdf",
+  "rights_sha256": "ae509edfc98e1d50cde3735a7eb15a53e00a7f4144956e74010f6301841aa567",
+  "url": "https://www.gutenberg.org/cache/epub/26130/pg26130.txt",
+  "sha256": "a6f53599c1c61c4742d3fc17ab8eb102a07aa8ec7c584b4f72aa0ceba4d810e1",
+  "words": 39703,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "39815",
+  "title": "My Fire Opal, and Other Tales",
+  "authors": "Brooks, Sarah Warner, 1822-1906",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39815.rdf",
+  "rights_sha256": "dee89090ed9cfb85e929481c09fdf38f53a4fba8ae45c4e228a959ca903de131",
+  "url": "https://www.gutenberg.org/cache/epub/39815/pg39815.txt",
+  "sha256": "afd4d7f4edec99442d35f33494a7314d07dde7c55eb1fb9f11fcde36184ce1d4",
+  "words": 42026,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

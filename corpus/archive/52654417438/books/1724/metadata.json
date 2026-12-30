@@ -1,0 +1,15 @@
+{
+  "id": "1724",
+  "title": "Finished",
+  "authors": "Haggard, H. Rider (Henry Rider), 1856-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1724.rdf",
+  "rights_sha256": "c18c4b7e9ff0fa6958fb18615c4b2916b7114c9b1cda3f90d9512588d55b9c1c",
+  "url": "https://www.gutenberg.org/cache/epub/1724/pg1724.txt",
+  "sha256": "ad540ce598ecf66194a92490321c58f37d7e63ff214e6bb374f6423d42d1faac",
+  "words": 120206,
+  "dialogue_pairs": 27,
+  "split": "train"
+}

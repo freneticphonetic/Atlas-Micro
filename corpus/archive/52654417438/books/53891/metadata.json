@@ -1,0 +1,15 @@
+{
+  "id": "53891",
+  "title": "Bobbie, General Manager: A Novel",
+  "authors": "Prouty, Olive Higgins, 1882-1974",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53891.rdf",
+  "rights_sha256": "09a36a2590694de5ec374955005585828f76a4e59b0ea0f6b65fdf3d8ca2b744",
+  "url": "https://www.gutenberg.org/cache/epub/53891/pg53891.txt",
+  "sha256": "984a97d2998343c6ff430031cf50bffc3c86314ec9b2f2c41ae4890e9515378e",
+  "words": 101137,
+  "dialogue_pairs": 55,
+  "split": "train"
+}

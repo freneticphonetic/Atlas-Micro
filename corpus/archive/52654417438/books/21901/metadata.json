@@ -1,0 +1,15 @@
+{
+  "id": "21901",
+  "title": "The Birthday Party: A Story for Little Folks",
+  "authors": "Optic, Oliver, 1822-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21901.rdf",
+  "rights_sha256": "3ad61ef0b6225028005ab9584e42529aecbe6418fa8f8304d40621146c51431a",
+  "url": "https://www.gutenberg.org/cache/epub/21901/pg21901.txt",
+  "sha256": "58ab2a08f16dbcc2f2b43fb432fe6885a598fc7899191c40e4e6f5510702a142",
+  "words": 5377,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

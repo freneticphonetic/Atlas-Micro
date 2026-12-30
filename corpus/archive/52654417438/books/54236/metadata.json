@@ -1,0 +1,15 @@
+{
+  "id": "54236",
+  "title": "The Intruder",
+  "authors": "D'Annunzio, Gabriele, 1863-1938; Hornblow, Arthur, 1865-1942 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54236.rdf",
+  "rights_sha256": "c0e9e942e6dcaa8fe94faeac7ea002ac233a43532d536dd0b4d07059d145238c",
+  "url": "https://www.gutenberg.org/cache/epub/54236/pg54236.txt",
+  "sha256": "a24fdc24c242a0ad41af1df1bdee987153817d5818b3a6b54ef4a6c38715d1de",
+  "words": 87283,
+  "dialogue_pairs": 210,
+  "split": "train"
+}

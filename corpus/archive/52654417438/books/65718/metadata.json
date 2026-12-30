@@ -1,0 +1,15 @@
+{
+  "id": "65718",
+  "title": "A Whaleman's Wife",
+  "authors": "Bullen, Frank Thomas, 1857-1915; Twidle, Arthur, 1865-1936 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65718.rdf",
+  "rights_sha256": "72967a3affa537b7166edf08d22a9f85e25758864bd9dcd77d4da770c8c28256",
+  "url": "https://www.gutenberg.org/cache/epub/65718/pg65718.txt",
+  "sha256": "060d06116af23756d24e7f9485b2b4994799f3cb4908dc7ebbc015071195dfb8",
+  "words": 107789,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

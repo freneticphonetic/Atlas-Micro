@@ -1,0 +1,15 @@
+{
+  "id": "21373",
+  "title": "Syd Belton: The Boy Who Would Not Go to Sea",
+  "authors": "Fenn, George Manville, 1831-1909; Browne, Gordon, 1858-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21373.rdf",
+  "rights_sha256": "1e75f7b813426baecbd716c40b3411d6bea16ac6be16cd05e7fac272e1f98825",
+  "url": "https://www.gutenberg.org/cache/epub/21373/pg21373.txt",
+  "sha256": "2cac5d4de8658aa3a2091acafcebb94276cb1cb975e5f563e5f52634ccf62033",
+  "words": 102214,
+  "dialogue_pairs": 683,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24700",
+  "title": "A History of French Literature\nShort Histories of the Literatures of the World: II.",
+  "authors": "Dowden, Edward, 1843-1913; Gosse, Edmund, 1849-1928 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24700.rdf",
+  "rights_sha256": "20a5e4151b2fd1ca8870e0ea11b7c0caabacfbe39b72cf0c5e43467e8c3b857d",
+  "url": "https://www.gutenberg.org/cache/epub/24700/pg24700.txt",
+  "sha256": "2ce78b6230dd94fb62ee1e34daee83dcddf4a326a02eeb73ec3d397d67fc87db",
+  "words": 119155,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

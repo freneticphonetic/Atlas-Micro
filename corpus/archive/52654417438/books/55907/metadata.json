@@ -1,0 +1,15 @@
+{
+  "id": "55907",
+  "title": "The Golden Circle\r\nA Mystery Story for Girls",
+  "authors": "Snell, Roy J. (Roy Judson), 1878-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55907.rdf",
+  "rights_sha256": "7f12f67bdb2728e43da844315a3521edcdaa7f81a693a318a5defe89741363e8",
+  "url": "https://www.gutenberg.org/cache/epub/55907/pg55907.txt",
+  "sha256": "7b2f4fa0c510822b402c9a9f7b2986437bed5604dc71cf454ad15e78de50ba37",
+  "words": 46335,
+  "dialogue_pairs": 89,
+  "split": "train"
+}

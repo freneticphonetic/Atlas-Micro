@@ -1,0 +1,15 @@
+{
+  "id": "31687",
+  "title": "Stories of the Foot-hills",
+  "authors": "Graham, Margaret Collier, 1850-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31687.rdf",
+  "rights_sha256": "d7a22643cb367324f755009bf1548def2993aa6eee36d466d7cfdf5c85b58941",
+  "url": "https://www.gutenberg.org/cache/epub/31687/pg31687.txt",
+  "sha256": "398ffe074606d446b64950b2688918694fef8b8fb255668f7db6f2cec4ff556c",
+  "words": 47855,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

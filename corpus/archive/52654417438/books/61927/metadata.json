@@ -1,0 +1,15 @@
+{
+  "id": "61927",
+  "title": "Invaders of the Forbidden Moon",
+  "authors": "Gallun, Raymond Z. (Raymond Zinke), 1911-1994; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61927.rdf",
+  "rights_sha256": "0a83441fc8701ca7ef54810d7f89024337d65aa7d6ed2f5fbb152d6a96556e0c",
+  "url": "https://www.gutenberg.org/cache/epub/61927/pg61927.txt",
+  "sha256": "9362fbf647894ebd6c553b7cff1e32fec8ce127ac193ecddeefa170babd0cc0f",
+  "words": 16641,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

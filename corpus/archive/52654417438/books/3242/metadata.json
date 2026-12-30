@@ -1,0 +1,15 @@
+{
+  "id": "3242",
+  "title": "The Doctor : A Tale of the Rockies",
+  "authors": "Connor, Ralph, 1860-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3242.rdf",
+  "rights_sha256": "53e049fa7dc5af357bda296d2901cd5821638ff99a8bb7c77eb4319093c61bbe",
+  "url": "https://www.gutenberg.org/cache/epub/3242/pg3242.txt",
+  "sha256": "472f7ab7b3a98010b014133ec7bb767d05c8aea655e09d3942e03f81244c85b8",
+  "words": 95801,
+  "dialogue_pairs": 184,
+  "split": "train"
+}

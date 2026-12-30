@@ -1,0 +1,15 @@
+{
+  "id": "77528",
+  "title": "The nothing",
+  "authors": "Herbert, Frank, 1920-1986; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77528.rdf",
+  "rights_sha256": "1875c4cc8ee154038824f23bdfba10ca0f6697cce12bc1e51ac544991287e9d9",
+  "url": "https://www.gutenberg.org/cache/epub/77528/pg77528.txt",
+  "sha256": "314485d2b27424c6b7316541dd348ed1f68a2f024da391d29d375af5dcee74ab",
+  "words": 4036,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

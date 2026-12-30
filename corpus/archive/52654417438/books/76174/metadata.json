@@ -1,0 +1,15 @@
+{
+  "id": "76174",
+  "title": "Legend-led",
+  "authors": "Le Feuvre, Amy, 1861-1929",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76174.rdf",
+  "rights_sha256": "d4f2534f340f7847c67ff5907f61c7f65158c1654a0cca9bb28c96a1d3a6a4fc",
+  "url": "https://www.gutenberg.org/cache/epub/76174/pg76174.txt",
+  "sha256": "d88773dd853be3a20aba88300a8543fff6282da9b23988d597776c9031339763",
+  "words": 33902,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

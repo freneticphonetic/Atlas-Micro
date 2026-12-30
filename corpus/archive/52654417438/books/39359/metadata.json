@@ -1,0 +1,15 @@
+{
+  "id": "39359",
+  "title": "Mabel: A Novel. Vol. 3 (of 3)",
+  "authors": "Newby, C. J., Mrs.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39359.rdf",
+  "rights_sha256": "dc70c77f08c384c5cdb48ea2a0ae897f3084ae95e81c2363483a02e81d7c4424",
+  "url": "https://www.gutenberg.org/cache/epub/39359/pg39359.txt",
+  "sha256": "d98dba922e9d1b3a7e9b618d6b52c5aba8c3148f308cff53a706e9de5360631f",
+  "words": 39732,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "13905",
+  "title": "John of the Woods",
+  "authors": "Brown, Abbie Farwell, 1871-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13905.rdf",
+  "rights_sha256": "b1b8cbba69d90efaf10d9dbe8fc7e74a1ff093fb78236a8b42308b6badae4ffb",
+  "url": "https://www.gutenberg.org/cache/epub/13905/pg13905.txt",
+  "sha256": "26a08612c0270ac7e404fd0d0954b273b31d1b0fd18224ca9b416613dd48e95c",
+  "words": 33425,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "79120",
+  "title": "Figures of speech",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79120.rdf",
+  "rights_sha256": "b0189bca9e9cb2137050d0dce98511711d395331ab1649174613bb34eaaaf236",
+  "url": "https://www.gutenberg.org/cache/epub/79120/pg79120.txt",
+  "sha256": "bc42a25a1f30570fb814e807bb5fafea01f5e83c9184782c82ce11f84e245118",
+  "words": 10652,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

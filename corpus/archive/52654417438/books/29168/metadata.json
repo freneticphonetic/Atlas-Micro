@@ -1,0 +1,15 @@
+{
+  "id": "29168",
+  "title": "Houlihan's Equation",
+  "authors": "Sheldon, Walter J., 1917-1996",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29168.rdf",
+  "rights_sha256": "a98305b0579d966198674ec411e80ed8b82401f0cc3fd64a2e881deef3cfcbed",
+  "url": "https://www.gutenberg.org/cache/epub/29168/pg29168.txt",
+  "sha256": "b5b67fad5731609b9d2eda7ddfbc378775af14a36fdcb58d48afd3135edcabe5",
+  "words": 3706,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "53386",
+  "title": "The Flying Girl",
+  "authors": "Baum, L. Frank (Lyman Frank), 1856-1919; Nuyttens, Josef Pierre, 1885-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53386.rdf",
+  "rights_sha256": "3e6ff94047fd528963a904dd01d7b6a136b2422bd2ed2d7f24362135a5f5e95b",
+  "url": "https://www.gutenberg.org/cache/epub/53386/pg53386.txt",
+  "sha256": "daa720b430a1c46748a769506f08bc7a5d5313de7d75dae2a3f8a3bc01b2b556",
+  "words": 43930,
+  "dialogue_pairs": 125,
+  "split": "train"
+}

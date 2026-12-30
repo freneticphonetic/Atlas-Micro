@@ -1,0 +1,15 @@
+{
+  "id": "31362",
+  "title": "The weans at Rowallan",
+  "authors": "Fitzpatrick, Kathleen, 1872-; Smith, A. Guy [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31362.rdf",
+  "rights_sha256": "2efacf10e0a75fac84f671db0a8becc3c2f8d4fe0c4ff6fb761a759e4c4b3f0e",
+  "url": "https://www.gutenberg.org/cache/epub/31362/pg31362.txt",
+  "sha256": "c5432b31269b632b54fc7332e1d3fc6a63821b56d2de22930fbc9a4a7810e015",
+  "words": 41244,
+  "dialogue_pairs": 80,
+  "split": "train"
+}

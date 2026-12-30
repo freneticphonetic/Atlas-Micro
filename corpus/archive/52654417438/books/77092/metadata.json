@@ -1,0 +1,15 @@
+{
+  "id": "77092",
+  "title": "She who sleeps",
+  "authors": "Rohmer, Sax, 1883-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77092.rdf",
+  "rights_sha256": "249777fc5f6137e90ab01f6132bde0d45131f98f07dbe9c170317e452f020607",
+  "url": "https://www.gutenberg.org/cache/epub/77092/pg77092.txt",
+  "sha256": "2c1bcf5943468420813786110eaf09ba4d459098886c2805d83712c95e425531",
+  "words": 66916,
+  "dialogue_pairs": 130,
+  "split": "train"
+}

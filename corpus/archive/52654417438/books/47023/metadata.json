@@ -1,0 +1,15 @@
+{
+  "id": "47023",
+  "title": "The Putnam Hall Champions; or, Bound to Win Out",
+  "authors": "Stratemeyer, Edward, 1862-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47023.rdf",
+  "rights_sha256": "c61496648009d080f4182180e56d70710872aad322b9e63d54336fc4e8c53299",
+  "url": "https://www.gutenberg.org/cache/epub/47023/pg47023.txt",
+  "sha256": "10d021a85e66d15b7e2a119ac72400bbf52c86e32be00fc396a658af8a8d0946",
+  "words": 54249,
+  "dialogue_pairs": 299,
+  "split": "train"
+}

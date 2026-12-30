@@ -1,0 +1,15 @@
+{
+  "id": "66066",
+  "title": "Nat, The Trapper and Indian-Fighter",
+  "authors": "Irons, Lettie Artley",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66066.rdf",
+  "rights_sha256": "3ac62d483afc3d8b7962c70e375623f43399cf3bbcf92816fc62b69b631356db",
+  "url": "https://www.gutenberg.org/cache/epub/66066/pg66066.txt",
+  "sha256": "89eb2ad3f31407f49928d6c73803ec871df53959831f2c31a8a7c4a0f6e9aa17",
+  "words": 28540,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

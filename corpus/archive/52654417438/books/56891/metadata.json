@@ -1,0 +1,15 @@
+{
+  "id": "56891",
+  "title": "Helon's Pilgrimage to Jerusalem, Volume 2 (of 2)\r\nA picture of Judaism, in the century which preceded the advent of our Savior.",
+  "authors": "Strauss, Friedrich, 1786-1863; Kenrick, John, 1788-1877 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56891.rdf",
+  "rights_sha256": "ad57ae2d7f4ecaf132b1907693efa46caede468f68aa763d2ae60c362148635c",
+  "url": "https://www.gutenberg.org/cache/epub/56891/pg56891.txt",
+  "sha256": "cec7e32fb76826e933c20156797017796f7e26c0d69b34d073746a2ab2580b25",
+  "words": 77521,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

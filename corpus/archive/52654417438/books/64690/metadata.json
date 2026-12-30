@@ -1,0 +1,15 @@
+{
+  "id": "64690",
+  "title": "The Dead-Star Rover",
+  "authors": "Abernathy, Robert, 1924-1990; McWilliams, Al, 1916-1993 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64690.rdf",
+  "rights_sha256": "fee52c3f20e601ac3eec82e37aff5c677405440920d41e7e0ee8c42a668fb1da",
+  "url": "https://www.gutenberg.org/cache/epub/64690/pg64690.txt",
+  "sha256": "7fa75c8cde375d8f324de1c5a6d927a340ad89968b9dcd5ba1f5be949da4aef7",
+  "words": 17664,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1502",
+  "title": "King Henry VI, Part 3",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1502.rdf",
+  "rights_sha256": "57fd013181ddb445f909eb6e82f902073d8633dc634ce45cec4ea26206a379d9",
+  "url": "https://www.gutenberg.org/cache/epub/1502/pg1502.txt",
+  "sha256": "a2f508dc7c8a721d1be42610c1791a75f7a131de1595f35ddfca3853834d3a44",
+  "words": 26135,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

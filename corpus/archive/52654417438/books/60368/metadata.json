@@ -1,0 +1,15 @@
+{
+  "id": "60368",
+  "title": "The heir: A love story",
+  "authors": "Sackville-West, V. (Victoria), 1892-1962",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60368.rdf",
+  "rights_sha256": "0f5e1060e77c817853add476a75ea1553552df5680dea4d190bdec8f39b175ee",
+  "url": "https://www.gutenberg.org/cache/epub/60368/pg60368.txt",
+  "sha256": "a9dcd91af830816c587cd919f36d0dfa1b0872d1a74b98abaf4ee58a5e6324c1",
+  "words": 47291,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

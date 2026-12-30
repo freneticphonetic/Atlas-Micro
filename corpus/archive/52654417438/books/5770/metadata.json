@@ -1,0 +1,15 @@
+{
+  "id": "5770",
+  "title": "The Rover Boys in the Jungle; Or, Stirring Adventures in Africa",
+  "authors": "Stratemeyer, Edward, 1862-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5770.rdf",
+  "rights_sha256": "716fb8718df56f6c00228859d3ef39ac68c8e74d6d7ec7db293fc055e0451442",
+  "url": "https://www.gutenberg.org/cache/epub/5770/pg5770.txt",
+  "sha256": "ca721bce3d24ba968fbcf3bad18b56a00ffffb0f8a42e7fa408ea057c70e9659",
+  "words": 43975,
+  "dialogue_pairs": 175,
+  "split": "train"
+}

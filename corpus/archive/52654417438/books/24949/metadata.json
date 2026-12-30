@@ -1,0 +1,15 @@
+{
+  "id": "24949",
+  "title": "Control Group",
+  "authors": "Aycock, Roger D., 1914-2004",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24949.rdf",
+  "rights_sha256": "1ad3a4ec7bb6a5eeb35a296014fb1ac83b206fdc031b8645341ab5b073459fc3",
+  "url": "https://www.gutenberg.org/cache/epub/24949/pg24949.txt",
+  "sha256": "25f1e69235a811563b7ff5e6ce3657b133d693c3912468cce158130ddec2eeec",
+  "words": 4894,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

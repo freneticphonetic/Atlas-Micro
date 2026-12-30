@@ -1,0 +1,15 @@
+{
+  "id": "60983",
+  "title": "The Queen of Farrandale: A Novel",
+  "authors": "Burnham, Clara Louise, 1854-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60983.rdf",
+  "rights_sha256": "ddb5d10547e3bc23e306c9a9ca3d828d731db59886bb3234e363f0515987cc13",
+  "url": "https://www.gutenberg.org/cache/epub/60983/pg60983.txt",
+  "sha256": "e981c01fd959a0601afd53bca081c04ea08fb14c01440362192e31736b77db07",
+  "words": 60333,
+  "dialogue_pairs": 167,
+  "split": "train"
+}

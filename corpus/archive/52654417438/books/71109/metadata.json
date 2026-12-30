@@ -1,0 +1,15 @@
+{
+  "id": "71109",
+  "title": "Black hound of death",
+  "authors": "Howard, Robert E. (Robert Ervin), 1906-1936; De Lay, H. S. (Harold Saylor), 1876-1950 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71109.rdf",
+  "rights_sha256": "282f47e0f62eb7147bf178aacac95b1897c969eb0c2c0b70ce8bffde519a2fc2",
+  "url": "https://www.gutenberg.org/cache/epub/71109/pg71109.txt",
+  "sha256": "6078fe1acac09a519dabf3532ea1eadeb12c2e051b4b8d80016821992dc6f67c",
+  "words": 10119,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "61204",
+  "title": "The Recruit",
+  "authors": "Walton, Bryce, 1918-1988; Schelling, George, 1938- [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61204.rdf",
+  "rights_sha256": "221e8b6bca9908734524116f5d9971738c34a94a8e1ddacfcc95f963d2b701ba",
+  "url": "https://www.gutenberg.org/cache/epub/61204/pg61204.txt",
+  "sha256": "cc985d91e89065734a1563edccb05e7122331210c9fa5e0007f62c971749d8c4",
+  "words": 3611,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

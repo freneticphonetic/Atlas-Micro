@@ -1,0 +1,15 @@
+{
+  "id": "21131",
+  "title": "Amos Huntingdon",
+  "authors": "Wilson, Theodore P.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21131.rdf",
+  "rights_sha256": "ec9a3aa39b1c41f038342b4d83a64ff181b1be70d774f15129e1787639921a4d",
+  "url": "https://www.gutenberg.org/cache/epub/21131/pg21131.txt",
+  "sha256": "db98b19f7a7e522e0cdf7fb9a304ebe7bea583a0647ee85e33d545f6266bca49",
+  "words": 102385,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

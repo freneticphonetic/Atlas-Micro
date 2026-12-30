@@ -1,0 +1,15 @@
+{
+  "id": "62628",
+  "title": "Children of Persia",
+  "authors": "Malcolm, Napier, Mrs.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62628.rdf",
+  "rights_sha256": "1d393ad65f07b26f1538842f69c01781fe53385de4ac317ad2261cbcb92f2b40",
+  "url": "https://www.gutenberg.org/cache/epub/62628/pg62628.txt",
+  "sha256": "6db3d14f20860cd95d874a6ed7f15038071145ba3f334c3e7489d95597a0f61c",
+  "words": 25525,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "68529",
+  "title": "Firegod",
+  "authors": "Budrys, Algis, 1931-2008",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68529.rdf",
+  "rights_sha256": "198d43267f31b887a72bd31ed209853518a1f86855d72ec0d923fe1df4bd1efe",
+  "url": "https://www.gutenberg.org/cache/epub/68529/pg68529.txt",
+  "sha256": "2ba98efbbe18ca3e5de0415430989f3b1529c8032444efea537bc644f5566495",
+  "words": 1873,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

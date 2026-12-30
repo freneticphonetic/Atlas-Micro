@@ -1,0 +1,15 @@
+{
+  "id": "31832",
+  "title": "The Travellers: A Tale, Designed for Young People.",
+  "authors": "Sedgwick, Catharine Maria, 1789-1867",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31832.rdf",
+  "rights_sha256": "f3e5552b23bd5ebb02dfc061141e757668958e9441e7404c6037fd0f60c1f70c",
+  "url": "https://www.gutenberg.org/cache/epub/31832/pg31832.txt",
+  "sha256": "815149de3b116d0e6746639ce0f6546f4350ae82c5244eee855ebb580ae3a05d",
+  "words": 27929,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

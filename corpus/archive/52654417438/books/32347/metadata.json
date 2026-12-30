@@ -1,0 +1,15 @@
+{
+  "id": "32347",
+  "title": "Time Fuze",
+  "authors": "Garrett, Randall, 1927-1987; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32347.rdf",
+  "rights_sha256": "e048af6a3157087f69299817daf459f084e9e32faef047847644a14173e1db93",
+  "url": "https://www.gutenberg.org/cache/epub/32347/pg32347.txt",
+  "sha256": "1e8d19a742c6136cd3d4cddbd2e55cecfef56b01d73691e4600056c98064ab29",
+  "words": 1631,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "8134",
+  "title": "Together",
+  "authors": "Herrick, Robert, 1868-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8134.rdf",
+  "rights_sha256": "1051dc6741488823b2a15425cd8843fcf692346c05b76ae93d6a5769eff18880",
+  "url": "https://www.gutenberg.org/cache/epub/8134/pg8134.txt",
+  "sha256": "c9486aca30ad3647a37f8758b31cb1ee176a8280f6bc1dae58fc5119b02c7cfa",
+  "words": 181399,
+  "dialogue_pairs": 278,
+  "split": "train"
+}

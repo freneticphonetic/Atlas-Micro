@@ -1,0 +1,15 @@
+{
+  "id": "74124",
+  "title": "In the line of duty",
+  "authors": "Greene, H. P. S. (Henry Paul Stevens), 1892-1947; Pyles, V. E. (Virgil Evans), 1891-1965 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74124.rdf",
+  "rights_sha256": "2f51ffd74e0b12bca1dab316b96f2722bb73cca90ad89cc802743fe6732d6eea",
+  "url": "https://www.gutenberg.org/cache/epub/74124/pg74124.txt",
+  "sha256": "c5470e1840b71e6db7c4972115f2c5d7bcd4afa297bf685747b384fc668669e3",
+  "words": 6364,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

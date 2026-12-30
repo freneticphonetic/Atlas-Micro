@@ -1,0 +1,15 @@
+{
+  "id": "66882",
+  "title": "Summer",
+  "authors": "Rolland, Romain, 1866-1944; Brooks, Eleanor Stimson [Translator]; Brooks, Van Wyck, 1886-1963 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66882.rdf",
+  "rights_sha256": "2309b75197fe8fdb867784f499ecd50eac236621d36b77cbe2272d403ff9ab69",
+  "url": "https://www.gutenberg.org/cache/epub/66882/pg66882.txt",
+  "sha256": "3815cc9b576fdca8a60f0df86c73a63e4a13b301486cc2eb786c7e24b2974e1b",
+  "words": 109423,
+  "dialogue_pairs": 153,
+  "split": "train"
+}

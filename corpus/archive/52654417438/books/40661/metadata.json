@@ -1,0 +1,15 @@
+{
+  "id": "40661",
+  "title": "A Daughter of the Rich",
+  "authors": "Waller, Mary E. (Mary Ella), 1855-1938; Pyle, Ellen Bernard Thompson, 1876-1936 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40661.rdf",
+  "rights_sha256": "04558301fa0616506a50efc59138d258495443c9a0750ca17e0da1bb4cc91c16",
+  "url": "https://www.gutenberg.org/cache/epub/40661/pg40661.txt",
+  "sha256": "dc4af838e4e1a0d02c072b5b3ee4a46e44ba6478eb96eb25ec60dbb1594cf675",
+  "words": 86081,
+  "dialogue_pairs": 141,
+  "split": "train"
+}

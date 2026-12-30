@@ -1,0 +1,15 @@
+{
+  "id": "76503",
+  "title": "The man who mastered time",
+  "authors": "Cummings, Ray, 1887-1957; Valigursky, Ed, 1926-2009 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76503.rdf",
+  "rights_sha256": "87f9ef3e0e9165f27f2468c155ef1f158a64935bcce3bad1a987641f4992cc3d",
+  "url": "https://www.gutenberg.org/cache/epub/76503/pg76503.txt",
+  "sha256": "7c219fba1d6b60b0c93b1fc3265dbcd946e5af9fec2e460aac80f2b24621499f",
+  "words": 55303,
+  "dialogue_pairs": 35,
+  "split": "train"
+}

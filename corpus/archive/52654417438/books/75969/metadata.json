@@ -1,0 +1,15 @@
+{
+  "id": "75969",
+  "title": "Scissors",
+  "authors": "Roberts, Cecil, 1892-1976",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75969.rdf",
+  "rights_sha256": "f47182e7a5b99cd3ca31d5396bb08d9c102781a5f735552382123d92dc2675cc",
+  "url": "https://www.gutenberg.org/cache/epub/75969/pg75969.txt",
+  "sha256": "cb501a6c7fafc109ea56104e98b9f92be5492ac73ff6a89e661a2b1449df4fbe",
+  "words": 101243,
+  "dialogue_pairs": 273,
+  "split": "train"
+}

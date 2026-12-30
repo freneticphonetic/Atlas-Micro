@@ -1,0 +1,15 @@
+{
+  "id": "19874",
+  "title": "Bubbles of the Foam",
+  "authors": "Bain, F. W. (Francis William), 1863-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19874.rdf",
+  "rights_sha256": "0d515e75b855cd17fd6a264b74bf661b8cf382b49c7b4260e17eea3acd74568d",
+  "url": "https://www.gutenberg.org/cache/epub/19874/pg19874.txt",
+  "sha256": "9a3945329eaf53e57a506702c8a55cc1d9e108e136a31ef0842b533b994916d2",
+  "words": 29201,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

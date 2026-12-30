@@ -1,0 +1,15 @@
+{
+  "id": "6165",
+  "title": "Cowboy Dave; Or, The Round-up at Rolling River",
+  "authors": "Webster, Frank V.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6165.rdf",
+  "rights_sha256": "98c8062a95f4bcd329c9d7ceff409630725dc3268458e2e95bb4718fd2727a01",
+  "url": "https://www.gutenberg.org/cache/epub/6165/pg6165.txt",
+  "sha256": "189bda4eb6b936537d191f069e96b244494ea78d6bc4a5080bb62fa0c4cc5401",
+  "words": 41201,
+  "dialogue_pairs": 123,
+  "split": "train"
+}

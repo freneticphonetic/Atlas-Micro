@@ -1,0 +1,15 @@
+{
+  "id": "33667",
+  "title": "Two Prisoners",
+  "authors": "Page, Thomas Nelson, 1853-1922; Keep, Virginia, 1878-1962 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33667.rdf",
+  "rights_sha256": "39171a633eedd9ca033cb985cd7d5fd2bea8df0a1436a3d9dfcc439c10931670",
+  "url": "https://www.gutenberg.org/cache/epub/33667/pg33667.txt",
+  "sha256": "7267037de282f8e68e044448dd6d7546486be99b01072c6289019a5379cb3513",
+  "words": 12040,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

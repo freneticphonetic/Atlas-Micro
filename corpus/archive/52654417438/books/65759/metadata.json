@@ -1,0 +1,15 @@
+{
+  "id": "65759",
+  "title": "The Devil's Dooryard",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65759.rdf",
+  "rights_sha256": "98585ed7dce8b024ff5fd56749cf1b99f19af39d8e451ac49c2eb2ca5de38ee1",
+  "url": "https://www.gutenberg.org/cache/epub/65759/pg65759.txt",
+  "sha256": "41e3e98f84d234533536eeb7477ee3f58210f2e4097f65bada62d7e9546e8fc6",
+  "words": 15985,
+  "dialogue_pairs": 104,
+  "split": "train"
+}

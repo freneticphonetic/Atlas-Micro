@@ -1,0 +1,15 @@
+{
+  "id": "46581",
+  "title": "The Mystery of Choice",
+  "authors": "Chambers, Robert W. (Robert William), 1865-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46581.rdf",
+  "rights_sha256": "83f1d3deea5d8140771f83d0756ae5bacae28b71c988f0522f4f8e7321b2f178",
+  "url": "https://www.gutenberg.org/cache/epub/46581/pg46581.txt",
+  "sha256": "e7dbf778741941f7a83bdb4f13be99dc3e077c63b76aaf61dccaa82ff45622ed",
+  "words": 57782,
+  "dialogue_pairs": 239,
+  "split": "train"
+}

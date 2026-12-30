@@ -1,0 +1,15 @@
+{
+  "id": "77689",
+  "title": "The sword decides",
+  "authors": "Bowen, Marjorie, 1888-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77689.rdf",
+  "rights_sha256": "722a595ad6afa492a2b3585eb6c99b397952dfcd59ae70a6474cb9a6770d751c",
+  "url": "https://www.gutenberg.org/cache/epub/77689/pg77689.txt",
+  "sha256": "75a0bdb9f85451dd02640d57ea9fa296f6f37a8fcebed31beaa497406aba6889",
+  "words": 90876,
+  "dialogue_pairs": 148,
+  "split": "train"
+}

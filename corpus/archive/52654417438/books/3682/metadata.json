@@ -1,0 +1,15 @@
+{
+  "id": "3682",
+  "title": "Mr. Crewe's Career \u2014 Volume 2",
+  "authors": "Churchill, Winston, 1871-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3682.rdf",
+  "rights_sha256": "4e127af8e4eb8d09511cf437d01c6e270e05d5cbad7f4d0623594398492e79fd",
+  "url": "https://www.gutenberg.org/cache/epub/3682/pg3682.txt",
+  "sha256": "d06482ae5b31be80a369fbe4abdb74dc9b5ca7273cda2df9586f32af93dda03b",
+  "words": 63342,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

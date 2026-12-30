@@ -1,0 +1,15 @@
+{
+  "id": "3739",
+  "title": "A Far Country \u2014 Complete",
+  "authors": "Churchill, Winston, 1871-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3739.rdf",
+  "rights_sha256": "25ba443b2298c64f19a358f50f63eec19f362ffee1653a0ff567ce4cc094e881",
+  "url": "https://www.gutenberg.org/cache/epub/3739/pg3739.txt",
+  "sha256": "df339d491325af69cd3bb03b6ed9ed04a42cefa57e15b5ef7fd7296161ab2275",
+  "words": 169259,
+  "dialogue_pairs": 237,
+  "split": "train"
+}

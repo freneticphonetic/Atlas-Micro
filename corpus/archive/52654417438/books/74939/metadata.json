@@ -1,0 +1,15 @@
+{
+  "id": "74939",
+  "title": "A little maid",
+  "authors": "Le Feuvre, Amy, 1861-1929; Cowell, Sydney [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74939.rdf",
+  "rights_sha256": "cc7f0a0db70108be29f6fccaba432f08097ed3dde0af51983c401146b32cce57",
+  "url": "https://www.gutenberg.org/cache/epub/74939/pg74939.txt",
+  "sha256": "aa2bdd0424b189093c167e5dedabf6bade2861315e53ab0e7b5c2f5134618a48",
+  "words": 38487,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

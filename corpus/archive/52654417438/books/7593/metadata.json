@@ -1,0 +1,15 @@
+{
+  "id": "7593",
+  "title": "The Caxtons: A Family Picture \u2014 Volume 08",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7593.rdf",
+  "rights_sha256": "21caa90935f1931e24e6e78ad22c879f98eb40521e1d669650176685aea92c56",
+  "url": "https://www.gutenberg.org/cache/epub/7593/pg7593.txt",
+  "sha256": "9da1a7a2ba9cc4843b5dac6551d66639c4454cfd559b04b3e8c2fd8fa4cea6b9",
+  "words": 10541,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

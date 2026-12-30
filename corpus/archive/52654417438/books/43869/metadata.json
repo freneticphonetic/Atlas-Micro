@@ -1,0 +1,15 @@
+{
+  "id": "43869",
+  "title": "Introduction to the Literature of Europe in the Fifteenth, Sixteenth, and Seventeenth Centuries, Vol. 2",
+  "authors": "Hallam, Henry, 1777-1859",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43869.rdf",
+  "rights_sha256": "400e5e3a8a988010531ab7178d2954ba0053ce513c98b1b1a5568f1b772536ff",
+  "url": "https://www.gutenberg.org/cache/epub/43869/pg43869.txt",
+  "sha256": "0abf5be7f8b28dce40d898485d92f8a8c397b4028aacbd61e90424b8b83da49d",
+  "words": 387113,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

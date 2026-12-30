@@ -1,0 +1,15 @@
+{
+  "id": "75157",
+  "title": "The Bishop murder case",
+  "authors": "Van Dine, S. S., 1888-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75157.rdf",
+  "rights_sha256": "20a2989d9849346906f92c619ee5c1f95c8e6d1d508c2c192a2b309abe1d99ce",
+  "url": "https://www.gutenberg.org/cache/epub/75157/pg75157.txt",
+  "sha256": "0656784e07f9d39f8329384f02a92ee2ef5d86fbe0fee47712affee7d53acb96",
+  "words": 86698,
+  "dialogue_pairs": 94,
+  "split": "train"
+}

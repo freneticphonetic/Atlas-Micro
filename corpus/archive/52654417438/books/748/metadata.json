@@ -1,0 +1,15 @@
+{
+  "id": "748",
+  "title": "The Brother of Daphne",
+  "authors": "Yates, Dornford, 1885-1960",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/748.rdf",
+  "rights_sha256": "a80aba1a5c7319ad385f3c2fc41e58033e3100e8b3be594d1df3c04a94c34420",
+  "url": "https://www.gutenberg.org/cache/epub/748/pg748.txt",
+  "sha256": "3a7f1dcc70dd75f97679c67ebb467ac31e986db081d842f2287ff80bfbbbdd1d",
+  "words": 74273,
+  "dialogue_pairs": 881,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "67071",
+  "title": "The Star",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67071.rdf",
+  "rights_sha256": "b63b34e1b94dcca21e77ad3cb8806f7534607f0c04e0a9ba37e9d6f504e6cd50",
+  "url": "https://www.gutenberg.org/cache/epub/67071/pg67071.txt",
+  "sha256": "649f0898bc71263941d9afc0a30e5cb3e2dae4238c30bf381afb1f1ef449dc9e",
+  "words": 4425,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

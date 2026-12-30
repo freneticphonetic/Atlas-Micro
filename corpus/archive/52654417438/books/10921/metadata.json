@@ -1,0 +1,15 @@
+{
+  "id": "10921",
+  "title": "The World's Greatest Books \u2014 Volume 04 \u2014 Fiction",
+  "authors": "Mee, Arthur, 1875-1943 [Editor]; Hammerton, J. A. (John Alexander), 1871-1949 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10921.rdf",
+  "rights_sha256": "db90677a74317ee481c2d0c4aba8803aac4fbe5f4bb76f78c2c1ecafa4d6d06c",
+  "url": "https://www.gutenberg.org/cache/epub/10921/pg10921.txt",
+  "sha256": "18927bdc2f94fbf0c92beb67ef2dcf545c4bcc8df53214113e2a0a15a0291ada",
+  "words": 101008,
+  "dialogue_pairs": 43,
+  "split": "train"
+}

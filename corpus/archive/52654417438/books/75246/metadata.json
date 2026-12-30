@@ -1,0 +1,15 @@
+{
+  "id": "75246",
+  "title": "It pays to advertise",
+  "authors": "Megrue, Roi Cooper, 1883-1927; Hackett, Walter, 1876-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75246.rdf",
+  "rights_sha256": "70e80e49c248ff237ffd7f72ffdfe864873681d3b046d58430a82d42414dca57",
+  "url": "https://www.gutenberg.org/cache/epub/75246/pg75246.txt",
+  "sha256": "c496f591770e3970bf1e67ef5d2183e896a72f1cc694bee5890535e9400ab61d",
+  "words": 27472,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1127",
+  "title": "Othello",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1127.rdf",
+  "rights_sha256": "dd79d537ed4c96a25025b738bc18c6c57abf46f72e3b5338a3d4f6d0dc00b530",
+  "url": "https://www.gutenberg.org/cache/epub/1127/pg1127.txt",
+  "sha256": "79b892787d3cbbe52be0c0c6cb9637d647dbf9faaec4805affaa694841c8985c",
+  "words": 28045,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "57276",
+  "title": "Yellow Star: A Story of East and West",
+  "authors": "Eastman, Elaine Goodale, 1863-1953; Dietz, Lone Star, 1885-1964 [Illustrator]; Henook-Makhewe-Kelenaka, 1871-1919 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57276.rdf",
+  "rights_sha256": "f5982202aa4713138c6c41dd735482fa93e7c5d4b3a1c7b9de516a8a598ddda2",
+  "url": "https://www.gutenberg.org/cache/epub/57276/pg57276.txt",
+  "sha256": "2befdcf972074997faf3ac663f16fe600beeebf6607a749924692c409cbd931e",
+  "words": 37545,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

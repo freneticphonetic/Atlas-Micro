@@ -1,0 +1,15 @@
+{
+  "id": "43827",
+  "title": "The Law Inevitable",
+  "authors": "Couperus, Louis, 1863-1923; Teixeira de Mattos, Alexander, 1865-1921 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43827.rdf",
+  "rights_sha256": "87532decf449c2bc71e04b687e1c3694ee69d16eb5846c43745c3cf8d89759eb",
+  "url": "https://www.gutenberg.org/cache/epub/43827/pg43827.txt",
+  "sha256": "30f4a6514f6fcccf5f3d917b598ebb32431d1462db87660f8924512969d06ea6",
+  "words": 85448,
+  "dialogue_pairs": 387,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54845",
+  "title": "Marie Grubbe, a Lady of the Seventeenth Century",
+  "authors": "Jacobsen, J. P. (Jens Peter), 1847-1885; Larsen, Hanna Astrup, 1873-1945 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54845.rdf",
+  "rights_sha256": "b6c41ac8812b0b5071be723a5ce8ef782c9bd4542690c8d9ac70ed11d67d8651",
+  "url": "https://www.gutenberg.org/cache/epub/54845/pg54845.txt",
+  "sha256": "6d5a34dc8305358b116ac14a5d4d14307ca70546bec948d9b54e3a86db6cc3f9",
+  "words": 77189,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

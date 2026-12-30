@@ -1,0 +1,15 @@
+{
+  "id": "23416",
+  "title": "\"Fin Tireur\"\r\n1905",
+  "authors": "Hichens, Robert, 1864-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23416.rdf",
+  "rights_sha256": "dd1c54eaa4486fd7b390df54b812d09b5c2bd9dab75c857eb80cd0730841112f",
+  "url": "https://www.gutenberg.org/cache/epub/23416/pg23416.txt",
+  "sha256": "d5414751390aa0047bc2709768a42e01061a9292de8750d184edf6744aa4d85e",
+  "words": 2825,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

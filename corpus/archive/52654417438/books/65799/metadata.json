@@ -1,0 +1,15 @@
+{
+  "id": "65799",
+  "title": "Lady Athlyne",
+  "authors": "Stoker, Bram, 1847-1912",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65799.rdf",
+  "rights_sha256": "7b267b583f0682ed8049534b2cc6a726dad87bb914cec2f6c43ff316f7fba3b4",
+  "url": "https://www.gutenberg.org/cache/epub/65799/pg65799.txt",
+  "sha256": "8abd25bd26beeff3f66730d0b3fee4eb299d5031bc752cf905ca9d335dac9229",
+  "words": 112744,
+  "dialogue_pairs": 70,
+  "split": "train"
+}

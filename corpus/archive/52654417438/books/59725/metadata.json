@@ -1,0 +1,15 @@
+{
+  "id": "59725",
+  "title": "Pictures from English History: A Fireside Amusement",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59725.rdf",
+  "rights_sha256": "223415bf1cc2079f896fe1d2d2d3aa62c42779fbdc56497649702a5d6dd26082",
+  "url": "https://www.gutenberg.org/cache/epub/59725/pg59725.txt",
+  "sha256": "06dbf669f35dea4384225473bb5fa51eaa13166ab154e6c2f8d97b917b49c7dc",
+  "words": 15578,
+  "dialogue_pairs": 41,
+  "split": "train"
+}

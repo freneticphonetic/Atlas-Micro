@@ -1,0 +1,15 @@
+{
+  "id": "43198",
+  "title": "Samuel Boyd of Catchpole Square: A Mystery",
+  "authors": "Farjeon, B. L. (Benjamin Leopold), 1833-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43198.rdf",
+  "rights_sha256": "c499c6fba723b1e1c3db1c2cf395a137ec8886303e98250b7ca982f979bdc48e",
+  "url": "https://www.gutenberg.org/cache/epub/43198/pg43198.txt",
+  "sha256": "69fdf6df8ea91785b9fc2da62908505e02151f1ac0bdc09a1c8c297c82427df3",
+  "words": 158810,
+  "dialogue_pairs": 606,
+  "split": "train"
+}

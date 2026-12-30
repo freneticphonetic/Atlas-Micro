@@ -1,0 +1,15 @@
+{
+  "id": "61845",
+  "title": "Space-Liner X-87",
+  "authors": "Cummings, Ray, 1887-1957; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61845.rdf",
+  "rights_sha256": "419fb8939d875a7adef1f7860ba3da9f37c626c84e0aad8c25fed344b92f1d4d",
+  "url": "https://www.gutenberg.org/cache/epub/61845/pg61845.txt",
+  "sha256": "e522a6177055fffbe6bcffb659ad42ba468abf17982606fab90ce0516720e3cf",
+  "words": 17804,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

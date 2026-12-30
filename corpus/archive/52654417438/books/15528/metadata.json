@@ -1,0 +1,15 @@
+{
+  "id": "15528",
+  "title": "The tale of Cuffy Bear",
+  "authors": "Bailey, Arthur Scott, 1877-1949; Smith, Harry L. (Illustrator) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15528.rdf",
+  "rights_sha256": "ddce296c9ecafa43de509a69556f80c19aadd81a8659e4c3533c7c7dfd92d13f",
+  "url": "https://www.gutenberg.org/cache/epub/15528/pg15528.txt",
+  "sha256": "cb839af28e0a4333a3a5bf15bd08f380da8070ee7c9570615e7af15cadcf3826",
+  "words": 15733,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

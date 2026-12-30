@@ -1,0 +1,15 @@
+{
+  "id": "71506",
+  "title": "The Y. M. C. A. boys on Bass Island",
+  "authors": "Henderley, Brooks; Owen, Robert Emmett, 1878-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71506.rdf",
+  "rights_sha256": "f95d2298f08fdeecf3181cb9f0f53d25a8852efae2e9cf328f7552589517103e",
+  "url": "https://www.gutenberg.org/cache/epub/71506/pg71506.txt",
+  "sha256": "0271629e22e5fa30b9758304631b650d2dcab19b8b52fd6aeef97381d91dde1c",
+  "words": 55812,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

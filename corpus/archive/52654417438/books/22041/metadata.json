@@ -1,0 +1,15 @@
+{
+  "id": "22041",
+  "title": "Mary Rose of Mifflin",
+  "authors": "Sterrett, Frances R. (Frances Roberta), 1869-1947; Barney, Maginel Wright, 1877-1966 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22041.rdf",
+  "rights_sha256": "3b9e1148e447c74df5a07d8820a69ff0d0528d53068f6c5e0738ca498c9f7854",
+  "url": "https://www.gutenberg.org/cache/epub/22041/pg22041.txt",
+  "sha256": "5a830e6b13ac12abbcb70e9f294f93b1deeb2330a5d2986d2a664e2f4cbaf296",
+  "words": 55609,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

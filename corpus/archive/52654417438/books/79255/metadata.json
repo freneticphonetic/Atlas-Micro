@@ -1,0 +1,15 @@
+{
+  "id": "79255",
+  "title": "Buffalo Bill's death message",
+  "authors": "Ingraham, Prentiss, 1843-1904",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79255.rdf",
+  "rights_sha256": "6471b57d86881467630651eeb469f7b4ae6c559a27defec5b5fb24229522aa93",
+  "url": "https://www.gutenberg.org/cache/epub/79255/pg79255.txt",
+  "sha256": "84f5bab114efd003fa8e91404d10e96ea241f8dc28dc19193490db8f983fe446",
+  "words": 78564,
+  "dialogue_pairs": 108,
+  "split": "train"
+}

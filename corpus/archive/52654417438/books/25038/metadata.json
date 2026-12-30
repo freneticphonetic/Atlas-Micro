@@ -1,0 +1,15 @@
+{
+  "id": "25038",
+  "title": "Tam o' the Scoots",
+  "authors": "Wallace, Edgar, 1875-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25038.rdf",
+  "rights_sha256": "f122c44eb8ab46b2b71fbbd3011cfe47059319a8ce98bc44beaa21a98aa6c667",
+  "url": "https://www.gutenberg.org/cache/epub/25038/pg25038.txt",
+  "sha256": "fb49efa407a54fd151b2479e5ae230d209e77a29a36e033d4655a6067bc1eb4c",
+  "words": 38379,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

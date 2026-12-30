@@ -1,0 +1,15 @@
+{
+  "id": "2145",
+  "title": "Ben-Hur: A tale of the Christ",
+  "authors": "Wallace, Lew, 1827-1905",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2145.rdf",
+  "rights_sha256": "9759688676e932b420aeb1295801b1b2a86e53cad647524164bb79f6d41d7460",
+  "url": "https://www.gutenberg.org/cache/epub/2145/pg2145.txt",
+  "sha256": "763c441de7fd00c97be268ca1ac670e6b046a3adcbd605779100f02b0d1dfaee",
+  "words": 197854,
+  "dialogue_pairs": 451,
+  "split": "train"
+}

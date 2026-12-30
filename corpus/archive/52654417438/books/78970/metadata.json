@@ -1,0 +1,15 @@
+{
+  "id": "78970",
+  "title": "Local color in Loco-Land",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78970.rdf",
+  "rights_sha256": "0ebf28d31e652ee263f86eaaa07bfd4d055af3f957016f98e216eaea1f61b181",
+  "url": "https://www.gutenberg.org/cache/epub/78970/pg78970.txt",
+  "sha256": "f23eea0b7e22124a995e0cdbb5eba36c79de890caeb174424a09f6ca6827dcf6",
+  "words": 7507,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1509",
+  "title": "The Two Gentlemen of Verona",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1509.rdf",
+  "rights_sha256": "22bf83381452d922a47aedd1bdc01103c0a1711b7406409f09c349257194f2cd",
+  "url": "https://www.gutenberg.org/cache/epub/1509/pg1509.txt",
+  "sha256": "a6b6498ae1ecb497c1ad79a68278bd5f08e2a44e0a34576f6357bf6831aeb23a",
+  "words": 18547,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "39994",
+  "title": "Mountain: A Novel",
+  "authors": "Wood, Clement, 1888-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39994.rdf",
+  "rights_sha256": "aea689e72affd98d54b9a3e6b8f2452ae2c392c42590a8b0282f364fc05f5676",
+  "url": "https://www.gutenberg.org/cache/epub/39994/pg39994.txt",
+  "sha256": "01360af59eee4f1e1f89801658a4e49994f4c5bf22b13b37190072005ab93ea0",
+  "words": 92695,
+  "dialogue_pairs": 172,
+  "split": "validation"
+}

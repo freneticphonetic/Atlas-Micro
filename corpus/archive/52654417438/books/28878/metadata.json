@@ -1,0 +1,15 @@
+{
+  "id": "28878",
+  "title": "Four Little Blossoms at Oak Hill School",
+  "authors": "Hawley, Mabel C.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28878.rdf",
+  "rights_sha256": "1971d1498db562c756b1756848666b3a2611423babd57067d2a96116bffb0233",
+  "url": "https://www.gutenberg.org/cache/epub/28878/pg28878.txt",
+  "sha256": "0e7e02300b3af4a54144805519121f8614bcb2976a59d7de1674916b6b198c83",
+  "words": 29096,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

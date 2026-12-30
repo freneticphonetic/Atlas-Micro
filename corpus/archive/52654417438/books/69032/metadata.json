@@ -1,0 +1,15 @@
+{
+  "id": "69032",
+  "title": "Nick Carter weekly  No. 186, July 21, 1900: Nick Carter rescues a daughter; or, The junior partner's strange behavior.",
+  "authors": "Carter, Nicholas (House name)",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69032.rdf",
+  "rights_sha256": "224fc47751408afbb6849971b07de65c4f0570a2dae7399774631d4eebf1a7f6",
+  "url": "https://www.gutenberg.org/cache/epub/69032/pg69032.txt",
+  "sha256": "2f87ca2278473a2de41b19c46356ac6d24b895e0930e282b76646c7fb6463c8b",
+  "words": 18023,
+  "dialogue_pairs": 451,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "23410",
+  "title": "The Spinster\n1905",
+  "authors": "Hichens, Robert, 1864-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23410.rdf",
+  "rights_sha256": "f222c53580358ebc77adb9a481f12a7cecdd1b4957a5c3db5aaf9f1364d0b15d",
+  "url": "https://www.gutenberg.org/cache/epub/23410/pg23410.txt",
+  "sha256": "c41dced84d57e666f282ebe5549d10f86289c7ecded821168695ea0f510ce806",
+  "words": 4324,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

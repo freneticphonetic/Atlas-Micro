@@ -1,0 +1,15 @@
+{
+  "id": "20650",
+  "title": "Left End Edwards",
+  "authors": "Barbour, Ralph Henry, 1870-1944; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20650.rdf",
+  "rights_sha256": "9c6ac22109768d4953a1e6c62029f2900d3a9c9fb1982238c9485f88834251dc",
+  "url": "https://www.gutenberg.org/cache/epub/20650/pg20650.txt",
+  "sha256": "37a4931238ee78c47347d4d548ad405555358e71f0921c4571dc38bc23622081",
+  "words": 75151,
+  "dialogue_pairs": 131,
+  "split": "train"
+}

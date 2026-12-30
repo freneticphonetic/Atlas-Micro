@@ -1,0 +1,15 @@
+{
+  "id": "35931",
+  "title": "Sir Noel's Heir: A Novel",
+  "authors": "Fleming, May Agnes, 1840-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35931.rdf",
+  "rights_sha256": "730901e43bef1a4be29b0d0fd2aaa1167313b7c507d3e37a77cd16a256b9ed94",
+  "url": "https://www.gutenberg.org/cache/epub/35931/pg35931.txt",
+  "sha256": "52e11ecf6188c9dad4853d6e260e3d6afa0329a118eee08db59dee7aad3b587b",
+  "words": 35326,
+  "dialogue_pairs": 51,
+  "split": "train"
+}

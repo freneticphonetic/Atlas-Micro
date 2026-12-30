@@ -1,0 +1,15 @@
+{
+  "id": "31189",
+  "title": "The Monster and Other Stories",
+  "authors": "Crane, Stephen, 1871-1900",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31189.rdf",
+  "rights_sha256": "3f358faee452a3b8d838661f1c38b34c08e9758b4d0c68a78a5be7a74f7b68f0",
+  "url": "https://www.gutenberg.org/cache/epub/31189/pg31189.txt",
+  "sha256": "61337bcde6e963a01d7fd934a73fe8c14e3b2bc5dfd91c47915959cb5abf3e01",
+  "words": 35970,
+  "dialogue_pairs": 57,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "11386",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 347, December 20, 1828",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11386.rdf",
+  "rights_sha256": "ff1e7d54a096b55ffea2748a3133e653d3adc7ae7056512e233a6db46e5ae428",
+  "url": "https://www.gutenberg.org/cache/epub/11386/pg11386.txt",
+  "sha256": "1b590c1f6ec365e599a4cd3c8f38b0f3e399833794d9fa3a808e7759bc90e685",
+  "words": 13308,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

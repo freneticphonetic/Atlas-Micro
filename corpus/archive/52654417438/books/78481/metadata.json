@@ -1,0 +1,15 @@
+{
+  "id": "78481",
+  "title": "Miss Bracegirdle and others",
+  "authors": "Aumonier, Stacy, 1887-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78481.rdf",
+  "rights_sha256": "1ee1690c182571e53871e471064cc55b9e32a888bee32b81d61a86fecffcd144",
+  "url": "https://www.gutenberg.org/cache/epub/78481/pg78481.txt",
+  "sha256": "f41dd60d2e4fdafb6956c0752777d2f36a1f4869734499e26476622157f5e188",
+  "words": 79906,
+  "dialogue_pairs": 106,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "63650",
+  "title": "Meridiana",
+  "authors": "Verne, Jules, 1828-1905; F\u00e9rat, Jules Descartes, 1829-1906 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63650.rdf",
+  "rights_sha256": "01f3faa8539efb21844dec3db254c6d3d714f1cb9ddd473880757eb9511fcfb1",
+  "url": "https://www.gutenberg.org/cache/epub/63650/pg63650.txt",
+  "sha256": "e62f106f486a4b6ea71dbb0bd6bf5534e6f6338844801359f559c9e1f5b0e00e",
+  "words": 54809,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

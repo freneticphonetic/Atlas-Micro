@@ -1,0 +1,15 @@
+{
+  "id": "2051",
+  "title": "Dickory Cronke: The Dumb Philosopher, or, Great Britain's Wonder",
+  "authors": "Defoe, Daniel, 1661?-1731",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2051.rdf",
+  "rights_sha256": "db465b284080a640bf74b299a0363c9057d1a167b0bbda33f5a8dc84e1ff866e",
+  "url": "https://www.gutenberg.org/cache/epub/2051/pg2051.txt",
+  "sha256": "f44a2f3e36b7bd2b7df3d914e0ebe3c10f0eefc50c87cbf5d4a0de202521713b",
+  "words": 10477,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

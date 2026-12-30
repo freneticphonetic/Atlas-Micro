@@ -1,0 +1,15 @@
+{
+  "id": "4581",
+  "title": "The Thrall of Leif the Lucky: A Story of Viking Days",
+  "authors": "Liljencrantz, Ottilie A. (Ottilia Adelina), 1876-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4581.rdf",
+  "rights_sha256": "f38f69a9ed01deba2890631974f0eae89c5a1186d169aab0ed29ff76ddc20a35",
+  "url": "https://www.gutenberg.org/cache/epub/4581/pg4581.txt",
+  "sha256": "2440bf2ff04f96c5b2a4b0bef7b523b9cc8496d4eaf33fe76efb9d3d3e9d6d92",
+  "words": 83336,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

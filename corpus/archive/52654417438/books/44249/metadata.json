@@ -1,0 +1,15 @@
+{
+  "id": "44249",
+  "title": "Detectives, Inc.: A Mystery Story for Boys",
+  "authors": "Heyliger, William, 1884-1955",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44249.rdf",
+  "rights_sha256": "efbbc960e893d36645f0064438c6d2f19d11a538b4cf6007e1ce6e13164e3f16",
+  "url": "https://www.gutenberg.org/cache/epub/44249/pg44249.txt",
+  "sha256": "95bf8bb94a9d5f3422dfd1ca52719dae9a931fa5d3552606d5ff5efc993de289",
+  "words": 37839,
+  "dialogue_pairs": 166,
+  "split": "train"
+}

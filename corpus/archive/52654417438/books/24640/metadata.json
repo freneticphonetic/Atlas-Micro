@@ -1,0 +1,15 @@
+{
+  "id": "24640",
+  "title": "\"Old Mary\"\r\n1901",
+  "authors": "Becke, Louis, 1855-1913",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24640.rdf",
+  "rights_sha256": "808d111ea3abe0a35eef18c72700f139978a7a9d2ef6c1ca81c9e221920806aa",
+  "url": "https://www.gutenberg.org/cache/epub/24640/pg24640.txt",
+  "sha256": "c2124412778fe15ee3a371477d334d8c9623974ab06af7c8fce8b7b9133043a9",
+  "words": 9418,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

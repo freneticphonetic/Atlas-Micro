@@ -1,0 +1,15 @@
+{
+  "id": "6247",
+  "title": "The Right of Way \u2014 Volume 05",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6247.rdf",
+  "rights_sha256": "2e522d104187f9afd306b477b50970812a0706a5b0b3ae6155ef867d150d3011",
+  "url": "https://www.gutenberg.org/cache/epub/6247/pg6247.txt",
+  "sha256": "ad7bf9718789530544fd4896893695f1ca5d5eae677b535c21f77f61d0c20b48",
+  "words": 17213,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

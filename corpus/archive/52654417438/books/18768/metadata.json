@@ -1,0 +1,15 @@
+{
+  "id": "18768",
+  "title": "The Sky Is Falling",
+  "authors": "Del Rey, Lester, 1915-1993",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18768.rdf",
+  "rights_sha256": "ea5728cc07321747282ad99450955685b1629d79648fb0c381b96c10697d1d58",
+  "url": "https://www.gutenberg.org/cache/epub/18768/pg18768.txt",
+  "sha256": "780e2eed92638848a18187e397caac21725b29b4f806953c2970a131110d0c0a",
+  "words": 36269,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "44464",
+  "title": "Under One Sceptre, or Mortimer's Mission: The Story of the Lord of the Marches",
+  "authors": "Holt, Emily Sarah, 1836-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44464.rdf",
+  "rights_sha256": "aeeb24fb4dc2b56438d14572ffa76f4ff557c956fd97ff2df68f76c4022bc317",
+  "url": "https://www.gutenberg.org/cache/epub/44464/pg44464.txt",
+  "sha256": "75053b8fb89a499e659595155cb12dc60fa9438e4f92aa3fcf4179ba25211b97",
+  "words": 57818,
+  "dialogue_pairs": 61,
+  "split": "validation"
+}

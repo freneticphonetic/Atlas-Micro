@@ -1,0 +1,15 @@
+{
+  "id": "23375",
+  "title": "Jack at Sea: All Work and No Play Made Him a Dull Boy",
+  "authors": "Fenn, George Manville, 1831-1909; Overend, William Heysham, 1851-1898 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23375.rdf",
+  "rights_sha256": "cec0cd4ce7394a5faa26edfe765a5d58ad676031f872694e69e74a555807b092",
+  "url": "https://www.gutenberg.org/cache/epub/23375/pg23375.txt",
+  "sha256": "fe311700458f4833f544c282683e22626f8559fe3fd6929b9120cc4365a147ac",
+  "words": 127173,
+  "dialogue_pairs": 510,
+  "split": "train"
+}

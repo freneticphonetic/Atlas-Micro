@@ -1,0 +1,15 @@
+{
+  "id": "58503",
+  "title": "Life in Afrikanderland as viewed by an Afrikander\nA story of life in South Africa, based on truth",
+  "authors": "CIOS",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58503.rdf",
+  "rights_sha256": "d1b4003c7ee11f60d648199454cae51b725cfe4f17f7fbd322f4a67216ad070f",
+  "url": "https://www.gutenberg.org/cache/epub/58503/pg58503.txt",
+  "sha256": "7f0cb7d6513ece62d55791dde26c8fc0fbebddc59c6d936086d872d5c00056cd",
+  "words": 94532,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

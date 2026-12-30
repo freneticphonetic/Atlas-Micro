@@ -1,0 +1,15 @@
+{
+  "id": "12279",
+  "title": "The Maid-At-Arms: A Novel",
+  "authors": "Chambers, Robert W. (Robert William), 1865-1933; Christy, Howard Chandler, 1873-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12279.rdf",
+  "rights_sha256": "ab112ec746a3e11594f86314a7e4c96353f28189f1997466ba5ff8d1bd80f7ea",
+  "url": "https://www.gutenberg.org/cache/epub/12279/pg12279.txt",
+  "sha256": "e4c7876896e1b04dc8935a2b324e5c9428a12516d8fb8b1350b9d2a4b43ef41f",
+  "words": 97398,
+  "dialogue_pairs": 290,
+  "split": "train"
+}

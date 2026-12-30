@@ -1,0 +1,15 @@
+{
+  "id": "58622",
+  "title": "The briary-bush",
+  "authors": "Dell, Floyd, 1887-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58622.rdf",
+  "rights_sha256": "872598874bbb393a105673179c1a11a26b409d0101f4f86f2a91a136fe6b8926",
+  "url": "https://www.gutenberg.org/cache/epub/58622/pg58622.txt",
+  "sha256": "37336ee5d5e224d478db99d17fb82e09664c705da74f7060bde5854c1d40b8d2",
+  "words": 123491,
+  "dialogue_pairs": 379,
+  "split": "train"
+}

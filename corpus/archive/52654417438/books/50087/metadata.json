@@ -1,0 +1,15 @@
+{
+  "id": "50087",
+  "title": "The Turning of Griggsby: Being a Story of Keeping up with Dan'l Webster",
+  "authors": "Bacheller, Irving, 1859-1950; Birch, Reginald B. (Reginald Bathurst), 1856-1943 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50087.rdf",
+  "rights_sha256": "73506b8d91725ea0da64741f34c2b219a51c0b62273a8471e0478a22e5c57412",
+  "url": "https://www.gutenberg.org/cache/epub/50087/pg50087.txt",
+  "sha256": "9c36e85abed527a11bca72f8d7b7d9c6562996cc4c672fce864dd04a71af2b69",
+  "words": 23744,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

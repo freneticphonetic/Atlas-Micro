@@ -1,0 +1,15 @@
+{
+  "id": "41062",
+  "title": "The Final Figure",
+  "authors": "Merwin, Sam, Jr., 1910-1996; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41062.rdf",
+  "rights_sha256": "7bcd73b1e7f0f613eaef7cef7a3b14341b40ff633f959a5bc84ea8e5b6e2931f",
+  "url": "https://www.gutenberg.org/cache/epub/41062/pg41062.txt",
+  "sha256": "fe910adaca6d9a01404be541bc67884fb742f4bd79bae3ea182999c23ff925c7",
+  "words": 7671,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

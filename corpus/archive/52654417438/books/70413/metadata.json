@@ -1,0 +1,15 @@
+{
+  "id": "70413",
+  "title": "The presidential snapshot",
+  "authors": "Lebhar, Bertram",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70413.rdf",
+  "rights_sha256": "b58f1869504e350f6e99c24e3bc5078429bb621648d76e3651e2d88f44e9b7dd",
+  "url": "https://www.gutenberg.org/cache/epub/70413/pg70413.txt",
+  "sha256": "9f7efbbccdd06ed6e1015bdf56cbf4f637663d13b7218673694a7362b195aa71",
+  "words": 78541,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

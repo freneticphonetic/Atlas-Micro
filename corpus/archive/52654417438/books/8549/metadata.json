@@ -1,0 +1,15 @@
+{
+  "id": "8549",
+  "title": "The Woman with the Fan",
+  "authors": "Hichens, Robert, 1864-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8549.rdf",
+  "rights_sha256": "ce9abf85959439b6a6dee9c284eff470721a2643118165b70ae68838fe359da9",
+  "url": "https://www.gutenberg.org/cache/epub/8549/pg8549.txt",
+  "sha256": "0a56894b233ef3d9e7158012bfbbfa86fab9f9c1cc7f522d25c2b10b103d72ef",
+  "words": 87194,
+  "dialogue_pairs": 625,
+  "split": "validation"
+}

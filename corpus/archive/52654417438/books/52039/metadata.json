@@ -1,0 +1,15 @@
+{
+  "id": "52039",
+  "title": "The Jesuits",
+  "authors": "Hoare, Edward, 1812-1894",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52039.rdf",
+  "rights_sha256": "9124d562e3675bc4751da3b8e37a10997c12b0623a7668bb97551b42ff25a514",
+  "url": "https://www.gutenberg.org/cache/epub/52039/pg52039.txt",
+  "sha256": "657391c17bfcc74fe5f3c4c60f5b2eee391a32f13d0559d50b674db11db8fac8",
+  "words": 16027,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

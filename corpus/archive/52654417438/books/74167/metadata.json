@@ -1,0 +1,15 @@
+{
+  "id": "74167",
+  "title": "Greek tragedy",
+  "authors": "Norwood, Gilbert, 1880-1954",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74167.rdf",
+  "rights_sha256": "65064859bcc69f336913ae273bde34cf021f279713d0ae1aadd426f0eddf009c",
+  "url": "https://www.gutenberg.org/cache/epub/74167/pg74167.txt",
+  "sha256": "c49921dbdc02cd283e52c37aa52d2b069afaceb429a592026ce4f4ad0a458a98",
+  "words": 138276,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

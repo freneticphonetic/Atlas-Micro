@@ -1,0 +1,15 @@
+{
+  "id": "27588",
+  "title": "The Jupiter Weapon",
+  "authors": "Fontenay, Charles L., 1917-2007",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27588.rdf",
+  "rights_sha256": "d7cdcf4743803a6fd2a43868268ecd42f4ef964504740770c86784de8712e00f",
+  "url": "https://www.gutenberg.org/cache/epub/27588/pg27588.txt",
+  "sha256": "0db998dd2edf0753530c7f0b5eb8a71ef0c0ea733f5c61618490672fa2253f5d",
+  "words": 4922,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

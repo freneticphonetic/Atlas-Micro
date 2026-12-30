@@ -1,0 +1,15 @@
+{
+  "id": "23278",
+  "title": "Janice Day at Poketown",
+  "authors": "Long, Helen Beecher",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23278.rdf",
+  "rights_sha256": "1f382c6e2db5ba3ebb119fb2e2d50a7da3122ebcb7e86c159906dea8f0fbf145",
+  "url": "https://www.gutenberg.org/cache/epub/23278/pg23278.txt",
+  "sha256": "6728236c3706b8b62861020ef9234b9e910ae123354e558fa01f0b944b05f563",
+  "words": 64534,
+  "dialogue_pairs": 63,
+  "split": "train"
+}

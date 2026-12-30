@@ -1,0 +1,15 @@
+{
+  "id": "60307",
+  "title": "Returned Empty",
+  "authors": "Barclay, Florence L. (Florence Louisa), 1862-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60307.rdf",
+  "rights_sha256": "e5493778689f89ff869871e7a0e2f04dd95843e135fb151ab514874106fe9f75",
+  "url": "https://www.gutenberg.org/cache/epub/60307/pg60307.txt",
+  "sha256": "0152368684ab1896f1842636c7651241e2de7819b013bede6fff44661e3cb6ef",
+  "words": 27932,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

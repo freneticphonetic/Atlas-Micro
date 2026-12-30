@@ -1,0 +1,15 @@
+{
+  "id": "31289",
+  "title": "Waterloo: A sequel to The Conscript of 1813",
+  "authors": "Erckmann-Chatrian",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31289.rdf",
+  "rights_sha256": "916e6140804dd608394b23ce1eb9601a5e536964e45f59f9a3f146b8e0c10f7f",
+  "url": "https://www.gutenberg.org/cache/epub/31289/pg31289.txt",
+  "sha256": "31d92758dc6f04de74d2622a99ef8100632c8f12959591b7d776e23373e158c2",
+  "words": 77254,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "77180",
+  "title": "The girl at Silver Thistle",
+  "authors": "Hale, Max",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77180.rdf",
+  "rights_sha256": "9ea5828a90b074296e999d855347cc0316d1c1a6b57c23d406623a29e9782f7b",
+  "url": "https://www.gutenberg.org/cache/epub/77180/pg77180.txt",
+  "sha256": "76818fe61adafaf7698a916befd41c226b2b38b6a61f345bed9410250a80f466",
+  "words": 10699,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

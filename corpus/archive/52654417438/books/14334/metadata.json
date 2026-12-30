@@ -1,0 +1,15 @@
+{
+  "id": "14334",
+  "title": "The Range Dwellers",
+  "authors": "Bower, B. M., 1871-1940; Russell, Charles M. (Charles Marion), 1864-1926 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14334.rdf",
+  "rights_sha256": "00ce288563ba5cfc6cfbb6c9f44d16e7599ee46cfe1f654f9073e7f8e705c27f",
+  "url": "https://www.gutenberg.org/cache/epub/14334/pg14334.txt",
+  "sha256": "fc945f6ab841ceabdecdf63f3a63cd14ec7cab433745e34342219231c6992c87",
+  "words": 44628,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

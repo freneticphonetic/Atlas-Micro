@@ -1,0 +1,15 @@
+{
+  "id": "4451",
+  "title": "The Adventures of Harry Richmond \u2014 Volume 8",
+  "authors": "Meredith, George, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4451.rdf",
+  "rights_sha256": "0007754ca5e83ed18052f631fa93fd37a343da224c65e57e191709a87457de6a",
+  "url": "https://www.gutenberg.org/cache/epub/4451/pg4451.txt",
+  "sha256": "f0ff6159dd4bb18c59eeab0721e26a1522878bb0832403c14aa8cc6355d853a2",
+  "words": 22158,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

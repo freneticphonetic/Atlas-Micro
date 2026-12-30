@@ -1,0 +1,15 @@
+{
+  "id": "75584",
+  "title": "Cap'n Jonah's fortune",
+  "authors": "Cooper, James A., 1862-1930; Scott, A. O. (Arthur Orange), 1882?-1946 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75584.rdf",
+  "rights_sha256": "e18e968464b66840d24eae01ad39ba60f833acdc66967e395df37b3c942fb557",
+  "url": "https://www.gutenberg.org/cache/epub/75584/pg75584.txt",
+  "sha256": "9edf28b01b48fd24c7d2b14da9f39f093872f9992809c0cd251373093a4bd606",
+  "words": 72675,
+  "dialogue_pairs": 55,
+  "split": "train"
+}

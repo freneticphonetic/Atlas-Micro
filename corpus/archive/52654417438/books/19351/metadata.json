@@ -1,0 +1,15 @@
+{
+  "id": "19351",
+  "title": "Curlie Carson Listens In",
+  "authors": "Snell, Roy J. (Roy Judson), 1878-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19351.rdf",
+  "rights_sha256": "f61c8a2388c9e4de8e92a800b85f5510dd82adc8130a6b2e7dc8e7f80f359cbe",
+  "url": "https://www.gutenberg.org/cache/epub/19351/pg19351.txt",
+  "sha256": "56539752092a3514fc0b2c85c7b85971ecc2827dc94e3192bcbb2863743c4bd1",
+  "words": 36010,
+  "dialogue_pairs": 78,
+  "split": "train"
+}

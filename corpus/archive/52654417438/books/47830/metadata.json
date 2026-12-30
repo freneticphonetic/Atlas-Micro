@@ -1,0 +1,15 @@
+{
+  "id": "47830",
+  "title": "The Burgomaster of Stilemonde: A Play in Three Acts",
+  "authors": "Maeterlinck, Maurice, 1862-1949; Teixeira de Mattos, Alexander, 1865-1921 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47830.rdf",
+  "rights_sha256": "c397b5598196eb4777e54026321fe2a3484098bcf31877b01cc1fcb09a24a337",
+  "url": "https://www.gutenberg.org/cache/epub/47830/pg47830.txt",
+  "sha256": "5950d3566a3aa59a50b6fdaa9efe94d4859bd8dd9a5040df03d159093a95e0ba",
+  "words": 15953,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

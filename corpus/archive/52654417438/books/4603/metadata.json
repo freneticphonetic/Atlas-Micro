@@ -1,0 +1,15 @@
+{
+  "id": "4603",
+  "title": "In the Wilderness",
+  "authors": "Hichens, Robert, 1864-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4603.rdf",
+  "rights_sha256": "3b3d4e5c9abcfde88ddb4bf523c28e35aa8ea1c66d1cad64f1baf62d422b2756",
+  "url": "https://www.gutenberg.org/cache/epub/4603/pg4603.txt",
+  "sha256": "e3d0a48a33565a3d067cbc1ffd192bfa0b3ffcfa579e047a7e29dcfe6b3aaf11",
+  "words": 225477,
+  "dialogue_pairs": 1198,
+  "split": "train"
+}

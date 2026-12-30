@@ -1,0 +1,15 @@
+{
+  "id": "3537",
+  "title": "Frederick the Great and His Family: A Historical Novel",
+  "authors": "M\u00fchlbach, L. (Luise), 1814-1873; Coleman, Chapman, Mrs., 1813-1891 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3537.rdf",
+  "rights_sha256": "25d8e556436bd302677cd3702a5d537738ae1e20842c24c4022bdbe665ab686e",
+  "url": "https://www.gutenberg.org/cache/epub/3537/pg3537.txt",
+  "sha256": "b5831f96078ce94d104c9a6688cadbaac5a9a713cc0a393cd3ca8e8b3e3f967b",
+  "words": 256377,
+  "dialogue_pairs": 187,
+  "split": "train"
+}

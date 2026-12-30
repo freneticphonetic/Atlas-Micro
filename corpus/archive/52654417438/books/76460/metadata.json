@@ -1,0 +1,15 @@
+{
+  "id": "76460",
+  "title": "The art of fiction",
+  "authors": "Besant, Walter, 1836-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76460.rdf",
+  "rights_sha256": "a672ee0af950b115a78a08f4e7dcd9861bbed68229774dfd768233f859d56c89",
+  "url": "https://www.gutenberg.org/cache/epub/76460/pg76460.txt",
+  "sha256": "82df0832bbd7041c6f337db26404441b982c82d6bcb9af036a0ab2c1a8ffb710",
+  "words": 11818,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24132",
+  "title": "Autres Temps...\n1916",
+  "authors": "Wharton, Edith, 1862-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24132.rdf",
+  "rights_sha256": "f80f782f0fb5ce2c1febf9ad6e09691e34eba67040ed2d23b5fdd7029d019e87",
+  "url": "https://www.gutenberg.org/cache/epub/24132/pg24132.txt",
+  "sha256": "f7f6adac4c8aae4c88ea710d4b13cca00a2ac18853c17f058d3cdb296428d15f",
+  "words": 11636,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

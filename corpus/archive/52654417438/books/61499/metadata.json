@@ -1,0 +1,15 @@
+{
+  "id": "61499",
+  "title": "Monopoly",
+  "authors": "Phillips, Vic; Roberts, Scott; Kolliker, William A., 1905-1995 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61499.rdf",
+  "rights_sha256": "c80dde37a2ad07ac9bb58ee3fdc041cabdb253aad60329a74c7fa3e6b532b75f",
+  "url": "https://www.gutenberg.org/cache/epub/61499/pg61499.txt",
+  "sha256": "f2d5bc0687386bff29f8fc19f8c315c48b883d2d878c8d24029f5f0b08f4b771",
+  "words": 9572,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

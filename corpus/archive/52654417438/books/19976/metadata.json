@@ -1,0 +1,15 @@
+{
+  "id": "19976",
+  "title": "The Mabinogion Vol. 3",
+  "authors": "Edwards, Owen Morgan, Sir, 1858-1920 [Editor]; Schreiber, Charlotte, Lady, 1812-1895 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19976.rdf",
+  "rights_sha256": "4d9489963c60874d56c718929134b9532297d57b0317f32144320b5464d82638",
+  "url": "https://www.gutenberg.org/cache/epub/19976/pg19976.txt",
+  "sha256": "84ab3891f15459c418da188d54cedd1af0b7e83b696cae6fd3c1db651187ae7f",
+  "words": 36504,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "71329",
+  "title": "Rising in the world",
+  "authors": "Arthur, T. S. (Timothy Shay), 1809-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71329.rdf",
+  "rights_sha256": "e28bedb31fef0fb1024d66088ecebefab80050bd9ea6709f2e9c00ae66373c4f",
+  "url": "https://www.gutenberg.org/cache/epub/71329/pg71329.txt",
+  "sha256": "592af19fa79b5bd347ec53e380bf232b3238b0b0bce89df2dc5ad71d15e0d47a",
+  "words": 38215,
+  "dialogue_pairs": 133,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "40269",
+  "title": "At the Black Rocks",
+  "authors": "Rand, Edward A. (Edward Augustus), 1837-1903; Rainey, W. (William), 1852-1936 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40269.rdf",
+  "rights_sha256": "e13080fa86cf62b750cd55a82719a37712535e678ce10aae8cc471a054cb4c37",
+  "url": "https://www.gutenberg.org/cache/epub/40269/pg40269.txt",
+  "sha256": "5ee7bc04bba57fe3a9c04f379f070060897acd8c176c5166dad784d9501ed7c3",
+  "words": 43576,
+  "dialogue_pairs": 241,
+  "split": "train"
+}

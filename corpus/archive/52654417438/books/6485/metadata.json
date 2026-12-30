@@ -1,0 +1,15 @@
+{
+  "id": "6485",
+  "title": "Hugh Wynne, Free Quaker\r\nSometime Brevet Lieutenant-Colonel on the Staff of his Excellency General Washington",
+  "authors": "Mitchell, S. Weir (Silas Weir), 1829-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6485.rdf",
+  "rights_sha256": "17a7415d1c71464d0c796bbe5336f27e6f7fb6188239bbf517eec7895aa5f4d0",
+  "url": "https://www.gutenberg.org/cache/epub/6485/pg6485.txt",
+  "sha256": "58222f5aef76fd1453974ac5cda5ba6323215cb60e666e9b3c995d4dca2de811",
+  "words": 152365,
+  "dialogue_pairs": 113,
+  "split": "train"
+}

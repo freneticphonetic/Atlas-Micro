@@ -1,0 +1,15 @@
+{
+  "id": "37832",
+  "title": "The Danes, Sketched by Themselves. Vol. 2 (of 3)\r\nA Series of Popular Stories by the Best Danish Authors",
+  "authors": "Bushby, Mrs. (Anna S.), -1875 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37832.rdf",
+  "rights_sha256": "1c98e28830f315862b51281de036288d9c06d30c005bd8dffaeb8fa62722b92a",
+  "url": "https://www.gutenberg.org/cache/epub/37832/pg37832.txt",
+  "sha256": "fa0e3b9254d99269eea470bcf03992bf45166418b574a093f143c99cb42e63ea",
+  "words": 61637,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

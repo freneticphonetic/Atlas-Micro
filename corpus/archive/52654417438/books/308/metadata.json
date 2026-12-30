@@ -1,0 +1,15 @@
+{
+  "id": "308",
+  "title": "Three men in a boat (to say nothing of the dog)",
+  "authors": "Jerome, Jerome K. (Jerome Klapka), 1859-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/308.rdf",
+  "rights_sha256": "cc9cfa8a78642cec8feda30d578e536373240cdd9216abcea177f054c4e0dda5",
+  "url": "https://www.gutenberg.org/cache/epub/308/pg308.txt",
+  "sha256": "96f8a59418b81354aeccad6065c160fe796867cd7ebcdc0fe95183ae23fcb63c",
+  "words": 66823,
+  "dialogue_pairs": 49,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3767",
+  "title": "The Man Who Kept His Money in a Box",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3767.rdf",
+  "rights_sha256": "719f20ce394b098853039c97ad1fd6812bf602457e963bc65bb791b8471a3259",
+  "url": "https://www.gutenberg.org/cache/epub/3767/pg3767.txt",
+  "sha256": "901ac47c9723803db7d024da7d56152d3646a6f291da63a68e72974fa4c515ec",
+  "words": 11816,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

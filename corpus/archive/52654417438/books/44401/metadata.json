@@ -1,0 +1,15 @@
+{
+  "id": "44401",
+  "title": "The Phantom Yacht",
+  "authors": "Norton, Carol, 1876-; Curley, D. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44401.rdf",
+  "rights_sha256": "cebb15e6374ff70faecb6b7aa563d5d31182b7215e1aaa69c5821aac380a0a9d",
+  "url": "https://www.gutenberg.org/cache/epub/44401/pg44401.txt",
+  "sha256": "52b8078d9bcdda5ae48909f892c9bc4d2a992b3833d634fa7e6bd78b08e97738",
+  "words": 55602,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "48124",
+  "title": "Bob Dexter and the Storm Mountain Mystery; or, The Secret of the Log Cabin",
+  "authors": "Baker, Willard F.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48124.rdf",
+  "rights_sha256": "a570684e9eaae0dda266779e84508ad4c5a372802ca061460e775500bae7dd79",
+  "url": "https://www.gutenberg.org/cache/epub/48124/pg48124.txt",
+  "sha256": "aec8e9f19745bb53e0a632d4111070d998ecf9597e51fd31b63b126946db5264",
+  "words": 55272,
+  "dialogue_pairs": 134,
+  "split": "train"
+}

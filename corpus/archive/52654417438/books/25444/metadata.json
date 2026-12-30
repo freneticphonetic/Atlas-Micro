@@ -1,0 +1,15 @@
+{
+  "id": "25444",
+  "title": "Dolly and I: A Story for Little Folks",
+  "authors": "Optic, Oliver, 1822-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25444.rdf",
+  "rights_sha256": "b57ba9ff4efdd4cddad516e2d2ec53e60b04c866ec575ecf7c7c30a7db37f0c8",
+  "url": "https://www.gutenberg.org/cache/epub/25444/pg25444.txt",
+  "sha256": "c4433f863c754df0e3b1aba6a5b91999c0990ae47c7d2b203a510d25872862b2",
+  "words": 5766,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

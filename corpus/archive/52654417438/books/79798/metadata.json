@@ -1,0 +1,15 @@
+{
+  "id": "79798",
+  "title": "The mother's mission",
+  "authors": "Guernsey, Lucy Ellen, 1826-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79798.rdf",
+  "rights_sha256": "8d7d884f9f4c092001fd39be7cb779589b32eaf4061b08409a7fd50b52eb8c4e",
+  "url": "https://www.gutenberg.org/cache/epub/79798/pg79798.txt",
+  "sha256": "dd4c5fd13260104ffe9ee12f5b6bfe1e6ab1aef7d4c8f39b0793420ff2919533",
+  "words": 63943,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

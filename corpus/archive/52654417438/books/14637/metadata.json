@@ -1,0 +1,15 @@
+{
+  "id": "14637",
+  "title": "Aspects of Literature",
+  "authors": "Murry, John Middleton, 1889-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14637.rdf",
+  "rights_sha256": "5b9d3ab47799c4a6ef04c962767b4d202d2fadde1f02f5911b10cc14259face3",
+  "url": "https://www.gutenberg.org/cache/epub/14637/pg14637.txt",
+  "sha256": "b7ac97318fceb65f30e5035206c10ae73f1f9d01c59a7517d2f65b7332a50bd0",
+  "words": 52495,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

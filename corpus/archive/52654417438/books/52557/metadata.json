@@ -1,0 +1,15 @@
+{
+  "id": "52557",
+  "title": "Rex Kingdon on Storm Island",
+  "authors": "Braddock, Gordon; Wrenn, Charles L. (Charles Lewis), 1880-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52557.rdf",
+  "rights_sha256": "d33dcadfe2ab307b28d657b18ec5c2eb86206cc7f5dfbccee7179f5f6866e875",
+  "url": "https://www.gutenberg.org/cache/epub/52557/pg52557.txt",
+  "sha256": "24fb9a9c6e86fdfdd9902ae73385f194afb95f53c5e80a876e0b9feb22be2462",
+  "words": 50870,
+  "dialogue_pairs": 184,
+  "split": "train"
+}

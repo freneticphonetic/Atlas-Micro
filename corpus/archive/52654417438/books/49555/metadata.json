@@ -1,0 +1,15 @@
+{
+  "id": "49555",
+  "title": "The Hermit Doctor of Gaya: A Love Story of Modern India",
+  "authors": "Wylie, I. A. R. (Ida Alexa Ross), 1885-1959; Shettsline, W. J. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49555.rdf",
+  "rights_sha256": "9a2b968d71ef3b26dd468c69f2ccf3d53024d2925ca6b5a24dca4f4eaa353ccd",
+  "url": "https://www.gutenberg.org/cache/epub/49555/pg49555.txt",
+  "sha256": "f33ce40c4eb0a1459193e5e1a1bc96b8871fe84a85282037ac1295f6b553df1b",
+  "words": 137540,
+  "dialogue_pairs": 354,
+  "split": "train"
+}

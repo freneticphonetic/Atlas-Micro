@@ -1,0 +1,15 @@
+{
+  "id": "6238",
+  "title": "The Lane That Had No Turning, Volume 2",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6238.rdf",
+  "rights_sha256": "e18ed6ce2b9792b77b17ecebc2dde68167334eb758c5653a449945b5aa6058d7",
+  "url": "https://www.gutenberg.org/cache/epub/6238/pg6238.txt",
+  "sha256": "dae00d74cd4922b4526b2305af43dee28ca7c564942609ffded57a04a248f909",
+  "words": 13993,
+  "dialogue_pairs": 19,
+  "split": "validation"
+}

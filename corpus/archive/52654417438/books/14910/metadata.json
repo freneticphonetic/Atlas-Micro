@@ -1,0 +1,15 @@
+{
+  "id": "14910",
+  "title": "Elsie at the World's Fair",
+  "authors": "Finley, Martha, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14910.rdf",
+  "rights_sha256": "6eae631427d07bc4b656e4fbb0bef78999110d3b3cc41f6bdd9669be870db801",
+  "url": "https://www.gutenberg.org/cache/epub/14910/pg14910.txt",
+  "sha256": "04a7bf8e35e4f0cf0bd32a9c89badf7ed804888ef51ba0949a92c50ace9d754d",
+  "words": 52777,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

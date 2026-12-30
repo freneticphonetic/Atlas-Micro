@@ -1,0 +1,15 @@
+{
+  "id": "3694",
+  "title": "Every Man in His Humour",
+  "authors": "Jonson, Ben, 1573?-1637",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3694.rdf",
+  "rights_sha256": "e1d555d2c184d2f00c49d053193a013c82d03942604768719992458ab2ff180e",
+  "url": "https://www.gutenberg.org/cache/epub/3694/pg3694.txt",
+  "sha256": "b54c6fbfc67336a3a042e1c5a798a6a4ccf91c0015e863310b21ed6a722c6a77",
+  "words": 45789,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

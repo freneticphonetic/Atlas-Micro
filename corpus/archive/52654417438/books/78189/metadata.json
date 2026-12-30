@@ -1,0 +1,15 @@
+{
+  "id": "78189",
+  "title": "The virgin and the gipsy",
+  "authors": "Lawrence, D. H. (David Herbert), 1885-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78189.rdf",
+  "rights_sha256": "542eef89fe56c77f90bf1a625d93936aa7213d2c597e21bff6374df4b6241576",
+  "url": "https://www.gutenberg.org/cache/epub/78189/pg78189.txt",
+  "sha256": "433234bcbe91ea2364ddba21d6f1b4192f2e9047c9d979b8cb49ceaf0b06a74a",
+  "words": 30521,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

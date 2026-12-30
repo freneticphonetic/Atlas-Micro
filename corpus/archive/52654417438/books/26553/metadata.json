@@ -1,0 +1,15 @@
+{
+  "id": "26553",
+  "title": "Turandot: The Chinese Sphinx",
+  "authors": "Schiller, Friedrich, 1759-1805; Novello, Sabilla, -1904 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26553.rdf",
+  "rights_sha256": "507a773363345168796dd6ad3af2d882996f3344f3a7addb7960006c58e4765d",
+  "url": "https://www.gutenberg.org/cache/epub/26553/pg26553.txt",
+  "sha256": "1003dd45fbc83c1c525bd6873a96c3742e5403d210a5d7b0cc1aaeec19643a2f",
+  "words": 10874,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

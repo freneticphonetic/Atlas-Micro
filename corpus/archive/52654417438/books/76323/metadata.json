@@ -1,0 +1,15 @@
+{
+  "id": "76323",
+  "title": "Saint Joan",
+  "authors": "Shaw, Bernard, 1856-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76323.rdf",
+  "rights_sha256": "4d7338f0f4b52b28b8850e42e6b1ae36f0c524f61bf4b731673988b41ced4813",
+  "url": "https://www.gutenberg.org/cache/epub/76323/pg76323.txt",
+  "sha256": "6773614205e6e54ac6f565205f5e3e12f831c2649d5719d924ac56667109a9a3",
+  "words": 57099,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

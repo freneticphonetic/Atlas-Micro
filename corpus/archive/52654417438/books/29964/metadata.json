@@ -1,0 +1,15 @@
+{
+  "id": "29964",
+  "title": "Clarissa",
+  "authors": "Richardson, Samuel, 1689-1761; Brissenden, R. F. (Robert Francis), 1928-1991 [Author of introduction, etc.]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29964.rdf",
+  "rights_sha256": "ecb4efa5a1469be7a2ec0fa8126ea97b90b5fd7928ce1d322e8df09b67d1719f",
+  "url": "https://www.gutenberg.org/cache/epub/29964/pg29964.txt",
+  "sha256": "11bd0a4e6bc05bc2bfc44123ac9d6a055128b834df3fc946d30ff505465ac421",
+  "words": 19283,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

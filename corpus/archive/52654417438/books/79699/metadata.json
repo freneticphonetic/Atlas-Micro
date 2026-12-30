@@ -1,0 +1,15 @@
+{
+  "id": "79699",
+  "title": "The fortune-hunters, and other stories",
+  "authors": "Jacob, Violet, 1863-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79699.rdf",
+  "rights_sha256": "2d9fe99ff5e8896883e77b37df4ef03e6df98ce7a80137a68b86f0800f7876ff",
+  "url": "https://www.gutenberg.org/cache/epub/79699/pg79699.txt",
+  "sha256": "555e694b0583c999ea55788dea755c39d80b58f76542e05c102aeecfbc01aa93",
+  "words": 65582,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

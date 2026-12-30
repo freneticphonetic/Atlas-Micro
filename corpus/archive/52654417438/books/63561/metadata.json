@@ -1,0 +1,15 @@
+{
+  "id": "63561",
+  "title": "Wrecked on Spider Island; Or, How Ned Rogers Found the Treasure",
+  "authors": "Otis, James, 1848-1912; Graves, George E. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63561.rdf",
+  "rights_sha256": "4ceb89faf2e9a2c3b8ddc43c82b0f1f9f8296f941b743d361014431f37b44f2a",
+  "url": "https://www.gutenberg.org/cache/epub/63561/pg63561.txt",
+  "sha256": "2846fc061cd70b97758312725fdf3ae744c529e3d638020177e6525704fd9b1e",
+  "words": 58206,
+  "dialogue_pairs": 61,
+  "split": "train"
+}

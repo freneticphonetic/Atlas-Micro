@@ -1,0 +1,15 @@
+{
+  "id": "48641",
+  "title": "Monsieur Lecoq, v. 2",
+  "authors": "Gaboriau, Emile, 1832-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48641.rdf",
+  "rights_sha256": "ac20b8649a19c5de96507968dc640179c714f1e08327b776fa3240a5a05c96a7",
+  "url": "https://www.gutenberg.org/cache/epub/48641/pg48641.txt",
+  "sha256": "489789ac528f7f7c4d6195671aeaf432f9a2ca19915221d486a5bb31c420022f",
+  "words": 120323,
+  "dialogue_pairs": 143,
+  "split": "train"
+}

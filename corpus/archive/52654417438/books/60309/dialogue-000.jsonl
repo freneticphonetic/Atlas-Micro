@@ -1,0 +1,5 @@
+{"prompt": "How do you know it was a convulsion?", "response": "You saw it, yourself,", "book": "60309", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is the dog?", "response": "Find her!", "book": "60309", "split": "train", "quality": "heuristic"}
+{"prompt": "Find her!", "response": "The dog--where is she?", "book": "60309", "split": "train", "quality": "heuristic"}
+{"prompt": "The dog--where is she?", "response": "Find her,", "book": "60309", "split": "train", "quality": "heuristic"}
+{"prompt": "_Why?_", "response": "I think it can see something--", "book": "60309", "split": "train", "quality": "heuristic"}

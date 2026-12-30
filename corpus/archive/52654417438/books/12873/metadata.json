@@ -1,0 +1,15 @@
+{
+  "id": "12873",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 12, No. 323, July 19, 1828",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12873.rdf",
+  "rights_sha256": "109ce49a6dabe03c8797b7a149be554678de1a6bd03fd8aca684cc3593176727",
+  "url": "https://www.gutenberg.org/cache/epub/12873/pg12873.txt",
+  "sha256": "8dd900e9a89d8cbae538046d3b1f6a26f9cd30cf2f94ad85a15d03e3770f0c96",
+  "words": 13127,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

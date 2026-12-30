@@ -1,0 +1,15 @@
+{
+  "id": "6087",
+  "title": "The Vampyre; a Tale",
+  "authors": "Polidori, John William, 1795-1821",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6087.rdf",
+  "rights_sha256": "151dd4b176a304566a842eca8cc29fcf92f19f7cd6a30111fbf597776e915171",
+  "url": "https://www.gutenberg.org/cache/epub/6087/pg6087.txt",
+  "sha256": "59d9ac3865df35d40ba3c242ebf1bb1e26a7b0b6fab26c1b777acc4b4d768908",
+  "words": 12640,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

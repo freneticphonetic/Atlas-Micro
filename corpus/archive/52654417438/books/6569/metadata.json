@@ -1,0 +1,15 @@
+{
+  "id": "6569",
+  "title": "Bessie Bradford's Prize",
+  "authors": "Mathews, Joanna H. (Joanna Hooe), 1849-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6569.rdf",
+  "rights_sha256": "d2e2b9d80a15fc82dc034cb718221686f4eca8895dfc39d9cfb873c341c2222e",
+  "url": "https://www.gutenberg.org/cache/epub/6569/pg6569.txt",
+  "sha256": "0819815eb76165db832c78d1b8d65f4fe8f4cab97b65441421fc8e87fc6fdd0b",
+  "words": 55745,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

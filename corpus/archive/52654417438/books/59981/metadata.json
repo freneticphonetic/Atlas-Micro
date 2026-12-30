@@ -1,0 +1,15 @@
+{
+  "id": "59981",
+  "title": "The Village",
+  "authors": "Bunin, Ivan Alekseevich, 1870-1953; Hapgood, Isabel Florence, 1850-1928 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59981.rdf",
+  "rights_sha256": "c4309a47259bb21dbf972ff6b1420d6f49a7263e17595a199163c05d1fb74560",
+  "url": "https://www.gutenberg.org/cache/epub/59981/pg59981.txt",
+  "sha256": "90021fa0d4134e9de54333fb748f688ba6d44c60ab1bfa7b18be834ada90f97f",
+  "words": 69379,
+  "dialogue_pairs": 102,
+  "split": "train"
+}

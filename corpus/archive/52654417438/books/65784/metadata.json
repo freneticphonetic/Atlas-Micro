@@ -1,0 +1,15 @@
+{
+  "id": "65784",
+  "title": "The Annes",
+  "authors": "Taggart, Marion Ames, 1866-1945; Nims, W. C. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65784.rdf",
+  "rights_sha256": "690dfde5118ebf70d46f9094b76579c80b2c1b49474b752329491244f29fce15",
+  "url": "https://www.gutenberg.org/cache/epub/65784/pg65784.txt",
+  "sha256": "d069e272e3b5fee92e7071144cbf0fcc108117ca1341de45b8af76f0455f076f",
+  "words": 86223,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

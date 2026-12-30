@@ -1,0 +1,15 @@
+{
+  "id": "1986",
+  "title": "Life and Death of Mr. Badman",
+  "authors": "Bunyan, John, 1628-1688",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1986.rdf",
+  "rights_sha256": "116acac12e7fc7f5b4298b17e488347ad8273d03120ceab36af8fab8057b66eb",
+  "url": "https://www.gutenberg.org/cache/epub/1986/pg1986.txt",
+  "sha256": "633c8f9f27d889eef6515f3677f38e2a99858e8f31f497b7e77e5b1ab0134a75",
+  "words": 77760,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

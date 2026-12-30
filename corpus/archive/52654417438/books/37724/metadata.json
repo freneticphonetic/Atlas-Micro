@@ -1,0 +1,15 @@
+{
+  "id": "37724",
+  "title": "For Sceptre and Crown: A Romance of the Present Time. Vol. 2 (of 2)",
+  "authors": "Samarow, Gregor, 1829-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37724.rdf",
+  "rights_sha256": "d1c4ce3fc7656dd20063dae629b35abd8a13165185fcfdbce030748031df1747",
+  "url": "https://www.gutenberg.org/cache/epub/37724/pg37724.txt",
+  "sha256": "b041efda31cdafba8dd6f5988f762ad47d540fa80f18d128e7bcedee108d4ee4",
+  "words": 116420,
+  "dialogue_pairs": 57,
+  "split": "train"
+}

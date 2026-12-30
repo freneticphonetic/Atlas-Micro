@@ -1,0 +1,15 @@
+{
+  "id": "17270",
+  "title": "The Interlude of Wealth and Health",
+  "authors": "Anonymous; Simpson, Percy, 1865-1962 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17270.rdf",
+  "rights_sha256": "e1b7a3f3e94ed48d633e04c15c59dda7a1e76f7133a1275652e9f0ca0993bd05",
+  "url": "https://www.gutenberg.org/cache/epub/17270/pg17270.txt",
+  "sha256": "4880b112988c239b00f976714dcacb51c22440c2b92e1fa7f5ac257598254230",
+  "words": 10053,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

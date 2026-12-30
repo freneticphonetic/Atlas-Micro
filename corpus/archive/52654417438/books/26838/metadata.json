@@ -1,0 +1,15 @@
+{
+  "id": "26838",
+  "title": "A History of the French Novel, Vol. 1\nFrom the Beginning to 1800",
+  "authors": "Saintsbury, George, 1845-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26838.rdf",
+  "rights_sha256": "31dffcb31e5d9d281dc842828d6f33797aba46c9f7c10bf1da87c1d36036c4a9",
+  "url": "https://www.gutenberg.org/cache/epub/26838/pg26838.txt",
+  "sha256": "fd0f44831058418fd1a411b8aa28d8ccbc6b0928cf2056738372c2617fc59e16",
+  "words": 193900,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

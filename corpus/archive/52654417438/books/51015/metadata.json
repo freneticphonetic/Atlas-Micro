@@ -1,0 +1,15 @@
+{
+  "id": "51015",
+  "title": "Moral Poison in Modern Fiction",
+  "authors": "Johnson, R. Brimley (Reginald Brimley), 1867-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51015.rdf",
+  "rights_sha256": "30666410cf172bb6f67f4186b3aa00552ea75d1f42bf08d5f8e450d5306778fb",
+  "url": "https://www.gutenberg.org/cache/epub/51015/pg51015.txt",
+  "sha256": "e7a9c695de1508b95ced359be2a5decc0cfb1b414ae2918929ace8339ae52fc3",
+  "words": 14648,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

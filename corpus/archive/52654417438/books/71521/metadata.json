@@ -1,0 +1,15 @@
+{
+  "id": "71521",
+  "title": "The horror expert",
+  "authors": "Long, Frank Belknap, 1903-1994; Schulz, Robert, 1928-1978 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71521.rdf",
+  "rights_sha256": "4d1624163e8453d68f4ac57494027357d11ad2a46896645aa9bb5acfccc72458",
+  "url": "https://www.gutenberg.org/cache/epub/71521/pg71521.txt",
+  "sha256": "a06bab9797e3d79b3a135097ab7f9e528f08735dd81b33c211cc14a102da154d",
+  "words": 58669,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

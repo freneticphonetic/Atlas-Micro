@@ -1,0 +1,6 @@
+{"prompt": "Shall I read or sing, Rosy?", "response": "Oh! but are you quite sure you don't want to do something else, dear?", "book": "24826", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh! but are you quite sure you don't want to do something else, dear?", "response": "Absolutely sure!", "book": "24826", "split": "train", "quality": "heuristic"}
+{"prompt": "A walk!", "response": "Es!", "book": "24826", "split": "train", "quality": "heuristic"}
+{"prompt": "UP IN THE MORNING EARLY.", "response": "One! two! three! four! five! six!", "book": "24826", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, I suppose so,", "response": "No, there ain't!", "book": "24826", "split": "train", "quality": "heuristic"}
+{"prompt": "No, there ain't!", "response": "Well, where _does_ she live?", "book": "24826", "split": "train", "quality": "heuristic"}

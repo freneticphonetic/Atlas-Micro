@@ -1,0 +1,15 @@
+{
+  "id": "33761",
+  "title": "Making Money",
+  "authors": "Johnson, Owen, 1878-1952; Flagg, James Montgomery, 1877-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33761.rdf",
+  "rights_sha256": "55864a640cf215ec086f52fac06ccf7c77c53411dcc8c87079490aa2ee339741",
+  "url": "https://www.gutenberg.org/cache/epub/33761/pg33761.txt",
+  "sha256": "6de670488d13cc64f004f98aa78e9ddfabac3aad00b66449bcb4b8e894529163",
+  "words": 79604,
+  "dialogue_pairs": 258,
+  "split": "train"
+}

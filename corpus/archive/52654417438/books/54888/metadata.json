@@ -1,0 +1,15 @@
+{
+  "id": "54888",
+  "title": "The Clock and the Key",
+  "authors": "Vesey, A. H. (Arthur Henry)",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54888.rdf",
+  "rights_sha256": "389efcda4fcc0fe53a5949b5f48bb7f640da3c2d68698abcb461fcdc1f7d0115",
+  "url": "https://www.gutenberg.org/cache/epub/54888/pg54888.txt",
+  "sha256": "3c1a32bff349f00aab98fbbf1893f3ac200dcb280b776b55505eb860fa98cf3d",
+  "words": 61526,
+  "dialogue_pairs": 87,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "7308",
+  "title": "The History of Mr. Polly",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7308.rdf",
+  "rights_sha256": "fd5c953c8f81693acf395ab65c3a47663362428ba050b791132ae63efd983698",
+  "url": "https://www.gutenberg.org/cache/epub/7308/pg7308.txt",
+  "sha256": "c2432bde494887bcffc3192c3dd296e91f37502edc0194f912945bb0e7d0491c",
+  "words": 68650,
+  "dialogue_pairs": 279,
+  "split": "train"
+}

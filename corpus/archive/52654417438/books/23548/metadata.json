@@ -1,0 +1,15 @@
+{
+  "id": "23548",
+  "title": "The raid of the guerilla\r\n1911",
+  "authors": "Craddock, Charles Egbert, 1850-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23548.rdf",
+  "rights_sha256": "da34f8c5720b0c11362463fb66b31a06b4c85e749302325bb858bfc44e00345f",
+  "url": "https://www.gutenberg.org/cache/epub/23548/pg23548.txt",
+  "sha256": "6d0a3b69449da799a8fa5977dd5411f294b8db710c360bd5023c191ce7783f30",
+  "words": 8285,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

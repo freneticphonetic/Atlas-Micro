@@ -1,0 +1,15 @@
+{
+  "id": "17453",
+  "title": "Up in Ardmuirland",
+  "authors": "Barrett, Michael, 1848-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17453.rdf",
+  "rights_sha256": "a52dfedb654c26fb1ee9326cf22591fc8f248644598bc912dac36118226786b9",
+  "url": "https://www.gutenberg.org/cache/epub/17453/pg17453.txt",
+  "sha256": "95cc8609ddf2a109e864d6dceeb011ee2b31f680129e484bce45bdf06efbdedb",
+  "words": 45335,
+  "dialogue_pairs": 15,
+  "split": "validation"
+}

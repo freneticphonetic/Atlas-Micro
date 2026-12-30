@@ -1,0 +1,15 @@
+{
+  "id": "47399",
+  "title": "Jack the Young Cowboy: An Eastern Boy's Experiance on a Western Round-up",
+  "authors": "Grinnell, George Bird, 1849-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47399.rdf",
+  "rights_sha256": "02fd4e6f3c7f62d18a735691d5a4081e52dde1be9e1b856c017fc0b367de4e04",
+  "url": "https://www.gutenberg.org/cache/epub/47399/pg47399.txt",
+  "sha256": "f21c729449124dc91d85892fa2007732590e5f9edf666f0479bd762488db6d77",
+  "words": 80019,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

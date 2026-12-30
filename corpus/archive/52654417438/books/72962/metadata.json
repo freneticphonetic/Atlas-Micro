@@ -1,0 +1,15 @@
+{
+  "id": "72962",
+  "title": "Buddenbrooks, volume 2 of 2",
+  "authors": "Mann, Thomas, 1875-1955; Lowe-Porter, H. T. (Helen Tracy), 1876-1963 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72962.rdf",
+  "rights_sha256": "5b30d81b62195dc02d1cc6586bd7324650241c0f486611743c08d6f608ea5d0f",
+  "url": "https://www.gutenberg.org/cache/epub/72962/pg72962.txt",
+  "sha256": "f5e06e08aa43202d066caae21759b7d08a6b4c05b3b915069f81efcd81344428",
+  "words": 113209,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

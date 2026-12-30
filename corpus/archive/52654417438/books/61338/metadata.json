@@ -1,0 +1,15 @@
+{
+  "id": "61338",
+  "title": "Moments with Mark Twain",
+  "authors": "Twain, Mark, 1835-1910; Paine, Albert Bigelow, 1861-1937 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61338.rdf",
+  "rights_sha256": "206a5803b3a766e247a98163a059b272b628971c372764eaf2d2e59a3f668873",
+  "url": "https://www.gutenberg.org/cache/epub/61338/pg61338.txt",
+  "sha256": "19f4c2822798e209746518b08283315bcad3d9c4a2da910751feb86d9d0ae598",
+  "words": 61350,
+  "dialogue_pairs": 75,
+  "split": "validation"
+}

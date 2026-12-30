@@ -1,0 +1,15 @@
+{
+  "id": "76329",
+  "title": "The peasants, [vol. 4]",
+  "authors": "Reymont, W\u0142adys\u0142aw Stanis\u0142aw, 1867-1925; Dziewicki, Michael Henry, 1851-1928 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76329.rdf",
+  "rights_sha256": "ce778933bf59fb4babb34e4959908bda7d3fbe0a64e0e64f80ceb90fffda165f",
+  "url": "https://www.gutenberg.org/cache/epub/76329/pg76329.txt",
+  "sha256": "0cf831ca68ace3b97c5a41103c74e26de6d9ff1afeca283f56f5fd0ac741a871",
+  "words": 93394,
+  "dialogue_pairs": 242,
+  "split": "train"
+}

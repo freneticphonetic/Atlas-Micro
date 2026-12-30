@@ -1,0 +1,15 @@
+{
+  "id": "45417",
+  "title": "Dorothy Dixon Solves the Conway Case",
+  "authors": "Wayne, Dorothy, 1884-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45417.rdf",
+  "rights_sha256": "281ba50ddba533da398c2c3127764f7e1880a4498c2db1bcf4b034e6472eab5d",
+  "url": "https://www.gutenberg.org/cache/epub/45417/pg45417.txt",
+  "sha256": "08d9bdd9bf1f78a7c50fa2f4227060c3e426630aa7a3e328705e90e70126f27d",
+  "words": 38887,
+  "dialogue_pairs": 140,
+  "split": "train"
+}

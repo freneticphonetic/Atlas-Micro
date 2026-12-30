@@ -1,0 +1,15 @@
+{
+  "id": "27561",
+  "title": "The Boy Chums in the Forest; Or, Hunting for Plume Birds in the Florida Everglades",
+  "authors": "Ely, Wilmer M. (Wilmer Mateo), 1875?-1918; Davis, J. Watson, 1870-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27561.rdf",
+  "rights_sha256": "a9cf2251ab6bf88a9d4a5b3654c4d023bc4cca080d35fdce37d570b9934e9440",
+  "url": "https://www.gutenberg.org/cache/epub/27561/pg27561.txt",
+  "sha256": "9b99ba005fd1388e84335f282fa857350656ff3b23f2dd98c2dc813503d9aa82",
+  "words": 67232,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "12909",
+  "title": "Romance of the Rabbit",
+  "authors": "Jammes, Francis, 1868-1938; Edgerton, Gladys, 1890-1977 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12909.rdf",
+  "rights_sha256": "6c771e5b3561889be9e3b763cf14e19d2abde0be9249ae5c38c7653930c7ddc8",
+  "url": "https://www.gutenberg.org/cache/epub/12909/pg12909.txt",
+  "sha256": "c90469307035fc0dc6a4c9a3efb44b095e7594253f266ffa8827ecee4e82f535",
+  "words": 25196,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

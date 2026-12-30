@@ -1,0 +1,15 @@
+{
+  "id": "10466",
+  "title": "Little Saint Elizabeth and Other Stories",
+  "authors": "Burnett, Frances Hodgson, 1849-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10466.rdf",
+  "rights_sha256": "b2aa46fb68c12654654c5a4629e7a532d130fdeec3a4037779e0a62cf419ca3a",
+  "url": "https://www.gutenberg.org/cache/epub/10466/pg10466.txt",
+  "sha256": "f5e40acdc42c9bb85261711b7a2f3cf48325640a2407e59fec4369d5531c150a",
+  "words": 27224,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

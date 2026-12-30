@@ -1,0 +1,15 @@
+{
+  "id": "36642",
+  "title": "Eli's Children: The Chronicles of an Unhappy Family",
+  "authors": "Fenn, George Manville, 1831-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36642.rdf",
+  "rights_sha256": "3ca43538995026d57543b312e3e35c891f17a7dcb985f5a478bf0dd4f935df64",
+  "url": "https://www.gutenberg.org/cache/epub/36642/pg36642.txt",
+  "sha256": "19a4e7b6fb87d202c6665a4fa040226eebe3c729f7379b6c697846da63a683dd",
+  "words": 158827,
+  "dialogue_pairs": 331,
+  "split": "train"
+}

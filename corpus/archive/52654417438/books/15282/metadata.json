@@ -1,0 +1,15 @@
+{
+  "id": "15282",
+  "title": "Uncle Wiggily's Travels",
+  "authors": "Garis, Howard Roger, 1873-1962; Wisa, Louis, 1873-1953 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15282.rdf",
+  "rights_sha256": "aa05566a298385750696b2e1953922f9d2bf34582bb2a8f01f8f8d8403a10b62",
+  "url": "https://www.gutenberg.org/cache/epub/15282/pg15282.txt",
+  "sha256": "a4c4d7bf67679ac733275b2aa00054e15488aebfa036eb4f0ca78188164f9328",
+  "words": 41883,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

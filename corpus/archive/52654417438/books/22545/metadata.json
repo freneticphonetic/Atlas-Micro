@@ -1,0 +1,15 @@
+{
+  "id": "22545",
+  "title": "Warning from the Stars",
+  "authors": "Cocking, Ron; Summers, Leo, 1925-1985 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22545.rdf",
+  "rights_sha256": "9481d121a397031b61a521a6d1d65178b2777945d0efda61923e9fe92e6b2ae5",
+  "url": "https://www.gutenberg.org/cache/epub/22545/pg22545.txt",
+  "sha256": "d2716a3e8bd29d3fc17a6e41ed588a213a6d1fd9b4781c7f54046fcbdd8ed1b1",
+  "words": 6289,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

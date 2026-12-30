@@ -1,0 +1,15 @@
+{
+  "id": "50949",
+  "title": "The English Rogue: Continued in the Life of Meriton Latroon, and Other Extravagants: The Second Part",
+  "authors": "Head, Richard, 1637?-1686?; Kirkman, Francis, 1632-1680?",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50949.rdf",
+  "rights_sha256": "981e49185021bf6571f132581bd411e91e1677cb33a74602758872cca3a13377",
+  "url": "https://www.gutenberg.org/cache/epub/50949/pg50949.txt",
+  "sha256": "b1a802bc20fd55134ca2cd8f0cc570616e555e84d9b6c8777ca66ea816272fc6",
+  "words": 109284,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "47640",
+  "title": "The Woman Gives: A Story of Regeneration",
+  "authors": "Johnson, Owen, 1878-1952; Christy, Howard Chandler, 1873-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47640.rdf",
+  "rights_sha256": "6a0bdf231670ec18b4b074ab79e805a57a0e7f7c75530c56567a31480afcd27f",
+  "url": "https://www.gutenberg.org/cache/epub/47640/pg47640.txt",
+  "sha256": "d28fcf57cda723ad01c61f7561b36466fa7f6d23f9b14be5c6cb949a7de31def",
+  "words": 125916,
+  "dialogue_pairs": 374,
+  "split": "train"
+}

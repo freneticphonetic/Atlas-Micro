@@ -1,0 +1,15 @@
+{
+  "id": "5591",
+  "title": "The Nuts: A Christmas Story for my Children and Grandchildren",
+  "authors": "Ebers, Georg, 1837-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5591.rdf",
+  "rights_sha256": "265af8d4e5b8f3cd883f1866dd4b5538a87a7fe177f32f4be39a85f64400171f",
+  "url": "https://www.gutenberg.org/cache/epub/5591/pg5591.txt",
+  "sha256": "cb71059f4ff6593c1338190cd09c4a3b2dc51d1a9a432d2701259a92c51fbf73",
+  "words": 5638,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

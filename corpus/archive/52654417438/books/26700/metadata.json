@@ -1,0 +1,15 @@
+{
+  "id": "26700",
+  "title": "Saronia\nA Romance of Ancient Ephesus",
+  "authors": "Short, Richard",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26700.rdf",
+  "rights_sha256": "e38d54eaeedf45ff493334cb88e9f36ac93235f93a0cd7e6ee4d9b7141344f2f",
+  "url": "https://www.gutenberg.org/cache/epub/26700/pg26700.txt",
+  "sha256": "26aa75ee69bd271a5260425383691ccd6a0f04c43631fd1faf02af4295f4668a",
+  "words": 74878,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

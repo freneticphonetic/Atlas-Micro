@@ -1,0 +1,15 @@
+{
+  "id": "21529",
+  "title": "The Chauffeur and the Chaperon",
+  "authors": "Williamson, C. N. (Charles Norris), 1859-1920; Williamson, A. M. (Alice Muriel), 1869-1933; Anderson, Karl, 1874-1956 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21529.rdf",
+  "rights_sha256": "dffdb502ab1697b77e66b5a7fb08daab2e84bd6a1f87ed027b523c41b9fdbde6",
+  "url": "https://www.gutenberg.org/cache/epub/21529/pg21529.txt",
+  "sha256": "afeb7b7dc7d64d01a3e52ff67ab9f2549b732e1e5cf2e283ce54ede4491fa448",
+  "words": 128057,
+  "dialogue_pairs": 197,
+  "split": "train"
+}

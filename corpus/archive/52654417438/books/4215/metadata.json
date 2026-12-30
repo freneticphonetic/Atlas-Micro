@@ -1,0 +1,15 @@
+{
+  "id": "4215",
+  "title": "Oak Openings",
+  "authors": "Cooper, James Fenimore, 1789-1851",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4215.rdf",
+  "rights_sha256": "ccde8fcbedbc019fed97c6f8345552a79902d66538287a239d7db8e7e95a160e",
+  "url": "https://www.gutenberg.org/cache/epub/4215/pg4215.txt",
+  "sha256": "b2fe4a6b7702ffdca77160f54ff37832e238bec46ce22a948136468d41f42b81",
+  "words": 173645,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2904",
+  "title": "Studies and Essays: Quality, and Others",
+  "authors": "Galsworthy, John, 1867-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2904.rdf",
+  "rights_sha256": "45caa3916439cdd564e5925170111ee1b1e91f6dcddf381735dde29826bba5b9",
+  "url": "https://www.gutenberg.org/cache/epub/2904/pg2904.txt",
+  "sha256": "79a890ddbafbc1ff351fd6f2cbf6d6d5cca3469ea4dd3893bc1b2fedd2260f80",
+  "words": 17922,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

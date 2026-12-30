@@ -1,0 +1,15 @@
+{
+  "id": "28376",
+  "title": "The Wide, Wide World",
+  "authors": "Warner, Susan, 1819-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28376.rdf",
+  "rights_sha256": "34e2d5e71a67e9055905637932314072568326be2dd7402ed97b8aaebe2e95d6",
+  "url": "https://www.gutenberg.org/cache/epub/28376/pg28376.txt",
+  "sha256": "28e668b04b1673adc18161cb839d4e2e78a77e878c7dc706d76444061c11ab26",
+  "words": 252670,
+  "dialogue_pairs": 869,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "74355",
+  "title": "Army Boys marching into Germany",
+  "authors": "Randall, Homer; Angell, Clare, 1874-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74355.rdf",
+  "rights_sha256": "c5eb1b3e647bbcd498af4905315c74f8357158e7c55bed0a46cf59d1a70dd2cd",
+  "url": "https://www.gutenberg.org/cache/epub/74355/pg74355.txt",
+  "sha256": "84718a3dc2602f01cc29ca45d89426ab63c9489e99436c2136bd7a039efb5285",
+  "words": 45451,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

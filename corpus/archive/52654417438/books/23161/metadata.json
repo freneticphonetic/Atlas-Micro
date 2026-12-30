@@ -1,0 +1,15 @@
+{
+  "id": "23161",
+  "title": "Sodom and Gomorrah, Texas",
+  "authors": "Lafferty, R. A., 1914-2002; Ritter, Bob [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23161.rdf",
+  "rights_sha256": "42b87878386d9b06724e607e608a12da6fa1b2c81f02a561de7263eb16c9ab9a",
+  "url": "https://www.gutenberg.org/cache/epub/23161/pg23161.txt",
+  "sha256": "11d8210e725ea44da514298804d07dedceb1965508d38d357a4b9e140dacf003",
+  "words": 2576,
+  "dialogue_pairs": 27,
+  "split": "train"
+}

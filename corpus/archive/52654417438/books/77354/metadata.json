@@ -1,0 +1,15 @@
+{
+  "id": "77354",
+  "title": "Household words, no. 330, July 19, 1856",
+  "authors": "Dickens, Charles, 1812-1870 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77354.rdf",
+  "rights_sha256": "ec68307698c7b1ed6130138e050430b6b6444036270df007ea2520387fdc0850",
+  "url": "https://www.gutenberg.org/cache/epub/77354/pg77354.txt",
+  "sha256": "436177d1cbfd8e437198d2fb2156a68b5126e528ec81d6a9b164e63bf828f64f",
+  "words": 23792,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

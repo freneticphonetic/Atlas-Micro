@@ -1,0 +1,15 @@
+{
+  "id": "25025",
+  "title": "The Story of Silk",
+  "authors": "Bassett, Sara Ware, 1872-1968; Price, Hattie Longstreet [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25025.rdf",
+  "rights_sha256": "3f148ab7b3f1b779932faf15b9d18fe5a4a8d6f5e4707446e1bf2285adf730c6",
+  "url": "https://www.gutenberg.org/cache/epub/25025/pg25025.txt",
+  "sha256": "595811e64788007eaa15c2686d5cf9fce2477729716b06d49aae8e41a18f8449",
+  "words": 34393,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

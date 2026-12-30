@@ -1,0 +1,15 @@
+{
+  "id": "9385",
+  "title": "The Incomplete Amorist",
+  "authors": "Nesbit, E. (Edith), 1858-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9385.rdf",
+  "rights_sha256": "584a4a599245c70b67eadeaea775150db628b84775fccf10c680b75b4e764375",
+  "url": "https://www.gutenberg.org/cache/epub/9385/pg9385.txt",
+  "sha256": "7af65205c925b1b9c9e3fa981bad5a59121815e2f84831c0e1c674a516dd4718",
+  "words": 91583,
+  "dialogue_pairs": 219,
+  "split": "train"
+}

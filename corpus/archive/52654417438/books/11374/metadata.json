@@ -1,0 +1,15 @@
+{
+  "id": "11374",
+  "title": "Fun and Frolic",
+  "authors": "Roe, E. T. [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11374.rdf",
+  "rights_sha256": "0d228a6edae8c10149f609f69d2c2e327f9a7a758beaeec3b2ca134d73bc665c",
+  "url": "https://www.gutenberg.org/cache/epub/11374/pg11374.txt",
+  "sha256": "d91189961402dd55f50603f41d06d50b18c44b076bdb62e5c7da249ae08da0b0",
+  "words": 7194,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

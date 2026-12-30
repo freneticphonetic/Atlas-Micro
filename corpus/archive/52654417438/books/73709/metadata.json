@@ -1,0 +1,15 @@
+{
+  "id": "73709",
+  "title": "Next year",
+  "authors": "Pick, Harry",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73709.rdf",
+  "rights_sha256": "8fa789f8bcd97cf3b177311f8e8e10c1e5f257e80be25456633ea8b439a81edf",
+  "url": "https://www.gutenberg.org/cache/epub/73709/pg73709.txt",
+  "sha256": "45d36ed863d48283b0def2366e9c1cc9f514e226581b9ad82be8c327f279edc4",
+  "words": 57704,
+  "dialogue_pairs": 55,
+  "split": "train"
+}

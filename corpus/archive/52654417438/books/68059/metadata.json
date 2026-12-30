@@ -1,0 +1,15 @@
+{
+  "id": "68059",
+  "title": "The man among the monkeys; or, Ninety days in apeland\r\nTo which are added: The philosopher and his monkeys, The professor and the crocodile, and other strange stories of men and animals",
+  "authors": "Gozlan, L\u00e9on, 1803-1866; Dor\u00e9, Gustave, 1832-1883 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68059.rdf",
+  "rights_sha256": "d65880659a600c94979671cb6377e509036906ccdd32f189e49484f24e1dcf64",
+  "url": "https://www.gutenberg.org/cache/epub/68059/pg68059.txt",
+  "sha256": "e0fa84f87c8e83e372f0a0dc6a3f3f2ba7e5aa3c89beedf9c947cc4c6c42b72c",
+  "words": 101425,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

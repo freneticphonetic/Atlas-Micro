@@ -1,0 +1,15 @@
+{
+  "id": "34355",
+  "title": "Marching on Niagara; Or, The Soldier Boys of the Old Frontier",
+  "authors": "Stratemeyer, Edward, 1862-1930; Shute, A. B. (Augustus Burnham), 1851-1906 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34355.rdf",
+  "rights_sha256": "11c0b2c8a874b48e6bd6fe3f55da1de3dc720086a3a1847efeb974b9e1e910bb",
+  "url": "https://www.gutenberg.org/cache/epub/34355/pg34355.txt",
+  "sha256": "f80881f8464e50bd09a2666a23704ad3e4da09132ca0fc96c1ed3cf267ac48a0",
+  "words": 63209,
+  "dialogue_pairs": 66,
+  "split": "train"
+}

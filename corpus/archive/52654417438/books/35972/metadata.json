@@ -1,0 +1,15 @@
+{
+  "id": "35972",
+  "title": "For the School Colours",
+  "authors": "Brazil, Angela, 1869-1947; Salmon, Balliol, 1868-1953 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35972.rdf",
+  "rights_sha256": "9dc246a4f146c56697c6ab3991371676fa8fdbb9991b4ba4f1f7e877aee402c0",
+  "url": "https://www.gutenberg.org/cache/epub/35972/pg35972.txt",
+  "sha256": "75cc009a5f3fc551074a5d2408d7a60d7e46d255e38c8d40668a0df36df251a7",
+  "words": 65011,
+  "dialogue_pairs": 229,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "72751",
+  "title": "The mystery of the Sea-Lark",
+  "authors": "Barbour, Ralph Henry, 1870-1944; Holt, H. P.; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72751.rdf",
+  "rights_sha256": "15b8c6bc81d2ce6fc9a5995c60e2505f11eff4bfe5a5609799c64666a8c4bd1a",
+  "url": "https://www.gutenberg.org/cache/epub/72751/pg72751.txt",
+  "sha256": "dae8a0e90869cf8b081ffd2a3885aee275db1c0c54fb011e0f6b91744b397755",
+  "words": 54741,
+  "dialogue_pairs": 88,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "43127",
+  "title": "An Enchanted Garden: Fairy Stories",
+  "authors": "Molesworth, Mrs., 1839-1921; Hennessy, William John, 1839-1917 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43127.rdf",
+  "rights_sha256": "52e495b2a1efd6af5079275db33b077cac80874be3ae0f00282a5ecfbebb528c",
+  "url": "https://www.gutenberg.org/cache/epub/43127/pg43127.txt",
+  "sha256": "d2ab9e47696e7d09a85945a0c1ce773c8e19985481ffb19180ea355c46a5ec94",
+  "words": 33820,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

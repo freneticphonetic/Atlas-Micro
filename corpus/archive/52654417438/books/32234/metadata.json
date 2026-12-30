@@ -1,0 +1,15 @@
+{
+  "id": "32234",
+  "title": "The Lion of Janina; Or, The Last Days of the Janissaries: A Turkish Novel",
+  "authors": "J\u00f3kai, M\u00f3r, 1825-1904; Bain, R. Nisbet (Robert Nisbet), 1854-1909 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32234.rdf",
+  "rights_sha256": "14682b9b9794fc4d738b2e4dec88c141988528ca2280750dde52330be5422e68",
+  "url": "https://www.gutenberg.org/cache/epub/32234/pg32234.txt",
+  "sha256": "f9c4f4b339ca52b22dcca8c37377a8d9b149e76075859bbe37f66e05d6807e85",
+  "words": 79190,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

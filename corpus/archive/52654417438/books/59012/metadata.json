@@ -1,0 +1,15 @@
+{
+  "id": "59012",
+  "title": "Young Jack Harkaway Fighting the Pirates of the Red Sea",
+  "authors": "Hemyng, Bracebridge, 1841-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59012.rdf",
+  "rights_sha256": "e5880106dbef0933268931f70bf9103c1491d3fe8968213cbcfd9f096975b9a0",
+  "url": "https://www.gutenberg.org/cache/epub/59012/pg59012.txt",
+  "sha256": "2fc051799611f30bf840440defaba0200206699dbc3a4af9bed507c2b9bc14f5",
+  "words": 22323,
+  "dialogue_pairs": 290,
+  "split": "train"
+}

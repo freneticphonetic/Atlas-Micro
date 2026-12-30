@@ -1,0 +1,15 @@
+{
+  "id": "61172",
+  "title": "The Steel Flea",
+  "authors": "Leskov, N. S. (Nikolai Semenovich), 1831-1895; Hapgood, Isabel Florence, 1850-1928 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61172.rdf",
+  "rights_sha256": "270497188fdd595400615c1738a96fb901ca18c622e593c9a800f5752d4d4ef9",
+  "url": "https://www.gutenberg.org/cache/epub/61172/pg61172.txt",
+  "sha256": "d22b8dc1efb8cd6151ef73fc7d29f7cf49e999a0f21f643666a0f631c09af070",
+  "words": 13711,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

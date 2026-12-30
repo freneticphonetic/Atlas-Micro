@@ -1,0 +1,15 @@
+{
+  "id": "65587",
+  "title": "Wild Nat, the Trooper; or, The Cedar Swamp Brigade",
+  "authors": "Eyster, William R. (William Reynolds), 1841-1918",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65587.rdf",
+  "rights_sha256": "46687317342c5128a97c8ca1c25dd52ed404359ff3ed96da61e257dbb434473f",
+  "url": "https://www.gutenberg.org/cache/epub/65587/pg65587.txt",
+  "sha256": "3cfc70a2b8a1f8739b3b3a54a261feff8852452d2acb7a6ea351751b76453ec7",
+  "words": 34563,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

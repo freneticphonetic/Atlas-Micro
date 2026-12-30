@@ -1,0 +1,15 @@
+{
+  "id": "35158",
+  "title": "Verdi : The Story of the Little Boy who Loved the Hand Organ",
+  "authors": "Tapper, Thomas, 1864-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35158.rdf",
+  "rights_sha256": "857842ff8e837a7a2d9a8bc3696e7e4d3e10e01e73bf9c150b0b713b04c8c569",
+  "url": "https://www.gutenberg.org/cache/epub/35158/pg35158.txt",
+  "sha256": "7376d99d65a47a88e5e4d8f4e25fdb0f898088fb07bfa071d0a65d29963a8a29",
+  "words": 2400,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

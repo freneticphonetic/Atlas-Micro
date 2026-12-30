@@ -1,0 +1,15 @@
+{
+  "id": "5360",
+  "title": "The Inside of the Cup \u2014 Volume 05",
+  "authors": "Churchill, Winston, 1871-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5360.rdf",
+  "rights_sha256": "d8e87e43054dbe496c3915ceb0bcbf79e85d64fdd41566852a9ad714a458bda6",
+  "url": "https://www.gutenberg.org/cache/epub/5360/pg5360.txt",
+  "sha256": "ea5bb6310540d9552f38e3bf234932f3f92afdf545544b9ddcfa81bf27987237",
+  "words": 23452,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

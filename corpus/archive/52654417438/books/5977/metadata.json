@@ -1,0 +1,15 @@
+{
+  "id": "5977",
+  "title": "Bound to Rise; Or, Up the Ladder",
+  "authors": "Alger, Horatio, Jr., 1832-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5977.rdf",
+  "rights_sha256": "57da5c8d612c9fbe4f228fe406202c972727a349204541b463a11890cb6af7c3",
+  "url": "https://www.gutenberg.org/cache/epub/5977/pg5977.txt",
+  "sha256": "b38f260a7588ce77eaebcbfae1cfb32979b3b9ca9804f201e8c6c35a9f5c5e63",
+  "words": 46679,
+  "dialogue_pairs": 740,
+  "split": "train"
+}

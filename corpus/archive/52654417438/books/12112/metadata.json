@@ -1,0 +1,15 @@
+{
+  "id": "12112",
+  "title": "The Boy Scouts of the Eagle Patrol",
+  "authors": "Goldfrap, John Henry, 1879-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12112.rdf",
+  "rights_sha256": "4cc33c58338830d55681d556ac17eae3d33c311389629e6e88b12ac4317d04fc",
+  "url": "https://www.gutenberg.org/cache/epub/12112/pg12112.txt",
+  "sha256": "5da095c35b282ccfb674ddbbdb80b03900a413a10876890fb75f16374ffb16c8",
+  "words": 48286,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

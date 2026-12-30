@@ -1,0 +1,15 @@
+{
+  "id": "46123",
+  "title": "Belle Powers' Locket",
+  "authors": "Mathews, Joanna H. (Joanna Hooe), 1849-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46123.rdf",
+  "rights_sha256": "917ea9e43ccaef2de46c8a8e4f05783185dbb71804ca668ae32774a7a33fde32",
+  "url": "https://www.gutenberg.org/cache/epub/46123/pg46123.txt",
+  "sha256": "5bb1ff55cabcac46cb9526a24e741adc72b1ab3c61b485b5a45797bb8a02cd54",
+  "words": 38874,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

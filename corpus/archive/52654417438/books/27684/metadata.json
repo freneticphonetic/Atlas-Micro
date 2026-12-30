@@ -1,0 +1,15 @@
+{
+  "id": "27684",
+  "title": "Anthony Lyveden",
+  "authors": "Yates, Dornford, 1885-1960",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27684.rdf",
+  "rights_sha256": "f1cf49aa3428ff2d398f21afd51a888d26cbeff451c545e2db53a67a9f76ed39",
+  "url": "https://www.gutenberg.org/cache/epub/27684/pg27684.txt",
+  "sha256": "e44c0806af6a16f88867d3dbfa35d5f1cfd9606cd1b4b32612a9e37b6075b301",
+  "words": 87235,
+  "dialogue_pairs": 222,
+  "split": "train"
+}

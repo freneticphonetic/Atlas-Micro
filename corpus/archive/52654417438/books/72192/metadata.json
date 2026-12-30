@@ -1,0 +1,15 @@
+{
+  "id": "72192",
+  "title": "Hang head, vandal",
+  "authors": "Clifton, Mark, 1906-1963; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72192.rdf",
+  "rights_sha256": "0febf4eb240c15a0d6816d809c2d43a39242130a3a757a17c1944c93df0f5697",
+  "url": "https://www.gutenberg.org/cache/epub/72192/pg72192.txt",
+  "sha256": "a7e8e8525e08a815a4387f80e27582c299493a5452266493f1136741f8d9df36",
+  "words": 4996,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

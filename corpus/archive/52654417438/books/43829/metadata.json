@@ -1,0 +1,15 @@
+{
+  "id": "43829",
+  "title": "White Wings: A Yachting Romance, Volume II",
+  "authors": "Black, William, 1841-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43829.rdf",
+  "rights_sha256": "153a1f539eb101c85a1e7f588a6bc6a405685fbf2d7721ecec02985463eb680c",
+  "url": "https://www.gutenberg.org/cache/epub/43829/pg43829.txt",
+  "sha256": "ff305208f6fd90e26a27eca9c3722c28ff6c0d64b3fcf6e3b6cb0cef9531f829",
+  "words": 46021,
+  "dialogue_pairs": 35,
+  "split": "train"
+}

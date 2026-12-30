@@ -1,0 +1,15 @@
+{
+  "id": "58262",
+  "title": "Captain John's Adventures; or, The Story of a Fatherless Boy",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58262.rdf",
+  "rights_sha256": "47e76892c017bf3abb0918ac9d6786bc47f0ce434a2e19564d8296eb658632a8",
+  "url": "https://www.gutenberg.org/cache/epub/58262/pg58262.txt",
+  "sha256": "ef809a7bb2b4987d9b4640f11e94b0fcb96baee07b0014975123fbee5b38b8aa",
+  "words": 8660,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

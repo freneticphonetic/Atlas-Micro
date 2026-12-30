@@ -1,0 +1,15 @@
+{
+  "id": "12601",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 19, No. 528, January 7, 1832",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12601.rdf",
+  "rights_sha256": "354b6aa333a765c4dab1b1ed0d4208130cf0a247a716cc5a0d3b2ef466b7067f",
+  "url": "https://www.gutenberg.org/cache/epub/12601/pg12601.txt",
+  "sha256": "6f9ad6d1e439ceaba22ea173c91706bc6377106f142cf33e3a5d24b3ee40c09f",
+  "words": 12731,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

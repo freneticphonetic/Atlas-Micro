@@ -1,0 +1,15 @@
+{
+  "id": "39598",
+  "title": "Asa Holmes; or, At the Cross-Roads",
+  "authors": "Johnston, Annie F. (Annie Fellows), 1863-1931; Fosbery, E., 1874-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39598.rdf",
+  "rights_sha256": "4767d879369402c3b4c5e1738dfcb700f602e4557c847c0a6069d99dc72b1f9a",
+  "url": "https://www.gutenberg.org/cache/epub/39598/pg39598.txt",
+  "sha256": "9e2ff84897d3ca5a37033cd18f4786574bf8b1a70c8c61fa1f0a32cb798822f0",
+  "words": 31098,
+  "dialogue_pairs": 1,
+  "split": "validation"
+}

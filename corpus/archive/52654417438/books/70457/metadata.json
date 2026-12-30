@@ -1,0 +1,15 @@
+{
+  "id": "70457",
+  "title": "Tumbling river range",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70457.rdf",
+  "rights_sha256": "397c4ac5d46c5af342ebe51be4bd6fd33bbe42b5c026c610864d97851fd091f4",
+  "url": "https://www.gutenberg.org/cache/epub/70457/pg70457.txt",
+  "sha256": "3bf75f404d9ee0dcc3f6ff5004391a617e4fb5e5da514f21f7d636e364380ae3",
+  "words": 46234,
+  "dialogue_pairs": 297,
+  "split": "train"
+}

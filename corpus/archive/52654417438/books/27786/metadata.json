@@ -1,0 +1,15 @@
+{
+  "id": "27786",
+  "title": "The Rough Road",
+  "authors": "Locke, William John, 1863-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27786.rdf",
+  "rights_sha256": "eca92910cabb017443f88b6e80ea958f521fcbdda66709ea9b7b02c0a2462cbd",
+  "url": "https://www.gutenberg.org/cache/epub/27786/pg27786.txt",
+  "sha256": "6ca6161cbc6f2e39c09820c52fc1709260fd0b63d49d537c4de2232d98695c27",
+  "words": 95911,
+  "dialogue_pairs": 279,
+  "split": "train"
+}

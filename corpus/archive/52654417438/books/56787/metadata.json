@@ -1,0 +1,15 @@
+{
+  "id": "56787",
+  "title": "7 to 12: A Detective Story",
+  "authors": "Green, Anna Katharine, 1846-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56787.rdf",
+  "rights_sha256": "bc0e3b659ffd056759d177b70ab2c3c0d9cc5fa03fb594b91160ff9f1ba32b00",
+  "url": "https://www.gutenberg.org/cache/epub/56787/pg56787.txt",
+  "sha256": "8388f2ee028425c9498fed21854795e88b943923c99a1ce54da5fdc557e000ad",
+  "words": 21023,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "17395",
+  "title": "The Book of Art for Young People",
+  "authors": "Conway, Agnes Ethel, 1885-1950; Conway, William Martin, Sir, 1856-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17395.rdf",
+  "rights_sha256": "77449a2c89303121c8cc9c25295967d528b3d7ffe496fc622ff7e5be5ddb3abd",
+  "url": "https://www.gutenberg.org/cache/epub/17395/pg17395.txt",
+  "sha256": "0aaa4da30df510dc24353a6398eaf5a6fe990d1b3739a9f58bed1c8f696fc214",
+  "words": 42047,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

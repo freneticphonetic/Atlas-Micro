@@ -1,0 +1,15 @@
+{
+  "id": "7003",
+  "title": "The Antiquary \u2014 Volume 01",
+  "authors": "Scott, Walter, 1771-1832",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7003.rdf",
+  "rights_sha256": "f40b802689ff92cbdb805df8b66a6aaac77e389b2f6be676803f9584ac3fedb5",
+  "url": "https://www.gutenberg.org/cache/epub/7003/pg7003.txt",
+  "sha256": "8732fcb284c18accc1dec1336fdbdac0ee8e5742f3438503b61763b78bbc0d6c",
+  "words": 87316,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

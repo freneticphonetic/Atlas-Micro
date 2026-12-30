@@ -1,0 +1,15 @@
+{
+  "id": "62350",
+  "title": "Mutiny in the Void",
+  "authors": "Tanner, Charles R., 1896-1974; Doolin, Joseph, 1896-1967 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62350.rdf",
+  "rights_sha256": "cb217c32d8674ace7e67bbefa5457aa27c2bb9c977839c471377f155c4000c20",
+  "url": "https://www.gutenberg.org/cache/epub/62350/pg62350.txt",
+  "sha256": "4c5891e24bc682e12166053325a53c033eadc2e219e724db72df63c12ded0874",
+  "words": 5461,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

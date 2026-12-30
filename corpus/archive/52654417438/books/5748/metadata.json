@@ -1,0 +1,15 @@
+{
+  "id": "5748",
+  "title": "In Secret",
+  "authors": "Chambers, Robert W. (Robert William), 1865-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5748.rdf",
+  "rights_sha256": "6797bf444908ecd3a4b501623911960487532ecbea2df5d57400a6070c978f03",
+  "url": "https://www.gutenberg.org/cache/epub/5748/pg5748.txt",
+  "sha256": "5158554093b7d08d44e920061518d142552fce038787330b48efd23e2e4f0483",
+  "words": 73962,
+  "dialogue_pairs": 397,
+  "split": "train"
+}

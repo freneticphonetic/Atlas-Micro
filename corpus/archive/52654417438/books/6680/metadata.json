@@ -1,0 +1,15 @@
+{
+  "id": "6680",
+  "title": "The Bores: A Comedy in Three Acts",
+  "authors": "Moli\u00e8re, 1622-1673",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6680.rdf",
+  "rights_sha256": "49997909b715b6748b85ab662d537cc9f5d590ac64e0a6f6f03344c62e262091",
+  "url": "https://www.gutenberg.org/cache/epub/6680/pg6680.txt",
+  "sha256": "ce5c2713a2ebb55a8777831e4f224b07e41ddd2133607a6bbf5f894a97f7cfb4",
+  "words": 13616,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

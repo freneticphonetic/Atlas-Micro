@@ -1,0 +1,15 @@
+{
+  "id": "65633",
+  "title": "May; vol. II",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65633.rdf",
+  "rights_sha256": "33c5cd57b88095eb01efb285f1f1dd2acac5526788b59d2fe6412fe857902367",
+  "url": "https://www.gutenberg.org/cache/epub/65633/pg65633.txt",
+  "sha256": "031888df141073e747e6076c3b43b68ad19ed915ea399677b83cc8889ae589e5",
+  "words": 79099,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

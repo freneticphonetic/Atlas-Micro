@@ -1,0 +1,15 @@
+{
+  "id": "61790",
+  "title": "My Literary Zoo",
+  "authors": "Sanborn, Kate, 1839-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61790.rdf",
+  "rights_sha256": "759a30d166c657269d6938b011e887b27a413378322beb68c0ec9692882df05a",
+  "url": "https://www.gutenberg.org/cache/epub/61790/pg61790.txt",
+  "sha256": "62a835ef7dc593d898eeed2c79afd55a42f14bc6fa6152421c5e170e3d928089",
+  "words": 27527,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

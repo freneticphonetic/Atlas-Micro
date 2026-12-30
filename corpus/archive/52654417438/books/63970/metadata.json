@@ -1,0 +1,15 @@
+{
+  "id": "63970",
+  "title": "Sign of Life",
+  "authors": "Dryfoos, Dave, 1915-2003; Vestal, Herman B., 1916-2007 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63970.rdf",
+  "rights_sha256": "17a1db5f21509185d1135b28675d5b5b58f7f6699c75a606e80415d3551389dd",
+  "url": "https://www.gutenberg.org/cache/epub/63970/pg63970.txt",
+  "sha256": "f4b686ec35a3b64bd70071dfb4eafb2e7dcc0a9086995e72983ff0e672d5dcda",
+  "words": 2153,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

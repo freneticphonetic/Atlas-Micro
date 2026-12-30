@@ -1,0 +1,15 @@
+{
+  "id": "77148",
+  "title": "Mission of fear",
+  "authors": "Coxe, George Harmon, 1901-1984",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77148.rdf",
+  "rights_sha256": "68d51ec5b588fa3ff932789d9327271fd1e47dc83ceff2e4c6bba2a80432d9fc",
+  "url": "https://www.gutenberg.org/cache/epub/77148/pg77148.txt",
+  "sha256": "655414b43bd64ea35efe5a92e606b8d0e648767c393b193ac2e9ea9b178a52e4",
+  "words": 60835,
+  "dialogue_pairs": 290,
+  "split": "train"
+}

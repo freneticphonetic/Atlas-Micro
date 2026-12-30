@@ -1,0 +1,15 @@
+{
+  "id": "57685",
+  "title": "Griffith Gaunt; or, Jealousy\nVolumes 1 to 3 (of 3)",
+  "authors": "Reade, Charles, 1814-1884",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57685.rdf",
+  "rights_sha256": "b11a9284809253231469fd57b843de27cddc836f9221d0f1ef15f44a0d0785bf",
+  "url": "https://www.gutenberg.org/cache/epub/57685/pg57685.txt",
+  "sha256": "01de894236ba9c08f17b291974263aff228643e397d48d19c240842e32d5d4d6",
+  "words": 141932,
+  "dialogue_pairs": 195,
+  "split": "train"
+}

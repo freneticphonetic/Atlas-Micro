@@ -1,0 +1,15 @@
+{
+  "id": "55949",
+  "title": "A Woman of the Ice Age",
+  "authors": "Gratacap, L. P. (Louis Pope), 1851-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55949.rdf",
+  "rights_sha256": "21df5edf8f314b03d4408f7cef857d70a17c366e4780b7f3c5612dd384534072",
+  "url": "https://www.gutenberg.org/cache/epub/55949/pg55949.txt",
+  "sha256": "4fe9a3ae5ca1bf5c6d1d5bf5b5494eb4915956b6ffb8c3463eea990e2c8f669d",
+  "words": 52950,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

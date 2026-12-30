@@ -1,0 +1,15 @@
+{
+  "id": "73693",
+  "title": "Vain oblations",
+  "authors": "Gerould, Katharine Fullerton, 1879-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73693.rdf",
+  "rights_sha256": "08fe1c69ccb8493895359ba55ac32220ea26ce26d0c6c780cae9c1f161d04f45",
+  "url": "https://www.gutenberg.org/cache/epub/73693/pg73693.txt",
+  "sha256": "89be8692652370363c207d24f99dd670aa53d0ba9c19b46e1384bbd7d15d94b6",
+  "words": 60731,
+  "dialogue_pairs": 63,
+  "split": "train"
+}

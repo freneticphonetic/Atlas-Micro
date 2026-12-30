@@ -1,0 +1,15 @@
+{
+  "id": "17733",
+  "title": "The Black Douglas",
+  "authors": "Crockett, S. R. (Samuel Rutherford), 1860-1914; Richards, Frank, 1863-1935 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17733.rdf",
+  "rights_sha256": "0e25252b1e79f700502f1c9a4d2487db62e8ca20ff4c1a9b37433b1d43a28976",
+  "url": "https://www.gutenberg.org/cache/epub/17733/pg17733.txt",
+  "sha256": "daabe1e2a2b1d355a82ff62cfc02edc97268bda9644254cf876d0e6646c3ebfa",
+  "words": 125993,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

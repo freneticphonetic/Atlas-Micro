@@ -1,0 +1,15 @@
+{
+  "id": "18021",
+  "title": "China and the Chinese",
+  "authors": "Giles, Herbert Allen, 1845-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18021.rdf",
+  "rights_sha256": "a23e1f43a699b427253e37e9990ede7bb141c4659544b7c28d66ac702d6ffc55",
+  "url": "https://www.gutenberg.org/cache/epub/18021/pg18021.txt",
+  "sha256": "b1d06757c16ce015e444ca4811f9533b967a41ea2e6b4742f7b03460eb9e67af",
+  "words": 41066,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

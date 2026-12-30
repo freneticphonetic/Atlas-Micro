@@ -1,0 +1,15 @@
+{
+  "id": "21725",
+  "title": "The Coxswain's Bride; also, Jack Frost and Sons; and, A Double Rescue",
+  "authors": "Ballantyne, R. M. (Robert Michael), 1825-1894",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21725.rdf",
+  "rights_sha256": "9272b8ac804babc3c77c4376756d2d0a40901c2b61d068c65e91fa1e05f07eaa",
+  "url": "https://www.gutenberg.org/cache/epub/21725/pg21725.txt",
+  "sha256": "0d6edb0673a18cb49ef31678f34e01fd1d6008e73aa1aa2d54c744e304578b69",
+  "words": 50755,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

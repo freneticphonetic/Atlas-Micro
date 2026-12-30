@@ -1,0 +1,15 @@
+{
+  "id": "56250",
+  "title": "Santa Claus' Message: A Christmas Story",
+  "authors": "Tregaskis, E. Franklin",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56250.rdf",
+  "rights_sha256": "eb01af8c3a8fc83dde9463b2940bf9f5bae37840cfb86e2d46fd35c9a1b07215",
+  "url": "https://www.gutenberg.org/cache/epub/56250/pg56250.txt",
+  "sha256": "cb6b6b796f45f6ed27b17d1666de283b3686d962b6874ee241aeabc1a5289f81",
+  "words": 3860,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

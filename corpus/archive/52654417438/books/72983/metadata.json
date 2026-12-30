@@ -1,0 +1,15 @@
+{
+  "id": "72983",
+  "title": "Mabel's mishap",
+  "authors": "Blanchard, Amy Ella, 1856-1926; Waugh, Ida, 1846-1919 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72983.rdf",
+  "rights_sha256": "6ddf8c0ffdf269e55ab8bfd5fab1b049c8c6ae38b1ac58e89f28985a3cf58664",
+  "url": "https://www.gutenberg.org/cache/epub/72983/pg72983.txt",
+  "sha256": "1b3a8ea48fa462580f02fbfd4025d31306f8778a67c04d2e899bfbbbcd24ecfe",
+  "words": 14165,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

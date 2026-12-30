@@ -1,0 +1,15 @@
+{
+  "id": "18352",
+  "title": "Captured by the Navajos",
+  "authors": "Curtis, Charles A. (Charles Albert), 1835-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18352.rdf",
+  "rights_sha256": "b9ecbcb3ee8604a29eb88cba7ea66449ad7d1335d97d317c2891155baa08ff9b",
+  "url": "https://www.gutenberg.org/cache/epub/18352/pg18352.txt",
+  "sha256": "8cf47a6ef462faae684298a74708f20f432ebcdcb018dd3f6cf1f89bafb8ed71",
+  "words": 52779,
+  "dialogue_pairs": 87,
+  "split": "train"
+}

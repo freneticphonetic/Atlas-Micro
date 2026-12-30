@@ -1,0 +1,15 @@
+{
+  "id": "51091",
+  "title": "The Deep One",
+  "authors": "Ruzic, Neil P., 1930-2004; Dillon, Diane, 1933- [Illustrator]; Dillon, Leo, 1933-2012 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51091.rdf",
+  "rights_sha256": "64cfdb30af61517306f046b851024e3b997b5b93c746ceac517b117fc98140e6",
+  "url": "https://www.gutenberg.org/cache/epub/51091/pg51091.txt",
+  "sha256": "2ad3554e74e2a208afa0a03877d12e1b1004e016cad741ce8e95b653ca8c8ae7",
+  "words": 4548,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

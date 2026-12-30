@@ -1,0 +1,15 @@
+{
+  "id": "44928",
+  "title": "The Liberty Girl",
+  "authors": "Halsey, Rena I., 1860-1932; Bickford, Nana French, 1886-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44928.rdf",
+  "rights_sha256": "748caafc33fbfdbc4686e39282b88e65c7eddc466f913125817d14ab6d46e4b4",
+  "url": "https://www.gutenberg.org/cache/epub/44928/pg44928.txt",
+  "sha256": "a9e094abac85c1b352ae3f17c0f86c75bc4a4abde92eeb369a23ce0c2350d33e",
+  "words": 91625,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

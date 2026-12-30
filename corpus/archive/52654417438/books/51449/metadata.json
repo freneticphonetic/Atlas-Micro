@@ -1,0 +1,15 @@
+{
+  "id": "51449",
+  "title": "Moral Equivalent",
+  "authors": "Neville, Kris, 1925-1980; Francis, Dick [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51449.rdf",
+  "rights_sha256": "cba3042775a4ad39556ce6c177472c0212e694e7c8c4b5245d0445bc489f852e",
+  "url": "https://www.gutenberg.org/cache/epub/51449/pg51449.txt",
+  "sha256": "6f880ef2b2ca7eb11a7fc803171e2c78f4fb1f18af42ac12a80108f425cb4806",
+  "words": 7750,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

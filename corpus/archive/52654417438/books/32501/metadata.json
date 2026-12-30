@@ -1,0 +1,15 @@
+{
+  "id": "32501",
+  "title": "The Golden Age",
+  "authors": "Grahame, Kenneth, 1859-1932; Parrish, Maxfield, 1870-1966 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32501.rdf",
+  "rights_sha256": "94a573d709b20e79432df5ecf099c8c3cc1e759b3d3a14a865efac3ba30c3796",
+  "url": "https://www.gutenberg.org/cache/epub/32501/pg32501.txt",
+  "sha256": "0de87a77381a7d0cced3fd791757ca62905269a572e3e802f5cf6826625b9865",
+  "words": 37374,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2684",
+  "title": "Five Tales",
+  "authors": "Galsworthy, John, 1867-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2684.rdf",
+  "rights_sha256": "f5d6fa18f89c7c1a8a36d839b373919d6f3dd0c08c9164c76761de609af126cc",
+  "url": "https://www.gutenberg.org/cache/epub/2684/pg2684.txt",
+  "sha256": "9bab9bc933712e1b105557e8313c9a4e26aa1cb7dd7092ddfde8f3304b6918b8",
+  "words": 93532,
+  "dialogue_pairs": 414,
+  "split": "train"
+}

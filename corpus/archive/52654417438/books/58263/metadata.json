@@ -1,0 +1,15 @@
+{
+  "id": "58263",
+  "title": "The Candle and the Cat",
+  "authors": "Leonard, Mary Finley, 1862-1948",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58263.rdf",
+  "rights_sha256": "a9a645b6f7f133eaab1ce4b57f4b0cd6178d5c3cfef87bc6a2dd6bd18c7f3dd0",
+  "url": "https://www.gutenberg.org/cache/epub/58263/pg58263.txt",
+  "sha256": "a9dac3968247e78c0ba92823240c96d1b459468e43b5d4d4fa6065edaf2ae63e",
+  "words": 15286,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

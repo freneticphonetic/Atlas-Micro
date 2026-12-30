@@ -1,0 +1,15 @@
+{
+  "id": "72653",
+  "title": "The Philistine: a periodical of protest (Vol. III, No. 2, July 1896)",
+  "authors": "Various; Hubbard, Elbert, 1856-1915 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72653.rdf",
+  "rights_sha256": "3b07a310f2369fcb5eabbd3b2412d5353aeaa10db70a0eb49024f0f7eb76ca60",
+  "url": "https://www.gutenberg.org/cache/epub/72653/pg72653.txt",
+  "sha256": "e4b746966376c682eea1d5863df79b02a2613d7d32ba8ad9686a528dac8e2bfe",
+  "words": 8141,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

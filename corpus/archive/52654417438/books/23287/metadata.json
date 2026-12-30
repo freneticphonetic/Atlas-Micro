@@ -1,0 +1,15 @@
+{
+  "id": "23287",
+  "title": "Lavengro: The Scholar, the Gypsy, the Priest",
+  "authors": "Borrow, George, 1803-1881; Knapp, William I. (William Ireland), 1835-1908 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23287.rdf",
+  "rights_sha256": "d0bb32ce54f3fda5456d8b09fcb53b79974e6c24349b6cc66470ad1c01ec7791",
+  "url": "https://www.gutenberg.org/cache/epub/23287/pg23287.txt",
+  "sha256": "de4a095879fede50cc4d46bfa6c53d6afda26127ebd66c52b919d8af8c2d8c4b",
+  "words": 237110,
+  "dialogue_pairs": 590,
+  "split": "validation"
+}

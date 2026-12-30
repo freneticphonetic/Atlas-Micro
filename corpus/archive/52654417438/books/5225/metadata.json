@@ -1,0 +1,15 @@
+{
+  "id": "5225",
+  "title": "The Satyricon \u2014 Complete",
+  "authors": "Petronius Arbiter, 20-66; Firebaugh, W. C., 1882-1945 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5225.rdf",
+  "rights_sha256": "4a50cbcc8d1c7a1c251a896e81c107d3aa6216cfed99a1034615b44f41dddfab",
+  "url": "https://www.gutenberg.org/cache/epub/5225/pg5225.txt",
+  "sha256": "5f29c4387acf170c9aceb7df2120f96261927b2b9873c24bebf9d4977a7a8638",
+  "words": 98020,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

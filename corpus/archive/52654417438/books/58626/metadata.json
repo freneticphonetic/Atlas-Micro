@@ -1,0 +1,15 @@
+{
+  "id": "58626",
+  "title": "North Woods Manhunt (A Sugar Creek Gang Story)",
+  "authors": "Hutchens, Paul, 1902-1977",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58626.rdf",
+  "rights_sha256": "86c5ae60fded562f182a74b8641bf70eeb6419aa2f608b15712cfb1db6a4bed4",
+  "url": "https://www.gutenberg.org/cache/epub/58626/pg58626.txt",
+  "sha256": "d9d7b1fbfce08583daf2a207816d2cf8d27af3d3a9754ef81a23c1e97bd5ae04",
+  "words": 26481,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

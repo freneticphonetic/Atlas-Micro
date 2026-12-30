@@ -1,0 +1,15 @@
+{
+  "id": "49389",
+  "title": "The Forbidden Room; Or, \"Mine Answer was My Deed\"",
+  "authors": "Allen, Phoebe, 1850-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49389.rdf",
+  "rights_sha256": "e6a7d4c58acd19da36549309d31d0d205f60bef773e675616f1562943594c47f",
+  "url": "https://www.gutenberg.org/cache/epub/49389/pg49389.txt",
+  "sha256": "8526c6544d81511169cf99f3ac584d1cd7746d0b591187ba0b157f3c389c2305",
+  "words": 49212,
+  "dialogue_pairs": 95,
+  "split": "train"
+}

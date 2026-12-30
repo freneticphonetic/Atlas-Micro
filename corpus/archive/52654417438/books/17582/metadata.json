@@ -1,0 +1,15 @@
+{
+  "id": "17582",
+  "title": "Round-about Rambles in Lands of Fact and Fancy",
+  "authors": "Stockton, Frank R., 1834-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17582.rdf",
+  "rights_sha256": "d4df481678f01f5bc2457f593d640e6d0b8d78f3d780c6dd78e2766179c74382",
+  "url": "https://www.gutenberg.org/cache/epub/17582/pg17582.txt",
+  "sha256": "0fee2f94a627eaa473e62d14f151450516dc9dd24dfefb085f9fe55fbcfce319",
+  "words": 77852,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

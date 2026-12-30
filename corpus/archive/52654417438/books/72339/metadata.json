@@ -1,0 +1,15 @@
+{
+  "id": "72339",
+  "title": "The towers of Titan",
+  "authors": "Bova, Ben, 1932-2020; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72339.rdf",
+  "rights_sha256": "2a5d473854c559fa93a4630f63cde6fbed0e46f4a7ea5744c6088ea4e3693f33",
+  "url": "https://www.gutenberg.org/cache/epub/72339/pg72339.txt",
+  "sha256": "81e07c5a817adb5d0f818b0c05b078a6d7b65e9c459e9981fa7a43832b63d87b",
+  "words": 9254,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

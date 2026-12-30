@@ -1,0 +1,15 @@
+{
+  "id": "32092",
+  "title": "The Technique of Fiction Writing",
+  "authors": "Dowst, Robert Saunders, 1890-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32092.rdf",
+  "rights_sha256": "75daa48302602407badf1dcd3d148ffa2e9a11077a7955ca45aacbe87b43aca7",
+  "url": "https://www.gutenberg.org/cache/epub/32092/pg32092.txt",
+  "sha256": "30db08d405c9534852317a65351e1f87660964ae8d35c006f679dde4e49ed0e3",
+  "words": 67313,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

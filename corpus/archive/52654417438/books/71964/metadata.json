@@ -1,0 +1,15 @@
+{
+  "id": "71964",
+  "title": "The X Bar X boys in Thunder Canyon",
+  "authors": "Ferris, James Cody; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71964.rdf",
+  "rights_sha256": "b92a54df49814c349ef72e6f1b7d0dd2acf85ccfbbf2290efa6cce8fcde24567",
+  "url": "https://www.gutenberg.org/cache/epub/71964/pg71964.txt",
+  "sha256": "59e8be21b3b741b0a48f385c77bb208b23075ef0d4dc1f58a9ebc200fde19510",
+  "words": 45411,
+  "dialogue_pairs": 42,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54",
+  "title": "The Marvelous Land of Oz",
+  "authors": "Baum, L. Frank (Lyman Frank), 1856-1919; Neill, John R. (John Rea), 1877-1943 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54.rdf",
+  "rights_sha256": "46ffb7d58619b0b35b5ffe5401a87e089cfcf60ab16fd57f71b1daa7919cbde5",
+  "url": "https://www.gutenberg.org/cache/epub/54/pg54.txt",
+  "sha256": "48e4dd66643ab160d986562d635b18aa4b8f3dc6d7d47d2796c108c2c8b60759",
+  "words": 41878,
+  "dialogue_pairs": 70,
+  "split": "train"
+}

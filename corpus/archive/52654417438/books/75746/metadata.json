@@ -1,0 +1,15 @@
+{
+  "id": "75746",
+  "title": "Garry Grayson at Lenox High",
+  "authors": "Stratemeyer, Edward, 1862-1930; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75746.rdf",
+  "rights_sha256": "e94ac209ba584c732ac2e7932ab98a148b6849bc4f0ac2c1b81a034a84aa43f7",
+  "url": "https://www.gutenberg.org/cache/epub/75746/pg75746.txt",
+  "sha256": "573c61619cb61e56a650f0d9bd88b9c62263b046021934b03a2ed0e14bc9f0cd",
+  "words": 43115,
+  "dialogue_pairs": 48,
+  "split": "train"
+}

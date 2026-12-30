@@ -1,0 +1,15 @@
+{
+  "id": "42332",
+  "title": "The Sorrows of Satan\r\nor, The Strange Experience of One Geoffrey Tempest, Millionaire: A Romance",
+  "authors": "Corelli, Marie, 1855-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42332.rdf",
+  "rights_sha256": "8115dcdf0b47e1ecce0f78ee8b34ee18baaf66a5091b3001132a9340c05a6606",
+  "url": "https://www.gutenberg.org/cache/epub/42332/pg42332.txt",
+  "sha256": "14735fb1b03e3ba11e680cf55e703b0ab4528e6f4b34be22f4ec9bd89ad32705",
+  "words": 157588,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

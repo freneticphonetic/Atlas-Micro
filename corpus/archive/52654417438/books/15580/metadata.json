@@ -1,0 +1,15 @@
+{
+  "id": "15580",
+  "title": "The Rustlers of Pecos County",
+  "authors": "Grey, Zane, 1872-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15580.rdf",
+  "rights_sha256": "a48cbbe602594b6ca6080a5e10dcf9f8d1294c6327e710def339b244511283be",
+  "url": "https://www.gutenberg.org/cache/epub/15580/pg15580.txt",
+  "sha256": "0e0a51af1c6fbda7e06d1de17cd43d899a563516aa039685befc7d8a16564f75",
+  "words": 72246,
+  "dialogue_pairs": 129,
+  "split": "train"
+}

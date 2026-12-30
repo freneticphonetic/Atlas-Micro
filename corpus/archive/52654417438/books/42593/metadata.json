@@ -1,0 +1,15 @@
+{
+  "id": "42593",
+  "title": "A History of American Literature Since 1870",
+  "authors": "Pattee, Fred Lewis, 1863-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42593.rdf",
+  "rights_sha256": "c2a7bc594db80bf06b4e27ff936903c2f062d52bf931cda81f0c962c7cf6511e",
+  "url": "https://www.gutenberg.org/cache/epub/42593/pg42593.txt",
+  "sha256": "be9cc8b4c3a2a565480b4691301e73060efac2edc63fb28df8eac0bad1ff86ff",
+  "words": 178321,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

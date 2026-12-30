@@ -1,0 +1,15 @@
+{
+  "id": "43763",
+  "title": "Snap-Dragons; Old Father Christmas",
+  "authors": "Ewing, Juliana Horatia, 1841-1885; Browne, Gordon, 1858-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43763.rdf",
+  "rights_sha256": "8e855b319ef9a740cde12777edb6733e82d5412796f51401f246ce7dee2f42ac",
+  "url": "https://www.gutenberg.org/cache/epub/43763/pg43763.txt",
+  "sha256": "9f4fa400ad3ee8b61074e16be3603a24acf7d6c9aa45575942a545a1575dd09c",
+  "words": 12250,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

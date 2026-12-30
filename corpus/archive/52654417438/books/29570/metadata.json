@@ -1,0 +1,15 @@
+{
+  "id": "29570",
+  "title": "Rope",
+  "authors": "Hall, Holworthy, 1887-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29570.rdf",
+  "rights_sha256": "d16831c7963ecb03b913533d75ac36ae11d3a31ecb12e065ab7ff88db15baf82",
+  "url": "https://www.gutenberg.org/cache/epub/29570/pg29570.txt",
+  "sha256": "396fcd714c82415b71062cbb73a7e7bea07773e525de61e17134a47d28684163",
+  "words": 52360,
+  "dialogue_pairs": 82,
+  "split": "train"
+}

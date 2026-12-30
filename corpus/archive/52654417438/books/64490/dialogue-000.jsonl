@@ -1,0 +1,4 @@
+{"prompt": "What honour and dignity hath been done to Mordecai?", "response": "There is nothing done for him,", "book": "64490", "split": "train", "quality": "heuristic"}
+{"prompt": "There is nothing done for him,", "response": "Who is in the court?", "book": "64490", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is in the court?", "response": "Behold, Haman standeth in the court,", "book": "64490", "split": "train", "quality": "heuristic"}
+{"prompt": "Behold, Haman standeth in the court,", "response": "Let him come in,", "book": "64490", "split": "train", "quality": "heuristic"}

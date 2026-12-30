@@ -1,0 +1,15 @@
+{
+  "id": "73612",
+  "title": "The murderer",
+  "authors": "Leinster, Murray, 1896-1975; Senf, C. C. (Curtis Charles), 1873-1949 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73612.rdf",
+  "rights_sha256": "78ee5dc52388e05c7c5d1db773c90655b8c0e2b361a827d9f07acc4201da64b0",
+  "url": "https://www.gutenberg.org/cache/epub/73612/pg73612.txt",
+  "sha256": "9869eba0beba26bc7e5614301f06961670d479a55c43537d6a243fcb79e576b7",
+  "words": 2773,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

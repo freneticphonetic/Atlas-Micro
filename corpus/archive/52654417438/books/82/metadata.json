@@ -1,0 +1,15 @@
+{
+  "id": "82",
+  "title": "Ivanhoe: A Romance",
+  "authors": "Scott, Walter, 1771-1832",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/82.rdf",
+  "rights_sha256": "82ec95180d435735e462fff615278f729e0c220a50ef6de7b39701dcd2f4a529",
+  "url": "https://www.gutenberg.org/cache/epub/82/pg82.txt",
+  "sha256": "188187a4af0956b01ccb0a9f8fb50587ffa4fca0b2d12d8ff5a82fc6f05f15e0",
+  "words": 191641,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

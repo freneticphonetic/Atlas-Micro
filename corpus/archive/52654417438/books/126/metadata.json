@@ -1,0 +1,15 @@
+{
+  "id": "126",
+  "title": "The Poison Belt",
+  "authors": "Doyle, Arthur Conan, 1859-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/126.rdf",
+  "rights_sha256": "29c9c913c66e4705dde82855eb1a74a1d04f3616d94fe7b802b9311173da51df",
+  "url": "https://www.gutenberg.org/cache/epub/126/pg126.txt",
+  "sha256": "86f24c0c5364a3cdcbf5cedb48816c0bdee482477dc6d1d88a434740d0009771",
+  "words": 29219,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

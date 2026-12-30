@@ -1,0 +1,15 @@
+{
+  "id": "75935",
+  "title": "Golden treasury of famous books",
+  "authors": "Willison, Marjory MacMurchy, Lady, -1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75935.rdf",
+  "rights_sha256": "4f41c5d21fef16098bfec4dbb2a92f898e146a1949dc17115b5cc2c8cb1b1116",
+  "url": "https://www.gutenberg.org/cache/epub/75935/pg75935.txt",
+  "sha256": "45260d67c4bfe6711e03a2c69535c3890fea0be924de5b35cdab355eda593a74",
+  "words": 61750,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

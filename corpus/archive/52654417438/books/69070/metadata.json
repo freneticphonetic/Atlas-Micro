@@ -1,0 +1,15 @@
+{
+  "id": "69070",
+  "title": "The Isle of Retribution",
+  "authors": "Marshall, Edison, 1894-1967; Duer, Douglas, 1887-1964 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69070.rdf",
+  "rights_sha256": "1a364bf7c46e8e0025f2f15df66bb3bb5bbf7969ffc89254189f28833c41abde",
+  "url": "https://www.gutenberg.org/cache/epub/69070/pg69070.txt",
+  "sha256": "cac81b12137d49339611b2f8e8a6cb8ee9f0946c2b46b8839de6f4eba369d12e",
+  "words": 83964,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "43727",
+  "title": "His Majesty Baby and Some Common People",
+  "authors": "Maclaren, Ian, 1850-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43727.rdf",
+  "rights_sha256": "90d4db4b6b5a5bccb6c5b3ecb666c7b95a5e7e02df88a785859dbd9f22a76374",
+  "url": "https://www.gutenberg.org/cache/epub/43727/pg43727.txt",
+  "sha256": "4e878cd836683b8a0c2c2be5ea8d3e2a03f3620f1cfe362ce574997300d01bf8",
+  "words": 52135,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

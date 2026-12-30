@@ -1,0 +1,15 @@
+{
+  "id": "34858",
+  "title": "The Ordeal of Richard Feverel: A History of a Father and Son",
+  "authors": "Meredith, George, 1828-1909; Chandler, Frank Wadleigh, 1873-1947 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34858.rdf",
+  "rights_sha256": "f47745983c6c20357fc331cc5377e8ddf85c3a28329b1f7287ac6cd9cb16981e",
+  "url": "https://www.gutenberg.org/cache/epub/34858/pg34858.txt",
+  "sha256": "1e5bdb566a1b407b5cf4a3db5be1da415b3af6c27ad138fade8bddb57ae2c20f",
+  "words": 176166,
+  "dialogue_pairs": 326,
+  "split": "train"
+}

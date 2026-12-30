@@ -1,0 +1,15 @@
+{
+  "id": "57008",
+  "title": "The Haunted Hangar\nSky Scouts/Air Mystery series #3",
+  "authors": "Powell, Van",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57008.rdf",
+  "rights_sha256": "078bec13c0ebcb2b1b061fbd8c7812510b48ba9eb1be67441befdb981674091f",
+  "url": "https://www.gutenberg.org/cache/epub/57008/pg57008.txt",
+  "sha256": "d45fd6cdb895b10d607282a2f31df0f82326534baa8adf33b6d6f92554394fba",
+  "words": 50164,
+  "dialogue_pairs": 148,
+  "split": "train"
+}

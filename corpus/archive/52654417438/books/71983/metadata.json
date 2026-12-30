@@ -1,0 +1,15 @@
+{
+  "id": "71983",
+  "title": "The Cornhill Magazine (vol. XLI, no. 244 new series, October 1916)",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71983.rdf",
+  "rights_sha256": "6d6d0e63109c1e7dcfd57fa9f564568307399562912523d4de9b08b8710e8b10",
+  "url": "https://www.gutenberg.org/cache/epub/71983/pg71983.txt",
+  "sha256": "6c24b20808bc35d67ac15899dba11318e14b563cbe2120c75d75629fffe6e23a",
+  "words": 54140,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

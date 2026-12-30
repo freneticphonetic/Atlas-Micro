@@ -1,0 +1,15 @@
+{
+  "id": "52979",
+  "title": "The Sword of Gideon",
+  "authors": "Bloundelle-Burton, John, 1850-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52979.rdf",
+  "rights_sha256": "542ccdfa7144fc998b5548a1b6cf960d0f46684647302fd258121ee2a0c4421c",
+  "url": "https://www.gutenberg.org/cache/epub/52979/pg52979.txt",
+  "sha256": "3e7d878ca96fcda0f09ca893b1a7ffc70be230083f0cac3c529d01ae92868302",
+  "words": 102015,
+  "dialogue_pairs": 43,
+  "split": "train"
+}

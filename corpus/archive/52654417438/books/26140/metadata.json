@@ -1,0 +1,15 @@
+{
+  "id": "26140",
+  "title": "Security",
+  "authors": "Kenyon, Ernest M.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26140.rdf",
+  "rights_sha256": "71da5f39520dae9e3a650484423f9d4e78b27bf69ef29066f720b826bd4de34f",
+  "url": "https://www.gutenberg.org/cache/epub/26140/pg26140.txt",
+  "sha256": "067a1dec40c9579b34018db7bc4c441a02eb88c4bad6b1f690735f6e0ccb6360",
+  "words": 3682,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

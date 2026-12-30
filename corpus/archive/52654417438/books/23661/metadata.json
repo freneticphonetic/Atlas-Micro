@@ -1,0 +1,15 @@
+{
+  "id": "23661",
+  "title": "The Book of Dragons",
+  "authors": "Nesbit, E. (Edith), 1858-1924; Fell, Herbert Granville, 1872-1951 [Illustrator]; Millar, H. R. (Harold Robert), 1869-1942 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23661.rdf",
+  "rights_sha256": "888a40277e239c1d683df280d2c01e2cf5e72e44341621bae3c8348db5dcd295",
+  "url": "https://www.gutenberg.org/cache/epub/23661/pg23661.txt",
+  "sha256": "2e226ad5e0bd962cca683cc8b53d39059d4f776ee490803e4abd21719ea53316",
+  "words": 42268,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

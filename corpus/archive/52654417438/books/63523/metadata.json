@@ -1,0 +1,15 @@
+{
+  "id": "63523",
+  "title": "Coming of the Gods",
+  "authors": "Whitehorn, Chester, 1923-1996",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63523.rdf",
+  "rights_sha256": "ae6a9a9c48860e48e9ca7f00b5f3752727352066180edf082350692e02d84208",
+  "url": "https://www.gutenberg.org/cache/epub/63523/pg63523.txt",
+  "sha256": "c3e00bc27f4414e27876f65f5eb15d10b740206869e73d300ca0cdf58ee02469",
+  "words": 7310,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

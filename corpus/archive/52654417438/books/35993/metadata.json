@@ -1,0 +1,15 @@
+{
+  "id": "35993",
+  "title": "The History of Don Quixote de la Mancha",
+  "authors": "Cervantes Saavedra, Miguel de, 1547-1616; Motteux, Peter Anthony, 1660-1718 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35993.rdf",
+  "rights_sha256": "7418cbba90f3e8750b55bc4d251010b54f62a81f1f6a8710c17bfa1906ac2bb9",
+  "url": "https://www.gutenberg.org/cache/epub/35993/pg35993.txt",
+  "sha256": "6ba3fb1982608cb4150833fd1ae148e7fcab2c216abb37b2e9b1668030b09fe3",
+  "words": 230568,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

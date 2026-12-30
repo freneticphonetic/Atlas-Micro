@@ -1,0 +1,15 @@
+{
+  "id": "62730",
+  "title": "Babes of the Empire: An alphabet for young England",
+  "authors": "Stevens, Thomas, 1855-; Collins, A. H. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62730.rdf",
+  "rights_sha256": "61404e7733f77d4e04d1743c6a9c47ab839fcc95d8cfc8fee49e332e9e115a03",
+  "url": "https://www.gutenberg.org/cache/epub/62730/pg62730.txt",
+  "sha256": "8cce7b304af8341a29a0aed98c08ab562c0010ff777d9bb5d26efe3398dd9643",
+  "words": 1112,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2695",
+  "title": "Jeff Briggs's Love Story",
+  "authors": "Harte, Bret, 1836-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2695.rdf",
+  "rights_sha256": "f852dbb53d1183bc5de7a4854ee3108a1698fab49d762f45068cc50afec573cd",
+  "url": "https://www.gutenberg.org/cache/epub/2695/pg2695.txt",
+  "sha256": "7efbca5ae7baaaa4423a6059db233a6006936cb0e15452d92377820de6f4f86c",
+  "words": 24931,
+  "dialogue_pairs": 92,
+  "split": "train"
+}

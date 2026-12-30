@@ -1,0 +1,15 @@
+{
+  "id": "21959",
+  "title": "Letters from a Self-Made Merchant to His Son\r\nBeing the Letters written by John Graham, Head of the House of Graham & Company, Pork-Packers in Chicago, familiarly known on 'Change as \"Old Gorgon Graham,\" to his Son, Pierrepont, facetiously known to his intimates as \"Piggy.\"",
+  "authors": "Lorimer, George Horace, 1869-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21959.rdf",
+  "rights_sha256": "61b145875fcc56af927f615b0aee60bb65f0667e60bfc6617dac8f55568fc53e",
+  "url": "https://www.gutenberg.org/cache/epub/21959/pg21959.txt",
+  "sha256": "30f2c18214c6847f5612e611d38f67da076b958133b2e3cefffc1b6132963ddc",
+  "words": 50243,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

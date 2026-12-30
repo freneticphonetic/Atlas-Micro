@@ -1,0 +1,15 @@
+{
+  "id": "47405",
+  "title": "\"Short Sixes\": Stories to be Read While the Candle Burns",
+  "authors": "Bunner, H. C. (Henry Cuyler), 1855-1896; Griffin, S. B. [Illustrator]; Opper, Frederick Burr, 1857-1937 [Illustrator]; Taylor, Charles Jay, 1855-1929 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47405.rdf",
+  "rights_sha256": "39b5c0f2ba45a0eefb86f0c4220ca82f911d6575ed88550014e83eb32ee77cbe",
+  "url": "https://www.gutenberg.org/cache/epub/47405/pg47405.txt",
+  "sha256": "c9ea26b49f779f1549d4ba61f0ef42326d11d9940bd9ea733c7aa30e64d7e1ea",
+  "words": 44158,
+  "dialogue_pairs": 69,
+  "split": "train"
+}

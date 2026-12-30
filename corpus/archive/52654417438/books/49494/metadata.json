@@ -1,0 +1,15 @@
+{
+  "id": "49494",
+  "title": "Latter-Day Sweethearts",
+  "authors": "Harrison, Burton, Mrs., 1843-1920; Merrill, Frank T., 1848-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49494.rdf",
+  "rights_sha256": "c6b399c0d9badb1fb363ebf82345e1d6f5de127cf2369900dd02014554486f67",
+  "url": "https://www.gutenberg.org/cache/epub/49494/pg49494.txt",
+  "sha256": "20fb43b30acb6125acd75b9aa68f5aa710ce25503a3c194b06b434dbfec9cbfb",
+  "words": 62054,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

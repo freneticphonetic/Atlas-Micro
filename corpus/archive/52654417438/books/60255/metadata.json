@@ -1,0 +1,15 @@
+{
+  "id": "60255",
+  "title": "Roy Blakeley's Funny-bone Hike",
+  "authors": "Fitzhugh, Percy Keese, 1876-1950; Barbour, Harold S., 1889-1961 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60255.rdf",
+  "rights_sha256": "f0f64380d262e823993a15b43b0ed9e8cc5d1eb99013d2d246b14add181819f9",
+  "url": "https://www.gutenberg.org/cache/epub/60255/pg60255.txt",
+  "sha256": "921fd1776d4fcea09cf43ab6c406b1e03bb17499c497b0f0d0d229e280fbe19a",
+  "words": 35434,
+  "dialogue_pairs": 187,
+  "split": "train"
+}

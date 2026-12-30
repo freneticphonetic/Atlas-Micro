@@ -1,0 +1,15 @@
+{
+  "id": "1960",
+  "title": "Sight Unseen",
+  "authors": "Rinehart, Mary Roberts, 1876-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1960.rdf",
+  "rights_sha256": "1e121d21b88ee0723bc63d14a7bd5c4417732e48b1f0bedb1755cae7cfe4c59c",
+  "url": "https://www.gutenberg.org/cache/epub/1960/pg1960.txt",
+  "sha256": "dc33646849f14cf6b3b405d917f38c258e9de968d29182116b89879da2f475eb",
+  "words": 34368,
+  "dialogue_pairs": 99,
+  "split": "train"
+}

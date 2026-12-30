@@ -1,0 +1,15 @@
+{
+  "id": "35749",
+  "title": "The Adventures of Fleet Foot and Her Fawns\r\nA True-to-Nature Story for Children and Their Elders",
+  "authors": "Chaffee, Allen, 1884-1985; Lathrop, Dorothy Pulis, 1891-1980 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35749.rdf",
+  "rights_sha256": "f8e16714cadc02a1f79b678d26b22da657b798faf14d5be40cade25f6d3d0667",
+  "url": "https://www.gutenberg.org/cache/epub/35749/pg35749.txt",
+  "sha256": "eff80fc5ff3666ae017e5833f7de4afa05dd5e7006755a09f769e6b99347c4f5",
+  "words": 19172,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

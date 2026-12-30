@@ -1,0 +1,15 @@
+{
+  "id": "28495",
+  "title": "Scally: The Story of a Perfect Gentleman",
+  "authors": "Hay, Ian, 1876-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28495.rdf",
+  "rights_sha256": "e27fb68691614971e83e606e03bfbe137e514acec3d2f3cd7db4a728b34f3b2d",
+  "url": "https://www.gutenberg.org/cache/epub/28495/pg28495.txt",
+  "sha256": "b6f2f2ba33e86d28ef7e2e13694af771177458431ef5566eb3f49d690f48416a",
+  "words": 10570,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

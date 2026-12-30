@@ -1,0 +1,15 @@
+{
+  "id": "19732",
+  "title": "The Eternal City",
+  "authors": "Caine, Hall, Sir, 1853-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19732.rdf",
+  "rights_sha256": "46fd0116b26c8f1d8f2fa413f03d5f291966331b0e522ef937c79928d6ee3325",
+  "url": "https://www.gutenberg.org/cache/epub/19732/pg19732.txt",
+  "sha256": "3608a16e9052b069f0a45f41fc41486b828bedbbd390ad1742e9b0b214032f1e",
+  "words": 172125,
+  "dialogue_pairs": 648,
+  "split": "train"
+}

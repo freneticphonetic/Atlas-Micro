@@ -1,0 +1,15 @@
+{
+  "id": "14448",
+  "title": "Cromwell: A Drama, in Five Acts",
+  "authors": "Richards, Alfred Bate, 1820-1876",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14448.rdf",
+  "rights_sha256": "3cde3c49702bb69fa35bab0eaa94df457edad11216da9c2dd90823fc3e55e49d",
+  "url": "https://www.gutenberg.org/cache/epub/14448/pg14448.txt",
+  "sha256": "7eeac614dd197dea3aff5288615f093f0914f676306b41ca66c562d2a65a5e12",
+  "words": 30816,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

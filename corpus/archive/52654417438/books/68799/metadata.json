@@ -1,0 +1,15 @@
+{
+  "id": "68799",
+  "title": "A successful venture",
+  "authors": "Deland, Ellen Douglas, 1860-1923; Stephens, Alice Barber, 1858-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68799.rdf",
+  "rights_sha256": "3f77705e4a349698bb4a4f0fac4e9a030867c43b2d86a1865b30346acd92d1af",
+  "url": "https://www.gutenberg.org/cache/epub/68799/pg68799.txt",
+  "sha256": "ac3d372ede69e9fc87cffad976ba760e97bb08e33f331feec6953ea9478eca6f",
+  "words": 65540,
+  "dialogue_pairs": 53,
+  "split": "train"
+}

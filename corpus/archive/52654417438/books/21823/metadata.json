@@ -1,0 +1,15 @@
+{
+  "id": "21823",
+  "title": "The Butterfly's Ball and the Grasshopper's Feast",
+  "authors": "Ballantyne, R. M. (Robert Michael), 1825-1894; Roscoe, William, 1753-1831; Ballantyne, R. M. (Robert Michael), 1825-1894 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21823.rdf",
+  "rights_sha256": "e7c44a881af4050a1f45c5fbf5771fa190d4411ba7e2d3a8c766595903fdb2d9",
+  "url": "https://www.gutenberg.org/cache/epub/21823/pg21823.txt",
+  "sha256": "321279b5825503ea1715e6759afbcf5d8aab4c6094f28d87709fc5158f311f9e",
+  "words": 5038,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

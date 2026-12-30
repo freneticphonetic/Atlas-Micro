@@ -1,0 +1,15 @@
+{
+  "id": "3341",
+  "title": "The Wandering Jew \u2014 Volume 03",
+  "authors": "Sue, Eug\u00e8ne, 1804-1857",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3341.rdf",
+  "rights_sha256": "108828c75ee11b93f6fac7efef41697da7325bbfe7cbb9f858d6cd47b36904f0",
+  "url": "https://www.gutenberg.org/cache/epub/3341/pg3341.txt",
+  "sha256": "c4e2156e867f4d068bf1c2c89f1144797806070065cea8bfd88ee04c304a2313",
+  "words": 56925,
+  "dialogue_pairs": 88,
+  "split": "train"
+}

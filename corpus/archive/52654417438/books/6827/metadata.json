@@ -1,0 +1,15 @@
+{
+  "id": "6827",
+  "title": "Boy Scouts of the Air on Lost Island",
+  "authors": "Stuart, Gordon (Adventure story writer)",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6827.rdf",
+  "rights_sha256": "e2f6ce6f79cdf5f9ec24f17a6d915656f95f2eb5bd2ddf65901cf56f3c9e5b34",
+  "url": "https://www.gutenberg.org/cache/epub/6827/pg6827.txt",
+  "sha256": "0d0914187220cc925a699c0bc7bccd2f6493d47811e605d4af01103cacb267e3",
+  "words": 44783,
+  "dialogue_pairs": 64,
+  "split": "validation"
+}

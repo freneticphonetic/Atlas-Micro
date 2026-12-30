@@ -1,0 +1,15 @@
+{
+  "id": "66956",
+  "title": "Silver Rags",
+  "authors": "Allen, Willis Boyd, 1855-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66956.rdf",
+  "rights_sha256": "c49fc4e26a0ff2aadfe57197a07e92bd792517f6bb8908e4adfd1e0d14b72140",
+  "url": "https://www.gutenberg.org/cache/epub/66956/pg66956.txt",
+  "sha256": "0eece86fc0e61a6a627f4ea0ba121fa0a5cf9f3e9cdf2c51ac664835068cf9c4",
+  "words": 41541,
+  "dialogue_pairs": 48,
+  "split": "train"
+}

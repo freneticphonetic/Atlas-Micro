@@ -1,0 +1,7 @@
+{"prompt": "Dead,", "response": "My mother . . .", "book": "24783", "split": "train", "quality": "heuristic"}
+{"prompt": "My mother . . .", "response": "Dead,", "book": "24783", "split": "train", "quality": "heuristic"}
+{"prompt": "Dead,", "response": "My brother and sister . . .", "book": "24783", "split": "train", "quality": "heuristic"}
+{"prompt": "Ermyntrude!", "response": "Wencheslaus!", "book": "24783", "split": "train", "quality": "heuristic"}
+{"prompt": "Father!", "response": "My daughter,", "book": "24783", "split": "train", "quality": "heuristic"}
+{"prompt": "My daughter,", "response": "And I?", "book": "24783", "split": "train", "quality": "heuristic"}
+{"prompt": "Then my father _was_ . . .", "response": "The Duke of Thingamaroo,", "book": "24783", "split": "train", "quality": "heuristic"}

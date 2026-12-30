@@ -1,0 +1,15 @@
+{
+  "id": "5522",
+  "title": "The Bride of the Nile \u2014 Volume 06",
+  "authors": "Ebers, Georg, 1837-1898; Bell, Clara, 1834-1927 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5522.rdf",
+  "rights_sha256": "eea7fa5a5d6af9afa6339308e3f99470ea7a5cdb9c7a5a66d3c634c7b0cfb353",
+  "url": "https://www.gutenberg.org/cache/epub/5522/pg5522.txt",
+  "sha256": "8c1fa441860f998d173da08522a3408c45c2d4af41cd61a3296503eb88a7c7bc",
+  "words": 18745,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

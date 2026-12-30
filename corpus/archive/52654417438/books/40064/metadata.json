@@ -1,0 +1,15 @@
+{
+  "id": "40064",
+  "title": "Mal Moul\u00e9e: A Novel",
+  "authors": "Wilcox, Ella Wheeler, 1850-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40064.rdf",
+  "rights_sha256": "252f6cfc02ac9b5d29b8625f8812e97bf9e2f03cc10b1308fde1ba9340a09e08",
+  "url": "https://www.gutenberg.org/cache/epub/40064/pg40064.txt",
+  "sha256": "a7ed6c99ee65091e77ed7e73424cb40d2f951c1d8443a6d8edc5575dc7f3fbab",
+  "words": 49462,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "68390",
+  "title": "Down among men",
+  "authors": "Comfort, Will Levington, 1878-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68390.rdf",
+  "rights_sha256": "a8f41a8e7dd7b18252e3b6f86b596bc1aa9915a090fa06a960e4e366fa7cdb4e",
+  "url": "https://www.gutenberg.org/cache/epub/68390/pg68390.txt",
+  "sha256": "fef6460e47eceeefd249edf347304c405a1b0c0a617ce8b924c7b0798c29d144",
+  "words": 88539,
+  "dialogue_pairs": 188,
+  "split": "train"
+}

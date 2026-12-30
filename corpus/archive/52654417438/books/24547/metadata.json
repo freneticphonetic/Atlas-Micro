@@ -1,0 +1,15 @@
+{
+  "id": "24547",
+  "title": "In the Wilds of Florida: A Tale of Warfare and Hunting",
+  "authors": "Kingston, William Henry Giles, 1814-1880; Davis, John Steeple, 1844-1917 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24547.rdf",
+  "rights_sha256": "bc1682d8feedc09dbca58a71c1ccfbcb031bbb670069c0a18104e89359537108",
+  "url": "https://www.gutenberg.org/cache/epub/24547/pg24547.txt",
+  "sha256": "e520a6e7ddc35ac8d6b2cf1bd8f7d8ce17e3cda3e5cc0c3dafc6e93204cc521a",
+  "words": 94206,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

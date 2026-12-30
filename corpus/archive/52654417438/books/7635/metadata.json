@@ -1,0 +1,15 @@
+{
+  "id": "7635",
+  "title": "The Disowned \u2014 Volume 05",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7635.rdf",
+  "rights_sha256": "cf0ffed186e5542d8e5e34620ac32a9e9a6e2e35ad87452034c6833a7a56ba5c",
+  "url": "https://www.gutenberg.org/cache/epub/7635/pg7635.txt",
+  "sha256": "800e3efb1f2d2149b0ce82e3b94fab3c074f9824ccd973b139ec2a4268f2a2ef",
+  "words": 22437,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

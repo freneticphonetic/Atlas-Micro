@@ -1,0 +1,15 @@
+{
+  "id": "19651",
+  "title": "Key Out of Time",
+  "authors": "Norton, Andre, 1912-2005",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19651.rdf",
+  "rights_sha256": "9f246d4afc18e86a1cc152b16eafa75afa3f3f601d7e978c438dae5fc97f22dd",
+  "url": "https://www.gutenberg.org/cache/epub/19651/pg19651.txt",
+  "sha256": "425f748ac05db28798c9085232810de903b3e1d06a6462580b433861bb26f154",
+  "words": 57567,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

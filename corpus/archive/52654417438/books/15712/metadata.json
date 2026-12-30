@@ -1,0 +1,15 @@
+{
+  "id": "15712",
+  "title": "Hugo: A Fantasia on Modern Themes",
+  "authors": "Bennett, Arnold, 1867-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15712.rdf",
+  "rights_sha256": "9ed7871201b4d79a60f3e3f203f6b3919e100cfe0a712d1d8101a20fe84ee7e9",
+  "url": "https://www.gutenberg.org/cache/epub/15712/pg15712.txt",
+  "sha256": "defb66865b4e937abac2088322c58ca7f53d66267026a6f39d0fd4af67fc2029",
+  "words": 57108,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

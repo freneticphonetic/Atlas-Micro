@@ -1,0 +1,15 @@
+{
+  "id": "297",
+  "title": "The Flirt",
+  "authors": "Tarkington, Booth, 1869-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/297.rdf",
+  "rights_sha256": "64bbc29951cae924ab2ca7a66da87295867932abe98f751a40d221d3061c1163",
+  "url": "https://www.gutenberg.org/cache/epub/297/pg297.txt",
+  "sha256": "8a82ad97d684e382e0f8b70b01230e72d0baeead5326bddc39033c065370940b",
+  "words": 71586,
+  "dialogue_pairs": 134,
+  "split": "train"
+}

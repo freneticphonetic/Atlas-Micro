@@ -1,0 +1,15 @@
+{
+  "id": "30897",
+  "title": "A Little Housekeeping Book for a Little Girl; Or, Margaret's Saturday Mornings",
+  "authors": "Benton, Caroline French, -1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30897.rdf",
+  "rights_sha256": "a10cfb38957ebdac20b6dbb96c0d8407059648f0e113cfc6555a0b01930db06b",
+  "url": "https://www.gutenberg.org/cache/epub/30897/pg30897.txt",
+  "sha256": "3b35c93c15cd25b400ad06c07a2c5e422abaf623c75426c7bbb4bf4c0a4f6c43",
+  "words": 28353,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

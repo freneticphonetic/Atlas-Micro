@@ -1,0 +1,15 @@
+{
+  "id": "3931",
+  "title": "Zibeline \u2014 Volume 1",
+  "authors": "Massa, Philippe, marquis de, 1831-1911; Ranous, Dora Knowlton, 1859-1916 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3931.rdf",
+  "rights_sha256": "89f492171343e33d0f4663e3f2cd955d12f8f9ee202d435b698c225412fba641",
+  "url": "https://www.gutenberg.org/cache/epub/3931/pg3931.txt",
+  "sha256": "f7c6b6816d9b860cd70a5c57d4644a2307332f14075ece8af37a79d9976f86fc",
+  "words": 13765,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

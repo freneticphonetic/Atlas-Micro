@@ -1,0 +1,15 @@
+{
+  "id": "60899",
+  "title": "Mary Jane Married: Tales of a Village Inn",
+  "authors": "Sims, George R. (George Robert), 1847-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60899.rdf",
+  "rights_sha256": "fe2f93697717cf1d6236dc4712ff742a0f57559ea462ec0801b516addc793f40",
+  "url": "https://www.gutenberg.org/cache/epub/60899/pg60899.txt",
+  "sha256": "6aa3f10f7dd2153a589f2788c5aac961f3869fb4d5093e43d2327b5237aeb837",
+  "words": 114312,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

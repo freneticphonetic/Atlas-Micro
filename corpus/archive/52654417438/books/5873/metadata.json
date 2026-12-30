@@ -1,0 +1,15 @@
+{
+  "id": "5873",
+  "title": "Farewell",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Marriage, Ellen, 1865-1946 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5873.rdf",
+  "rights_sha256": "ebbb9d3e495fb5cd160b1fa6d9bcbc242aa03e36b78318ab2a2a60398983d57f",
+  "url": "https://www.gutenberg.org/cache/epub/5873/pg5873.txt",
+  "sha256": "ac0357ccd09cdb6adc5186a84f2223bfd2f0e8b3b14f3321e0e61dc018c436a4",
+  "words": 16540,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

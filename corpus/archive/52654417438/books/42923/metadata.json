@@ -1,0 +1,15 @@
+{
+  "id": "42923",
+  "title": "The Doctor's Christmas Eve",
+  "authors": "Allen, James Lane, 1849-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42923.rdf",
+  "rights_sha256": "3220c715a00e844bceadfc1c3ade0b618bf316f749d96af889148f1a27544c72",
+  "url": "https://www.gutenberg.org/cache/epub/42923/pg42923.txt",
+  "sha256": "0e5723553c08298fc2e63f1f69bf84b76c0aac8dee11b1c6a9953321577d30eb",
+  "words": 64186,
+  "dialogue_pairs": 75,
+  "split": "train"
+}

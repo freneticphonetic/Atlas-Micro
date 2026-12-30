@@ -1,0 +1,15 @@
+{
+  "id": "643",
+  "title": "The Death of the Lion",
+  "authors": "James, Henry, 1843-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/643.rdf",
+  "rights_sha256": "07199fa04a4aebf7475504adecac3d670f3e6f1ea136c2e61c685bcdb7a0efb2",
+  "url": "https://www.gutenberg.org/cache/epub/643/pg643.txt",
+  "sha256": "f2673ecc99ec91ce27ba55b6d6ca89e4f26ffd2bbf80b69c5d7c65fae837f0c4",
+  "words": 14624,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

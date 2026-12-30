@@ -1,0 +1,15 @@
+{
+  "id": "33208",
+  "title": "The Laughing Cavalier: The Story of the Ancestor of the Scarlet Pimpernel",
+  "authors": "Orczy, Emmuska Orczy, Baroness, 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33208.rdf",
+  "rights_sha256": "b64406d3f38f6851e65a072cd49983ea1696cd6e5d4cdc0b899332672c3000dd",
+  "url": "https://www.gutenberg.org/cache/epub/33208/pg33208.txt",
+  "sha256": "8324c96a6841972e0fc683cfbe24d653527271d3adad972b8b8dd0fae00390b6",
+  "words": 127727,
+  "dialogue_pairs": 192,
+  "split": "train"
+}

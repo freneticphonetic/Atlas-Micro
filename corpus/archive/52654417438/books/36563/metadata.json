@@ -1,0 +1,15 @@
+{
+  "id": "36563",
+  "title": "The Widow Barnaby. Vol. 3 (of 3)",
+  "authors": "Trollope, Frances Milton, 1780-1863",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36563.rdf",
+  "rights_sha256": "d0969749d274769ccd25089f1ce1547697a18184d242cf4b4594fd7f42b6ef44",
+  "url": "https://www.gutenberg.org/cache/epub/36563/pg36563.txt",
+  "sha256": "a470f2fec0c3842fca1f16b7418ad4bdee5b986eceb07e4a8bce81d0998eb143",
+  "words": 66684,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

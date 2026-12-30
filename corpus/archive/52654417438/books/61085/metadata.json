@@ -1,0 +1,15 @@
+{
+  "id": "61085",
+  "title": "In our time",
+  "authors": "Hemingway, Ernest, 1899-1961; Pound, Ezra, 1885-1972 [Editor]; Strater, Henry, 1896-1987 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61085.rdf",
+  "rights_sha256": "10dd287fa4cf68cccc29fc1aeefc0496f5397e08c138d647e8238f3ef5adda3a",
+  "url": "https://www.gutenberg.org/cache/epub/61085/pg61085.txt",
+  "sha256": "066d3dd2215e0256432d4b3bcced22d0c756a17b03e64b0c96c960dd3685b8ae",
+  "words": 3772,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

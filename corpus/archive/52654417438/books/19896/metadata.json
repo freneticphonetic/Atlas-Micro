@@ -1,0 +1,15 @@
+{
+  "id": "19896",
+  "title": "Queer Stories for Boys and Girls",
+  "authors": "Eggleston, Edward, 1837-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19896.rdf",
+  "rights_sha256": "e719ae3430165fbf1deeef3d0bd97b611255aa3c364be6ec55d5e02cf0c0ba71",
+  "url": "https://www.gutenberg.org/cache/epub/19896/pg19896.txt",
+  "sha256": "fe2ea9d07d46529771270e0fa9c7f8ca97044259716db5ed6952b08562be5c7e",
+  "words": 43960,
+  "dialogue_pairs": 48,
+  "split": "train"
+}

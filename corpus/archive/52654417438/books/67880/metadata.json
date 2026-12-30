@@ -1,0 +1,15 @@
+{
+  "id": "67880",
+  "title": "With Perry on Lake Erie",
+  "authors": "Otis, James, 1848-1912; Stecher, William F. (William Frederick), 1864-1940 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67880.rdf",
+  "rights_sha256": "596092e30b4622c07e0dc59a765177cf215f9915cd65919a3ce3da3517acbe32",
+  "url": "https://www.gutenberg.org/cache/epub/67880/pg67880.txt",
+  "sha256": "a29c1d7323dde3a33aed2dfb9be087ee195e89f308e33bd4e2372b8058a21be9",
+  "words": 67062,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

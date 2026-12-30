@@ -1,0 +1,15 @@
+{
+  "id": "23698",
+  "title": "Fiddles\n1909",
+  "authors": "Smith, Francis Hopkinson, 1838-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23698.rdf",
+  "rights_sha256": "951fc1e27644656d619e19516a4dc816e8aa98257a4acf5baf0eee872338c49d",
+  "url": "https://www.gutenberg.org/cache/epub/23698/pg23698.txt",
+  "sha256": "3a6fe5c2c8dac24091983a05949fdd98a6404dcd4b6cbd16025eb8725737fd37",
+  "words": 5179,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

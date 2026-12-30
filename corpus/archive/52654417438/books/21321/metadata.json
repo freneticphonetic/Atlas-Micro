@@ -1,0 +1,15 @@
+{
+  "id": "21321",
+  "title": "Before the Dawn: A Story of the Fall of Richmond",
+  "authors": "Altsheler, Joseph A. (Joseph Alexander), 1862-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21321.rdf",
+  "rights_sha256": "8b4a8f7c93e1ff99d65447a1faed850149c43265bd40b376a8f71f2093909ee6",
+  "url": "https://www.gutenberg.org/cache/epub/21321/pg21321.txt",
+  "sha256": "9c0831cf1ba33a3c9632fed26b587d5c14817b3fa01efc3cdbc9c577105899d8",
+  "words": 123491,
+  "dialogue_pairs": 135,
+  "split": "train"
+}

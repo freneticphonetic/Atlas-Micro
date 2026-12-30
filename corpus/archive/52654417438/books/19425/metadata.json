@@ -1,0 +1,15 @@
+{
+  "id": "19425",
+  "title": "The Story of a Stuffed Elephant",
+  "authors": "Hope, Laura Lee",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19425.rdf",
+  "rights_sha256": "bb9170c1a605ebe6e583de6731169351ffb60c63b26e6e1c6aceb59ebefa4592",
+  "url": "https://www.gutenberg.org/cache/epub/19425/pg19425.txt",
+  "sha256": "ed9723fd3289d2a7a4780541f3d09c2cf601bb7cff859d3dc8e443145f59c7ab",
+  "words": 18565,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

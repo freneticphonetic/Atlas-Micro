@@ -1,0 +1,15 @@
+{
+  "id": "19981",
+  "title": "Doctor Luke of the Labrador",
+  "authors": "Duncan, Norman, 1871-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19981.rdf",
+  "rights_sha256": "39bb1ab93f6a11704ba6a2557fc7ae9a44d1e392f8809209362f23504efc3c90",
+  "url": "https://www.gutenberg.org/cache/epub/19981/pg19981.txt",
+  "sha256": "fc29522207f2057433b107e51834c5adf2378e946f89f8421059bee6c0ad55e1",
+  "words": 67574,
+  "dialogue_pairs": 283,
+  "split": "train"
+}

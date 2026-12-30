@@ -1,0 +1,15 @@
+{
+  "id": "20347",
+  "title": "The Moving Picture Girls Snowbound\nOr, The Proof on the Film",
+  "authors": "Hope, Laura Lee",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20347.rdf",
+  "rights_sha256": "31459cf211b146768abea28a54d04fc629bdc3175906d8706041549d5209a7e3",
+  "url": "https://www.gutenberg.org/cache/epub/20347/pg20347.txt",
+  "sha256": "fc43ee895869acf099400b0c506a22f823a0fe9cac86e765038b116f3bf760b5",
+  "words": 42654,
+  "dialogue_pairs": 153,
+  "split": "train"
+}

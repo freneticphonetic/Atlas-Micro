@@ -1,0 +1,15 @@
+{
+  "id": "36733",
+  "title": "Molly Brown's College Friends",
+  "authors": "Speed, Nell, 1878-1913; Wrenn, Charles L. (Charles Lewis), 1880-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36733.rdf",
+  "rights_sha256": "cf1e7884c712a2baef6f70bea09cc151b3df7df4e0aea34cf5d37bcf8c873461",
+  "url": "https://www.gutenberg.org/cache/epub/36733/pg36733.txt",
+  "sha256": "4a6023462313ca62878ee7c3bbc4b4fc516233104280ac78bc2e79c9a1130826",
+  "words": 50474,
+  "dialogue_pairs": 148,
+  "split": "train"
+}

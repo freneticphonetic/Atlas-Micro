@@ -1,0 +1,15 @@
+{
+  "id": "18632",
+  "title": "Crossroads of Destiny",
+  "authors": "Piper, H. Beam, 1904-1964",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18632.rdf",
+  "rights_sha256": "058f088b66aeb767b88f80ed868d343f682c6ab2c861edbc6b83513474f2d817",
+  "url": "https://www.gutenberg.org/cache/epub/18632/pg18632.txt",
+  "sha256": "bbb9f99a31ffdce18be189c1c4e6b58ea3b62f50b8270a0608289239e826a661",
+  "words": 4568,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "10862",
+  "title": "The White Waterfall",
+  "authors": "Dwyer, James Francis, 1874-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10862.rdf",
+  "rights_sha256": "245cd6c6ea2f362932499ff3c2193756575ba2941f92a00cd886dc1968c27f64",
+  "url": "https://www.gutenberg.org/cache/epub/10862/pg10862.txt",
+  "sha256": "c0e8f1b64bb5de8ef7f659c5d54e883de2b9e6dda4d3eeebc9089d0442c53b7e",
+  "words": 62315,
+  "dialogue_pairs": 89,
+  "split": "train"
+}

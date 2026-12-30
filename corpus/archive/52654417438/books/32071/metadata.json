@@ -1,0 +1,15 @@
+{
+  "id": "32071",
+  "title": "The Banished: A Swabian Historical Tale",
+  "authors": "Hauff, Wilhelm, 1802-1827; Morier, James Justinian, 1780?-1849 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32071.rdf",
+  "rights_sha256": "8869b0511e78761616b5193cc729ea4ab24678b9690c9cddb9471b2fa2eee223",
+  "url": "https://www.gutenberg.org/cache/epub/32071/pg32071.txt",
+  "sha256": "276ecc60fb75ea7bad05f1ada4ca6302434eeafa736dc73862f69ab231efc4bf",
+  "words": 141183,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

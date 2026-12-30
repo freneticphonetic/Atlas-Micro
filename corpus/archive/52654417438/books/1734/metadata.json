@@ -1,0 +1,15 @@
+{
+  "id": "1734",
+  "title": "The Secret Places of the Heart",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1734.rdf",
+  "rights_sha256": "474fd211e0ed670de03d91690fe41c11af8f202c4564e93a295f61e3467ebf7f",
+  "url": "https://www.gutenberg.org/cache/epub/1734/pg1734.txt",
+  "sha256": "04d0085de1770259a7d8da4598658c3a3c2b5c77e149a5478602b4d39aa99ab6",
+  "words": 63632,
+  "dialogue_pairs": 141,
+  "split": "train"
+}

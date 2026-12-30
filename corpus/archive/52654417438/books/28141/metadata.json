@@ -1,0 +1,15 @@
+{
+  "id": "28141",
+  "title": "The Nursery, February 1878, Vol. XXIII, No. 2\nA Monthly Magazine for Youngest Readers",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28141.rdf",
+  "rights_sha256": "c39e0adee24304c610cd095590b86281bfdb21637581fa48071ee6b2f056a023",
+  "url": "https://www.gutenberg.org/cache/epub/28141/pg28141.txt",
+  "sha256": "8d46344a86d72a65acb40d42bbbc27a9d2f2c744a5283064d4164a072cec4e22",
+  "words": 5876,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

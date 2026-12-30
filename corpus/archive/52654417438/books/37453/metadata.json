@@ -1,0 +1,15 @@
+{
+  "id": "37453",
+  "title": "The Barber of Paris",
+  "authors": "Kock, Paul de, 1793-1871; Norris, Edith Mary, 1858- [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37453.rdf",
+  "rights_sha256": "de8bfccb7a55a94fda7f81a94f336ecdc362f38b11aa6b7c8bebc14ef3b206b5",
+  "url": "https://www.gutenberg.org/cache/epub/37453/pg37453.txt",
+  "sha256": "819a23f557914ed399641c19444887f7f90fbc309a1723536eb25d2fdc5a43a2",
+  "words": 119871,
+  "dialogue_pairs": 393,
+  "split": "train"
+}

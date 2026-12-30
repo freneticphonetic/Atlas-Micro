@@ -1,0 +1,15 @@
+{
+  "id": "78206",
+  "title": "Mr. Antiphilos, satyr",
+  "authors": "Gourmont, Remy de, 1858-1915; Howard, John, 1893- [Translator]; Lozowick, Louis, 1892-1973 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78206.rdf",
+  "rights_sha256": "ad478e2dde96dadad8abd3fd180b3e57cc3ea8d7d29f1870e7338fd4f0429e7e",
+  "url": "https://www.gutenberg.org/cache/epub/78206/pg78206.txt",
+  "sha256": "e136880c4621aafe1e37e707d5bc84fe29db148d9382b925f2ff9675fccd4e1a",
+  "words": 28958,
+  "dialogue_pairs": 74,
+  "split": "train"
+}

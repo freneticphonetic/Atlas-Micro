@@ -1,0 +1,15 @@
+{
+  "id": "23744",
+  "title": "Ahead of the Army",
+  "authors": "Stoddard, William O., 1835-1925; Emerson, Chase, 1874?-1922? [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23744.rdf",
+  "rights_sha256": "37f182d6b57867794f335018faa728e6727072f5071dbc474c7341f204610b4a",
+  "url": "https://www.gutenberg.org/cache/epub/23744/pg23744.txt",
+  "sha256": "99d3cd2278c548c06de2c6b18e7147966ae34a544fd7f7755de2f1bb7f2fa7ee",
+  "words": 60992,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

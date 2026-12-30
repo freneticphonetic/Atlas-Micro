@@ -1,0 +1,5 @@
+{"prompt": "I didn\u2019t. And he ain\u2019t.", "response": "Huh?", "book": "61429", "split": "train", "quality": "heuristic"}
+{"prompt": "He\u2019s happy,", "response": "Why\u2019s he happy?", "book": "61429", "split": "train", "quality": "heuristic"}
+{"prompt": "Why\u2019s he happy?", "response": "Because his Master and I are happy,", "book": "61429", "split": "train", "quality": "heuristic"}
+{"prompt": "Because his Master and I are happy,", "response": "Why are _you_ happy?", "book": "61429", "split": "train", "quality": "heuristic"}
+{"prompt": "How old?", "response": "Twelve months, next Tuesday,", "book": "61429", "split": "train", "quality": "heuristic"}

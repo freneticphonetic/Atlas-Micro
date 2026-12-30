@@ -1,0 +1,15 @@
+{
+  "id": "3760",
+  "title": "Sybil, Or, The Two Nations",
+  "authors": "Disraeli, Benjamin, Earl of Beaconsfield, 1804-1881",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3760.rdf",
+  "rights_sha256": "04741844ef787463fcafb635d5970fec0f05c175a5c0e007ce312209e8c6aa72",
+  "url": "https://www.gutenberg.org/cache/epub/3760/pg3760.txt",
+  "sha256": "4c18eaa87b4416f66444710f7b04dc70ba1adb276447c3b03216ff054293ebd7",
+  "words": 158019,
+  "dialogue_pairs": 278,
+  "split": "train"
+}

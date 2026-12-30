@@ -1,0 +1,15 @@
+{
+  "id": "70460",
+  "title": "Docas",
+  "authors": "Snedden, Genevra Sisson, 1873-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70460.rdf",
+  "rights_sha256": "17e6b85d8b5dc53642c903996fc942d2099ca69e5478897699eaa545e643d997",
+  "url": "https://www.gutenberg.org/cache/epub/70460/pg70460.txt",
+  "sha256": "d0ddccb66ca86749b58c7f5c6b9d58f6b5ea96c5495e4d4b70ff127eaf60083a",
+  "words": 27331,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

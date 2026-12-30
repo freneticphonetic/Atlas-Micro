@@ -1,0 +1,15 @@
+{
+  "id": "19110",
+  "title": "The Arena, Volume 4, No. 19, June, 1891",
+  "authors": "Various; Flower, B. O. (Benjamin Orange), 1858-1918 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19110.rdf",
+  "rights_sha256": "93123177e99860e932e3f4a387f81c8d13463bc4aea9b776f08d757a14f471c7",
+  "url": "https://www.gutenberg.org/cache/epub/19110/pg19110.txt",
+  "sha256": "3ed1276887935905108642d9657209f390cccca0ac07acc62cedb57064ff18e0",
+  "words": 52680,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

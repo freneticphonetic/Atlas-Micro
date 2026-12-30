@@ -1,0 +1,3 @@
+{"prompt": "How much?", "response": "A hundred.", "book": "74318", "split": "train", "quality": "heuristic"}
+{"prompt": "A hundred.", "response": "Won't fifty do?", "book": "74318", "split": "train", "quality": "heuristic"}
+{"prompt": "Won't fifty do?", "response": "No, not quite sir.", "book": "74318", "split": "train", "quality": "heuristic"}

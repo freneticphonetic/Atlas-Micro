@@ -1,0 +1,15 @@
+{
+  "id": "67306",
+  "title": "The Laughter of Slim Malone",
+  "authors": "Brand, Max, 1892-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67306.rdf",
+  "rights_sha256": "3b6dbf3fde1998c9f190cd32b6ad3f0872a71fd74084997c1fc5777a03936ace",
+  "url": "https://www.gutenberg.org/cache/epub/67306/pg67306.txt",
+  "sha256": "8fb866bdb5d1607931b6a420ab58d60b1c2a8862be11b88d09ff24fe927312c4",
+  "words": 6432,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

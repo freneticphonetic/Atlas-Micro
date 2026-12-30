@@ -1,0 +1,15 @@
+{
+  "id": "35927",
+  "title": "A Romance of Toronto (Founded on Fact): A Novel",
+  "authors": "Savigny, Annie G. (Annie Gregg), -1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35927.rdf",
+  "rights_sha256": "c0d7d917273b729984efa97caeff08eb9216f89cb11ecd16d047f799cf9b0e18",
+  "url": "https://www.gutenberg.org/cache/epub/35927/pg35927.txt",
+  "sha256": "78aa7c6bdc84378de0d27508d9503980e1010feccd2c95cc41e3fb61d7d60453",
+  "words": 69218,
+  "dialogue_pairs": 98,
+  "split": "train"
+}

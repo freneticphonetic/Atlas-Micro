@@ -1,0 +1,15 @@
+{
+  "id": "62942",
+  "title": "Modern Short Stories: A Book for High Schools",
+  "authors": "Law, Frederick Houk, 1871-1957 [Editor]; Aumonier, Stacy, 1887-1928 [Contributor]; Barrie, J. M. (James Matthew), 1860-1937 [Contributor]; Bottome, Phyllis, 1882-1963 [Contributor]; Davis, Richard Harding, 1864-1916 [Contributor]; Dodge, Mary Mapes, 1830-1905 [Contributor]; Doyle, Arthur Conan, 1859-1930 [Contributor]; Dyer, Walter A. (Walter Alden), 1878-1943 [Contributor]; Gibbon, Perceval, 1879-1926 [Contributor]; Gray, David, 1870-1968 [Contributor]; Harris, Joel Chandler, 1848-1908 [Contributor]; Hearn, Lafcadio, 1850-1904 [Contributor]; Henry, O., 1862-1910 [Contributor]; Johnson, Owen, 1878-1952 [Contributor]; Kipling, Rudyard, 1865-1936 [Contributor]; London, Jack, 1876-1916 [Contributor]; Maclaren, Ian, 1850-1907 [Contributor]; Mitchell, S. Weir (Silas Weir), 1829-1914 [Contributor]; Robertson, Morgan, 1861-1915 [Contributor]; Seton, Ernest Thompson, 1860-1946 [Contributor]; Sharp, William, 1855-1905 [Contributor]; Stuart, Ruth McEnery, 1856-1917 [Contributor]; Tolstoy, Leo, graf, 1828-1910 [Contributor]; Benda, Wladyslaw T. (Wladyslaw Theodore), 1873-1948 [Illustrator]; Fogarty, Thomas, 1873-1938 [Illustrator]; Kemble, E. W. (Edward Windsor), 1861-1933 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62942.rdf",
+  "rights_sha256": "1aea5fb39d30b4891b26e71ef0e20cdd840aba48f8ba8164984958656a5b706a",
+  "url": "https://www.gutenberg.org/cache/epub/62942/pg62942.txt",
+  "sha256": "3df9359e5f1cf2b381a81c83b74b6d8bdc91784121d80bd5c25690eb1d354187",
+  "words": 109785,
+  "dialogue_pairs": 135,
+  "split": "train"
+}

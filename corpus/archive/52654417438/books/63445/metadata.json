@@ -1,0 +1,15 @@
+{
+  "id": "63445",
+  "title": "Indiana",
+  "authors": "Sand, George, 1804-1876; Cortazzo, Oreste, 1836-1912 [Illustrator]; Ives, George Burnham, 1856-1930 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63445.rdf",
+  "rights_sha256": "878198f9baca53713575da2c0b69cba92ea3967ad24b50ed7dfea1c02be22e10",
+  "url": "https://www.gutenberg.org/cache/epub/63445/pg63445.txt",
+  "sha256": "dee7eaefdebae8a52dd97766998c356e746435d67abff8df45d57f46844bbf28",
+  "words": 101673,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

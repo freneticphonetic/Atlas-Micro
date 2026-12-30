@@ -1,0 +1,15 @@
+{
+  "id": "59273",
+  "title": "Discovering \"Evelina\": An Old-fashioned Romance\r\nA Companion Book to \"The Jessamy Bride\"",
+  "authors": "Moore, Frank Frankfort, 1855-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59273.rdf",
+  "rights_sha256": "6795fdb00862233d795199513e819ae4de30944c76a6b0674659ee19b50699de",
+  "url": "https://www.gutenberg.org/cache/epub/59273/pg59273.txt",
+  "sha256": "45d18e4c8bf683930d4445b6d71c02ad5da6776c0ab33189416336445b750eaf",
+  "words": 87273,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "407",
+  "title": "The Reporter Who Made Himself King",
+  "authors": "Davis, Richard Harding, 1864-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/407.rdf",
+  "rights_sha256": "5449b2ffa2615b6d8719b7486c2ed385b4ff4a60c5450c4e7f2f3ca9e7854807",
+  "url": "https://www.gutenberg.org/cache/epub/407/pg407.txt",
+  "sha256": "5a6e57c2ad3d45b36114d1db7fc90f90b07286bc711697cfc9a172bc6bb76546",
+  "words": 17103,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

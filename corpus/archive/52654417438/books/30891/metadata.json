@@ -1,0 +1,15 @@
+{
+  "id": "30891",
+  "title": "The Co-Citizens",
+  "authors": "Harris, Corra, 1869-1935; Booth, Hanson, 1885-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30891.rdf",
+  "rights_sha256": "1a3f63f70c5ac9cc49c4b0456ca1ed6425756a3d3f205e8601dd0e78236ca74b",
+  "url": "https://www.gutenberg.org/cache/epub/30891/pg30891.txt",
+  "sha256": "4ae9e07ea0d8f38b9ca421f686da2a94cf901e90736094deffd51b80556b0955",
+  "words": 42104,
+  "dialogue_pairs": 104,
+  "split": "train"
+}

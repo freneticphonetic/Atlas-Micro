@@ -1,0 +1,15 @@
+{
+  "id": "14303",
+  "title": "Queed: A Novel",
+  "authors": "Harrison, Henry Sydnor, 1880-1930; Crosby, Raymond Moreau, 1876-1945 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14303.rdf",
+  "rights_sha256": "197dce85468925ed0115f965b149eae0d7dc7ea586b3eeab60321ff0fb199470",
+  "url": "https://www.gutenberg.org/cache/epub/14303/pg14303.txt",
+  "sha256": "d5b165b046e645d98c550bf4cc37b23245cd6033260d78c14aa5a95b1a1c2aa8",
+  "words": 140878,
+  "dialogue_pairs": 161,
+  "split": "train"
+}

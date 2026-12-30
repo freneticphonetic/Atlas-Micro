@@ -1,0 +1,15 @@
+{
+  "id": "12609",
+  "title": "Back to the Woods: The Story of a Fall from Grace",
+  "authors": "Hobart, George V. (George Vere), 1867-1926",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12609.rdf",
+  "rights_sha256": "1dd4f47ddc268cb1d0588bc57d14a725bc66a31ba40dc41fce15a5362ac7d5b8",
+  "url": "https://www.gutenberg.org/cache/epub/12609/pg12609.txt",
+  "sha256": "7bb47eacb52a35a3a043f93736d1078136d2aac4440145acfe65b527df381ffa",
+  "words": 15727,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

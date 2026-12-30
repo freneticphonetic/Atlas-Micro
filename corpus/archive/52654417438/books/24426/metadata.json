@@ -1,0 +1,15 @@
+{
+  "id": "24426",
+  "title": "Iole",
+  "authors": "Chambers, Robert W. (Robert William), 1865-1933; Becker, Arthur C. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24426.rdf",
+  "rights_sha256": "a6d197bc26aa0a0053212408c18cb998dd70b89147b9e047a8b52356413e5978",
+  "url": "https://www.gutenberg.org/cache/epub/24426/pg24426.txt",
+  "sha256": "abe616048e51b5b13eb576b1c64db0064e539162ff8efe0bf1d5a15bda7b5b0b",
+  "words": 23171,
+  "dialogue_pairs": 124,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "64694",
+  "title": "Mystery of the Caribbean Pearls",
+  "authors": "Adams, Andy",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64694.rdf",
+  "rights_sha256": "d78121677c3980c5233f70e03ac8cf7bf6bb38f9ba846363435314d7fe8ffe87",
+  "url": "https://www.gutenberg.org/cache/epub/64694/pg64694.txt",
+  "sha256": "dfffb73b32ead053fab9093489047584905793ff64b72040ca50c103d2e562bb",
+  "words": 39020,
+  "dialogue_pairs": 125,
+  "split": "train"
+}

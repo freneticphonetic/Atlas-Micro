@@ -1,0 +1,15 @@
+{
+  "id": "41590",
+  "title": "Negro Tales",
+  "authors": "Cotter, Joseph S. (Joseph Seamon), 1861-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41590.rdf",
+  "rights_sha256": "f2c8b1137e775c0532d7ead558dedcd9692b9de90122e18dc172c322f2115b72",
+  "url": "https://www.gutenberg.org/cache/epub/41590/pg41590.txt",
+  "sha256": "8ab0b0b59492310df8075d70b13d250c66c1afc148008473f4e7250c1e1bfcd4",
+  "words": 28332,
+  "dialogue_pairs": 193,
+  "split": "train"
+}

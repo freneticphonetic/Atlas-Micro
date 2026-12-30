@@ -1,0 +1,15 @@
+{
+  "id": "41259",
+  "title": "Dan Carter and the Haunted Castle",
+  "authors": "Wirt, Mildred A. (Mildred Augustine), 1905-2002",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41259.rdf",
+  "rights_sha256": "85734250bc5d5cb31bcf27ef46a50bac5ba3cbbe844de0082bb4b5599504268d",
+  "url": "https://www.gutenberg.org/cache/epub/41259/pg41259.txt",
+  "sha256": "f4176c030228ee57244eb84a8b81d7ea48a01d4950b3526159b3491ae16aa4a8",
+  "words": 34548,
+  "dialogue_pairs": 112,
+  "split": "train"
+}

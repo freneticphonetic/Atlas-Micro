@@ -1,0 +1,984 @@
+{"prompt": "Bid your labourer take my horse out, granny,", "response": "I am not granny.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You come from Bogalyovka, don't you?", "response": "Yes, from Bogalyovka.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In what way fine fellows?", "response": "Why, about horses, for instance. Fine fellows at stealing!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, about horses, for instance. Fine fellows at stealing!", "response": "H'm! fine fellows, you call them. Nothing but thieves and drunkards.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It wasn't for nothing they dipped him in a hole in the ice.", "response": "How was that?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do stay, Merik,", "response": "No, Lyuba, don't keep me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you want to go out for?", "response": "To have a look at my horse.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Come, no nonsense; let me go,", "response": "I heard you just now,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I heard you just now,", "response": "I dare say. . . . My heart knows who it is I love.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Grandfather, where is that fire?", "response": "Andrey Tchirikov's inn,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Queen of Heaven, Holy Mother...", "response": "And how we drank! And how we ate! And what desperate liberals we were!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly, your honour. I'll inform the superintendent.", "response": "Please do; ask him in my name. Tell him that I asked.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you keeping me here for?", "response": "Because you are ill.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let me out,", "response": "I cannot.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I cannot.", "response": "But why, why?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And immortality?", "response": "Oh, come, now!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you wish to know about the town or in general?", "response": "Well, tell me first about the town, and then in general.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why so?", "response": "I tell you, leave me alone. Why the devil do you persist?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I came out for a walk after dinner, and here I have come, as you see,", "response": "What month is it? March?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What month is it? March?", "response": "Yes, the end of March.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, the end of March.", "response": "Is it very muddy?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it very muddy?", "response": "No, not very. There are already paths in the garden.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Go into the hospital, my dear fellow.", "response": "I don't care if it were into the pit.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Open the door,", "response": "Talk away!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why is that?", "response": "I am a vegetarian. Killing animals is against my principles.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you from the town?", "response": "Yes, I live in the town.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Asleep! asleep!", "response": "What time is it now?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What time is it now?", "response": "Just after one.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Just after one.", "response": "How long it is still to dawn!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't you go to sleep, Syoma . . .", "response": "I . . . I am not asleep . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's an owl at the little birds,", "response": "Why, Syoma, it's time for the birds to fly to the warm countries!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, Syoma, it's time for the birds to fly to the warm countries!", "response": "To be sure, it is time.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "God give you health. And why are you sitting here?", "response": "We are sitting here watching. You see, there is a dead body. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We are sitting here watching. You see, there is a dead body. . . .", "response": "What? what body? Holy Mother!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He is a bit simple,", "response": "You come with me, friend; I will give you five kopecks.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can. . . .", "response": "A glass of wine, I beg you. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "One might find one with a dowry,", "response": "A glass of wine, I beg. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Goodness knows what you are saying, Nikolay Nikolayitch.", "response": "Well, I meant no harm. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You go hunting, then?", "response": "No. Passengers who travel without tickets are called hares with us.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Doctor, please! . . . doctor!", "response": "Eh? Ask Domna!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Eh? Ask Domna!", "response": "What?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "They said at the meeting . . . Vlassov said . . . Who? . . . what?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ivan Nikolaitch?", "response": "Yes, yes. . . . Well, is he alive? Is he dead?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And you . . . gave it her?", "response": "I gave her, I remember, ten roubles.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Own what?", "response": "Why. . . . However hateful the past, it was better than this.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Please, your honour,", "response": "What do you want?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you want from me?", "response": "Be merciful! Let Vaska go!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And who judged him, then?", "response": "The gentlemen of the jury. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-day, grandfather,", "response": "Good-day. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-day. . . .", "response": "Are you driving it to the market?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you driving it to the market?", "response": "No,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No,", "response": "Are you a townsman?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "One who needs something will go seventy.", "response": "That is so. . . . Should I send in a petition to him, or what?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Lushkov.", "response": "I can offer you better work, not so rough, Lushkov. Can you write?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can offer you better work, not so rough, Lushkov. Can you write?", "response": "Yes, sir.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You'd better look out, Ivan Danilitch, that you don't catch it too!", "response": "What has it to do with me?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's a queer fish?", "response": "Why he, over there--Vankin! I went into the kitchen . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's the meaning of this crowd? What do you want?", "response": "A man's been crushed, please your honour!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A man's been crushed, please your honour!", "response": "Where? Pass on! I ask you civilly! I ask you civilly, you blockheads!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where? Pass on! I ask you civilly! I ask you civilly, you blockheads!", "response": "You may shove a peasant, but you daren't touch a gentleman! Hands off!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Firemen, turn the hose on them!", "response": "There's no water, please your honour!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There's no water, please your honour!", "response": "Don't answer me! Go and get some! Look sharp!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In a minute. . . . I am looking for my cape and portfolio.", "response": "Light a match.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Petya, will you be long?", "response": "A minute. I found the portfolio, but I have lost it again.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "My name is Kozyavkin! I have a cottage here. Everyone knows me.", "response": "We don't know anyone called Kozyavkin.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We don't know anyone called Kozyavkin.", "response": "What are you saying? Call the elder. He knows me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what price?", "response": "Forty-five roubles, M'sieu.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Forty-five roubles, M'sieu.", "response": "Mm! . . . that's too dear for me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's . . . what's that?", "response": "That's a net for catching quails.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's a net for catching quails.", "response": "And what price is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what price is it?", "response": "Eight roubles, M'sieu.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Eight roubles, M'sieu.", "response": "Wrap it up for me. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So you will not confess it?", "response": "I do-on't understand!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How much do you want?", "response": "Twenty-four roubles and thirty-six kopecks.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But what--what stands in your way? I implore you tell me! What is it?", "response": "Another old general, very well off----", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You? Do you mean to say you are married?", "response": "To-day, my dear boy. We came away straight after the wedding.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We are going to Moscow, mercy on us!", "response": "To Moscow? What do you mean?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To Moscow? What do you mean?", "response": "It's queer. . . . For what station did you take your ticket?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's queer. . . . For what station did you take your ticket?", "response": "For Petersburg.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For Petersburg.", "response": "In that case I congratulate you. You've got into the wrong train.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What for?", "response": "By ill-luck they may find their way here. . . . Oh, our sins!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where?", "response": "To help!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's there?", "response": "It's I,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I wa-ant to go home,", "response": "But you are at home now, aren't you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But you are at home now, aren't you?", "response": "No. . . . To Vyazma. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I must go home!", "response": "Where is home?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is home?", "response": "To Vyazma . . . to my home. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you crying for, then, you silly?", "response": "But now it's all over . . . I feel it. If only I could go to Vyazma!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-bye! I am going to Vyazma!", "response": "And the money for the journey?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And the money for the journey?", "response": "H'm! . . . I shall go on foot!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "H'm! . . . I shall go on foot!", "response": "You are crazy. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the doctor at home?", "response": "I am at home,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You ought to have had an inquest on her,", "response": "Why?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's nice here,", "response": "Of course it's nice, you ought to stay here till the autumn.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can't, Sasha, I'm going to be married.", "response": "Oh nonsense! What's it for!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't want to.", "response": "You meant to stay with us until September!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You meant to stay with us until September!", "response": "But now, you see, I don't want to. I must get to work.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Right. Good-bye, Granny.", "response": "The Queen of Heaven keep you!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The Queen of Heaven keep you!", "response": "Oh, what weather!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Dear Sasha,", "response": "No, it's nothing, I am ill, but not very . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What! what did you say?", "response": "I say it's Pelagea's fireman come to see her.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why?", "response": "Look at yourself!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Call the porter here!", "response": "It's devilish queer! But I will find out who he is!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, he hasn't, your Excellency.", "response": "How could he have signed his name without being there?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How could he have signed his name without being there?", "response": "I can't tell.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you want?", "response": "Repent,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Repent,", "response": "What were you on earth?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What were you on earth?", "response": "A sinner. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A sinner. . . .", "response": "There, you see!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What!", "response": "Fedyukov.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Just so, Fedyukov.", "response": "You. . . . you signed your name in my hall?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's that you are serving?", "response": "Sauce Proven\u00e7ale for the herring, sir. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You had better send for the gypsy girls.", "response": "Confound them!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Drink!", "response": "In the winter time . . . o-o-ho! . . . the sledge was flying . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's I, friend . . .", "response": "But who are you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But who are you?", "response": "I . . . a traveller.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You don't say it's a graveyard here?", "response": "Why, what else? Of course it's the graveyard! Don't you see it is?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But who are you?", "response": "I am a pilgrim, friend, a wandering man.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "The only one for the whole graveyard?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, and you have to die.", "response": "You are right there.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you want to stay with me for?", "response": "Oh . . . it's merrier with you! . . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you putting up at Demyanov's, Matvey Petrovitch?", "response": "Yes, at Demyanov's,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I was frightened. . . . I was afraid I might be judged guilty. . . .", "response": "Aha! . . . Good, sit down!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can't tell about that.", "response": "Sit down.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's not my axe,", "response": "Whose is it, then?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Whose is it, then?", "response": "I can't tell . . . I hadn't an axe. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Steady. . . . It's loaded, you know!", "response": "Can I see Mr. Blistanov?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Can I see Mr. Blistanov?", "response": "I am he!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "When?", "response": "Last night!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Last night!", "response": "Why, did you see me there?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is it that she is recommending?", "response": "Polzuhin!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Not on any account!", "response": "But why not?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Can I see the midwife?", "response": "I am the midwife. What do you want?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "As you please, but I am not coming for two roubles. . . .", "response": "But by law you have not the right to refuse.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But by law you have not the right to refuse.", "response": "Very well, I will come for nothing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I suppose it is not far?", "response": "No, not far,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How are you?", "response": "In a poor way, my boy. I've had a fever.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In a poor way, my boy. I've had a fever.", "response": "You don't say so! Fever!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is betrothed?", "response": "Anna.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Anna.", "response": "How's that? To whom?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So I'll come to-morrow, Makarushka. You will finish me to-morrow.", "response": "Right.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Right.", "response": "You calm yourself and I will come to you early in the morning.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you want?", "response": "Finish cutting my hair, Makarushka. There is half the head left to do.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Finish cutting my hair, Makarushka. There is half the head left to do.", "response": "Kindly give me the money in advance. I won't cut it for nothing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "They are said to be terrible Don Juans.", "response": "Perhaps! There are shameless creatures who . . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What next! Of course I won't tell.", "response": "Honour bright? Mind now! I trust you. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Hey, my good man!", "response": "Mine? Klim.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Klim! Klim,", "response": "Klim,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Klim, is it you, dear fellow? Let us go on.", "response": "You'll mu-ur-der me!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Come, Grisha, it is not the thing to abuse the dead.", "response": "Of course not, aut mortuis nihil bene, but still he was a rascal.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I say! he's alive,", "response": "Who's alive?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's alive?", "response": "Why, Prokofy Osipitch, there he stands, by that tombstone!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, Prokofy Osipitch, there he stands, by that tombstone!", "response": "He never died! It's Kirill Ivanovitch who's dead.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He never died! It's Kirill Ivanovitch who's dead.", "response": "But you told me yourself your secretary was dead.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How the devil is one to tell?", "response": "Why are you stopping? Go on, it's awkward.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mammy, give me some water!", "response": "Hush!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He is not married, you say?", "response": "Certainly not, madam.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What am I to do with you?", "response": "Let me go, and I will go back to France.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is Alphonse Ludovikovitch doing?", "response": "He is packing his trunk, sir.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But he is a slave! For a kopeck he is ready to put up with any insult!", "response": "Come, come, come . . . that's enough! Peace and concord!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I? Yes, I am . . . numbered among the transgressors, my charmer.", "response": "But what for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "I expect it is very nice there.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, please don't trouble!", "response": "Why, you have not had dinner?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, you have not had dinner?", "response": "For goodness' sake, don't trouble!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are the ladies?", "response": "Among the raspberry-bushes. The master's there, too.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, how do you feel?", "response": "Oh, all right. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I hope you won't catch cold,", "response": "If you are uneasy about me and the child, why do you torment me?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Wo-o-o!", "response": "Ready, Denis! Good-bye, Olga Mihalovna!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ready, Denis! Good-bye, Olga Mihalovna!", "response": "Kiss the children for me!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Wo-o-o! you rascal!", "response": "What horses have you got here?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What horses have you got here?", "response": "They were bought from Haidorov, in Lent,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "They were bought from Haidorov, in Lent,", "response": "Capital horses. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is some one staying the night?", "response": "Yegorov.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Pyotr, what are you thinking of?", "response": "Oh, nothing . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, nothing . . .", "response": "You have taken to having secrets from me of late: that's not right.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Understand . . . understand!", "response": "Come, drink!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mistress, darling, what is the matter?", "response": "Go out of the room,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Go out of the room,", "response": "Understand . . . understand! . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What lovely weather!", "response": "It makes absolutely no difference to me,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who lives here with you?", "response": "Our lodger, madam, Pimenov. He works in your factory.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Our lodger, madam, Pimenov. He works in your factory.", "response": "Oh, I thought he must be a watchmaker.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, I thought he must be a watchmaker.", "response": "He repairs watches privately, in his leisure hours. He is an amateur.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How do they jeer at you?", "response": "They call me Mashenka's Mishenka.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "My precious, why have you punished me?", "response": "How? When?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How? When?", "response": "I have had no Christmas present from you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where does he serve?", "response": "Goodness knows,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Very good. Make a match for me with Pimenov.", "response": "Really?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, that was not Von Rabbek, but simply Rabbe and no 'von.'", "response": "What lovely weather!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why are we stopping here?", "response": "This is a junction. They are waiting for the mail train to pass.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How much?", "response": "Twenty-five kopecks!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Bow to that old lady!", "response": "But I don't know her.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Rrr . . . nga-nga-nga!", "response": "Admit that you are wrong!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Sergey Vassilitch!", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you cross about?", "response": "Why, it is vexatious!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "I am going to be married.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I think he is a decent person now,", "response": "Then why has he treated Varya so badly?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course. You know that very well.", "response": "That's nice.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes. . . three children,", "response": "It's abominable altogether. . . . It's a wonder we are still alive.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "H'm! . . . When is she coming back?", "response": "She said she would be back in the evening.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "She said she would be back in the evening.", "response": "And where is Natalya?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who taught you to pin them in this way?", "response": "Olga Kirillovna.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "H'm! I've no money.", "response": "You must, Poppet! It would be awkward! Don't make me blush.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Pavel, are you asleep?", "response": "No; why?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Father, and why is it Olga Kirillovna has freckles on her face?", "response": "Oh, shut up! I am tired of you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am serving there.", "response": "Ha! And are you a family man?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ha! And are you a family man?", "response": "No, I live with my sister and aunt.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the mail ready?", "response": "Yes!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the mail ready?", "response": "Yes,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, aunt,", "response": "Spotted typhus.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Spotted typhus.", "response": "Really. But now I am well, quite well! Where is Katya?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "Let us leave this place!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let us leave this place!", "response": "H'm! . . . Where shall we go? It's too soon to go back to town.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Andrey!", "response": "Yes, I've told you already: you go alone.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "With whom?", "response": "It can't make any difference to you who it is!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How shall I say! We used to get on a great deal better.", "response": "Why?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How do you know? Do you see your father?", "response": "I? M'm . . . no . . . I . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you see your father?", "response": "N-no!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You won't tell mother?", "response": "As though I should!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "As though I should!", "response": "On your honour?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "On your honour?", "response": "On my honour.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "On my honour.", "response": "Do you swear?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you swear?", "response": "Ah, you provoking boy! What do you take me for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He didn't say anything particular.", "response": "For instance, what did he say?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For instance, what did he say?", "response": "You won't be offended?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You won't be offended?", "response": "What next? Why, does he abuse me?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So he says I have ruined her?", "response": "Yes; you mustn't be offended, Nikolay Ilyitch.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "She should say she doesn't like him!", "response": "What an affected creature you are. . . . Do you like him?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What an affected creature you are. . . . Do you like him?", "response": "But he is old, mistress!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Light a candle,", "response": "Boo--boo--boo,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Kind sir, but what can he go in?", "response": "Never mind. I'll ask your master, he'll let you have a horse.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can move my ears too. . . .", "response": "Well then, move them.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Then I can't go on playing any more,", "response": "Why not?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why not?", "response": "Because . . . because I have got no more money.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Because . . . because I have got no more money.", "response": "You can't play without money,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It was your fancy.", "response": "At night they only ring in the cemetery,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "At night they only ring in the cemetery,", "response": "And what do they ring there for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what do robbers break into the church for?", "response": "Everyone knows what for: to kill the watchmen.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He has cheated,", "response": "What a lie, I haven't cheated.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Wait a minute and I'll sit down to a game,", "response": "Put down a kopeck!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Auntie, why do they look like that?", "response": "They have got smallpox, little lad.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Grandfather, where is the fox?", "response": "What fox?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What fox?", "response": "The live one.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The live one.", "response": "Where should it be? In the forest!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Shall we take him, bed and all, or without?", "response": "Without. You won't get through the door with the bed.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Without. You won't get through the door with the bed.", "response": "He's died at the wrong time, the Kingdom of Heaven be his!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Come along where?", "response": "Come along!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mam-ma,", "response": "Come, come, come!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Stove!", "response": "He must have eaten too much . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Papa, what does 'oysters' mean?", "response": "It is an animal . . . that lives in the sea.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Perfectly true. And where does he get the tobacco?", "response": "He takes it from the drawer in your table.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He takes it from the drawer in your table.", "response": "Yes? In that case, send him to me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you crying for? You've failed, then?", "response": "I am plucked. . . . I got a two.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The cat's their mother,", "response": "Yes, who is their father?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, who is their father?", "response": "They must have a father.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's this?", "response": "It's . . . it's the kitty, papa. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Uncle, where is Terenty?", "response": "At the kitchen-gardens,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How was it he put his hand in? What for?", "response": "He wanted to get a cuckoo's egg out of the hole for me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And where is your hand?", "response": "In the hole. . . . Pull it out, please, Terenty!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you read Mayne Reid?", "response": "No, I haven't. . . . I say, can you skate?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mr. Lentilov.", "response": "No, I am Montehomo, the Hawk's Claw, Chief of the Ever Victorious.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So you are not coming?", "response": "I . . . I . . . I am coming!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I . . . I . . . I am coming!", "response": "Well, put on your things, then.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is your name?", "response": "Fedya.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Fedya.", "response": "And your name from your father?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And your name from your father?", "response": "I don't know.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't know.", "response": "What is your papa's name?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is your papa's name?", "response": "Ivan Petrovitch.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ivan Petrovitch.", "response": "And your surname?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How old are you?", "response": "Nearly nine.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you know that for a fact?", "response": "Yes, your honour.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What can I do? I did not bring them in!", "response": "We must do something! You had better get a cat, hadn't you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We must do something! You had better get a cat, hadn't you?", "response": "I've got a cat, but what good is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why is it no good?", "response": "It's young yet, and foolish. It's not two months old yet.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Halt you, so-and-so! Where's the money!", "response": "What money? Go to the devil!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What money? What nonsense are you talking!", "response": "Here, look whether I am talking nonsense.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And the head is under the root! We know that, you fool!", "response": "Now then, don't talk or you'll catch it! You dirty cur!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Forgive me, for Christ's sake.", "response": "Do it over again!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To whom have I the honour of speaking?", "response": "Psyekov, Klyauzov's steward. Agricultural and engineering expert.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The blackguards!", "response": "And where is Mark Ivanitch?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "One boot is here, the other one is not on the scene.", "response": "Well, what of that?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It was yellow, made of canvas.", "response": "Capital! Then it was they who were in dark blue. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It was committed by a man of the educated class,", "response": "From what do you draw that conclusion?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Quite possible,", "response": "Who's this Nikolashka?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is your master?", "response": "He's murdered, your honour.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We know that he is murdered. But where is he now? Where is his body?", "response": "They say it was dragged out of window and buried in the garden.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can't say, your honour,", "response": "An alibi!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "An alibi!", "response": "Ah! And why is it there's blood under your master's window!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "An alibi,", "response": "Have you had relations with Akulka?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you had relations with Akulka?", "response": "Yes, I have sinned.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, I have sinned.", "response": "And your master carried her off from you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, at ten o'clock I had supper with Mark Ivanitch.", "response": "And afterwards?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't disturb yourself . . . Do you know Akulina?", "response": "Oh well, not particularly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh well, not particularly.", "response": "Did she leave you for Klyauzov?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A spring .. . er . . . yes. . . . We just drove up. . . .", "response": "Overwhelm her, I tell you! She will guess if you go drawing it out.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Kindly inform us where he is!", "response": "But how did you find out? Who told you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But how did you find out? Who told you?", "response": "We know all about it. I insist in the name of the law.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Tell us and we will go away. Otherwise we . . .", "response": "What do you want with him?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Inconceivable!", "response": "What is there inconceivable in it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is there inconceivable in it?", "response": "Inconceivable! For God's sake, how did your boot get into the garden?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Inconceivable! For God's sake, how did your boot get into the garden?", "response": "What boot?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What boot?", "response": "We found one of your boots in the bedroom and the other in the garden.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What time is it now?", "response": "A little after eleven.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A little after eleven.", "response": "Oh, how vexing!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what then?", "response": "Then we drank tea . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I say!", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't hear it,", "response": "There, someone has just passed by.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There, someone has just passed by.", "response": "But that was a noise in your stomach, uncle.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, he is studying.", "response": "And is he kind?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And is he kind?", "response": "Oh, yes, he's kind. But he drinks vodka awfully.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, yes, he's kind. But he drinks vodka awfully.", "response": "And what was it your father died of?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Won't you have a drop of soup?", "response": "No, thank you,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Your holiness,", "response": "Well?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "The horses are here; it's time for the evening service.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The horses are here; it's time for the evening service.", "response": "What o'clock is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What o'clock is it?", "response": "A quarter past seven.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah! . . .", "response": "At Zyavkin's.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But you know I shall have to answer for him!", "response": "To be sure you will!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is reading the 'Acts'?", "response": "Yevstrat. Yevstrat always reads them.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Father Fyodor, what am I to do now?", "response": "Do as you please; you are his father, not I. You ought to know best.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Write him a letter.", "response": "What am I to write to him?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can't write to him,", "response": "If you can't, who can?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How long the ferry-boat is in coming!", "response": "It is time it was here,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It is time it was here,", "response": "You are waiting for the ferry-boat, too?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Won't you be in church, then?", "response": "I can't; . . . I have to work the ferry. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can't; . . . I have to work the ferry. . . .", "response": "But won't they relieve you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you a monk?", "response": "Yes . . . that is, I am a lay-brother.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "When we have the money, . . .", "response": "You have some funds at your disposal already?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You shouldn't burn a candle for nothing, Uncle Matvey.", "response": "It's my candle,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Sister,", "response": "Who eats oil on a day like this?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Brother, calm yourself! The pride of hell has confounded you!", "response": "Hold your tongue!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Lying there in the kitchen.", "response": "You ought to take him somewhere. . . . Why put it off?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you a dissenter?", "response": "I can't tell,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am going to-morrow evening.", "response": "But I am staying another fortnight.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But I am staying another fortnight.", "response": "But I thought it was not the rule to stay for so long here?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean?", "response": "I am a Jew baptized. . . . Only lately I have embraced orthodoxy.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "Why yes?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am leaving here in a fortnight,", "response": "Are you going on foot?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you want to go back?", "response": "Yes, . . . yes, . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Whose sheep are these?", "response": "Varlamov's,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Did Varlamov come this way yesterday or not?", "response": "He did not; his clerk came. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He did not; his clerk came. . . .", "response": "Drive on!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A fine windmill Boltva has put up for his son,", "response": "And how is it we don't see his farm?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And how is it we don't see his farm?", "response": "It is that way, beyond the creek.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The psalms can wait.", "response": "Ivan Ivanitch, that is my rule every day. . . . I can't . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ivan Ivanitch, that is my rule every day. . . . I can't . . .", "response": "God will overlook it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He is the son of my sister, Olga Ivanovna,", "response": "And where is he going?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And where is he going?", "response": "To school. We are taking him to a high school.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are you going, dearie?", "response": "To school,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To school,", "response": "And how many brothers and sisters have you got?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And how many brothers and sisters have you got?", "response": "I am the only one; there are no others.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ghaal-ghaal-ghaal-ghaal!", "response": "Too-too-too-too!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Has Varlamov been here to-day?", "response": "No, your Excellency,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, your Excellency,", "response": "If you see him to-morrow, ask him to come and see me for a minute.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Haven't you seen Varlamov, lads?", "response": "No, we haven't.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Sleep, sleep, sleep, . . .", "response": "Don't be unkind to him, you devils!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, you are awake, youngster! So you are the son of Ivan Ivanitch?", "response": "No; his nephew. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are you going?", "response": "To school,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's true,", "response": "I think of myself as a ruined man and nothing more.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is it you are talking to?", "response": "A darling fox, . . . lying on her back, playing like a dog.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ha-ha-ha! Let us catch fish! Mates, let us catch fish.", "response": "To be sure,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And why don't you bathe?", "response": "Oh, I don't care for it, . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, I don't care for it, . . .", "response": "How is it your chin is swollen?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How much are these cakes?", "response": "Two for a farthing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Shall I put in some fat?", "response": "No need. The fish will make its own gravy,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ours is peasant fare,", "response": "Peasant fare is welcome, too, when one is hungry.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It is,", "response": "They say they did not find much money afterwards.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "They say they did not find much money afterwards.", "response": "No,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the fat ready?", "response": "Wait a little. . . . Directly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Someone is coming,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Someone is coming,", "response": "Where do you see him?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where do you see him?", "response": "Yo-on-der! There's something white. . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is he coming by the highroad?", "response": "No, over the open country. . . . He is coming this way.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Bread and salt, friends!", "response": "You are very welcome!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We keep bees and fatten pigs.", "response": "Do you live with your father or in a house of your own?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is that, Grandfather?", "response": "Varlamov.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's his name?", "response": "Yegory,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yegory, take this,", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "A mat. There will be rain, so cover yourself up.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Grandfather, I am cold,", "response": "Go to sleep, my child, go to sleep,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I . . . don't want any,", "response": "Are you feeling chilly?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Beat him, beat him!", "response": "He is delirious,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He is delirious,", "response": "It's a nuisance!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "God has sent us blessings--well, how are you?", "response": "Quite well now,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, Toskunov. . . .", "response": "Excuse me, there's no one called Toskunov. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes! But what do you want with her?", "response": "Perhaps you are Nastasya Petrovna?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Perhaps you are Nastasya Petrovna?", "response": "Well, yes, I am!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But it's your duty to.", "response": "Why is it my duty?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is there any one in the hospital?", "response": "No one, Your Excellency.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No one, Your Excellency.", "response": "Eh?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Eh?", "response": "No one, Your Excellency.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No one, Your Excellency.", "response": "Very well, run along. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, I only ask in case the doctor should be vexed.", "response": "Well, ask the doctor, then; I'm not a doctor.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ivan Andreitch!", "response": "I'm here,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm here,", "response": "Papers.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The same thing every day. Why not have cabbage soup?", "response": "There are no cabbages.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, how do you feel to-day?", "response": "I am all right to-day. There is nothing but a little weakness.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-morning,", "response": "I've been catching sea-gudgeon in the harbour.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is drowning a man a good action?", "response": "Laevsky? Yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why?", "response": "I'm a man with ties and a family.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you know your theology well?", "response": "No, rather badly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Whatever one talks to you about, you always bring it round to . . .", "response": "What do I bring it round to?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-evening,", "response": "Good-evening.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-evening.", "response": "Yes!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Make haste, my friends,", "response": "You oughtn't to give ladies wine,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's there? What the devil?", "response": "It is I, Alexandr Daviditch; excuse me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Wait a bit. . . . What are you talking about exactly?", "response": "Light a candle.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's time to sleep, brother,", "response": "Yes, yes. . . . Excuse me; I'll go directly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Alexandr Daviditch,", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Let me stay the night with you, my dear fellow!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let me stay the night with you, my dear fellow!", "response": "Certainly. . . . Why not?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I haven't thought of it,", "response": "That's impossible, my dear. You have thought of it, you have.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why?", "response": "It's impossible. Oh, if only you knew!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am going away,", "response": "Where?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where?", "response": "To Russia.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To Russia.", "response": "But how will you live there? Why, you have nothing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But how will you live there? Why, you have nothing.", "response": "I will do translation, or . . . or I will open a library . . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Then you'll get it by Saturday? Yes?", "response": "I'll try.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, I suppose so.", "response": "Is poison given it to protect it from its enemies?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is poison given it to protect it from its enemies?", "response": "Yes, to protect it and enable it to attack.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Will you give me the money or not? I ask you!", "response": "Tell me openly: what does he want money for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Tell me openly: what does he want money for?", "response": "It's not a secret; he wants to go to Petersburg on Saturday.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Very fine, too. You can kiss him if you like.", "response": "Give me the hundred roubles, then,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Give me the hundred roubles, then,", "response": "I won't.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A layman cannot judge of bishops.", "response": "Why so, deacon? A bishop is a man just the same as you or I.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you talked to him?", "response": "Not yet.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it? What is it? For God's sake, tell me.", "response": "Can Kirilin have written him something?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Can Kirilin have written him something?", "response": "It's nothing,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Only not in my home,", "response": "Come to Muridov's. That's better.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Come to Muridov's. That's better.", "response": "Where's that?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where's that?", "response": "Near the old wall.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's there?", "response": "Is Nadyezhda Fyodorovna at home?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is Nadyezhda Fyodorovna at home?", "response": "No, she has not come in yet.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-morning,", "response": "Is Alexandr Daviditch at home?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is Alexandr Daviditch at home?", "response": "Yes, in the kitchen.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What friends? Samoylenko, I suppose?", "response": "Yes, he too.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is it?", "response": "He asked me not to tell you his name.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He asked me not to tell you his name.", "response": "Tell him I'm busy; to-morrow, if he likes. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What a bore this is!", "response": "One minute, one minute . . . it's near.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's Muridov's, isn't it?", "response": "Yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So love consists in the strong overcoming the weak.", "response": "Undoubtedly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "My orders don't allow it, or else I should come.", "response": "What do you mean by 'orders'?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you mean by 'orders'?", "response": "I have been consecrated. I am in a state of grace.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The fortress of St. Peter and St. Paul?", "response": "No, in a military fortress, I believe.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, in a military fortress, I believe.", "response": "Though this fine gentleman ought to have a lesson!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I only hope the weather won't interfere with us to-morrow!", "response": "Very likely it will! Please God it may!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Very likely it will! Please God it may!", "response": "Good-night!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-night!", "response": "What about the night? What do you say?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it you? Is the storm over?", "response": "Yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How do you know all about it?", "response": "Well, there you are! I stayed at home, but I know all about it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Go in and say good-bye to him.", "response": "No, that wouldn't do.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, that wouldn't do.", "response": "Why? God knows, perhaps you'll never see him again.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No, no one knows the truth,", "response": "Well, good-bye. . . . God give you all happiness.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It has gone, Your Excellency.", "response": "And the Customs-house boat?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And the Customs-house boat?", "response": "That's gone, too.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's gone, too.", "response": "Why didn't you let us know,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Volodya,", "response": "Non-resistance to evil!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Non-resistance to evil!", "response": "Yes. What do you understand by it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what is the sum owing?", "response": "Two thousand three hundred.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's quite natural; he's not my brother, but my cousin.", "response": "Ah, to be sure! So you must have the money to-day? Why to-day?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, to be sure! So you must have the money to-day? Why to-day?", "response": "My furlough is over in a few days.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "H'm! . . . How do you wish me to take all this?", "response": "As you choose. Sit down and have lunch!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "As you choose. Sit down and have lunch!", "response": "But . . . it's dishonest!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you joking?", "response": "How the devil could I be joking? It's no joking matter!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Close the door. Well . . . she is a fe-e-male, I beg to inform you!", "response": "Did you get the IOUs?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Engaged! A lieutenant!", "response": "Married!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it? What is it?", "response": "This has come . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where were you caught in the rain?", "response": "Not far off, quite close to the house.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Seventy-five thousand.", "response": "It's rather a lot. But if we were to negotiate with her?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where were you serving?", "response": "At Berdyansk.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "At Berdyansk.", "response": "And where are you going now? Home?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And where are you going now? Home?", "response": "No,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No,", "response": "But where were you born and brought up?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Then your father is dead?", "response": "I don't know. I am illegitimate.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Will this do?", "response": "It's all the same,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Certainly, Your Excellency. . . . Quite so. I understand.", "response": "Has Your Excellency come for a long stay?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "Bravo! You're a fairy, not a woman! Give us three bottles!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Well, then, give us some! Bring it here, damn it!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, then, give us some! Bring it here, damn it!", "response": "How much do you want?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What . . . is it?", "response": "Give me . . . give me four pennyworth of peppermint lozenges.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who told you that?", "response": "They were reading it in the paper, in Ivan Ionov's tavern.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The young lady!", "response": "Swinish crow!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-morning,", "response": "And we thank you most feelingly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, we can go this way as well. It's not deep enough to matter.", "response": "Mind you don't drown the horse.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mind you don't drown the horse.", "response": "What?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Because it is dull.", "response": "Treat me to some Lafitte. Then it won't be dull.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What time do you get to sleep?", "response": "At six o'clock.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "At six o'clock.", "response": "And what time do you get up?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what time do you get up?", "response": "Sometimes at two and sometimes at three.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Sometimes at two and sometimes at three.", "response": "And what do you do when you get up?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what do you do when you get up?", "response": "We have coffee, and at six o'clock we have dinner.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We have coffee, and at six o'clock we have dinner.", "response": "And what do you have for dinner?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let us go away!", "response": "Wait a little; let me finish.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How did he win her heart?", "response": "By spending fifty roubles on underclothes for her. What next!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I say, I am going home!", "response": "What for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, is it?...", "response": "What province do you come from?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What province do you come from?", "response": "I? From a distance.... From Tchernigov.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I? From a distance.... From Tchernigov.", "response": "A fine province. It's nice there.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A fine province. It's nice there.", "response": "Any place seems nice when one is not in it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you dull here?", "response": "Of course I am dull.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course I am dull.", "response": "Why don't you go away from here if you are dull?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why don't you go away from here if you are dull?", "response": "Where should I go to? Go begging or what?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where should I go to? Go begging or what?", "response": "Begging would be easier than living here.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Begging would be easier than living here.", "response": "How do you know that? Have you begged?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Wherever you like, only for God's sake, make haste!", "response": "Don't excite yourself. You must try and control yourself.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You are a mental doctor, aren't you?", "response": "Yes, a mental doctor.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Strike me dead, it's the truth!...", "response": "It's about as true as that a louse coughs.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's about as true as that a louse coughs.", "response": "He-he!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He-he!...", "response": "Cabman, are you married?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What time will it be, friend?", "response": "Going on for ten.... Why have you stopped here? Drive on!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Want a drink?", "response": "Seems so.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you drop the bottle?", "response": "Yes. But what of that?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What visitor?", "response": "Aunt Natalya Petrovna has just come by the train.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Aunt Natalya Petrovna has just come by the train.", "response": "What Natalya Petrovna?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, what have you to tell me?", "response": "Nothing,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good! good!", "response": "What is good?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's that? Who's there?", "response": "It's the Tatar crying.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's the Tatar crying.", "response": "I say.... He's a queer one!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I say.... He's a queer one!", "response": "He'll get u-used to it!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And how do you make that out?", "response": "Well, there it is.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We'll have a drink, though,", "response": "It seems a little early for drinking.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It seems a little early for drinking.", "response": "No, you must let me treat you to a glass in a friendly way.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are these your vans of cattle?", "response": "Yes. Why?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't you dare teach your father.", "response": "Fine goings on!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What number is this?", "response": "Number eighteen.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who are you?", "response": "Conshtable,...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And where are the witnesses?", "response": "They must have gone to tea, your honor.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What were you accused of?", "response": "Of fraud.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Of fraud.", "response": "How do you mean?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what wages do you get?", "response": "Eighty-four roubles a year.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Eighty-four roubles a year.", "response": "I'll bet you get other little sums coming in. You do, don't you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's there?", "response": "The conshtable!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The conshtable!", "response": "What do you want here?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what time is it now?", "response": "A quarter past ten.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You've got off the road, eh?", "response": "It's all ri-ight....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For the rest of the soul of the servant of God, the harlot Mariya.", "response": "Yes, certainly I wrote it,...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How dared you?", "response": "Wha... what?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You can't pray for such as him,", "response": "Why not?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why not?", "response": "It's a sin.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Grandfather, I am frightened!", "response": "Come, go to sleep, go to sleep!...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Come, go to sleep, go to sleep!...", "response": "I tell you I am frightened!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I tell you I am frightened!", "response": "What are you frightened of? What a baby!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He's howling!", "response": "Who is howling?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is howling?", "response": "I am frightened, grandfather, do you hear?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Have we got to Lukovo?", "response": "Yes. Hold the reins!...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Pashka!", "response": "Well?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "Pashka, what's that gleaming on the belfry?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you see it?", "response": "See whom? What?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "See whom? What?", "response": "Why, a truck ran by.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is that your daughter, Avert Nazaritch?", "response": "Yes, she is my daughter,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, she is my daughter,", "response": "A fine young lady,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Kuzma Lebyodkin,", "response": "Send for him, the fool!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For money.", "response": "What money? Be off! Come on Saturday! Boy, give him a cuff!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what is your occupation, sir?", "response": "I make Bengal lights and fireworks. I am a pyrotechnician.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Andrey Stanislavovitch. Yes....", "response": "Merci,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Sobol,", "response": "Two,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Two,", "response": "And how many deaths are there every year in each hospital?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And how many deaths are there every year in each hospital?", "response": "Pavel Andreitch, I want to speak to you,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You will go upstairs to your own rooms this minute,", "response": "You are ill-bred,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir, they've gone.", "response": "And why were they shouting hurrah?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't understand what you want.", "response": "Show me how much you have collected and how much you have spent.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Show me how much you have collected and how much you have spent.", "response": "I have no secrets. Any one may see. Look.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So I am going away, Natalie,", "response": "Yes... yes.... Merci....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How much do you want?", "response": "The fare to Moscow is eleven roubles forty-two kopecks....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let him take my old ones; they are still quite good.", "response": "He must have trousers, anyway; he is a disgrace to look at.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How you have changed to me!", "response": "Well, a good thing too!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Going how? Astride on a broomstick?", "response": "Today is Thursday, so the steamer will be here at half-past nine.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Little mother!", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What time is it?", "response": "About three.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "About three.", "response": "Well, what is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, what is it?", "response": "What, indeed!... I've come to tell you he is passing....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "However, as you think best. And so read a little more and come again.", "response": "When?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "When?", "response": "When you like. Tomorrow if you like.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In that case, good-bye... I beg your pardon.", "response": "Good-bye, my friend. Good luck to you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do the students fight at the University?", "response": "They do, dear.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "They do, dear.", "response": "And do you make them go down on their knees?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And do you make them go down on their knees?", "response": "Yes, I do.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "I say you ought to occupy yourself in some way.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You ought to get married,", "response": "There is no one to marry. There's no reason to, either.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There is no one to marry. There's no reason to, either.", "response": "You can't live like this.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's ugly, Katya.", "response": "What is ugly?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is ugly?", "response": "Why, what you have just said.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Things are in a bad way with me, my dear--very bad....", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I will,", "response": "Bene! In that case have up another little bottle.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes; I am not very well.", "response": "And you are not doing anything for it...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is everything going well?", "response": "Your Excellency! So help me God!...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Katya, what will you live on when you have spent your father's money?", "response": "Then we shall see,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Nikolay Stepanovitch, I am a negative phenomenon! Yes?", "response": "Yes,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "H'm! what am I to do?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You are not asleep, Nikolay Stepanovitch?", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing.... I can't sleep.", "response": "I had a feeling that there was something wrong, but that is nonsense.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Take my money from me!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Take my money from me!", "response": "Come! what an idea! What do I want with your money?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Go home to bed,", "response": "So you don't consider me your friend?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So you don't consider me your friend?", "response": "I don't say that. But your money would be no use to me now.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is there?", "response": "A telegram.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What does she want?", "response": "Gnekker was secretly married to Liza yesterday. Return.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where?", "response": "To the Crimea... that is, to the Caucasus.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To the Crimea... that is, to the Caucasus.", "response": "Oh! For long?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh! For long?", "response": "I don't know.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And so, brother, you've never married!", "response": "No; I've not married.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No; I've not married.", "response": "Why not?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I... I won't allow it!", "response": "What, what's the matter?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What, what's the matter?", "response": "I won't allow it!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's just how it is,", "response": "How many more of them there will be!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, it is,", "response": "No; I took the interest on Tuesday.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No; I took the interest on Tuesday.", "response": "What is the number?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is the number?", "response": "Series 9,499, number 26.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Series 9,499, number 26.", "response": "All right... we will look... 9,499 and 26.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, yes... it really is there!", "response": "And the number of the ticket?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Nothing.... I fancy someone's coming,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who are you?", "response": "The post,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What an infliction it is, this weather!", "response": "H'm, yes.... Who may you be?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's that for?", "response": "To keep the light out of his eyes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To keep the light out of his eyes.", "response": "Then put out the light!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I say, you are...", "response": "You'd better stay... have some tea.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Kuzka, come to bed,", "response": "Yes, it's time,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, it's time,", "response": "Folks will go their own way, and that's what comes of it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Doesn't remember his mother, I suppose,", "response": "How could he remember?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Varvara, is that you?", "response": "And if it were?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I have just been with the priest's son.", "response": "Nonsense!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Nonsense!", "response": "I have!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I have!", "response": "It's a sin!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's a sin!", "response": "Well, let it be.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I'd make away with my Alyoshka and never regret it.", "response": "You talk nonsense; God forgive you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm afraid... God would chastise us.", "response": "Well, let Him....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Semyon Glazov.", "response": "Come, sign the receipt.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "What time does the sun rise now?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What time does the sun rise now?", "response": "Between five and six,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you been going with the post for long?", "response": "Eleven years.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Eleven years.", "response": "Oho; every day?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oho; every day?", "response": "Yes, every day. I take this post and drive back again at once. Why?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What next; the bridge is a government business.", "response": "We don't want it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We don't want it.", "response": "Your opinion is not asked. What is it to you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where?", "response": "To Moscow.... Let us go, mamma.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You are an orthodox Christian, aren't you?", "response": "Yes,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "H'm... then you've been christened?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, what are you called, then?", "response": "Call me what you like, good man.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But people have grown better,", "response": "In what way better?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In what way better?", "response": "Cleverer.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you have an eclipse or not?", "response": "Yes, we had,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am going to the village. Good-bye, grandfather. What is your name?", "response": "Luka the Poor.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Luka the Poor.", "response": "Well, good-bye, Luka! Thank you for your good words. Damka, ici!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Your goings on with the women will lead to trouble, my boy,", "response": "Well, may be....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The women bring them,", "response": "What do they bring them to you for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do they bring them to you for?", "response": "Oh... from pity.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He won't find out.", "response": "But what if he does?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Has Agasha gone?", "response": "There she is,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "A Happy New Year to your Excellency!", "response": "Thank you, my good fellow; the same to you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what is there in that room?", "response": "The massage room, your Excellency.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I begin to guess.... Yes.... I understand it all perfectly now.", "response": "What do you understand, Pavel Ivanitch?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Were you an officer's servant?", "response": "Yes, an officer's servant.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Gusev, do you know how I took them in?", "response": "Took in whom, Pavel Ivanitch?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Gusev, did your commanding officer steal?", "response": "Who can tell, Pavel Ivanitch! We can't say, it didn't reach us.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "He is dead, they have just carried him up.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He is dead, they have just carried him up.", "response": "Oh, well,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is it you are talking about?", "response": "Pavel Ivanitch.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are we now?", "response": "I don't know. We must be in the ocean.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't know. We must be in the ocean.", "response": "There is no sight of land...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There is no sight of land...", "response": "No indeed! They say we shan't see it for seven days.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I did not know you; God bless you,", "response": "You'll be rich.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No doubt you have been at the reading of the Twelve Gospels?", "response": "Yes, I have,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Take me away, mamma darling!", "response": "Quiet there!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Aksinya,", "response": "Well?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why did you marry me into this family, mother?", "response": "One has to be married, daughter. It was not us who ordained it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It seems as though someone were coming along the road.", "response": "Sharik, be quiet!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-evening!", "response": "Your dog does not bite, grandfather?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Your dog does not bite, grandfather?", "response": "No, come along, he won't touch you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Your yoke's nowhere,", "response": "You are a regular Vavila.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you holy men?", "response": "No. We are from Firsanovo.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you going far?", "response": "To Ukleevo.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes!", "response": "Vavila, when anyone dies how long does his soul walk the earth?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How do you know?", "response": "For thirteen days there was a knocking in the stove.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Wouldn't flatter whom?", "response": "What?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I understand, Yegor Vlassitch.", "response": "You don't understand if you are going to cry....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, aren't you Panteley from Makarov's estate?", "response": "That's myself,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "From the Kovylyevsky fields.", "response": "That's a good way. Are you letting the land on the part-crop system?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I have heard of those treasures,", "response": "Yes...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, will you dig?", "response": "I will try my luck...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I will try my luck...", "response": "And, grandfather, what will you do with the treasure when you find it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Wha-at?", "response": "Was this all as Akinfov states?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Was this all as Akinfov states?", "response": "To be sure, it was.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To be sure, it was.", "response": "Very good; well, what were you unscrewing the nut for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Very good; well, what were you unscrewing the nut for?", "response": "Wha-at?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What did you want that nut for?", "response": "The nut? We make weights out of those nuts for our lines.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The nut? We make weights out of those nuts for our lines.", "response": "Who is 'we'?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is 'we'?", "response": "We, people.... The Klimovo peasants, that is.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What else for? It wasn't to play knuckle-bones with!", "response": "But you might have taken lead, a bullet... a nail of some sort....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Can I go?", "response": "No. I must take you under guard and send you to prison.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Puss, puss!", "response": "She can't hear,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "She can't hear,", "response": "How is that?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How is that?", "response": "Oh, she was beaten.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ma-arya!", "response": "Let her be.... It's a sin.... She is not a bad woman.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you see them?", "response": "I don't,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Will Granny burn?", "response": "She will, dearie.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And used you to do cutlets a la marechal?", "response": "No.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Bring three roubles, then you shall have it.", "response": "I can't do it!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The Zemstvo,", "response": "Of course it is the Zemstvo.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "My husband, . . . Nikolay Petrovitch Kolpakov.", "response": "N . . . no, madam. . . . I . . . I don't know any husband.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What a lot of mist!", "response": "Yes. Have you left anything behind?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes. Have you left anything behind?", "response": "No, I don't think so. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "I asked you just now. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I asked you just now. . . .", "response": "Excuse me, I did not hear what you were saying.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There is something I must say to you, Ivan Alexeyitch. . . .", "response": "I am listening.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I believe you live opposite?", "response": "Yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "Sit down.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Andrey Ivanitch,", "response": "Oh, all right!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you spend on yourself nothing but what you earn?", "response": "No.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How can one discern what doesn't exist?", "response": "We think so because we don't see it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you a vegetarian?", "response": "No, your Excellency, I eat meat.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Your father came to-day,", "response": "Where is he?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is he?", "response": "He has gone away. I would not see him.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Keep to the right!", "response": "You are like a sledge-driver,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am frightened,", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's not bad,", "response": "Yes, that dress would suit you beautifully,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He-e-elp!", "response": "Misail, do you hear?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He-e-elp!", "response": "Who's there?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's terrible to live in the country,", "response": "And what a long night it is. Oh dear, if only it were over!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And what a long night it is. Oh dear, if only it were over!", "response": "He-e-elp!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He-e-elp!", "response": "I'll go and stop them,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There's a falling star,", "response": "There are a great many in August.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Merci. Well, how are you getting on? It's a long time since we met.", "response": "Yes, a long time, not since Easter.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where's Sonya now?", "response": "No, she left in May, and is living now with Sasha's mother-in-law.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course, when you like.", "response": "Really? And she won't mind?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Really? And she won't mind?", "response": "Of course not, she has been trying to find you so as to see you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Very well.", "response": "Cabman, stop!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Mademoiselle Ilovaisky has come, . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "She'll be seventy in another year, Maxim Nikolaitch.", "response": "Well, the old woman has lived her life, it's time to say good-bye.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Go along! go along,", "response": "In that case put on leeches, anyway! Make us pray for you for ever.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That they used to wear a different uniform in my time.", "response": "Aha! . . . indeed, . . . Is it long since you left the high school?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Not much, I must own . . .", "response": "Have you read Turgenev?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you read Turgenev?", "response": "N-no. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "N-no. . . .", "response": "And Gogol?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And Gogol?", "response": "Gogol. H'm! . . . Gogol. . . . No, I haven't read him!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you miss him?", "response": "Of course.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What can I do for you?", "response": "I've got toothache,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I've got toothache,", "response": "Aha! . . . Which is the tooth? Where?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "At the bottom . . . on the right . . .", "response": "Hm! . . . Open your mouth.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Does it hurt?", "response": "Yes,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-day,", "response": "Hm! . . . and how about my fee?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Pleased to make your acquaintance, but why can't we shoot?", "response": "Such is the wish of the owner of this forest!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Does the forest belong to Nadyezhda Lvovna?", "response": "Yes, Nadyezhda Lvovna . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, Nadyezhda Lvovna . . .", "response": "Is she at home now?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I certainly saw you there. Isn't your name Vassilyev?", "response": "If it is, what of it? It makes it no better that you should know me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "If it is, what of it? It makes it no better that you should know me.", "response": "No, but I just asked you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How does it end?", "response": "How does it end? H'm. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do. A good thing too.", "response": "I will, too. I have humbled myself enough. And I will go.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I will, too. I have humbled myself enough. And I will go.", "response": "Oh, my God! Oh, do go, then! I shall be delighted!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, my God! Oh, do go, then! I shall be delighted!", "response": "Very well, we shall see.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Tell! tell Vanya?", "response": "Why, yes!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am sorry for him . . .", "response": "Sorry for whom?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Sorry for whom?", "response": "Va--Vanya. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What Mishutka?", "response": "My son.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is the matter?", "response": "Nothing. . . I only . . . I fancied. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Arrived? Your husband?", "response": "Why, yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, yes.", "response": "What for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, we are here too. . . .", "response": "How did you get here?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How did you get here?", "response": "Why, how did you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Since July.", "response": "Oh, and you, Liza, how are you? Quite well?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, and you, Liza, how are you? Quite well?", "response": "Quite well,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In what way is he unhappy?", "response": "To see you and not have the right to call you his!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To see you and not have the right to call you his!", "response": "Fool!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you laughing at?", "response": "There are women with him.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There are women with him.", "response": "What women?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We cannot, the money has been taken. . . .", "response": "Well, give it back again.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let us go home, Liza,", "response": "You go; I'll come directly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes. . . . I want to give him the socks for Misha. . . .", "response": "He will not come.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He will not come.", "response": "How do you know?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How do you know?", "response": "He has gone away. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you dream?", "response": "All sorts of things. . . .", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Does your head ache very badly?", "response": "Ve-ery. I keep dreaming.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But we ought to stand.", "response": "To be sure we ought--why not?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's early!", "response": "You are right there.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Christ is risen!", "response": "Truly He is risen,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Truly He is risen,", "response": "Where are you going?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are you going?", "response": "Home on leave.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Home on leave.", "response": "Why are you sitting here, then?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why are you sitting here, then?", "response": "Why . . . I have fallen ill . . . I haven't the strength to go on.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why . . . I have fallen ill . . . I haven't the strength to go on.", "response": "What is wrong?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is wrong?", "response": "I ache all over.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you come from church?", "response": "Yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, have you seen the Cossack?", "response": "I can't find him anywhere, he must have ridden on.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can't find him anywhere, he must have ridden on.", "response": "H'm . . . a queer business.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The Cossack wasn't drunk!", "response": "He was drunk!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He was drunk!", "response": "Well, you are a fool then!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And the same to you, Kapiton Petrovitch!", "response": "Come to my seat! It's cool here!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't excite yourself, it is bad for you.", "response": "But upon my word, it is enough to try the patience of a stone!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, what now?", "response": "Nothing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing.", "response": "How, nothing?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How, nothing?", "response": "Why, just nothing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, just nothing.", "response": "H'm. . . . And which subject is the hardest?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "H'm. . . . And which subject is the hardest?", "response": "That's according.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's according.", "response": "I see--er . . . What is the Latin for tree?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I see--er . . . What is the Latin for tree?", "response": "Arbor.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "She is all right, thank you.", "response": "Ah. . . . Well, run along.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well? Have you inquired?", "response": "I've inquired, but he wouldn't speak to me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I've inquired, but he wouldn't speak to me.", "response": "You give him three roubles,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You give him three roubles,", "response": "I've given him two already.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I've given him two already.", "response": "Give him another.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You are getting no sleep, poor boy!", "response": "As though I could sleep!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Doctor, may I have coffee to-day?", "response": "You may.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You may.", "response": "And may I get up?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And may I get up?", "response": "You might, perhaps, but . . . you had better lie in bed another day.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is he going?", "response": "To Paris or to London, I believe.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To Paris or to London, I believe.", "response": "H'm. . . . Then he is a big-wig, I suppose?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "H'm. . . . Then he is a big-wig, I suppose?", "response": "The devil only knows.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What a pity; I shall have to go into the water.", "response": "Oh, chuck it!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To-to-li-to-tom . . . Do-mi-sol-do!", "response": "Adagio, adagio. . . . Once more.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you know what,", "response": "Well?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "Let us . . . slide down again.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can write you a poem, too, if you like.", "response": "What can you write about?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Pardon, your Excellency, I spattered you accidentally. . . .", "response": "Never mind, never mind.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Never mind, never mind.", "response": "For goodness sake excuse me, I . . . I did not mean to.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For goodness sake excuse me, I . . . I did not mean to.", "response": "Oh, please, sit down! let me listen!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "Be off!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To sister Varya.", "response": "Hm . . . it's a long letter! I'm so bored--let me read it!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Hm . . . it's a long letter! I'm so bored--let me read it!", "response": "Here, you may read it, but there's nothing interesting in it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is wanted then? Landscapes?", "response": "Not landscapes either. Nothing is wanted there.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It is I.", "response": "Oh! excuse me. I can't come out just now. I am teaching Masha.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh! excuse me. I can't come out just now. I am teaching Masha.", "response": "Is Ekaterina Pavlovna in the garden?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am stationed there.", "response": "Ha! Are you married?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ha! Are you married?", "response": "No. I live with my aunt and sister.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the post ready?", "response": "Ready.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the post ready?", "response": "Ready,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, aunty!", "response": "Typhus.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Typhus.", "response": "I say! And now I am well, quite well! Where is Katy?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Delicious,", "response": "You've had enough,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good! Good!", "response": "What is good?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is that? Who is there?", "response": "It's the Tartar crying.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's the Tartar crying.", "response": "Oh! he's a queer fish.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "About five days.", "response": "And I am just dragging through my second week.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There is dew on the grass,", "response": "Yes. It is time to go home.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Dimitri Dimitrich!", "response": "Yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "You were right. The sturgeon was tainted.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm beginning to understand.... Yes.... Now I understand.", "response": "What do you understand, Pavel Ivanich?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You were an orderly?", "response": "That's it. An orderly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And why did you go for the four Chinamen?", "response": "For no reason. They came into the yard and I went for them.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Goussiev, do you know how I swindled them?", "response": "Who, Pavel Ivanich?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Goussiev, did your commander steal?", "response": "How do I know, Pavel Ivanich? The likes of us don't hear of it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?", "response": "He's dead. He has just been taken up-stairs.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He's dead. He has just been taken up-stairs.", "response": "Oh, well,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who?", "response": "Pavel Ivanich.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You won't live much longer, Goussiev. You'll never see Russia.", "response": "Did the doctor or the nurse tell you that?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are we now?", "response": "I don't know. Must be the ocean.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't know. Must be the ocean.", "response": "There's no land in sight.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There's no land in sight.", "response": "Why, they say we shan't see land for another seven days.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you any good with the telegraph?", "response": "Yes. I have been in the telegraph service.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Andrey Ivanich,", "response": "What! Why?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There will probably be rain,", "response": "It is sure to rain,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It is sure to rain,", "response": "But the clouds aren't rain-clouds. Perhaps it won't rain.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But the clouds aren't rain-clouds. Perhaps it won't rain.", "response": "No, sir. It won't rain. It won't rain, sure.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you only spend what you earn on yourself?", "response": "Yes.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it possible to find that which does not exist?", "response": "It doesn't exist because we don't see it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Your father came here to-day,", "response": "Where is he?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is he?", "response": "He has gone. I did not receive him.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Keep to the right!", "response": "You are like a coachman!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am afraid....", "response": "What's the matter with you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "That's not bad,", "response": "Yes, it would suit you very well,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mur-der!", "response": "Who is there?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mur-der!", "response": "I'll go and part them,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I'll go and part them,", "response": "No. Let them kill each other,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Fifteen! Done!", "response": "Agreed. You stake two millions, I my freedom,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, do as you please. Read a little and come again.", "response": "When?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "When?", "response": "Whenever you like. To-morrow, even.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In that case, good-bye.... Forgive me!", "response": "Good-bye, my friend.... Good-bye!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do the students fight at the University?", "response": "They do, my dear.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "They do, my dear.", "response": "You make them go down on their knees?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You make them go down on their knees?", "response": "I do.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's not necessary, Katy.", "response": "I can't understand why your family does nothing. They're a nice lot.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah?", "response": "You'd far better be doing something, I say.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You'd far better be doing something, I say.", "response": "What?... A woman can be either a simple worker or an actress.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What?... A woman can be either a simple worker or an actress.", "response": "Well, then--if you can't become a worker, be an actress.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You had better marry,", "response": "There's no one to marry: and no use if I did.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There's no one to marry: and no use if I did.", "response": "You can't go on living like this.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "This isn't right, Katy.", "response": "What isn't right?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What isn't right?", "response": "What you said just now.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's a bad business, my dear,", "response": "What is the matter?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You have my leave,", "response": "Bene. In that case, order another bottle, please.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, a little.", "response": "And he will not look after himself,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is everything all right over there?", "response": "Your Excellency! I swear to God....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Katy, what will you live on when you've spent all your father's money?", "response": "We'll see, then,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm a negative phenomenon, aren't I?", "response": "Yes,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes,", "response": "H'm ... what's to be done then?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's philosophy got to do with it?", "response": "A great deal. If a man philosophises, it means he doesn't understand.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You're not asleep, Nicolai Stiepanovich?", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "For God's sake go down to Liza. Something is wrong with her.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Take my money.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Take my money.", "response": "What next? What's the good of your money to me?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes? You will take it?", "response": "No, my dear, I won't take it....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Go home to sleep,", "response": "It means, you don't consider me your friend?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It means, you don't consider me your friend?", "response": "I don't say that. But your money is no good to me.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who's there?", "response": "A telegram.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Katy, let's have breakfast,", "response": "No, thank you,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't like Kharkov,", "response": "Yes ... ugly.... I'm not here for long.... On my way. I leave to-day.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes ... ugly.... I'm not here for long.... On my way. I leave to-day.", "response": "For where?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For where?", "response": "For the Crimea ... I mean, the Caucasus.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For the Crimea ... I mean, the Caucasus.", "response": "So. For long?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "So. For long?", "response": "I don't know.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Because it is boring.", "response": "Stand me a Ch\u00e2teau Lafitte, then you won't be bored.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What time do you go to bed as a rule?", "response": "Six.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Six.", "response": "When do you get up?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "When do you get up?", "response": "Sometimes two, sometimes three.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Sometimes two, sometimes three.", "response": "And after you get up what do you do?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And after you get up what do you do?", "response": "We drink coffee. We have dinner at seven.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "We drink coffee. We have dinner at seven.", "response": "And what do you have for dinner?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let's get out of here,", "response": "Wait. Let's finish it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How did he conquer her heart?", "response": "He bought her fifty roubles'-worth of underclothes--Lord knows what!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I can wait for you in the street. My God, it's disgusting here.", "response": "Please, please.... You just look on, see, just look on.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Please, please.... You just look on, see, just look on.", "response": "One should look at things objectively,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's all right,", "response": "Where do you come from?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where do you come from?", "response": "I? A long way. From Tchernigov.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I? A long way. From Tchernigov.", "response": "It's a nice part.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's a nice part.", "response": "It always is, where you don't happen to be.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you feel lonely here?", "response": "Of course I'm lonely.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course I'm lonely.", "response": "Why don't you go away from here, if you're lonely?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why don't you go away from here, if you're lonely?", "response": "Where shall I go to? Start begging, eh?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where shall I go to? Start begging, eh?", "response": "It's easier to beg than to live here.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's easier to beg than to live here.", "response": "Where did you get that idea? Have you been a beggar?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's a fit you've got. But never mind. Come to the doctor, at once.", "response": "Anywhere you like, but quickly, for God's sake!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Anywhere you like, but quickly, for God's sake!", "response": "Don't be agitated. You must struggle with yourself.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you a psychiatrist?", "response": "Yes-s, a psychiatrist.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Don't be cross. Let's be friends,", "response": "Agreed! Here is my hand.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "Let's go away from here!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Let's go away from here!", "response": "How--where to? It's still too early to go to town.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How--where to? It's still too early to go to town.", "response": "No. Travel or something like that.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Andrey,", "response": "Yes.... I've told you already. You go alone.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Who with?", "response": "It must be all the same for you, who with,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the doctor in?", "response": "I'm at home,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How shall I put it?... They used to be much better before.", "response": "How?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "How do you know? Do you see your father?", "response": "I? Mm ... no ... I ...", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you see your father?", "response": "No ... no!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And you won't tell Mother?", "response": "What next.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What next.", "response": "On your word of honour.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "On your word of honour.", "response": "My word of honour.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "My word of honour.", "response": "Swear an oath.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Swear an oath.", "response": "What a nuisance you are! What do you take me for?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "He doesn't say anything in particular.", "response": "What does he say, for instance?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What does he say, for instance?", "response": "You won't be offended?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Does he say those very words: that I ruined her?", "response": "Yes. Don't be offended, Nicolai Ilyich!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What's the matter?", "response": "To ... oth ache....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To ... oth ache....", "response": "Ah ... which tooth ... where?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "At the bottom ... to the right,", "response": "H'm ... open your mouth.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Good-bye ...", "response": "H'm! And who's to pay me for the work?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Will this do?", "response": "It's all the same.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "It's all the same.", "response": "In that case let us begin. Let us start from the title, M\u00e9moires.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "In that case let us begin. Let us start from the title, M\u00e9moires.", "response": "Reminiscences....", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You mean Ivan Nicolaich?", "response": "Yes.... Is he alive? dead?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "And you ... did you give it her?", "response": "I remember I gave her ten roubles.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is your pleasure, madam?", "response": "Nikolay Timofeitch always takes my order,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Gimp--for what purpose?", "response": "For a bodice trimming--to trim a whole dress, in fact.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "For a bodice trimming--to trim a whole dress, in fact.", "response": "Certainly.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What kind would you like?", "response": "The best, something fashionable.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What kind?", "response": "It's for a shopkeeper's wife, so give me something rather striking.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, with pleasure,", "response": "The things I've had to put up with there,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Very.", "response": "Well, thank God for that.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "The Lord save you,", "response": "Mind you come, Olga.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mind you come, Olga.", "response": "I will, I will.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Volodya!", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Nothing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "When you like.", "response": "I shall only go for a month.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I cannot marry.", "response": "Why not?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is necessary? Landscapes?", "response": "Landscapes are not, either. Nothing is.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, well, I don't go to sleep--that's all. I lie and think.", "response": "What do you think about, dear?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I am rather hungry,", "response": "Well, that can easily be managed.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Why has this happened?", "response": "If only you knew how miserable I am!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You're happy, at any rate?", "response": "No.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "No.", "response": "Does she love you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you love her?", "response": "Desperately.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Mother, you mustn't!", "response": "Run to the kitchen; let them go for father. I am very ill indeed.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Abel and Canel,", "response": "Cain and Abel,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Well,", "response": "She knows about the Flood,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Madam!", "response": "What is it?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "A telegram for you!", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah?", "response": "I say, one can't see a thing. Where are you?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "What put that into your head?", "response": "I don't know. I love Moscow.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are you going now?", "response": "To Yartsev's.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "To Yartsev's.", "response": "I'll come with you.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I'll come with you.", "response": "But you'll prevent him from writing.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But you'll prevent him from writing.", "response": "No, I assure you I won't,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "You love life, Gavrilitch?", "response": "Yes, I love it.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "Tell me, please: how much longer is this going on?", "response": "This? What?", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "But you don't say what Europe has to be saved from,", "response": "That's intelligible of itself.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "I want to publish it in pamphlet form.", "response": "That's your affair.", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "University men are not suitable for our business.", "response": "That's not true,", "book": "57333", "split": "train", "quality": "heuristic"}
+{"prompt": "There's no need. Don't bring them. They are illegitimate.", "response": "Why are they illegitimate? Why, their father and mother were married.", "book": "57333", "split": "train", "quality": "heuristic"}

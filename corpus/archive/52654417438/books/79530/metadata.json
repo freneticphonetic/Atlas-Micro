@@ -1,0 +1,15 @@
+{
+  "id": "79530",
+  "title": "The prophetic marriage",
+  "authors": "Deeping, Warwick, 1877-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79530.rdf",
+  "rights_sha256": "b86a87dd44e2c8bdef502377c1be209c59f0a25d252c05788192c0509bb5fa53",
+  "url": "https://www.gutenberg.org/cache/epub/79530/pg79530.txt",
+  "sha256": "923e9951f26b4c5e0db4504293241a1807541dd4ce800d7a553a75b8cbda362f",
+  "words": 114614,
+  "dialogue_pairs": 639,
+  "split": "train"
+}

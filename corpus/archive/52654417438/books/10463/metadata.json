@@ -1,0 +1,15 @@
+{
+  "id": "10463",
+  "title": "The Little House in the Fairy Wood",
+  "authors": "Eliot, Ethel Cook, 1890-1972",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10463.rdf",
+  "rights_sha256": "ae69a12d415e2ece2ad1b929650f49d3b1965ed51f5096a0eca3eb7bee36e5f0",
+  "url": "https://www.gutenberg.org/cache/epub/10463/pg10463.txt",
+  "sha256": "ec0a80852873d95c6b1896edb0e64630b445e2e467288f6e44b72686ad9cf92a",
+  "words": 34460,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

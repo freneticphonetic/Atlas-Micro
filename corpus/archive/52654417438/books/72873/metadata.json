@@ -1,0 +1,15 @@
+{
+  "id": "72873",
+  "title": "Gloria",
+  "authors": "Turner, George Frederic, 1876-; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72873.rdf",
+  "rights_sha256": "fff98505d457e4932cdc553de7f3387a44cee3579c735f89232d696e658ce359",
+  "url": "https://www.gutenberg.org/cache/epub/72873/pg72873.txt",
+  "sha256": "f36a1487d41b050c30f83297d7e5d87950424e0db3a1fe0cad7211282825798d",
+  "words": 83392,
+  "dialogue_pairs": 138,
+  "split": "train"
+}

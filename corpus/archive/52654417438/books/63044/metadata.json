@@ -1,0 +1,15 @@
+{
+  "id": "63044",
+  "title": "A Girl of the Plains Country",
+  "authors": "MacGowan, Alice, 1858-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63044.rdf",
+  "rights_sha256": "d978038fb9f780de2b594e0a02ed9219873a09a3877c9be974105b1e9719dc86",
+  "url": "https://www.gutenberg.org/cache/epub/63044/pg63044.txt",
+  "sha256": "68ea2af69702b3729faf203e0602d1fa72f2dd8c562cd382785c31943575a1ef",
+  "words": 96501,
+  "dialogue_pairs": 46,
+  "split": "train"
+}

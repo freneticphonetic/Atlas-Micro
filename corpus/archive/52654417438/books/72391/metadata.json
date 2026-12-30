@@ -1,0 +1,15 @@
+{
+  "id": "72391",
+  "title": "Star chamber",
+  "authors": "Fyfe, H. B. (Horace Bowne), 1918-1997; Summers, Leo, 1925-1985 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72391.rdf",
+  "rights_sha256": "f7120e177226bffc5ae6acb086297b72364071222d0df077ce2e1b1cf7aa2ce1",
+  "url": "https://www.gutenberg.org/cache/epub/72391/pg72391.txt",
+  "sha256": "0cd9b83a0ffa546b8f46d70d8a58bff3872f36345f1a06cb11a5c6c1dc3981ad",
+  "words": 3235,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

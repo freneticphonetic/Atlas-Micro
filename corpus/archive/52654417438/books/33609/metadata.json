@@ -1,0 +1,15 @@
+{
+  "id": "33609",
+  "title": "Marguerite de Valois",
+  "authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33609.rdf",
+  "rights_sha256": "6324525aeb2352a435fd6d4cdc703f31e0725a46c97f90a102b32c1248cc1a5f",
+  "url": "https://www.gutenberg.org/cache/epub/33609/pg33609.txt",
+  "sha256": "3ad33c113124c2f71b641961ccf3ce7280cbb8eee6852641db13450b436b970d",
+  "words": 202166,
+  "dialogue_pairs": 1544,
+  "split": "train"
+}

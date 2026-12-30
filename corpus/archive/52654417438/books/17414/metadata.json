@@ -1,0 +1,15 @@
+{
+  "id": "17414",
+  "title": "The Blood Ship",
+  "authors": "Springer, Norman, 1888-1974",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17414.rdf",
+  "rights_sha256": "0c46ad70901caeb06c1fa2b46bc27be88470b73233909da8cdf6bb2daba4ebec",
+  "url": "https://www.gutenberg.org/cache/epub/17414/pg17414.txt",
+  "sha256": "4f7937d299e40b7ac053e2e6bebeb1b1702213c63aa79c481c755b97ddafbf2c",
+  "words": 72590,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

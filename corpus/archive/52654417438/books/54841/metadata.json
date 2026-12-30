@@ -1,0 +1,15 @@
+{
+  "id": "54841",
+  "title": "Brownlows: A Novel",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54841.rdf",
+  "rights_sha256": "017af25380c29159683514cfb78a4072634f76bca150460b5721a3ec182dfb96",
+  "url": "https://www.gutenberg.org/cache/epub/54841/pg54841.txt",
+  "sha256": "79b6487c01a9764b611c9c0f270f8af9735135f1e5af8de4a3feaaf0fc3ab7e7",
+  "words": 218350,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

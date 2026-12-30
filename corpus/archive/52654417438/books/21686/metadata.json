@@ -1,0 +1,15 @@
+{
+  "id": "21686",
+  "title": "The Works of Robert Louis Stevenson - Swanston Edition, Vol. 01",
+  "authors": "Stevenson, Robert Louis, 1850-1894; Lang, Andrew, 1844-1912 [Commentator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21686.rdf",
+  "rights_sha256": "d8269510d2660004106b9bc6ac3f0ff138a13494f697fd0151d668b976ac15b9",
+  "url": "https://www.gutenberg.org/cache/epub/21686/pg21686.txt",
+  "sha256": "47c488ad63623857c7ba871bf9db1d13c705314c9370487a7413c5d6404bcfee",
+  "words": 115627,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

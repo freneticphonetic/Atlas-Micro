@@ -1,0 +1,15 @@
+{
+  "id": "67582",
+  "title": "Jerry Todd and the Oak Island Treasure",
+  "authors": "Edwards, Leo, 1884-1944; Salg, Bert, 1881-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67582.rdf",
+  "rights_sha256": "e7c9d1c20a28be24c9607346b4c7021927b4f0d5f48e293459a64466fed40200",
+  "url": "https://www.gutenberg.org/cache/epub/67582/pg67582.txt",
+  "sha256": "f4ff51696327eb7ba4694b60e477add9b16ee50d66ad72467667cdba89bdcd8c",
+  "words": 47491,
+  "dialogue_pairs": 183,
+  "split": "train"
+}

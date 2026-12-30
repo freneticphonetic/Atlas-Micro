@@ -1,0 +1,15 @@
+{
+  "id": "25411",
+  "title": "The Seven Wives of Bluebeard\r\n1920",
+  "authors": "France, Anatole, 1844-1924; May, J. Lewis (James Lewis), 1873-1961 [Editor]; Miall, Bernard, 1876-1953 [Editor]; Stewart, D. B. [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25411.rdf",
+  "rights_sha256": "ed6362b5e0bcd4b9dff5a4d0ec2297a4e43f709a7187c22562c2784af41d7432",
+  "url": "https://www.gutenberg.org/cache/epub/25411/pg25411.txt",
+  "sha256": "1341478c962b98420b6001183b944011889b652da64450536c075956896ad993",
+  "words": 8060,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

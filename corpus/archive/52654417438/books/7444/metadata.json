@@ -1,0 +1,15 @@
+{
+  "id": "7444",
+  "title": "Psyche",
+  "authors": "Moli\u00e8re, 1622-1673; Wall, Charles Heron [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7444.rdf",
+  "rights_sha256": "ce2ed5b3ab7d8843f70f83d4a5ed6ab979157f55143b09432205a2beafb21e10",
+  "url": "https://www.gutenberg.org/cache/epub/7444/pg7444.txt",
+  "sha256": "6a661ac5a72ebb76283dd27e40868e4742382c5eb7f1c2c28dab27e25626d487",
+  "words": 16310,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

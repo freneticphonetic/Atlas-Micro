@@ -1,0 +1,15 @@
+{
+  "id": "68796",
+  "title": "The Blue Peter: Sea comedies",
+  "authors": "Roberts, Morley, 1857-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68796.rdf",
+  "rights_sha256": "48d77a7c74f42297927205d9feb338344e292f37d58cf3e75c3ee8cf3a959dbb",
+  "url": "https://www.gutenberg.org/cache/epub/68796/pg68796.txt",
+  "sha256": "a7560512db0872cf0f0a24f83c24e00956322793aab9d5d101aed347d506cab0",
+  "words": 47490,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

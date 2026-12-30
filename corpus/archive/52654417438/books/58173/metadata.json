@@ -1,0 +1,15 @@
+{
+  "id": "58173",
+  "title": "The Great Invasion of 1813-14; or, After Leipzig\r\nBeing a story of the entry of the allied forces into Alsace and Lorraine, and their march upon Paris after the Battle of Leipzig, called the Battle of the Kings and Nations",
+  "authors": "Erckmann-Chatrian",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58173.rdf",
+  "rights_sha256": "51cda1d15de258ea0fcd7b04ec91a46db6bd9deecf8857add2c5d010545e4c03",
+  "url": "https://www.gutenberg.org/cache/epub/58173/pg58173.txt",
+  "sha256": "7fa5d1faf68fe6b3d323252a87ee3f43e6d06daa4920db986797e1e636d2283f",
+  "words": 73215,
+  "dialogue_pairs": 88,
+  "split": "validation"
+}

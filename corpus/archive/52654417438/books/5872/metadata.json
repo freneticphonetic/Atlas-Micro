@@ -1,0 +1,15 @@
+{
+  "id": "5872",
+  "title": "Cashel Byron's Profession",
+  "authors": "Shaw, Bernard, 1856-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5872.rdf",
+  "rights_sha256": "133ebd005a052be5d28054bcdfa7823b6d6ba87d77234d7e4a57a681af103a3c",
+  "url": "https://www.gutenberg.org/cache/epub/5872/pg5872.txt",
+  "sha256": "81b15d05c29dcf3c30e5435a9d919dd714a81e7c26e66d76af7c516944210ca5",
+  "words": 83452,
+  "dialogue_pairs": 92,
+  "split": "train"
+}

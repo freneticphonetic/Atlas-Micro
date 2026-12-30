@@ -1,0 +1,15 @@
+{
+  "id": "49780",
+  "title": "Tales of the birds",
+  "authors": "Fowler, W. Warde (William Warde), 1847-1921; Hook, Bryan, 1856-1925 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49780.rdf",
+  "rights_sha256": "6b6eb6f967cd817c81a3bce0b2245c192034882a37a74fde42c78dfe9f3755b5",
+  "url": "https://www.gutenberg.org/cache/epub/49780/pg49780.txt",
+  "sha256": "a4b21048d8213baa6be18eab82d7a7615a825f330b04fa3515781c10892684dd",
+  "words": 46690,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

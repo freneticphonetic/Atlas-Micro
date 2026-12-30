@@ -1,0 +1,15 @@
+{
+  "id": "75585",
+  "title": "Flecker's magic",
+  "authors": "Matson, Norman, 1893-1965",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75585.rdf",
+  "rights_sha256": "77a8d0cf0c22c72d8f50b8896083d4e98a83c29ef6048ecdf816b35ab6711482",
+  "url": "https://www.gutenberg.org/cache/epub/75585/pg75585.txt",
+  "sha256": "12c12fea8c6740e24cdc4681c1e835a2dc91036b281c44f8a96f02038c622c45",
+  "words": 38930,
+  "dialogue_pairs": 69,
+  "split": "train"
+}

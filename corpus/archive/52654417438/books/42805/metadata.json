@@ -1,0 +1,15 @@
+{
+  "id": "42805",
+  "title": "The History of Little Jack, a Foundling",
+  "authors": "Day, Thomas, 1748-1789",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42805.rdf",
+  "rights_sha256": "0a8ea963e06a65de278e83041afad58f163da604e921aac384c47ecc3ee708c6",
+  "url": "https://www.gutenberg.org/cache/epub/42805/pg42805.txt",
+  "sha256": "04f74a5bfc5aacf81e69ff6cc69323d3014e3d27f278e884070bdb74d82a8732",
+  "words": 11807,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

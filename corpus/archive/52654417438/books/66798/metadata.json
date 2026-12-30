@@ -1,0 +1,15 @@
+{
+  "id": "66798",
+  "title": "Secret of the Martians",
+  "authors": "Fairman, Paul W., 1909-1977",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66798.rdf",
+  "rights_sha256": "dffcbafe46999c0e7d5b78323843661522775eead438da51b977e3a5f35fdea0",
+  "url": "https://www.gutenberg.org/cache/epub/66798/pg66798.txt",
+  "sha256": "ccb4d23507b49f13644db960a9a1aae85f762a33eba335848d8f3c5bf48eaa09",
+  "words": 17564,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

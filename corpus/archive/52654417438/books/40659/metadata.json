@@ -1,0 +1,15 @@
+{
+  "id": "40659",
+  "title": "Materfamilias",
+  "authors": "Cambridge, Ada, 1844-1926",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40659.rdf",
+  "rights_sha256": "997b6ac527d52b79900b39507ec9d460c85f55adc933d53807d607f9f6ce21dd",
+  "url": "https://www.gutenberg.org/cache/epub/40659/pg40659.txt",
+  "sha256": "7277d9be7b8a9170b343f10de2fe30640462399f805b472f15a53e2298e171af",
+  "words": 61927,
+  "dialogue_pairs": 34,
+  "split": "validation"
+}

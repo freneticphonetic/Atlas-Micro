@@ -1,0 +1,15 @@
+{
+  "id": "3663",
+  "title": "The Girl from Keller's",
+  "authors": "Bindloss, Harold, 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3663.rdf",
+  "rights_sha256": "7e714a000e57214337773a20a2a7f2b68a6f65ffa5fb2f52f69a50825875ad05",
+  "url": "https://www.gutenberg.org/cache/epub/3663/pg3663.txt",
+  "sha256": "64b4afbc29540daa072067f6b3d95a4a37db49cebafe509b48d43a7523cfb58b",
+  "words": 97181,
+  "dialogue_pairs": 82,
+  "split": "train"
+}

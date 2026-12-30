@@ -1,0 +1,15 @@
+{
+  "id": "12803",
+  "title": "Headlong Hall",
+  "authors": "Peacock, Thomas Love, 1785-1866",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12803.rdf",
+  "rights_sha256": "a49f826d9ab2655b6d19b4062a441199f8031880fec61f43ce2fd86148af5a5a",
+  "url": "https://www.gutenberg.org/cache/epub/12803/pg12803.txt",
+  "sha256": "2eb4d37e71f2bb57e87800f2b9b10e64d9fc104eccabe9260beeb5909d462d7a",
+  "words": 29198,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

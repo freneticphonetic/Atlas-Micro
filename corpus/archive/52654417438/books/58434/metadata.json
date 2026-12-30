@@ -1,0 +1,15 @@
+{
+  "id": "58434",
+  "title": "Minkie",
+  "authors": "Tracy, Louis, 1863-1928; Boehm, H. Richard, 1871-1914 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58434.rdf",
+  "rights_sha256": "d93c4734c08436ac87439a9b136c3912f41ddd9a33b07a832875e20d5a6c42e8",
+  "url": "https://www.gutenberg.org/cache/epub/58434/pg58434.txt",
+  "sha256": "80d67ed9eb49e5a47160fde22e1847104e52a55801ef980f966abf3900faf141",
+  "words": 29736,
+  "dialogue_pairs": 70,
+  "split": "train"
+}

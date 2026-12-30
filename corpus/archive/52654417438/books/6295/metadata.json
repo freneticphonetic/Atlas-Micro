@@ -1,0 +1,15 @@
+{
+  "id": "6295",
+  "title": "No Defense, Complete",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6295.rdf",
+  "rights_sha256": "8dfa2c02f75a4355e0dba3fb08468160e29bcc9241ec07866a3884fa9e27d59a",
+  "url": "https://www.gutenberg.org/cache/epub/6295/pg6295.txt",
+  "sha256": "9103b1a21d2a18a2561261e1c88376821966023060b7fb52448d1923365027bd",
+  "words": 83355,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

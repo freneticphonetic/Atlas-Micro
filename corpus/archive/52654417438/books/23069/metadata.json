@@ -1,0 +1,15 @@
+{
+  "id": "23069",
+  "title": "Janet McLaren, the Faithful Nurse",
+  "authors": "Kingston, William Henry Giles, 1814-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23069.rdf",
+  "rights_sha256": "4e238cb37dcb9e33407352e1d344f043f1948bf07c972365738297d0a75d9b30",
+  "url": "https://www.gutenberg.org/cache/epub/23069/pg23069.txt",
+  "sha256": "25ae27fbf76053ce9cc90cc37a0140fddf46ef736201aa99548a14303e568dc9",
+  "words": 26870,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

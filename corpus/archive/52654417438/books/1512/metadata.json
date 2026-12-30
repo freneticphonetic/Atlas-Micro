@@ -1,0 +1,15 @@
+{
+  "id": "1512",
+  "title": "King Richard II",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1512.rdf",
+  "rights_sha256": "377d659e7fb39a40236a89b6edebe07d0801f560f3505675784057ff1347246f",
+  "url": "https://www.gutenberg.org/cache/epub/1512/pg1512.txt",
+  "sha256": "bfdef3332c032624b333ddf8c1d1d18c0a1b47211d4f516363c14fcf00e1bbd2",
+  "words": 23573,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

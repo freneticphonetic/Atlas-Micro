@@ -1,0 +1,15 @@
+{
+  "id": "35545",
+  "title": "Sanders of the river",
+  "authors": "Wallace, Edgar, 1875-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35545.rdf",
+  "rights_sha256": "dd4d3935006e4214fc5fa07c69bb53750123f4934faec5fa3a3957d04dd42e3a",
+  "url": "https://www.gutenberg.org/cache/epub/35545/pg35545.txt",
+  "sha256": "aa48f121d02ad1002acc9d2c21cd04c9037f1f0d4b4f198e3622f5c8ec2b38d6",
+  "words": 57976,
+  "dialogue_pairs": 81,
+  "split": "train"
+}

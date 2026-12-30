@@ -1,0 +1,15 @@
+{
+  "id": "59297",
+  "title": "Your Time is Up",
+  "authors": "Sheldon, Walter J., 1917-1996; Barth, Ernest Kurt, 1929-2001 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59297.rdf",
+  "rights_sha256": "6adb8f8f8c6ea8e4d470b761a57c1c18e2edd61f002a0772d90a7de14f6be4ad",
+  "url": "https://www.gutenberg.org/cache/epub/59297/pg59297.txt",
+  "sha256": "603b5514baeba3dc2baaf4a861fbe7226b20efbc0e4193d3fa6fa9c87e86f019",
+  "words": 3178,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

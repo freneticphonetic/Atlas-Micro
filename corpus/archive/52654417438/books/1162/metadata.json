@@ -1,0 +1,15 @@
+{
+  "id": "1162",
+  "title": "The Jacket (The Star-Rover)",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1162.rdf",
+  "rights_sha256": "5095d525ac0509f76eb181c17a283f70a2bf1d7688f1e9c5748eea8de7130b26",
+  "url": "https://www.gutenberg.org/cache/epub/1162/pg1162.txt",
+  "sha256": "3ec5c7e3e9e4eaa0f2342032a0204a549dab71bef7c32edf1a282d696704fb01",
+  "words": 103586,
+  "dialogue_pairs": 60,
+  "split": "train"
+}

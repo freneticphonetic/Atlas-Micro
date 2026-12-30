@@ -1,0 +1,15 @@
+{
+  "id": "6915",
+  "title": "In Camp on the Big Sunflower",
+  "authors": "Leslie, Lawrence J.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6915.rdf",
+  "rights_sha256": "7a6f3eda1b96b6ca935b87b515c54f8c92ce121ce0435c7650b75bdf6bcd561d",
+  "url": "https://www.gutenberg.org/cache/epub/6915/pg6915.txt",
+  "sha256": "ffb541b7613b709de53cbc2ef99f903037df670a380c652b14e5f13e19fbe1f8",
+  "words": 30314,
+  "dialogue_pairs": 83,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "23688",
+  "title": "The Indulgence of Negu Mah",
+  "authors": "Arthur, Robert, 1909-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23688.rdf",
+  "rights_sha256": "8ff9ef1cf7fc48bcefdf1a1094b5949d702fbc55a3db16920613bf1fded981d3",
+  "url": "https://www.gutenberg.org/cache/epub/23688/pg23688.txt",
+  "sha256": "1a0edf7b5c771f5ede4b2392cfbabdf36f7adfc272d4b70ece5b4bfda97addab",
+  "words": 4104,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

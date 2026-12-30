@@ -1,0 +1,15 @@
+{
+  "id": "64490",
+  "title": "Stories of the Wars of the Jews\r\nfrom the Babylonish captivity, to the destruction of Jerusalem by Titus",
+  "authors": "A. L. O. E., 1821-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64490.rdf",
+  "rights_sha256": "5dcfc76e477679a83f1ecaf62c1d761060e3fbc8eb8d3c191ac44a2a9109189b",
+  "url": "https://www.gutenberg.org/cache/epub/64490/pg64490.txt",
+  "sha256": "5d7ba4a7bb95b2290e61fddec936a15066853407e29e97883248a9582e42c35e",
+  "words": 30112,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "26156",
+  "title": "Hopes and Fears\r\nor, scenes from the life of a spinster",
+  "authors": "Yonge, Charlotte M. (Charlotte Mary), 1823-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26156.rdf",
+  "rights_sha256": "a984cfe2199181cbb5977055d29847e10054c4ab1379e21011b8cfefd61968a5",
+  "url": "https://www.gutenberg.org/cache/epub/26156/pg26156.txt",
+  "sha256": "3c854a7a17c3a2ba24171b22da142d0dd24e3b33a6c2b624336e807fda3cc447",
+  "words": 280412,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

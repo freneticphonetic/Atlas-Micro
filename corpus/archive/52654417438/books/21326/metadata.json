@@ -1,0 +1,15 @@
+{
+  "id": "21326",
+  "title": "The Black Bar",
+  "authors": "Fenn, George Manville, 1831-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21326.rdf",
+  "rights_sha256": "bf2dd06498913ab96e9d7e0fc5fe36cf1c9cfe1dcc4b9281534b66bc4709152a",
+  "url": "https://www.gutenberg.org/cache/epub/21326/pg21326.txt",
+  "sha256": "6b7384f81921f738c80e9e19aaf4655982a35a2d238ba04d4d6b9af5234f3108",
+  "words": 85662,
+  "dialogue_pairs": 352,
+  "split": "train"
+}

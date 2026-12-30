@@ -1,0 +1,15 @@
+{
+  "id": "19500",
+  "title": "Can You Forgive Her?",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19500.rdf",
+  "rights_sha256": "050bde99ed158528f72d8d5a512177f0a30a702c0e2f60aed2abda69428ba192",
+  "url": "https://www.gutenberg.org/cache/epub/19500/pg19500.txt",
+  "sha256": "9b902bcce9ccc868442aea23306fe95cd3088b0d5e03af984fb7c14bda19a896",
+  "words": 315155,
+  "dialogue_pairs": 452,
+  "split": "train"
+}

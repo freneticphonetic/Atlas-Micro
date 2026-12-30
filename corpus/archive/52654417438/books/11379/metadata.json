@@ -1,0 +1,15 @@
+{
+  "id": "11379",
+  "title": "Round Anvil Rock: A Romance",
+  "authors": "Banks, Nancy Huston, 1849-1934",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11379.rdf",
+  "rights_sha256": "1a1d4e413f9db9ca75ec1e6af0a187bfe3803972f4f95a90f29cbb7eaf443d73",
+  "url": "https://www.gutenberg.org/cache/epub/11379/pg11379.txt",
+  "sha256": "0bde7ce17db41bf29a2e1ad25a051fc176cf56ab0800c067b0ea93d3936e3860",
+  "words": 87225,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "36846",
+  "title": "Blue Robin, the Girl Pioneer",
+  "authors": "Halsey, Rena I., 1860-1932; Bickford, Nana French, 1886-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36846.rdf",
+  "rights_sha256": "371324761a4c88aad3ded7f60425b033a97a9bebb11d7bc502085da1d0ce27da",
+  "url": "https://www.gutenberg.org/cache/epub/36846/pg36846.txt",
+  "sha256": "0db6130df6ca6d6b75aec37eef60d6a3983833036c2e305371244280bf8e7a81",
+  "words": 106972,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

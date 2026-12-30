@@ -1,0 +1,15 @@
+{
+  "id": "64317",
+  "title": "The Great Gatsby",
+  "authors": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64317.rdf",
+  "rights_sha256": "5c9bd380bc79fe2aba3269dfb602d51dedad1b15a15fccc0733ed18b2130ab73",
+  "url": "https://www.gutenberg.org/cache/epub/64317/pg64317.txt",
+  "sha256": "0ad5813f03f00a7a11e2aa7e617c17260ed9726f6b766d49a1396b2119d4be12",
+  "words": 48208,
+  "dialogue_pairs": 207,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "41855",
+  "title": "The Marne: A Tale of the War",
+  "authors": "Wharton, Edith, 1862-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41855.rdf",
+  "rights_sha256": "a372c8f6eafb2a1706e6cc473422a19990f35b94ba7300642b429604d23a060d",
+  "url": "https://www.gutenberg.org/cache/epub/41855/pg41855.txt",
+  "sha256": "0ad703012a6132c259989432de17f26b340e562d5a6517a3c00405a58138eff2",
+  "words": 18289,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

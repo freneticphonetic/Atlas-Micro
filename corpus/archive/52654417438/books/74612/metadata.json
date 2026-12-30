@@ -1,0 +1,15 @@
+{
+  "id": "74612",
+  "title": "Diverging roads",
+  "authors": "Lane, Rose Wilder, 1886-1968",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74612.rdf",
+  "rights_sha256": "d2756afed7e51ddd2498f8dd36bd26b497404bab1511034579e84d2f84483d07",
+  "url": "https://www.gutenberg.org/cache/epub/74612/pg74612.txt",
+  "sha256": "50ea2b2ee57d3ab8c1bdbe487bc2314b751f254a04faebf098287e8dc9a37e8a",
+  "words": 81507,
+  "dialogue_pairs": 80,
+  "split": "train"
+}

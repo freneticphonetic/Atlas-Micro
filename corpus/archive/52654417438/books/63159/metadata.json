@@ -1,0 +1,15 @@
+{
+  "id": "63159",
+  "title": "Treasure of the Brasada",
+  "authors": "Savage, Les, 1922-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63159.rdf",
+  "rights_sha256": "324efabe77880a850db11c4a5b0d4cdcded595037e084e8907b0b566297e2c03",
+  "url": "https://www.gutenberg.org/cache/epub/63159/pg63159.txt",
+  "sha256": "69f1b4cd9992113a63b28d0b54e7468ed93fd891e987715ab1e9fad6a045d558",
+  "words": 57009,
+  "dialogue_pairs": 90,
+  "split": "train"
+}

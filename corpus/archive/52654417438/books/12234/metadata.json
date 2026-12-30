@@ -1,0 +1,15 @@
+{
+  "id": "12234",
+  "title": "Mr. Scarborough's Family",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12234.rdf",
+  "rights_sha256": "628ab61ea980c594fe990e882c815ef1632aa875244ba28fca3928b5e43eb1c9",
+  "url": "https://www.gutenberg.org/cache/epub/12234/pg12234.txt",
+  "sha256": "45ec75fe503f7878d135186765291ea8f1199d0346c0a15c88f15e4844f4022a",
+  "words": 210633,
+  "dialogue_pairs": 477,
+  "split": "train"
+}

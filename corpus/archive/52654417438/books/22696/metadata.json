@@ -1,0 +1,15 @@
+{
+  "id": "22696",
+  "title": "Colonel Crockett's Co-operative Christmas",
+  "authors": "Hughes, Rupert, 1872-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22696.rdf",
+  "rights_sha256": "35bbdc2f35166d6d0465090ae22c4dc4f3b0da6ee8c2cd188ef2c0634fb0e862",
+  "url": "https://www.gutenberg.org/cache/epub/22696/pg22696.txt",
+  "sha256": "3e433de2f70ef4e91402919b2e93064f6b3c7d101872ec63806d8aa5a9207f19",
+  "words": 5699,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

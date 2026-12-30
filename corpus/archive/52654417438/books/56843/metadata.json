@@ -1,0 +1,15 @@
+{
+  "id": "56843",
+  "title": "Silanus the Christian",
+  "authors": "Abbott, Edwin Abbott, 1838-1926",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56843.rdf",
+  "rights_sha256": "2ad1de3a6035604d45aacf006e826ff57f3d94041b05b438b9d174c0a48b4625",
+  "url": "https://www.gutenberg.org/cache/epub/56843/pg56843.txt",
+  "sha256": "f55b214a417411ef4f7950193b8a955fb853ac678d6136f97112b0a6b72a3cee",
+  "words": 132916,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

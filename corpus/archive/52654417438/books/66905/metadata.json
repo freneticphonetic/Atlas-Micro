@@ -1,0 +1,15 @@
+{
+  "id": "66905",
+  "title": "The Collected Works of Ambrose Bierce, Volume 11\r\nAntepenultimata",
+  "authors": "Bierce, Ambrose, 1842-1914?",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66905.rdf",
+  "rights_sha256": "50359cf42a8328e434eb8ccbbdbd7bbc0b7f40165d6a0660faabe8e76b02781e",
+  "url": "https://www.gutenberg.org/cache/epub/66905/pg66905.txt",
+  "sha256": "a5c22444510df491016b8737392dc72a31faef98a782d0bf3ab9f66ddcff3c24",
+  "words": 73918,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

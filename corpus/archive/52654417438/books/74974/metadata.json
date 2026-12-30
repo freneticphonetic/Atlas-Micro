@@ -1,0 +1,15 @@
+{
+  "id": "74974",
+  "title": "Spirit-of-iron (Manitou-pewabic)",
+  "authors": "Steele, Harwood, 1897-1978",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74974.rdf",
+  "rights_sha256": "cfb7d34d56848155109c7c9f9c9d911280f77b2d4c646cae4694a98c0f727475",
+  "url": "https://www.gutenberg.org/cache/epub/74974/pg74974.txt",
+  "sha256": "338eaa8eba9d5ca59643b11b230d8bfa19baa352ffdf68a8fdf4bdd516e64f86",
+  "words": 104881,
+  "dialogue_pairs": 233,
+  "split": "train"
+}

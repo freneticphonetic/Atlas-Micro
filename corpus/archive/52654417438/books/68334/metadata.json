@@ -1,0 +1,15 @@
+{
+  "id": "68334",
+  "title": "Best laid schemes",
+  "authors": "Nicholson, Meredith, 1866-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68334.rdf",
+  "rights_sha256": "4660d8e226778ef302b20ab8e34f8bb93795421f60d13d909de422bff4a5d07d",
+  "url": "https://www.gutenberg.org/cache/epub/68334/pg68334.txt",
+  "sha256": "f65811f6bfe9d8ace6e5a447519d025d43206ca066e20e0c1a2637b1eb290586",
+  "words": 60538,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

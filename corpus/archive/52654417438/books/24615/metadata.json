@@ -1,0 +1,15 @@
+{
+  "id": "24615",
+  "title": "A Middy of the King: A Romance of the Old British Navy",
+  "authors": "Collingwood, Harry, 1851-1922; Hodgson, E. S. (Edward Smith), 1866-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24615.rdf",
+  "rights_sha256": "2eed82996fec5d2174d93bdef00a7e68e6216cac42d118f4b59bc54fe8894113",
+  "url": "https://www.gutenberg.org/cache/epub/24615/pg24615.txt",
+  "sha256": "deeb5d884b22624023da5d683eca816b65d4f3dfa101c8ee320f4009bfb7d6b0",
+  "words": 105204,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

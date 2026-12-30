@@ -1,0 +1,15 @@
+{
+  "id": "3622",
+  "title": "The Duke's Children",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3622.rdf",
+  "rights_sha256": "0aa907fde4eb3ab3a96cb7f6fd6e1ab7805de0fe451ff6a9034415ebed23dbd4",
+  "url": "https://www.gutenberg.org/cache/epub/3622/pg3622.txt",
+  "sha256": "c40a8d52f1b09757ff672a7dea72887b22b5f48e571e6134aacd3c053f823ca5",
+  "words": 222462,
+  "dialogue_pairs": 886,
+  "split": "train"
+}

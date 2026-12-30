@@ -1,0 +1,15 @@
+{
+  "id": "20425",
+  "title": "The Peace Egg and Other tales",
+  "authors": "Ewing, Juliana Horatia, 1841-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20425.rdf",
+  "rights_sha256": "42d5d35ab993f0fe38a7897d759629ba6130241c821e2178d2a3938f7cb2f6a7",
+  "url": "https://www.gutenberg.org/cache/epub/20425/pg20425.txt",
+  "sha256": "74c9d53c8ddd45ed506a9736e30cfec12b60fb753dd2f9e64b24caa23c80f4e0",
+  "words": 32531,
+  "dialogue_pairs": 69,
+  "split": "train"
+}

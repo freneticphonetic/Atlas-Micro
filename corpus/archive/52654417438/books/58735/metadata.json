@@ -1,0 +1,15 @@
+{
+  "id": "58735",
+  "title": "Peace",
+  "authors": "Arkawy, Norman, 1927-2004; Henig, Stanley",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58735.rdf",
+  "rights_sha256": "350f63321ec842bf93d4a395a7a52e936bf362e9b6ac731b0953f3b7ccb03608",
+  "url": "https://www.gutenberg.org/cache/epub/58735/pg58735.txt",
+  "sha256": "1be0a30c72fcdf3951157d64f66e6a9b659d62121981c9bc1dd61cbec0e2daa9",
+  "words": 3630,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

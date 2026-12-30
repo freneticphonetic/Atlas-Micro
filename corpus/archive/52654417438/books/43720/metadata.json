@@ -1,0 +1,15 @@
+{
+  "id": "43720",
+  "title": "The Child's Rainy Day Book",
+  "authors": "White, Mary, 1869-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43720.rdf",
+  "rights_sha256": "0a9073645390e27b7127e3b0d03829911befc398c1a088280fe9384b44139a6a",
+  "url": "https://www.gutenberg.org/cache/epub/43720/pg43720.txt",
+  "sha256": "6093ca6b1754442d973335408992826b48a8f23b4c370b954698104f34e35343",
+  "words": 34512,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

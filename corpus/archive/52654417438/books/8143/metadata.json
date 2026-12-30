@@ -1,0 +1,15 @@
+{
+  "id": "8143",
+  "title": "The shadow of the East",
+  "authors": "Hull, E. M. (Edith Maude), 1880-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8143.rdf",
+  "rights_sha256": "3a2b11bf5662babdac995ab2a081319643a75e34a8e21ee4b4afeea9d3d74859",
+  "url": "https://www.gutenberg.org/cache/epub/8143/pg8143.txt",
+  "sha256": "4afa8201b5b7b71c9bd91cdc716a2c38bd40e521a8b4ec00a7f746feaf57876e",
+  "words": 99815,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

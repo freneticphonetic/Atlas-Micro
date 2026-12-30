@@ -1,0 +1,15 @@
+{
+  "id": "18366",
+  "title": "The Challenge of the North",
+  "authors": "Hendryx, James B. (James Beardsley), 1880-1963",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18366.rdf",
+  "rights_sha256": "13e1c29a079b4f501d1d0bcc466bb75b96267627521e95f035d676b1cf408850",
+  "url": "https://www.gutenberg.org/cache/epub/18366/pg18366.txt",
+  "sha256": "30fb8d43ed0fd8eea59a060826be7faf769d9772157d58bd4dc46a086976b9c9",
+  "words": 33103,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

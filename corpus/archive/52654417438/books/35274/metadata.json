@@ -1,0 +1,15 @@
+{
+  "id": "35274",
+  "title": "A Catalogue of Books in English Later than 1700, Vol. 3\r\nForming a portion of the library of Robert Hoe",
+  "authors": "Shipman, Carolyn [Compiler]; Hoe, Robert, 1839-1909 [Other]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35274.rdf",
+  "rights_sha256": "131977503e2c6d30d84defceeda255adf629e0d9a8ef359af1cd552e6c415aa1",
+  "url": "https://www.gutenberg.org/cache/epub/35274/pg35274.txt",
+  "sha256": "4342549e849ce74d7ef1fa75950169799567f4813b00f2fe72b34c4293b899fd",
+  "words": 57633,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

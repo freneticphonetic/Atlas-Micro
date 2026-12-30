@@ -1,0 +1,15 @@
+{
+  "id": "2347",
+  "title": "The Adventure of the Dying Detective",
+  "authors": "Doyle, Arthur Conan, 1859-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2347.rdf",
+  "rights_sha256": "3a0e68d558653a4ec939185abc2e99c6433ec57f38e75fffcbcd962e03b922d9",
+  "url": "https://www.gutenberg.org/cache/epub/2347/pg2347.txt",
+  "sha256": "e78c91658409a8539e615f231711323a8b16dd782793de515c14e0727e0f2ea3",
+  "words": 5789,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

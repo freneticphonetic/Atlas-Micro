@@ -1,0 +1,15 @@
+{
+  "id": "62360",
+  "title": "Adele Doring at Boarding School",
+  "authors": "North, Grace May, 1876-1960; Young, Florence Liley, 1872-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62360.rdf",
+  "rights_sha256": "91e88e64d5645eeeab14c519b0a46004042af56d8e79e3a97be8034dc6f1b27d",
+  "url": "https://www.gutenberg.org/cache/epub/62360/pg62360.txt",
+  "sha256": "ca135f69e2f7c3978c3082e21468f7c49e46257f89e1692cd8860b0f660b19f4",
+  "words": 37273,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

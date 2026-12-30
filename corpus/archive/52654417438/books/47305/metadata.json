@@ -1,0 +1,15 @@
+{
+  "id": "47305",
+  "title": "The imprudence of Prue",
+  "authors": "Fisher, Sophie; Pfeifer, Herman, 1879-1931 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47305.rdf",
+  "rights_sha256": "5edb357d4fba09da7baf051a2713691aaa1b3311f63e232bff71f3548b843684",
+  "url": "https://www.gutenberg.org/cache/epub/47305/pg47305.txt",
+  "sha256": "a0a214ac23981bcf59d427d3d703054e5784fe98ac1fbb78fbbb549e93db642f",
+  "words": 85638,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

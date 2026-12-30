@@ -1,0 +1,15 @@
+{
+  "id": "12765",
+  "title": "Geordie's Tryst: A Tale of Scottish Life",
+  "authors": "Rae, Janet Milne, 1844-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12765.rdf",
+  "rights_sha256": "b77744dd6b03316c420bfe05e3ed41349215e3ebb5bffd2827e5c9ec799d4e04",
+  "url": "https://www.gutenberg.org/cache/epub/12765/pg12765.txt",
+  "sha256": "0c191cd92006324d1a7afaf09a8ddffe81cb33d369bc86d7450543998586acad",
+  "words": 25242,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

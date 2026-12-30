@@ -1,0 +1,15 @@
+{
+  "id": "18649",
+  "title": "Some Diversions of a Man of Letters",
+  "authors": "Gosse, Edmund, 1849-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18649.rdf",
+  "rights_sha256": "ab35328e231c3acd61899dbd22780e24154fbe995ba4356174987e5b7e238d31",
+  "url": "https://www.gutenberg.org/cache/epub/18649/pg18649.txt",
+  "sha256": "df7afea7fe0c4a3fcdbb1080d84dda7eba9e64ff0c89107bc91ede5db8e9c328",
+  "words": 97707,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

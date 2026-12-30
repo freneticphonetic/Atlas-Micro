@@ -1,0 +1,15 @@
+{
+  "id": "2885",
+  "title": "The House of the Wolfings\r\nA Tale of the House of the Wolfings and All the Kindreds of the Mark Written in Prose and in Verse",
+  "authors": "Morris, William, 1834-1896",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2885.rdf",
+  "rights_sha256": "2c30c31c907b06fe9f02843238558629037daeab04da719be0b7c634d7bbda10",
+  "url": "https://www.gutenberg.org/cache/epub/2885/pg2885.txt",
+  "sha256": "93e8fb73b588a53d131825c4e47458b480c05282693b32eb4a1a88dc7b0b5b3c",
+  "words": 84971,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "35757",
+  "title": "Our Katie",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35757.rdf",
+  "rights_sha256": "a3fd9ba051cc872750350d9e8a2091919838a1d59d7fe98ef43cf7a92745a1d4",
+  "url": "https://www.gutenberg.org/cache/epub/35757/pg35757.txt",
+  "sha256": "88bc6a58f276eb38f4b6b37af5d9c5d58b6639489aad998151ccee52bb8e4eee",
+  "words": 4238,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

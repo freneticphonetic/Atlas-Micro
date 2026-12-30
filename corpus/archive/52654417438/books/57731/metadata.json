@@ -1,0 +1,15 @@
+{
+  "id": "57731",
+  "title": "Graham's Magazine, Vol. XXXVI, No. 1, January 1850",
+  "authors": "Various; Graham, George R., 1813-1894 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57731.rdf",
+  "rights_sha256": "b02d140f58c9e77853ba1d68ee096257af2261d1a03e6fb253f370cb5da2dec8",
+  "url": "https://www.gutenberg.org/cache/epub/57731/pg57731.txt",
+  "sha256": "22078a1c985f7af9514fdd97d873f2184be0617f8a75c865f6c907617ba8a4bb",
+  "words": 95908,
+  "dialogue_pairs": 63,
+  "split": "train"
+}

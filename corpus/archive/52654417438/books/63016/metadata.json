@@ -1,0 +1,15 @@
+{
+  "id": "63016",
+  "title": "Masterpieces of Adventure\u2014Adventures within Walls",
+  "authors": "Braddy, Nella, 1894-1973 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63016.rdf",
+  "rights_sha256": "09842868c59fefee3e89ec61d690ddc7f1373b061be8020dc38a20a50add7074",
+  "url": "https://www.gutenberg.org/cache/epub/63016/pg63016.txt",
+  "sha256": "c78b0f1506d1399cc089cfdd5cf58c155ef71d7fe1917b42241ebd4e330c4cb3",
+  "words": 39138,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6244",
+  "title": "The Right of Way \u2014 Volume 02",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6244.rdf",
+  "rights_sha256": "3877faa7535723d799182bd72bc855ddd365031e021247850730254c9c02c322",
+  "url": "https://www.gutenberg.org/cache/epub/6244/pg6244.txt",
+  "sha256": "b23c700383b07fd70992cb1c17af8d1763303ef098e573d5ce0145883c03fe52",
+  "words": 22817,
+  "dialogue_pairs": 27,
+  "split": "train"
+}

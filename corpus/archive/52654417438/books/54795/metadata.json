@@ -1,0 +1,15 @@
+{
+  "id": "54795",
+  "title": "The Poacher's Wife",
+  "authors": "Phillpotts, Eden, 1862-1960",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54795.rdf",
+  "rights_sha256": "fd25a2a7c35ef241227bc259525ab37031ab41692003e44a1488f41a4ac0394c",
+  "url": "https://www.gutenberg.org/cache/epub/54795/pg54795.txt",
+  "sha256": "25a8123a708e820c464a88375fc950d60caceba7c21081380663e601d2c61472",
+  "words": 65927,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

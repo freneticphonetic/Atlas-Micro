@@ -1,0 +1,15 @@
+{
+  "id": "51848",
+  "title": "Dick Kent at Half-Way House",
+  "authors": "Oblinger, M. M. (Milo Milton), 1900-; Schaare, C. R. (Christian Richard), 1893-1980 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51848.rdf",
+  "rights_sha256": "e9d7c4d34cfb029fab20abc936c05fc8c2030ebb21d86683b878abebdde5a01e",
+  "url": "https://www.gutenberg.org/cache/epub/51848/pg51848.txt",
+  "sha256": "059da13d3ec1b751359721af26aa92ce70cfcb074625a3fa67b2afa211b2d697",
+  "words": 50280,
+  "dialogue_pairs": 173,
+  "split": "train"
+}

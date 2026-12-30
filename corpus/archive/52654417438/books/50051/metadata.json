@@ -1,0 +1,15 @@
+{
+  "id": "50051",
+  "title": "The Motor Boys on Road and River; Or, Racing To Save a Life",
+  "authors": "Young, Clarence; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50051.rdf",
+  "rights_sha256": "779c16cb3acebed8a00e32d40a18292c6af5b89ea5dcb6f43886f8c1a521948a",
+  "url": "https://www.gutenberg.org/cache/epub/50051/pg50051.txt",
+  "sha256": "7c0b4500bd44b205dcc3318436487405cf86f0b6ed6db405fb524bf1e0f75034",
+  "words": 53014,
+  "dialogue_pairs": 138,
+  "split": "train"
+}

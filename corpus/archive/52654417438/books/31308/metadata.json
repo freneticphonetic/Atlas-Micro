@@ -1,0 +1,15 @@
+{
+  "id": "31308",
+  "title": "Orientations",
+  "authors": "Maugham, W. Somerset (William Somerset), 1874-1965",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31308.rdf",
+  "rights_sha256": "e8e6fdda140e757fb7ea191d5b4d335fb2c499c677c4b57b017eb975c24b8567",
+  "url": "https://www.gutenberg.org/cache/epub/31308/pg31308.txt",
+  "sha256": "67f5d7e795392b6bbd73ea0100f5335de3b9bd9fcfdd8316d38fce2eec87d6a3",
+  "words": 49632,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

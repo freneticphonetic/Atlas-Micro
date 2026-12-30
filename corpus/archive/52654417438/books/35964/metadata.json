@@ -1,0 +1,15 @@
+{
+  "id": "35964",
+  "title": "The Go Ahead Boys and the Mysterious Old House",
+  "authors": "Kay, Ross",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35964.rdf",
+  "rights_sha256": "8ff3cbf9e5982c75d49ec627757ed0ab2bdc3f2d40a77ac2b1fddf342d4a6374",
+  "url": "https://www.gutenberg.org/cache/epub/35964/pg35964.txt",
+  "sha256": "ca88c50927054ca1149e40c62f3fe2ee95eed7fef2ff31f481cc2fc507f65575",
+  "words": 46256,
+  "dialogue_pairs": 172,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "38028",
+  "title": "The World Masters",
+  "authors": "Griffith, George Chetwynd, 1857-1906",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38028.rdf",
+  "rights_sha256": "2c46852681272722142e3fe2613a28924e20a34bf26360d8fb5a804d53bc074c",
+  "url": "https://www.gutenberg.org/cache/epub/38028/pg38028.txt",
+  "sha256": "f39e9eccd660be242be54268d25fa2b3c272bddddd2ed80106ae82c43cacaef2",
+  "words": 85404,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3250",
+  "title": "How to Tell a Story, and Other Essays",
+  "authors": "Twain, Mark, 1835-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3250.rdf",
+  "rights_sha256": "6feef21826cac62281933eaff1d7133ac3e957d669caee3ad212453ec04c639c",
+  "url": "https://www.gutenberg.org/cache/epub/3250/pg3250.txt",
+  "sha256": "404596a35a8e852f72e6b2367e82fe93be61ec72ff568c05a9585f1ace02e44e",
+  "words": 7240,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

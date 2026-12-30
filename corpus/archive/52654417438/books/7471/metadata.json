@@ -1,0 +1,15 @@
+{
+  "id": "7471",
+  "title": "The Man with Two Left Feet, and Other Stories",
+  "authors": "Wodehouse, P. G. (Pelham Grenville), 1881-1975",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7471.rdf",
+  "rights_sha256": "ec4af019ccc3e5be6086f98ff4790f06033fd547e1f0fa4323bcd4ea655f631a",
+  "url": "https://www.gutenberg.org/cache/epub/7471/pg7471.txt",
+  "sha256": "cae27934fd131a936e6c589bd7c337f9735c8cd94d8387d50650eb0774ac227b",
+  "words": 71121,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

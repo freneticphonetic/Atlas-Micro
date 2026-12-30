@@ -1,0 +1,15 @@
+{
+  "id": "32402",
+  "title": "The Story of Our Country\nEvery Child Can Read",
+  "authors": "Hurlbut, Jesse Lyman, 1843-1930 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32402.rdf",
+  "rights_sha256": "a504d03a8fd4bf01a1c935ac9e441de673a90378e1b7b2d4c99baba0a5c17cf2",
+  "url": "https://www.gutenberg.org/cache/epub/32402/pg32402.txt",
+  "sha256": "7d0aec995a89f1459ac22ea474c776f96bb2bd57d6c1ec2974b8ebbea11d29e1",
+  "words": 62352,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

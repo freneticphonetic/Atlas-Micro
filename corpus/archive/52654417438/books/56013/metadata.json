@@ -1,0 +1,15 @@
+{
+  "id": "56013",
+  "title": "The White Dove",
+  "authors": "Locke, William John, 1863-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56013.rdf",
+  "rights_sha256": "bbcd5e5166b2253d6252118b46fc66ef427d2b92d81536a2f3794fcf2acf2c44",
+  "url": "https://www.gutenberg.org/cache/epub/56013/pg56013.txt",
+  "sha256": "08ef243fccd610a93f00996168a03386a9996972daee31675dc34094b12b2fbb",
+  "words": 72695,
+  "dialogue_pairs": 159,
+  "split": "train"
+}

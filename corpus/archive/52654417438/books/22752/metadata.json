@@ -1,0 +1,15 @@
+{
+  "id": "22752",
+  "title": "The Pirate of Panama: A Tale of the Fight for Buried Treasure",
+  "authors": "Raine, William MacLeod, 1871-1954",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22752.rdf",
+  "rights_sha256": "df639b247571ad41a8ad8a65cdd90e11691cb1c9039c2fb53fc0215b22558891",
+  "url": "https://www.gutenberg.org/cache/epub/22752/pg22752.txt",
+  "sha256": "3684efa32456137f591506a623f4dbf819f30f81cf5820adca38214a0cda26de",
+  "words": 63189,
+  "dialogue_pairs": 181,
+  "split": "train"
+}

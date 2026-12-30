@@ -1,0 +1,15 @@
+{
+  "id": "1350",
+  "title": "The Country Doctor",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Bell, Clara, 1834-1927 [Translator]; Marriage, Ellen, 1865-1946 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1350.rdf",
+  "rights_sha256": "d83200bdc2ca6e8d3d4f422507b82b15b55486053e137e99e6b9257ae9f32142",
+  "url": "https://www.gutenberg.org/cache/epub/1350/pg1350.txt",
+  "sha256": "26c4e44ccbde0f2e43b0573eb485ae72848c711919211d21e4588f1c7d83e29b",
+  "words": 101162,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

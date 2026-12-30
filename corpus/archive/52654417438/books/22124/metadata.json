@@ -1,0 +1,15 @@
+{
+  "id": "22124",
+  "title": "The Golden Shoemaker\nor 'Cobbler' Horn",
+  "authors": "Keyworth, J. W.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22124.rdf",
+  "rights_sha256": "da76933383b5cdb59e5a5252b3eaccab3677100af69d600d52f2981af4daa68f",
+  "url": "https://www.gutenberg.org/cache/epub/22124/pg22124.txt",
+  "sha256": "aae64578b03a87da3b526e639e30c7506b50a63390174ab49aeefdc3abe19d1a",
+  "words": 78781,
+  "dialogue_pairs": 146,
+  "split": "validation"
+}

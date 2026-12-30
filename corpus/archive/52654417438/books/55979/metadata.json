@@ -1,0 +1,15 @@
+{
+  "id": "55979",
+  "title": "Life and Confession of Sophia Hamilton\r\nWho was Tried, Condemned and Sentenced to be Hung, at Montreal, L. C. on the 4th of August, 1845, for the Perpetration of the Most Shocking Murders and Daring Robberies Perhaps Recorded in the Annals of Crime",
+  "authors": "Jackson, William H.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55979.rdf",
+  "rights_sha256": "daca0b22a1e04213bcdeaf0e268315cb61b69ed54aeac185fa9787aa346f4668",
+  "url": "https://www.gutenberg.org/cache/epub/55979/pg55979.txt",
+  "sha256": "aadda0bd7f84b9ce118133087d5426dff9614ed9c53ceb63e305dfb8b7b52105",
+  "words": 11525,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

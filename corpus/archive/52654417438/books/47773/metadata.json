@@ -1,0 +1,15 @@
+{
+  "id": "47773",
+  "title": "Mirk Abbey, Volume 3 (of 3)",
+  "authors": "Payn, James, 1830-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47773.rdf",
+  "rights_sha256": "d666a2681a26b1b8cb9a8efb172ebec15f9f6cf5b4de79998dcf21386cb6f3bb",
+  "url": "https://www.gutenberg.org/cache/epub/47773/pg47773.txt",
+  "sha256": "42518d0b0e10365598df174468443701b6036a162b192bf2cff7782b45ba8f06",
+  "words": 38561,
+  "dialogue_pairs": 5,
+  "split": "validation"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "7070",
+  "title": "The Treasure of the Incas: A Story of Adventure in Peru",
+  "authors": "Henty, G. A. (George Alfred), 1832-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7070.rdf",
+  "rights_sha256": "fa883ddec79b79aeb65075bf987c9d35d126ad52914c88036855f6a763b73b69",
+  "url": "https://www.gutenberg.org/cache/epub/7070/pg7070.txt",
+  "sha256": "25c90c8a19de259b9181e3ee34fba3c5948203c83074d93635d4b3ba89b6fe85",
+  "words": 124820,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

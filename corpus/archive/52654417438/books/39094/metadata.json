@@ -1,0 +1,15 @@
+{
+  "id": "39094",
+  "title": "Two Boy Gold Miners; Or, Lost in the Mountains",
+  "authors": "Webster, Frank V.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39094.rdf",
+  "rights_sha256": "e3fdecea820ddeb5c205bc434900c46c5996e0c0065239d3814f9a79cf648bd7",
+  "url": "https://www.gutenberg.org/cache/epub/39094/pg39094.txt",
+  "sha256": "54684efe589d1d4eee86ffec39f22c3a4ed7ccf4d7bb865ff99c78c33765070e",
+  "words": 43054,
+  "dialogue_pairs": 107,
+  "split": "train"
+}

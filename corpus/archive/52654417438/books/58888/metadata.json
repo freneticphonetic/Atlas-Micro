@@ -1,0 +1,15 @@
+{
+  "id": "58888",
+  "title": "Graham's Magazine, Vol. XXXI, No. 4, October 1847",
+  "authors": "Various; Graham, George R., 1813-1894 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58888.rdf",
+  "rights_sha256": "bc2d3ecf14aa2cf4a4c1997c5b2ff0ccba13bf677140455603cbe19362bcf654",
+  "url": "https://www.gutenberg.org/cache/epub/58888/pg58888.txt",
+  "sha256": "e1f4d433c18f344024881e62dcdd650925a094e91d4a19bf6a1ecbdfa45cd261",
+  "words": 56891,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

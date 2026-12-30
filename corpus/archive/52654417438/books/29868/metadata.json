@@ -1,0 +1,15 @@
+{
+  "id": "29868",
+  "title": "Love and Lucy",
+  "authors": "Hewlett, Maurice, 1861-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29868.rdf",
+  "rights_sha256": "83c6bf5ba482f5248cbc5656db032fceb1d70ea13851daab6e255f14734e5142",
+  "url": "https://www.gutenberg.org/cache/epub/29868/pg29868.txt",
+  "sha256": "0c1c47f6cb55f4ca354e7788a368483d1e528afcc42aa12d99fc09012c42ccd6",
+  "words": 60968,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

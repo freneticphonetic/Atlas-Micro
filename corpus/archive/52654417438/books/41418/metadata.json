@@ -1,0 +1,15 @@
+{
+  "id": "41418",
+  "title": "Contraband; Or, A Losing Hazard",
+  "authors": "Whyte-Melville, G. J. (George John), 1821-1878",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41418.rdf",
+  "rights_sha256": "6ebd53bee236b767d966c89df9e284e4fb8cf613deeaabd7d037184cefc871f6",
+  "url": "https://www.gutenberg.org/cache/epub/41418/pg41418.txt",
+  "sha256": "39c9ad66e21bd11061bcf4f1a05f95530a5524a9c6a51e6cb6a502aa10e50cdc",
+  "words": 99892,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1213",
+  "title": "The Man That Corrupted Hadleyburg",
+  "authors": "Twain, Mark, 1835-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1213.rdf",
+  "rights_sha256": "ed52d330af6e465cba63eae4fd98ac8edd9ab09db843a59600862aba39a46a31",
+  "url": "https://www.gutenberg.org/cache/epub/1213/pg1213.txt",
+  "sha256": "7527523ac2dfd6bc64031e483ff4e885962b738e31b07b4747b257973b16275e",
+  "words": 17628,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

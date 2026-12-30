@@ -1,0 +1,15 @@
+{
+  "id": "32731",
+  "title": "Sube Cane",
+  "authors": "Partridge, Bellamy, 1877-1960",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32731.rdf",
+  "rights_sha256": "66603e707ff0a083d3906ba4a525d4ba007815a439e754b9497db23280089a57",
+  "url": "https://www.gutenberg.org/cache/epub/32731/pg32731.txt",
+  "sha256": "2cc740a5cd1520222090249e2a45683de5d2d060ef5750cbc142676271220fa8",
+  "words": 66061,
+  "dialogue_pairs": 245,
+  "split": "validation"
+}

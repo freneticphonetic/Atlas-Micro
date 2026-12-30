@@ -1,0 +1,15 @@
+{
+  "id": "37820",
+  "title": "Chronicles of Martin Hewitt",
+  "authors": "Morrison, Arthur, 1863-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37820.rdf",
+  "rights_sha256": "cafd6c6f5d0a463cc6d1d59febb7f5dc88c3ed354fb188e4ab3e0bbeac0f30d6",
+  "url": "https://www.gutenberg.org/cache/epub/37820/pg37820.txt",
+  "sha256": "f5218e757da14662b22a7f0ebd817718b27ee419041b00ed1821cc8558e0ad4f",
+  "words": 66466,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

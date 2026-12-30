@@ -1,0 +1,15 @@
+{
+  "id": "16908",
+  "title": "Once Upon A Time",
+  "authors": "Davis, Richard Harding, 1864-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16908.rdf",
+  "rights_sha256": "51b40afac286517a18fef7c7b6d8d21f0d6b1078391e92bd404a52615a641249",
+  "url": "https://www.gutenberg.org/cache/epub/16908/pg16908.txt",
+  "sha256": "87ea8c49036832670f12f1f8d9a3d78d14cf28a30e8de4ada14cb484e34c7667",
+  "words": 54651,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "72434",
+  "title": "Varia",
+  "authors": "Repplier, Agnes, 1855-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72434.rdf",
+  "rights_sha256": "0dfd430516e29ed59ff94f62f259dcabf2bc40719461153f39a60907950ac547",
+  "url": "https://www.gutenberg.org/cache/epub/72434/pg72434.txt",
+  "sha256": "2843a65b453945e996b1c6f2333f0f0d6dd7ab3ea3255c02c410c57ddfa34a14",
+  "words": 43656,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

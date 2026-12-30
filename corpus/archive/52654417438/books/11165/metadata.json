@@ -1,0 +1,15 @@
+{
+  "id": "11165",
+  "title": "Wild Wings: A Romance of Youth",
+  "authors": "Chalmers, Margaret Piper, 1880-1962",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11165.rdf",
+  "rights_sha256": "91fd39bfcba234b55fb6f450310e9038dee4a307f1863aeff8a75f244b9d5254",
+  "url": "https://www.gutenberg.org/cache/epub/11165/pg11165.txt",
+  "sha256": "5ab1df9ef7955ed37368d76e93b6f90467a38a6b0b28cbf66911a35f6e434782",
+  "words": 124305,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

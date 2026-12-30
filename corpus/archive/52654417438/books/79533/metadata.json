@@ -1,0 +1,15 @@
+{
+  "id": "79533",
+  "title": "Neka, the boy conjuror",
+  "authors": "Stratemeyer, Edward, 1862-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79533.rdf",
+  "rights_sha256": "dd54fe9ae4c0862582951bbad1ce6b27552d44ff2035599091af9c4c517e484a",
+  "url": "https://www.gutenberg.org/cache/epub/79533/pg79533.txt",
+  "sha256": "f7e33e02861a253235f5ef19db584da9ffb0f28775f1255f2458663efadb4641",
+  "words": 52686,
+  "dialogue_pairs": 206,
+  "split": "train"
+}

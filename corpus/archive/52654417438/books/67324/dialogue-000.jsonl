@@ -1,0 +1,3 @@
+{"prompt": "_Burwell, he wants to go home._", "response": "_Fine. He ought to. Why doesn't he?_", "book": "67324", "split": "train", "quality": "heuristic"}
+{"prompt": "_Fine. He ought to. Why doesn't he?_", "response": "_He lost his confidence. He thinks his machine's broken down._", "book": "67324", "split": "train", "quality": "heuristic"}
+{"prompt": "_He lost his confidence. He thinks his machine's broken down._", "response": "_That kind, eh? I suppose the thing never really did work very well._", "book": "67324", "split": "train", "quality": "heuristic"}

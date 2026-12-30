@@ -1,0 +1,15 @@
+{
+  "id": "65318",
+  "title": "\"A Modern Hercules,\" the Tale of a Sculptress",
+  "authors": "Winstock, Melvin G.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65318.rdf",
+  "rights_sha256": "712afe6ecfd85ff77a7d6f40bdbc3155a340ee635c147211efded15e15a3664c",
+  "url": "https://www.gutenberg.org/cache/epub/65318/pg65318.txt",
+  "sha256": "b095ff29cc4a9708bd5d7221701b310026ba298ccb99e071bc5b20c7b69998a7",
+  "words": 27582,
+  "dialogue_pairs": 95,
+  "split": "train"
+}

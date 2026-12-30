@@ -1,0 +1,15 @@
+{
+  "id": "52567",
+  "title": "Arminell: A Social Romance, Vol. 2",
+  "authors": "Baring-Gould, S. (Sabine), 1834-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52567.rdf",
+  "rights_sha256": "9382534a5849d604275aac459795c55c08e468a1e034d1eac3dd4e75664cf279",
+  "url": "https://www.gutenberg.org/cache/epub/52567/pg52567.txt",
+  "sha256": "db3ab1a51978090e59a7890171cc57f1e83dc15d11288486f01f488c5156f432",
+  "words": 53399,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

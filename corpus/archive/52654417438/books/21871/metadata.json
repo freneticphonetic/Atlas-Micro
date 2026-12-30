@@ -1,0 +1,15 @@
+{
+  "id": "21871",
+  "title": "Adventures in the Far West",
+  "authors": "Kingston, William Henry Giles, 1814-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21871.rdf",
+  "rights_sha256": "8469d15e91931e644922e1b9a71e90d8274c3e8667c7dfbd574aa7e92ed1018e",
+  "url": "https://www.gutenberg.org/cache/epub/21871/pg21871.txt",
+  "sha256": "1cdbcb0c1be46e2affd83a6c21ed966c86d099e88a518376c2905473a0bf21a3",
+  "words": 38152,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

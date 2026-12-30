@@ -1,0 +1,15 @@
+{
+  "id": "73355",
+  "title": "The deadly ones",
+  "authors": "Wallace, F. L. (Floyd L.), 1915-2004",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73355.rdf",
+  "rights_sha256": "1e6a43ee60c4bc5b2db79a56520f9c4859df62f1a1a38581649f552c81c99228",
+  "url": "https://www.gutenberg.org/cache/epub/73355/pg73355.txt",
+  "sha256": "440ec46f48709d9f0bf707f0be7a173635be876be7770661edd2a2c4c7583d8b",
+  "words": 4393,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

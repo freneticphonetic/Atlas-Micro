@@ -1,0 +1,15 @@
+{
+  "id": "36309",
+  "title": "The Water-Babies",
+  "authors": "Kingsley, Charles, 1819-1875; Smith, Jessie Willcox, 1863-1935 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36309.rdf",
+  "rights_sha256": "0bbab3e1571a74efe740f04d717cdb166628b23cdb999def838bd1798ab9ffd8",
+  "url": "https://www.gutenberg.org/cache/epub/36309/pg36309.txt",
+  "sha256": "3b586d8d4a7184e1c791c4fd46de0fe8ce0f1008d1c59428466ed704664e3eeb",
+  "words": 58297,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

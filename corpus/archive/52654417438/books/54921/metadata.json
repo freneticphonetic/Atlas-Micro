@@ -1,0 +1,15 @@
+{
+  "id": "54921",
+  "title": "The Romance of War; or, The Highlanders in France and Belgium, A Sequel to the Highlanders in Spain",
+  "authors": "Grant, James, 1822-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54921.rdf",
+  "rights_sha256": "0da403eb558d8edf287c712b14afb7e5da05900223b18e5ac4726bf0ceea6a92",
+  "url": "https://www.gutenberg.org/cache/epub/54921/pg54921.txt",
+  "sha256": "bd06b74f241fbaff659aff761053ddf65fe3aa3a71039940d29606a8b7103001",
+  "words": 82293,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

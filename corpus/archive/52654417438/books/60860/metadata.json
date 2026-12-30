@@ -1,0 +1,15 @@
+{
+  "id": "60860",
+  "title": "The Crystal Sceptre: A Story of Adventure",
+  "authors": "Mighels, Philip Verrill, 1869-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60860.rdf",
+  "rights_sha256": "9f4f7419cdc1a9bcb7775500bf10cd963ece9e664e7e29134a3fab9e7adc8837",
+  "url": "https://www.gutenberg.org/cache/epub/60860/pg60860.txt",
+  "sha256": "0ce0a75f074080fc84d877fbae05d53f27b3165dbaf3c2c9d77680d74a4044ba",
+  "words": 82960,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

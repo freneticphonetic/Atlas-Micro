@@ -1,0 +1,15 @@
+{
+  "id": "35177",
+  "title": "Strive and Thrive; or, Stories for the Example and Encouragement of the Young",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35177.rdf",
+  "rights_sha256": "56b3e1ca55caf379f7847c77a06194fc40f514e62cbced04dd5abcf910dd21f3",
+  "url": "https://www.gutenberg.org/cache/epub/35177/pg35177.txt",
+  "sha256": "dff856e86962ce4ab17d60e30309d128170e6ad7dd681fffc3cb01e899250b4a",
+  "words": 17370,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

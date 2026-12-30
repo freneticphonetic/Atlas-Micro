@@ -1,0 +1,15 @@
+{
+  "id": "46217",
+  "title": "The Romantic Lady",
+  "authors": "Arlen, Michael, 1895-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46217.rdf",
+  "rights_sha256": "1004b71fe099767e60494b3eef4cb0e1d6b506f17f66871cad7ef5afca65aed9",
+  "url": "https://www.gutenberg.org/cache/epub/46217/pg46217.txt",
+  "sha256": "c36d660cd089484c536f3f2bf00856c07e83b7eb968e608db291cedd7a06c444",
+  "words": 62551,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

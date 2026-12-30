@@ -1,0 +1,15 @@
+{
+  "id": "75271",
+  "title": "Tales of the turf",
+  "authors": "Fullerton, Hugh S. (Hugh Stuart), 1873-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75271.rdf",
+  "rights_sha256": "1cabf000042c6544944bdc24169214eb78a9ac77a07fbf5c55b3d539deb5663c",
+  "url": "https://www.gutenberg.org/cache/epub/75271/pg75271.txt",
+  "sha256": "b349e4f3513ca2261f2bd88b06152cd1d667a20697ab6d21ed2e8bfd4f553439",
+  "words": 13999,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

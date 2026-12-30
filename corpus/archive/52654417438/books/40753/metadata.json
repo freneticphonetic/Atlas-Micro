@@ -1,0 +1,15 @@
+{
+  "id": "40753",
+  "title": "The Nursery, February 1881, Vol. XXIX\nA Monthly Magazine for Youngest Readers",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40753.rdf",
+  "rights_sha256": "5c0d5df3147c3a311ab5a38e09554f4bc75f7bbcc478e682fb99b403d48a6e56",
+  "url": "https://www.gutenberg.org/cache/epub/40753/pg40753.txt",
+  "sha256": "a8bcc242fcdc40fe18fab3b9d43ed6cb33384e8f9ac48296fa1e7a625d7823ca",
+  "words": 5774,
+  "dialogue_pairs": 5,
+  "split": "validation"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "66708",
+  "title": "Following a Chance Clew; Or, Nick Carter's Lucky Find",
+  "authors": "Carter, Nicholas (House name)",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66708.rdf",
+  "rights_sha256": "c6b95c739c3f71ccdfe3df1d310f1e9e18c7d4540ab4a7f79071e72f2cc38f72",
+  "url": "https://www.gutenberg.org/cache/epub/66708/pg66708.txt",
+  "sha256": "3a42b99f5b3c0eaa0daf9e5e690efa0ab0c34c38a4274f3e336552e24a7a78fa",
+  "words": 51192,
+  "dialogue_pairs": 584,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "12473",
+  "title": "The German Classics of the Nineteenth and Twentieth Centuries, Volume 06\r\nMasterpieces of German Literature Translated into English. in Twenty Volumes",
+  "authors": "Francke, Kuno, 1855-1930 [Editor]; Beethoven, Ludwig van, 1770-1827 [Contributor]; Grillparzer, Franz, 1791-1872 [Contributor]; Heine, Heinrich, 1797-1856 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12473.rdf",
+  "rights_sha256": "0289762b7a0933424ec101f86902eabbc17b61dc64722b55408aa1348998be3f",
+  "url": "https://www.gutenberg.org/cache/epub/12473/pg12473.txt",
+  "sha256": "a9f00e7450cf3f51fd235bf2ab55b2892899fcbb4262a3c67083a4ecc0e85252",
+  "words": 146791,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "40405",
+  "title": "Mary Seaham: A Novel. Volume 1 of 3",
+  "authors": "Grey, Mrs. (Elizabeth Caroline), 1798-1869",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40405.rdf",
+  "rights_sha256": "57a93db91a3901e4867a84f940ff1eef14be064e150e114bfc50909bccf11545",
+  "url": "https://www.gutenberg.org/cache/epub/40405/pg40405.txt",
+  "sha256": "2ac1ae6c42597bdd7391aae1f827a4e634c206a2400b0a2a4f022117bc72a525",
+  "words": 45463,
+  "dialogue_pairs": 18,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "16683",
+  "title": "Secret Bread",
+  "authors": "Jesse, F. Tennyson (Fryniwyd Tennyson), 1888-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16683.rdf",
+  "rights_sha256": "2c8e98d8b253b0ffcf751805c4c5b4b0c7f566e748954c743262c9e2f2288616",
+  "url": "https://www.gutenberg.org/cache/epub/16683/pg16683.txt",
+  "sha256": "8cd23cfb5123dde8f38b51a87aca2c3efacc9115d35c6ac6f8403de7fade8d10",
+  "words": 161772,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

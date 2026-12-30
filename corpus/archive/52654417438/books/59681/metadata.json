@@ -1,0 +1,15 @@
+{
+  "id": "59681",
+  "title": "The Century World's Fair Book for Boys and Girls\r\nBeing the Adventures of Harry and Philip with Their Tutor, Mr. Douglass, at the World's Columbian Exposition",
+  "authors": "Jenks, Tudor, 1857-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59681.rdf",
+  "rights_sha256": "f57580f9224734e7293e7f82214441feb87408d2e75514f17a61ac13c4ef08bf",
+  "url": "https://www.gutenberg.org/cache/epub/59681/pg59681.txt",
+  "sha256": "0561542fff3a2a9e7a8f37e779f64418a0a0684a162a662e119caae0415c8d76",
+  "words": 60622,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

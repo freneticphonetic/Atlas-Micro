@@ -1,0 +1,15 @@
+{
+  "id": "5535",
+  "title": "A Thorny Path \u2014 Volume 06",
+  "authors": "Ebers, Georg, 1837-1898; Bell, Clara, 1834-1927 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5535.rdf",
+  "rights_sha256": "98558d3b26557a56f67addf4927186f4e664b7ee3a7b12783399c60e14dd4ba2",
+  "url": "https://www.gutenberg.org/cache/epub/5535/pg5535.txt",
+  "sha256": "e1d804befac11f6bd81311d159f40cf267142bf5a934bdddabf429d137d98ca8",
+  "words": 23956,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

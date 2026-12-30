@@ -1,0 +1,15 @@
+{
+  "id": "19367",
+  "title": "Romance: Two Lectures",
+  "authors": "Raleigh, Walter Alexander, Sir, 1861-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19367.rdf",
+  "rights_sha256": "b11b5c2f8ffd6daa83a8391d8a00448c290ab83cff0ae15e6afc6f8f4be2adaa",
+  "url": "https://www.gutenberg.org/cache/epub/19367/pg19367.txt",
+  "sha256": "65d303e26d1f628f880138b10933e649fc39922d5ca69062344fb1b8ea9842b5",
+  "words": 15900,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

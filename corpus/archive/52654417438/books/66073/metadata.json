@@ -1,0 +1,15 @@
+{
+  "id": "66073",
+  "title": "Death in Venice",
+  "authors": "Mann, Thomas, 1875-1955; Burke, Kenneth, 1897-1993 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66073.rdf",
+  "rights_sha256": "4c883ab2b2243ebe2f091ae40a1b10da1f486c6c44b79f01cd0f8a0260d90c59",
+  "url": "https://www.gutenberg.org/cache/epub/66073/pg66073.txt",
+  "sha256": "1695dd950b852a74fd7d61d7a1e9492675a38aab6cb2d0696dd526e5db8cda40",
+  "words": 28353,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

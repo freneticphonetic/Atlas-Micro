@@ -1,0 +1,15 @@
+{
+  "id": "50418",
+  "title": "The Romance of Dollard",
+  "authors": "Catherwood, Mary Hartwell, 1847-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50418.rdf",
+  "rights_sha256": "0fa4070c31e4c395698eba756a638b732148347b0991176bb53c58c2ef841167",
+  "url": "https://www.gutenberg.org/cache/epub/50418/pg50418.txt",
+  "sha256": "a7144c5fe4cd388c2878b5342164adff5c80aa3b390c03d1e7994f0d483a6be8",
+  "words": 42049,
+  "dialogue_pairs": 110,
+  "split": "train"
+}

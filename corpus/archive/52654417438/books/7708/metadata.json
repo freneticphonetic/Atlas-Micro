@@ -1,0 +1,15 @@
+{
+  "id": "7708",
+  "title": "\"My Novel\" \u2014 Volume 07",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7708.rdf",
+  "rights_sha256": "2ea7a9e6005f13fbd607bb1e9bdd1df4aabd8a370eea47fa3ad96a7c2c60a0fa",
+  "url": "https://www.gutenberg.org/cache/epub/7708/pg7708.txt",
+  "sha256": "d9f4afc8609247beb55d103b787b217b002bd97f3319ff2245d9ebe89b0cbcc5",
+  "words": 29471,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

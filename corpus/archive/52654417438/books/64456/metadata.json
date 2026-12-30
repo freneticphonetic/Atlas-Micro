@@ -1,0 +1,15 @@
+{
+  "id": "64456",
+  "title": "The Strange Friend of Tito Gil",
+  "authors": "Alarc\u00f3n, Pedro Antonio de, 1833-1891; Darr, Elizabeth Townsend, 1856-1926 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64456.rdf",
+  "rights_sha256": "9125784d395ba8e7625c94a68166ee9aad7afca73b2fd7a9b7e12ea0a4c38f4d",
+  "url": "https://www.gutenberg.org/cache/epub/64456/pg64456.txt",
+  "sha256": "fd924881e65f69b77bcfd54d1a2836d433d2c6ea472b0255be31c121f95da995",
+  "words": 19846,
+  "dialogue_pairs": 138,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "13530",
+  "title": "Halcyone",
+  "authors": "Glyn, Elinor, 1864-1943",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13530.rdf",
+  "rights_sha256": "8f5953677917884a258fd15a1cba11aa93988b9806f5e8c5c5a2f58ec4651458",
+  "url": "https://www.gutenberg.org/cache/epub/13530/pg13530.txt",
+  "sha256": "8b65d90b0e62ef063a18ad04023244d64a4cb3968b29397eb827f6ac86a8093c",
+  "words": 84918,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

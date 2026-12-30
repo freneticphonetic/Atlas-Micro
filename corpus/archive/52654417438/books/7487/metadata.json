@@ -1,0 +1,15 @@
+{
+  "id": "7487",
+  "title": "Count Alarcos; a Tragedy",
+  "authors": "Disraeli, Benjamin, Earl of Beaconsfield, 1804-1881",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7487.rdf",
+  "rights_sha256": "cbc263e0cd3dcbb1c2a42c986324e2c8e380866857ea0faf2aa645edafb5a641",
+  "url": "https://www.gutenberg.org/cache/epub/7487/pg7487.txt",
+  "sha256": "647250d2d4f97b590587a345f2c7edad38dc1701380b8e5d9ea9c341e42d3648",
+  "words": 22231,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

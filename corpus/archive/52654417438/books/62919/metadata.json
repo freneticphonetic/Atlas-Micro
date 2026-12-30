@@ -1,0 +1,15 @@
+{
+  "id": "62919",
+  "title": "Yodogima: In Feudalistic Japan",
+  "authors": "Adams, I. William",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62919.rdf",
+  "rights_sha256": "a1bc95a906de62327411490e18e69fc35670b4b925716db062e5234d4c4e7863",
+  "url": "https://www.gutenberg.org/cache/epub/62919/pg62919.txt",
+  "sha256": "14f7dff82d64c28a4e1a2104da81e041a18e49751b1b62fc994c1a9a300aca92",
+  "words": 66504,
+  "dialogue_pairs": 166,
+  "split": "train"
+}

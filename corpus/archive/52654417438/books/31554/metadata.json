@@ -1,0 +1,15 @@
+{
+  "id": "31554",
+  "title": "Lectures on Russian Literature: Pushkin, Gogol, Turgenef, Tolstoy",
+  "authors": "Panin, Ivan, 1855-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31554.rdf",
+  "rights_sha256": "2369b730f1a42259c4f5917fbc3a222bbcac346b56ea3ab33adb2a6f5ed2d908",
+  "url": "https://www.gutenberg.org/cache/epub/31554/pg31554.txt",
+  "sha256": "2f558ddd5d16a7450a334eb7c3aee148828bfce80336ff485b134ad784b89d46",
+  "words": 42273,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

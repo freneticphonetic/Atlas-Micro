@@ -1,0 +1,15 @@
+{
+  "id": "71774",
+  "title": "Children's books and reading",
+  "authors": "Moses, Montrose Jonas, 1878-1934",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71774.rdf",
+  "rights_sha256": "d819bc4d9d8169efeae04bf84a91e66f5f6189deda3792bfde464ad8525254e7",
+  "url": "https://www.gutenberg.org/cache/epub/71774/pg71774.txt",
+  "sha256": "388a444e0cac0418c0eb3e8cb26fc2fbae8eb7e4ce2968d4a36f75ef1c856d8b",
+  "words": 59694,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

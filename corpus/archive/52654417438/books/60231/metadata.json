@@ -1,0 +1,15 @@
+{
+  "id": "60231",
+  "title": "Virginia Dare: A Romance of the Sixteenth Century",
+  "authors": "Shackleford, E. A. B.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60231.rdf",
+  "rights_sha256": "eb79ae6d74ac389ed5c112720bcdfe338f089468742f9a3d00a23adc267a355e",
+  "url": "https://www.gutenberg.org/cache/epub/60231/pg60231.txt",
+  "sha256": "6e5b493e067ebb1cdc24616e293d3e5003927f8bdd2e3e0af8b53775fbc27c2c",
+  "words": 33600,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

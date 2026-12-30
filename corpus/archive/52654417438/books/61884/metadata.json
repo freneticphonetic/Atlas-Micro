@@ -1,0 +1,15 @@
+{
+  "id": "61884",
+  "title": "The War-Nymphs of Venus",
+  "authors": "Cummings, Ray, 1887-1957; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61884.rdf",
+  "rights_sha256": "769fe4aeccf8128452c207599cac73a2d139c633ff25b5a98b6cc036be7cbbb6",
+  "url": "https://www.gutenberg.org/cache/epub/61884/pg61884.txt",
+  "sha256": "4419fd2249a17812058f105c0340a0f57d3ed4df3fd3a6d597e8ee7872e311b2",
+  "words": 19818,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

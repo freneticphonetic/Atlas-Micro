@@ -1,0 +1,15 @@
+{
+  "id": "69323",
+  "title": "Black Nick, the hermit of the hills; or, The expiated crime\r\nA story of Burgoyne's surrender",
+  "authors": "Whittaker, Frederick, 1838-1889",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69323.rdf",
+  "rights_sha256": "b44c350031b4d44517c9bb1185e4eaa3b33d315f9584d22c282f4c2f5e38076c",
+  "url": "https://www.gutenberg.org/cache/epub/69323/pg69323.txt",
+  "sha256": "7cf6c3721c49dfea65809392095d5eb56f63cbbca9492b6750a3a8803cae058f",
+  "words": 31721,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

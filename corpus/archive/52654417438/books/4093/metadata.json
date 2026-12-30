@@ -1,0 +1,15 @@
+{
+  "id": "4093",
+  "title": "Hedda Gabler",
+  "authors": "Ibsen, Henrik, 1828-1906; Archer, William, 1856-1924 [Translator]; Gosse, Edmund, 1849-1928 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4093.rdf",
+  "rights_sha256": "2140e4bca915e5ee7bb3c9f87c40f7e88e5d0f6a4067fc1fdfb977ded79f2570",
+  "url": "https://www.gutenberg.org/cache/epub/4093/pg4093.txt",
+  "sha256": "6c642468c6753fcac8a172b3f7db2819e2140c3ddade7f3eaa4faf6a90f0be9a",
+  "words": 29887,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

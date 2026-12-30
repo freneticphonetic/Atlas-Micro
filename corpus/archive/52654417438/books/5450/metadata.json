@@ -1,0 +1,15 @@
+{
+  "id": "5450",
+  "title": "An Egyptian Princess \u2014 Volume 01",
+  "authors": "Ebers, Georg, 1837-1898; Grove, Eleanor [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5450.rdf",
+  "rights_sha256": "8c6fbf633d7ebe520c54c36c995676db3c72ae31199d6e5ace811774e56d0afc",
+  "url": "https://www.gutenberg.org/cache/epub/5450/pg5450.txt",
+  "sha256": "c0fe3fd43511eaffc18daab732ff5674c5f9ff7f3ca5efa77d29015b53d7221e",
+  "words": 19425,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

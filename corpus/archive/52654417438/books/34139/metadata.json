@@ -1,0 +1,15 @@
+{
+  "id": "34139",
+  "title": "Real Gold: A Story of Adventure",
+  "authors": "Fenn, George Manville, 1831-1909; Stacey, W. S. (Walter S.), 1846-1929 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34139.rdf",
+  "rights_sha256": "57dfe4f0b4ed5ecea96f2f3d045bdedb7d60f93ba0f5a0822e01cafe97bb2019",
+  "url": "https://www.gutenberg.org/cache/epub/34139/pg34139.txt",
+  "sha256": "d2f149b7fea5609f3a73a1ce74a8a3243fe2557b5927d0b89d3d53b0f23389b4",
+  "words": 71804,
+  "dialogue_pairs": 313,
+  "split": "validation"
+}

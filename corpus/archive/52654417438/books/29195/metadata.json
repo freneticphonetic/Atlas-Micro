@@ -1,0 +1,15 @@
+{
+  "id": "29195",
+  "title": "It's All Yours",
+  "authors": "Merwin, Sam, Jr., 1910-1996",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29195.rdf",
+  "rights_sha256": "e1a1bfa7a0ec162e4fb2a932b602f1544fb7cd43b765652eca33ee186ae3fe66",
+  "url": "https://www.gutenberg.org/cache/epub/29195/pg29195.txt",
+  "sha256": "dc396572c437bfb234434dbcb6b1f0accf4d61596338ce328e366061b0d27dce",
+  "words": 3479,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

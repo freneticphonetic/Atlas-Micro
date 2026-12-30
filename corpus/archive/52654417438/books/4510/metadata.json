@@ -1,0 +1,15 @@
+{
+  "id": "4510",
+  "title": "Watersprings",
+  "authors": "Benson, Arthur Christopher, 1862-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4510.rdf",
+  "rights_sha256": "983828a17cfabaa61b0d7049cc7ce50076f29a02bcfc4a11e4b3e633c71ea051",
+  "url": "https://www.gutenberg.org/cache/epub/4510/pg4510.txt",
+  "sha256": "45714e441a9d7efda618952575de36c24f176aca3a4fee340931324cc19d3d2e",
+  "words": 76596,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

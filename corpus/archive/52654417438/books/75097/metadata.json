@@ -1,0 +1,15 @@
+{
+  "id": "75097",
+  "title": "Flying down a rainbow",
+  "authors": "Gordon, Homer King, 1896-1959; Warren, Jack [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75097.rdf",
+  "rights_sha256": "938f4176048a29de8b80e4a0cddacc6e184803de1506206545c498337fa5d134",
+  "url": "https://www.gutenberg.org/cache/epub/75097/pg75097.txt",
+  "sha256": "565b0aef97693273d7377589577515b8dddf5fc8ac05b27f64a6ba04c8fd6d58",
+  "words": 5180,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

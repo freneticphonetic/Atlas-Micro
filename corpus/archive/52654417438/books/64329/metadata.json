@@ -1,0 +1,15 @@
+{
+  "id": "64329",
+  "title": "Falkner: A Novel",
+  "authors": "Shelley, Mary Wollstonecraft, 1797-1851",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64329.rdf",
+  "rights_sha256": "3f2ac9d64040dcc481d7adb2816301ec701da80d972815493028526ce85bb32b",
+  "url": "https://www.gutenberg.org/cache/epub/64329/pg64329.txt",
+  "sha256": "6982a0d4aea19dbed779031e570d113b8b1069e34c3ebdaef3cc79d1d4c3960b",
+  "words": 150244,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

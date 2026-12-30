@@ -1,0 +1,15 @@
+{
+  "id": "58846",
+  "title": "Kate Aylesford: A Story of the Refugees",
+  "authors": "Peterson, Charles J. (Charles Jacobs), 1819-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58846.rdf",
+  "rights_sha256": "144332c888060159142a07af86ea34102945b734fb28935c7ed7bb9151363eb8",
+  "url": "https://www.gutenberg.org/cache/epub/58846/pg58846.txt",
+  "sha256": "3074b771e8297670e3a9e4f69018132704256d74d28656355cd15d4a0735f3e3",
+  "words": 104267,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

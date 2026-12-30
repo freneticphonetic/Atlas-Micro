@@ -1,0 +1,15 @@
+{
+  "id": "60166",
+  "title": "The Ordeal by Fire\nBy a Sergeant in the French Army",
+  "authors": "Berger, Marcel, 1885-1966; Curtis, Cecil, Mrs. [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60166.rdf",
+  "rights_sha256": "245851d289d977951cd7d5d03ba7f410a67231e9cdfc9e42e8cff9f4ae5fd27d",
+  "url": "https://www.gutenberg.org/cache/epub/60166/pg60166.txt",
+  "sha256": "99eb8186b5ff6220170d058c0ed68da49eb415266adb9a65f55f1e8b11b2e874",
+  "words": 127677,
+  "dialogue_pairs": 516,
+  "split": "train"
+}

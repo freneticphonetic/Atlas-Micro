@@ -1,0 +1,15 @@
+{
+  "id": "16554",
+  "title": "Foes",
+  "authors": "Johnston, Mary, 1870-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16554.rdf",
+  "rights_sha256": "2d56083afb22e5dc1ad4a7a64b579d8ca8cb44044e434228c7ca7f569dee4500",
+  "url": "https://www.gutenberg.org/cache/epub/16554/pg16554.txt",
+  "sha256": "ff48428c73c0c642edef3315a5d5e34001e90cc0c2b15fc9bb87b7318b9967b4",
+  "words": 89174,
+  "dialogue_pairs": 184,
+  "split": "train"
+}

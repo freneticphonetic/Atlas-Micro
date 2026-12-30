@@ -1,0 +1,15 @@
+{
+  "id": "22182",
+  "title": "The Best of the World's Classics, Vol. V (of X) - Great Britain and Ireland III",
+  "authors": "Lodge, Henry Cabot, 1850-1924 [Editor]; Halsey, Francis W. (Francis Whiting), 1851-1919 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22182.rdf",
+  "rights_sha256": "a6dcf3bb3d3d71964a516f0955eb19e0d6bf3732e3e373f56a4ba97d1fbb127c",
+  "url": "https://www.gutenberg.org/cache/epub/22182/pg22182.txt",
+  "sha256": "ce930083cd8ff4ff82ecde212564a264c8f2640d754c72d68cfc0bb34771b725",
+  "words": 67382,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

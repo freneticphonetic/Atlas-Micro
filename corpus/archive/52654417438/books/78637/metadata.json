@@ -1,0 +1,15 @@
+{
+  "id": "78637",
+  "title": "The Yellow Knight of Oz",
+  "authors": "Thompson, Ruth Plumly, 1893-1976; Neill, John R. (John Rea), 1877-1943 [Illustrator]; Baum, L. Frank (Lyman Frank), 1856-1919 [Other]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78637.rdf",
+  "rights_sha256": "a9f711a8c033675114b2161227d1a09e826bb5c311b9b9f4ba29f3341d482b91",
+  "url": "https://www.gutenberg.org/cache/epub/78637/pg78637.txt",
+  "sha256": "bae80ef7a6cc3339a7215c7695f439b7c604b1f31758767ed34e62914fb73a9b",
+  "words": 43068,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "12214",
+  "title": "Admiral Peters\nOdd Craft, Part 14.",
+  "authors": "Jacobs, W. W. (William Wymark), 1863-1943; Owen, Will, 1869-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12214.rdf",
+  "rights_sha256": "a996a54f300116d84937ae03c500a1f93a9db14112c8191643ac9265cd12c668",
+  "url": "https://www.gutenberg.org/cache/epub/12214/pg12214.txt",
+  "sha256": "898a532f279727448130b69780f751b15ebd8304537b0cd6fe6d8c31cf8105f5",
+  "words": 4346,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

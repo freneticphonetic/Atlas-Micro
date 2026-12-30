@@ -1,0 +1,9 @@
+{
+  "source_run": 52654417438,
+  "artifact_id": 18206231152,
+  "artifact_sha256": "06186bde43b5d5c54c94317de895cdbd3096c7400d35fd811964cfb8600d35e5",
+  "books": 2000,
+  "prose_rows": 485469,
+  "dialogue_rows": 145871,
+  "note": "Normalized passages and heuristic dialogue, not original ebooks."
+}

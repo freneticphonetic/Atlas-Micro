@@ -1,0 +1,15 @@
+{
+  "id": "13731",
+  "title": "Romance Island",
+  "authors": "Gale, Zona, 1874-1938; Wall, H. C. (Hermann Carl), 1875-1919 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13731.rdf",
+  "rights_sha256": "1dadfb4744ada12577089f8e8da1361eccc75dc0e1a55ecd029c155ef26166fe",
+  "url": "https://www.gutenberg.org/cache/epub/13731/pg13731.txt",
+  "sha256": "b0670086c6d68e40c26eb446a777a1a259befff69c4050351d4458c84e469194",
+  "words": 88121,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

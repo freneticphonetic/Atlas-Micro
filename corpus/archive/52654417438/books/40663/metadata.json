@@ -1,0 +1,15 @@
+{
+  "id": "40663",
+  "title": "Two on the Trail: A Story of Canada Snows",
+  "authors": "Cowper, E. E. (Edith Elise), 1859-1933; Paget, Walter, 1863-1935 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40663.rdf",
+  "rights_sha256": "9383d46ab02390f685a93243d46a9e14da533294ea7b07e636b70f98808eaf36",
+  "url": "https://www.gutenberg.org/cache/epub/40663/pg40663.txt",
+  "sha256": "7cb7cdb14286d05fdc5330fea45170b9e1c28ac1e56d9621f200dacbb5d093a5",
+  "words": 35478,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

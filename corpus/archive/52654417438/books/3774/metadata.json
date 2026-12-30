@@ -1,0 +1,15 @@
+{
+  "id": "3774",
+  "title": "The Eskimo Twins",
+  "authors": "Perkins, Lucy Fitch, 1865-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3774.rdf",
+  "rights_sha256": "b510d37933d4cbe85606c6fad6a1cf8a0f30a5e71fb1cf98d0783278890f6901",
+  "url": "https://www.gutenberg.org/cache/epub/3774/pg3774.txt",
+  "sha256": "777fc241443ff0b01a7ab8f34b8588840fd3209d9c8bc63c2d2c7ea23ea65bbd",
+  "words": 22148,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

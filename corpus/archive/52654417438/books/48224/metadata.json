@@ -1,0 +1,15 @@
+{
+  "id": "48224",
+  "title": "The Girl's Own Paper, Vol. VIII, No. 359, November 13, 1886",
+  "authors": "Various; Klickmann, Flora, 1867-1958 [Editor]; Peters, Charles, active 1880-1907 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48224.rdf",
+  "rights_sha256": "d12a98e10ac5b262ff602bbc9d1b8e950626503c75296d44d66993ff9fd9f034",
+  "url": "https://www.gutenberg.org/cache/epub/48224/pg48224.txt",
+  "sha256": "48367697b0dff0c8237ac8457490e01ba7dad03a34ec47183f4d6c60eb568b96",
+  "words": 19606,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

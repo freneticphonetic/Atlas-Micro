@@ -1,0 +1,15 @@
+{
+  "id": "28694",
+  "title": "Young Alaskans in the Far North",
+  "authors": "Hough, Emerson, 1857-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28694.rdf",
+  "rights_sha256": "1281a85067eaa91b7e7453e4c0018c9f8d443427b2b753426101fc09c1f6375a",
+  "url": "https://www.gutenberg.org/cache/epub/28694/pg28694.txt",
+  "sha256": "f6a228ac29baf58cd0550ca1e7eef34712c5816aa8e488fa234b138652d8f296",
+  "words": 51585,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24821",
+  "title": "Diamond Dyke\nThe Lone Farm on the Veldt - Story of South African Adventure",
+  "authors": "Fenn, George Manville, 1831-1909; Boucher, W. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24821.rdf",
+  "rights_sha256": "f38bd21a4426b429ec20e8380ea48bd18c81f445bebe85079a662fb4cb04cbe7",
+  "url": "https://www.gutenberg.org/cache/epub/24821/pg24821.txt",
+  "sha256": "b2da3c948f7f3cc9c888a1d1a17ec1d435b27500a0a8547184e45461465ea034",
+  "words": 64571,
+  "dialogue_pairs": 152,
+  "split": "train"
+}

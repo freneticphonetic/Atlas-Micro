@@ -1,0 +1,15 @@
+{
+  "id": "36442",
+  "title": "The Disturbing Charm",
+  "authors": "Ruck, Berta, 1878-1978; Caswell, Edward C., 1879-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36442.rdf",
+  "rights_sha256": "6e056094ad42ceb8571dccd92b011425a3a3c85c0f09d0d787bcb35992da0ab2",
+  "url": "https://www.gutenberg.org/cache/epub/36442/pg36442.txt",
+  "sha256": "ab780ddfdabe038cce94de5969fd9eb72562c7b0b177dd3402c0e7cbb45c50fd",
+  "words": 86484,
+  "dialogue_pairs": 55,
+  "split": "train"
+}

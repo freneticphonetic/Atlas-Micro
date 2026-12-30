@@ -1,0 +1,6 @@
+{"prompt": "Everything all right in there?", "response": "Fine, just fine. How long will it take to get to Earth?", "book": "65343", "split": "train", "quality": "heuristic"}
+{"prompt": "Fine, just fine. How long will it take to get to Earth?", "response": "About three weeks,", "book": "65343", "split": "train", "quality": "heuristic"}
+{"prompt": "About three weeks,", "response": "Very well,", "book": "65343", "split": "train", "quality": "heuristic"}
+{"prompt": "It's the cat, Chief!", "response": "Cat? What cat? You crazy, Whitey? Lemme go back to sleep.", "book": "65343", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you taken any action yet?", "response": "No. I wanted to check with Home Base.", "book": "65343", "split": "train", "quality": "heuristic"}
+{"prompt": "Sorry if I'm disturbing you,", "response": "That's quite all right. What can I do for you?", "book": "65343", "split": "train", "quality": "heuristic"}

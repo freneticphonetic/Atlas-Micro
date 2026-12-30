@@ -1,0 +1,15 @@
+{
+  "id": "35248",
+  "title": "Nan Sherwood at Lakeview Hall; Or, The Mystery of the Haunted Boathouse",
+  "authors": "Carr, Annie Roe",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35248.rdf",
+  "rights_sha256": "5617fdeff08994d7803bc45cf490a09ace35fd916cc24876f34a249f9d0ffa24",
+  "url": "https://www.gutenberg.org/cache/epub/35248/pg35248.txt",
+  "sha256": "1b62acc4aa81481d8cf2a4e308a38490e3269cdca2e9ad23fbd29917998a0175",
+  "words": 48903,
+  "dialogue_pairs": 197,
+  "split": "train"
+}

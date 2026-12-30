@@ -1,0 +1,15 @@
+{
+  "id": "77349",
+  "title": "Gwendoline",
+  "authors": "Giberne, Agnes, 1845-1939; Finnemore, Joseph, 1860-1939 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77349.rdf",
+  "rights_sha256": "a5f126bc32da31cff7572424702b038b4ec70acd97a4f605af7d88346cbccdf2",
+  "url": "https://www.gutenberg.org/cache/epub/77349/pg77349.txt",
+  "sha256": "8f96d6501cf24870bba37742927b98437440d03d271283ff71a4a306f3839b9d",
+  "words": 55965,
+  "dialogue_pairs": 122,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "25751",
+  "title": "The Best of the World's Classics, Restricted to Prose, Vol. VIII (of X) - Continental Europe II.",
+  "authors": "Lodge, Henry Cabot, 1850-1924 [Editor]; Halsey, Francis W. (Francis Whiting), 1851-1919 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25751.rdf",
+  "rights_sha256": "b0ce02fda4d6c25b3ab0ad8d1e144334e9854eb2c2b5a9537383ea561bcc0647",
+  "url": "https://www.gutenberg.org/cache/epub/25751/pg25751.txt",
+  "sha256": "601aa9dd1cd725a04e9df5e5d3cef1fa1aa393af80af20b10a4f9ce0388e0976",
+  "words": 65344,
+  "dialogue_pairs": 15,
+  "split": "validation"
+}

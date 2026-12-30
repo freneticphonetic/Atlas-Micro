@@ -1,0 +1,15 @@
+{
+  "id": "11520",
+  "title": "The Obstacle Race",
+  "authors": "Dell, Ethel M. (Ethel May), 1881-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11520.rdf",
+  "rights_sha256": "9c15244e3d1001cdd6fb70fd0c719fc46f9d404f00cb96e109b8d27819e24b51",
+  "url": "https://www.gutenberg.org/cache/epub/11520/pg11520.txt",
+  "sha256": "57d63434d9719f5c82588b68f95628502e1c12919e850e76057936c3112e55fc",
+  "words": 100164,
+  "dialogue_pairs": 94,
+  "split": "train"
+}

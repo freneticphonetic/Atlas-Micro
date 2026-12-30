@@ -1,0 +1,15 @@
+{
+  "id": "68508",
+  "title": "The Boy Scouts' badge of courage",
+  "authors": "Goldfrap, John Henry, 1879-1917; Scott, A. O. (Arthur Orange), 1882?-1946 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68508.rdf",
+  "rights_sha256": "700ffba1ecaf6932917e2850579b6f67a737a16b5eb470c9e5a0ace3c6f498af",
+  "url": "https://www.gutenberg.org/cache/epub/68508/pg68508.txt",
+  "sha256": "d04b3a34e67693d0098e536848d8ee288a340cf346636546fe88aebfdbde3ea8",
+  "words": 55573,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

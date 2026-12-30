@@ -1,0 +1,15 @@
+{
+  "id": "30961",
+  "title": "The Rushton Boys at Rally Hall; Or, Great Days in School and Out",
+  "authors": "Davenport, Spencer",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30961.rdf",
+  "rights_sha256": "0acf0333529ddb09ae4b7fe3f7be634f1ec73f51721df586c549defc8455d775",
+  "url": "https://www.gutenberg.org/cache/epub/30961/pg30961.txt",
+  "sha256": "2e02d53388c1aba3da12c3ac6f14a38609b9c358a1d7afce2a9fe54615101735",
+  "words": 52664,
+  "dialogue_pairs": 60,
+  "split": "train"
+}

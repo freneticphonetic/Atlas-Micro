@@ -1,0 +1,15 @@
+{
+  "id": "35587",
+  "title": "The Headless Horseman: A Strange Tale of Texas",
+  "authors": "Reid, Mayne, 1818-1883",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35587.rdf",
+  "rights_sha256": "4a242f7127ba641ae051c7e20a3927add2ac3a546aa88c88c29433438f2ab79f",
+  "url": "https://www.gutenberg.org/cache/epub/35587/pg35587.txt",
+  "sha256": "93ed0b93f848396f537fe38910876b43fa89b281f9c58be6a03db1141f6eb6d1",
+  "words": 207623,
+  "dialogue_pairs": 263,
+  "split": "validation"
+}

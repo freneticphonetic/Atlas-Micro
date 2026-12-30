@@ -1,0 +1,15 @@
+{
+  "id": "19999",
+  "title": "The Drummer Boy",
+  "authors": "Trowbridge, J. T. (John Townsend), 1827-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19999.rdf",
+  "rights_sha256": "abc9c7dd5488a0e209e16fd0416a1b163ae2e70e9d71492a31db7e81c6b22e8b",
+  "url": "https://www.gutenberg.org/cache/epub/19999/pg19999.txt",
+  "sha256": "d4f45144d0e925c1b2564990e8a6484d74b0f77852a2cfb6b35e04488351631c",
+  "words": 69206,
+  "dialogue_pairs": 126,
+  "split": "train"
+}

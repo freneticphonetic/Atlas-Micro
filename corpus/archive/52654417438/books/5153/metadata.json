@@ -1,0 +1,15 @@
+{
+  "id": "5153",
+  "title": "Rung Ho! A Novel",
+  "authors": "Mundy, Talbot, 1879-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5153.rdf",
+  "rights_sha256": "531a4545bbaf056a9dc28b6257091ae9f7ecf06fe72780939c5f0e7b711b7776",
+  "url": "https://www.gutenberg.org/cache/epub/5153/pg5153.txt",
+  "sha256": "080397ccb1cec22cee50a6e41624575b991397c63d017eaeea9bf13b4a50fcd3",
+  "words": 85016,
+  "dialogue_pairs": 229,
+  "split": "train"
+}

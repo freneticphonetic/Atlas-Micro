@@ -1,0 +1,15 @@
+{
+  "id": "67173",
+  "title": "The Missing Will",
+  "authors": "Christie, Agatha, 1890-1976",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67173.rdf",
+  "rights_sha256": "86c0a3ad1cab080dd90ea7257c8e0433b948861ba2e5f439e1a705819eca635a",
+  "url": "https://www.gutenberg.org/cache/epub/67173/pg67173.txt",
+  "sha256": "38d29eba1123b4b4fcf08e0dc28caf6e85f196cd33c68ac926e19fafbe06416d",
+  "words": 3259,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

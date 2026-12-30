@@ -1,0 +1,15 @@
+{
+  "id": "36626",
+  "title": "The Childhood of King Erik Menved: An Historical Romance",
+  "authors": "Ingemann, Bernhard Severin, 1789-1862; Kesson, John [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36626.rdf",
+  "rights_sha256": "9fd6306e401afbba4ceb6e53c25271297ea92d4f61b6019519eeea71fca48d5e",
+  "url": "https://www.gutenberg.org/cache/epub/36626/pg36626.txt",
+  "sha256": "517dae611fba38da5611a75ad036c0ae2c7f6290ef620eaaffe2241e90313683",
+  "words": 209768,
+  "dialogue_pairs": 12,
+  "split": "validation"
+}

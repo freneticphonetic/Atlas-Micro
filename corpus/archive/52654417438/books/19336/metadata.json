@@ -1,0 +1,15 @@
+{
+  "id": "19336",
+  "title": "The Tangled Threads",
+  "authors": "Porter, Eleanor H. (Eleanor Hodgman), 1868-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19336.rdf",
+  "rights_sha256": "85d09459c8673957f0e6a1bf01958a4cccb7f5dfaa3ff7a90f9de48fe6656c43",
+  "url": "https://www.gutenberg.org/cache/epub/19336/pg19336.txt",
+  "sha256": "abd47eaa7d7cb852d339b59cd483e6fa73c693ae8eb4134f42ed9913361c4145",
+  "words": 53631,
+  "dialogue_pairs": 100,
+  "split": "train"
+}

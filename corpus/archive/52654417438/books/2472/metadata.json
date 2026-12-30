@@ -1,0 +1,15 @@
+{
+  "id": "2472",
+  "title": "White Lies",
+  "authors": "Reade, Charles, 1814-1884",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2472.rdf",
+  "rights_sha256": "9452de432b62961d667e2826de5ce91cc810b51b148bf8389c2c95191ada9474",
+  "url": "https://www.gutenberg.org/cache/epub/2472/pg2472.txt",
+  "sha256": "d11d9cfa8f0f5f36439eb69be8d9d451a494062ed174b4046e596130894bd5c8",
+  "words": 119685,
+  "dialogue_pairs": 375,
+  "split": "train"
+}

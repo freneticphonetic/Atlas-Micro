@@ -1,0 +1,15 @@
+{
+  "id": "20540",
+  "title": "My Man Sandy",
+  "authors": "Salmond, James Bell, 1891-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20540.rdf",
+  "rights_sha256": "97bb95b2e2c5ba51b54c492b4fc99a5e13788cdeb2cb1150610fa12296462ca9",
+  "url": "https://www.gutenberg.org/cache/epub/20540/pg20540.txt",
+  "sha256": "e0c0a6459f820a128ce266425998c971df3980853cda0f00ef04df2332d89c0e",
+  "words": 36416,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "78",
+  "title": "Tarzan of the Apes",
+  "authors": "Burroughs, Edgar Rice, 1875-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78.rdf",
+  "rights_sha256": "dbd9db30e15b3c403a35dae02731747e677a7bd0d43bc9440451d724e3fd9a92",
+  "url": "https://www.gutenberg.org/cache/epub/78/pg78.txt",
+  "sha256": "9fac1bdb66c2a3e955baaf1ce4601ba18145921679041779c2403e49b6bf4260",
+  "words": 85785,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

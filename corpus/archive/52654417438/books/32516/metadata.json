@@ -1,0 +1,15 @@
+{
+  "id": "32516",
+  "title": "A Marriage at Sea",
+  "authors": "Russell, William Clark, 1844-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32516.rdf",
+  "rights_sha256": "bb31a034a8afe6578daaa32160e06e3d40c352d939ffc697598523caffa53afc",
+  "url": "https://www.gutenberg.org/cache/epub/32516/pg32516.txt",
+  "sha256": "53d4bb060712b744ff2ad65c1aad70ea7c3cabc3ce4dece8bb68bebeb0327185",
+  "words": 64272,
+  "dialogue_pairs": 143,
+  "split": "train"
+}

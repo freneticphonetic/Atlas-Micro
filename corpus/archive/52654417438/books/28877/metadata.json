@@ -1,0 +1,15 @@
+{
+  "id": "28877",
+  "title": "Penelope's Progress\nBeing Such Extracts from the Commonplace Book of Penelope Hamilton As Relate to Her Experiences in Scotland",
+  "authors": "Wiggin, Kate Douglas Smith, 1856-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28877.rdf",
+  "rights_sha256": "0b0419c5ab8670a1686ae6a7540d9657799f81c335ee22344fb59f179931b0fe",
+  "url": "https://www.gutenberg.org/cache/epub/28877/pg28877.txt",
+  "sha256": "ad98ad80b1155c33e01ab32bc3f0a4a60fe4cb04efa7ef10d73e6fc7f2456164",
+  "words": 58645,
+  "dialogue_pairs": 51,
+  "split": "train"
+}

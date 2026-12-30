@@ -1,0 +1,15 @@
+{
+  "id": "11720",
+  "title": "Fenton's Quest",
+  "authors": "Braddon, M. E. (Mary Elizabeth), 1835-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11720.rdf",
+  "rights_sha256": "2abcce0bb902a69ede2c3d53ea4a4d58849735febadb75cd858ebaa285cf9a6d",
+  "url": "https://www.gutenberg.org/cache/epub/11720/pg11720.txt",
+  "sha256": "becf87c060fad9c51b90d045dac9324657bd8a93799d6adee60d3a8536b806f1",
+  "words": 173336,
+  "dialogue_pairs": 98,
+  "split": "validation"
+}

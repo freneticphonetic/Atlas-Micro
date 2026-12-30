@@ -1,0 +1,15 @@
+{
+  "id": "49760",
+  "title": "The adventures of Hernan Cortes, the conqueror of Mexico",
+  "authors": "Hawks, Francis L. (Francis Lister), 1798-1866",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49760.rdf",
+  "rights_sha256": "3fe6270ef7d84961a6d8d3a7f9c78d3ace5b6117dc774a4abe39b30fe4d8f1f2",
+  "url": "https://www.gutenberg.org/cache/epub/49760/pg49760.txt",
+  "sha256": "af96a63f18659aa1307a62fca93a076de5a6a05a98226d475dbd5ce932c547d5",
+  "words": 42469,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

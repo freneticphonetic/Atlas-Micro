@@ -1,0 +1,15 @@
+{
+  "id": "15964",
+  "title": "The Child of the Dawn",
+  "authors": "Benson, Arthur Christopher, 1862-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15964.rdf",
+  "rights_sha256": "6a0a325693b2158989d39ae77c02cc73e44db59b1709c113b7d53a4916dce7b7",
+  "url": "https://www.gutenberg.org/cache/epub/15964/pg15964.txt",
+  "sha256": "f7d729edbb036838b58a400935e8e8bfd0ffedd957162ffdaffe4d98785366a8",
+  "words": 68300,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

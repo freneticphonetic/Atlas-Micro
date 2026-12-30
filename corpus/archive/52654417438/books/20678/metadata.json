@@ -1,0 +1,15 @@
+{
+  "id": "20678",
+  "title": "The Tory Maid",
+  "authors": "Stimpson, Herbert Baird, 1869-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20678.rdf",
+  "rights_sha256": "bc7d326e199b10f2b58b8b0ddf57dc8007a15e426cc2df65ed63235f4a3cbbc5",
+  "url": "https://www.gutenberg.org/cache/epub/20678/pg20678.txt",
+  "sha256": "73cd5f0fa3d1ce6391bccf57def8fecc650861c1806b58fbfd4c3449be0e1799",
+  "words": 34866,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1269",
+  "title": "The soul of a bishop",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1269.rdf",
+  "rights_sha256": "d11247488ef08d0051d5d3f01f4ea7571df6a5c28450cdd6b6cb71f6f141f250",
+  "url": "https://www.gutenberg.org/cache/epub/1269/pg1269.txt",
+  "sha256": "a9303760d23510a23baa274188ba213f41bc6329008c66a6d1cf85ae75a95101",
+  "words": 79134,
+  "dialogue_pairs": 127,
+  "split": "train"
+}

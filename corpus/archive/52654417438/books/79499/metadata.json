@@ -1,0 +1,15 @@
+{
+  "id": "79499",
+  "title": "The angel that troubled the waters, and other plays",
+  "authors": "Wilder, Thornton, 1897-1975",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79499.rdf",
+  "rights_sha256": "4f1ea6b797f54431301f821c298c84e79c2d8bc16d70bf7feaf1ff8fa5e536ba",
+  "url": "https://www.gutenberg.org/cache/epub/79499/pg79499.txt",
+  "sha256": "6fd2c5bc4bfd1185e7f6eed7a7b997bcda92f2667e6b8212bcd374ed36611733",
+  "words": 16645,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

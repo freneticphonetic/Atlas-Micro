@@ -1,0 +1,15 @@
+{
+  "id": "32785",
+  "title": "Once Upon A Planet",
+  "authors": "Allerton, J. J.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32785.rdf",
+  "rights_sha256": "0d23c16ab4e46958af695965e92a25e20e8d72501467e0a14c8489ce1a5c748f",
+  "url": "https://www.gutenberg.org/cache/epub/32785/pg32785.txt",
+  "sha256": "f3ad2577d9fcf05f75b62c6ceb33ef29c0841ce4ab28255f6f3c4fbaa08e8f53",
+  "words": 5997,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

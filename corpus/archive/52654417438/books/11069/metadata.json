@@ -1,0 +1,15 @@
+{
+  "id": "11069",
+  "title": "Squinty the Comical Pig: His Many Adventures",
+  "authors": "Barnum, Richard; Tooker, Harriet H. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11069.rdf",
+  "rights_sha256": "eb95d00f45f1706afacf7fe6388582462111f0420b6cc25fcf3998316305af3d",
+  "url": "https://www.gutenberg.org/cache/epub/11069/pg11069.txt",
+  "sha256": "92d8eec84db1c0903360667508abf695e1bbecce9b9fd7fa14fb09e848bcffd2",
+  "words": 23713,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "60339",
+  "title": "Visible and Invisible",
+  "authors": "Benson, E. F. (Edward Frederic), 1867-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60339.rdf",
+  "rights_sha256": "9162e840b1d4e2724d22f5f28f370a68502e0fffb31f947862587c3826f070b8",
+  "url": "https://www.gutenberg.org/cache/epub/60339/pg60339.txt",
+  "sha256": "f8145cc641170025c280ca33901458f7c24e70a6ea48d9b0038552553f83284c",
+  "words": 72924,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

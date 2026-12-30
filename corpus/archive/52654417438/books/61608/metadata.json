@@ -1,0 +1,15 @@
+{
+  "id": "61608",
+  "title": "Samantha on the Race Problem",
+  "authors": "Holley, Marietta, 1836-1926; Kemble, E. W. (Edward Windsor), 1861-1933 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61608.rdf",
+  "rights_sha256": "f04e38dae6ea9dcddc838924b4652c10b357b8e3f0ceae5e19984be299e4d32f",
+  "url": "https://www.gutenberg.org/cache/epub/61608/pg61608.txt",
+  "sha256": "893162d35bb56118690f14f70da7815f7d792ecae0e255499bda2543a7d9017e",
+  "words": 89097,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

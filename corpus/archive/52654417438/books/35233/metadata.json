@@ -1,0 +1,15 @@
+{
+  "id": "35233",
+  "title": "The Streets of Ascalon: Episodes in the Unfinished Career of Richard Quarren, Esqre.",
+  "authors": "Chambers, Robert W. (Robert William), 1865-1933; Gibson, Charles Dana, 1867-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35233.rdf",
+  "rights_sha256": "2558bef702458d211870357cb709d2511cbbef212905e51819ce5d618c9b6888",
+  "url": "https://www.gutenberg.org/cache/epub/35233/pg35233.txt",
+  "sha256": "df31345df69afa0c8e970787c28e8e8e8f81ea632ab5c77bef7b7613e61cb453",
+  "words": 107756,
+  "dialogue_pairs": 889,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "830",
+  "title": "The Argonautica",
+  "authors": "Apollonius, Rhodius; Seaton, R. C. (Robert Cooper), 1853-1915 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/830.rdf",
+  "rights_sha256": "b5f151035ee6b58ed4d25e0d827763645796eb1bcdd75f47201482c0780f413e",
+  "url": "https://www.gutenberg.org/cache/epub/830/pg830.txt",
+  "sha256": "464f45b1ce9991df361b95a28bea78aaf610db2cc73f812b641122613b856947",
+  "words": 61281,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

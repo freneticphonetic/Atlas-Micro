@@ -1,0 +1,15 @@
+{
+  "id": "18385",
+  "title": "Vera Nevill",
+  "authors": "Cameron, H. Lovett, Mrs., 1844?-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18385.rdf",
+  "rights_sha256": "cd0dbce8c1e6b2deb2794d7a8e18e9bee8a3e2017f808bfad74cc0d6460a927d",
+  "url": "https://www.gutenberg.org/cache/epub/18385/pg18385.txt",
+  "sha256": "93985a97c2576954650fc4d7bb7b3e133b994232b54e41ef1e96d96f713a9de9",
+  "words": 117876,
+  "dialogue_pairs": 98,
+  "split": "train"
+}

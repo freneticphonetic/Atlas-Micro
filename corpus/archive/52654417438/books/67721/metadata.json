@@ -1,0 +1,15 @@
+{
+  "id": "67721",
+  "title": "Despotism and Democracy: A Study in Washington Society and Politics",
+  "authors": "Seawell, Molly Elliot, 1860-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67721.rdf",
+  "rights_sha256": "32c38edf3bbf66d0bc8021c33815296bcb6da0acd982312965899dcad10e1c53",
+  "url": "https://www.gutenberg.org/cache/epub/67721/pg67721.txt",
+  "sha256": "0f163ef21165859f3410aadf494bf778aa478d66a0a5b8bc717106d681093519",
+  "words": 58157,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

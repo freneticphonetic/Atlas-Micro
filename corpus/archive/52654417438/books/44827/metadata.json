@@ -1,0 +1,15 @@
+{
+  "id": "44827",
+  "title": "Under the Witches' Moon: A Romantic Tale of Mediaeval Rome",
+  "authors": "Gallizier, Nathan, 1866-1927; Kinney, Margaret West, 1872-1952 [Illustrator]; Kinney, Troy, 1871-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44827.rdf",
+  "rights_sha256": "2e74b2ad55814c0b0c8c7be65198248d8b35e2b22d1c9172a69f4ecb5ee5878f",
+  "url": "https://www.gutenberg.org/cache/epub/44827/pg44827.txt",
+  "sha256": "1490d53c76e3b108b06ecb329b7790e01d23afc3a34b50faff7c52b13d733a10",
+  "words": 130579,
+  "dialogue_pairs": 221,
+  "split": "validation"
+}

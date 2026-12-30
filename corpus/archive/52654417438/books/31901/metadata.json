@@ -1,0 +1,15 @@
+{
+  "id": "31901",
+  "title": "Tom Burke Of \"Ours\", Volume I",
+  "authors": "Lever, Charles, 1806-1872; Browne, Hablot Knight, 1815-1882 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31901.rdf",
+  "rights_sha256": "81f18da50e9f34df62a3a1966040c5a1f00e69d173e4404a856d9d13dc3c5327",
+  "url": "https://www.gutenberg.org/cache/epub/31901/pg31901.txt",
+  "sha256": "3d3460e67c0fa744665a7964987289d2b18311edff4eb33545f757423e05c792",
+  "words": 172895,
+  "dialogue_pairs": 103,
+  "split": "train"
+}

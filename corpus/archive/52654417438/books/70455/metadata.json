@@ -1,0 +1,15 @@
+{
+  "id": "70455",
+  "title": "Angel's Brother",
+  "authors": "Stooke, Eleanora H.; Groome, William H. C., 1860-1914 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70455.rdf",
+  "rights_sha256": "10d933e7b894d6ea7c848856078d0482b9620d7587ab40b870cd6975e49783fb",
+  "url": "https://www.gutenberg.org/cache/epub/70455/pg70455.txt",
+  "sha256": "6265cd33e753095e67d72d51cf5d71c89c46f3615cccf8af2f97950f2b7a9086",
+  "words": 75591,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

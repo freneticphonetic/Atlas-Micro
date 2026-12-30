@@ -1,0 +1,15 @@
+{
+  "id": "22095",
+  "title": "The Red Cross Girls with the Russian Army",
+  "authors": "Vandercook, Margaret, 1876-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22095.rdf",
+  "rights_sha256": "d0c5b284f6a31fec1e7e0bc941dda08f854057d705aee50f19a1088aa45a65a8",
+  "url": "https://www.gutenberg.org/cache/epub/22095/pg22095.txt",
+  "sha256": "410697daba53a01714897a1e9dd16f1a5f9f43a0075133c695fb0aa12f63635d",
+  "words": 44067,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

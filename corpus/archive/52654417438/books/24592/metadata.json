@@ -1,0 +1,15 @@
+{
+  "id": "24592",
+  "title": "The tale of Snowball Lamb",
+  "authors": "Bailey, Arthur Scott, 1877-1949; Smith, Harry L. (Illustrator) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24592.rdf",
+  "rights_sha256": "c9267cc86d723ce1ff5e76e7884677177ec83b8f6e87be4247fe09229e652302",
+  "url": "https://www.gutenberg.org/cache/epub/24592/pg24592.txt",
+  "sha256": "44bc03503f166006f887e713d93d300c7c082840de82bbe6e7b704eb0f0a5bbe",
+  "words": 14929,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

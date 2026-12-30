@@ -1,0 +1,15 @@
+{
+  "id": "12750",
+  "title": "The Stolen Bacillus and Other Incidents",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12750.rdf",
+  "rights_sha256": "83803cd7902350f5b5daa3d9db89b98e1089d641e9924e4dcd965c7ea95f38d3",
+  "url": "https://www.gutenberg.org/cache/epub/12750/pg12750.txt",
+  "sha256": "0f0cb5785ced1cdc782cea3b504f58b46cad71eac58963c1da6ed3e47075ff3b",
+  "words": 55011,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

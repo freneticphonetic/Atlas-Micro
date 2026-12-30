@@ -1,0 +1,15 @@
+{
+  "id": "4764",
+  "title": "A Family Man : in three acts",
+  "authors": "Galsworthy, John, 1867-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4764.rdf",
+  "rights_sha256": "e51750d59385368f6a612033dbf80f3e8e87a4dd5c77fca574f799c1c06ab79e",
+  "url": "https://www.gutenberg.org/cache/epub/4764/pg4764.txt",
+  "sha256": "d8023d263f68ec14ac94e72c14a7a35472505be53cce91d2ac272c0d166b6b72",
+  "words": 20360,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

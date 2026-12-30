@@ -1,0 +1,15 @@
+{
+  "id": "55",
+  "title": "The Wonderful Wizard of Oz",
+  "authors": "Baum, L. Frank (Lyman Frank), 1856-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55.rdf",
+  "rights_sha256": "607bb427e73905308524527b0b8d1f992c4cf1b199ee9b183e27922f7954656f",
+  "url": "https://www.gutenberg.org/cache/epub/55/pg55.txt",
+  "sha256": "969bffab7740d4d8a0bac332d78bd0152ad4a40a2efc52f06c74a9bb6120be75",
+  "words": 39649,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

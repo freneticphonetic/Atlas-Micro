@@ -1,0 +1,15 @@
+{
+  "id": "58653",
+  "title": "The Revealing Pattern",
+  "authors": "Heiner, Alvin",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58653.rdf",
+  "rights_sha256": "f5acc8755387dfc88684db650d6173b0709dc4dbe24a6949d098869bca81d574",
+  "url": "https://www.gutenberg.org/cache/epub/58653/pg58653.txt",
+  "sha256": "bba3fb3de508f2b27d68dc770c033aa29588639d9142e7141a0b6ad3920685b3",
+  "words": 2449,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

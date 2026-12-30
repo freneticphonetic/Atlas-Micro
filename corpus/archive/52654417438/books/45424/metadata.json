@@ -1,0 +1,15 @@
+{
+  "id": "45424",
+  "title": "Taking the Bastile; Or, Pitou the Peasant\r\nA Historical Story of the Great French Revolution",
+  "authors": "Dumas, Alexandre, 1802-1870",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45424.rdf",
+  "rights_sha256": "31d1e642894c2d7fc9b176afc1f5e3f55c425c1efd22ea9371a47825b9dd31bd",
+  "url": "https://www.gutenberg.org/cache/epub/45424/pg45424.txt",
+  "sha256": "46b350edc00afaf3b337552610d50c9bf8205c5d014dcd34049979a6d74a70bb",
+  "words": 76822,
+  "dialogue_pairs": 230,
+  "split": "train"
+}

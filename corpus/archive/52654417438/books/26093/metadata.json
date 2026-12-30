@@ -1,0 +1,15 @@
+{
+  "id": "26093",
+  "title": "The Memory of Mars",
+  "authors": "Jones, Raymond F., 1915-1994; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26093.rdf",
+  "rights_sha256": "3b60d2fd0857d8fdc644ed01a3bbc632682d1940fcaf0625d6adfa9dd98d42d1",
+  "url": "https://www.gutenberg.org/cache/epub/26093/pg26093.txt",
+  "sha256": "7962b3faa51af785026129e4329642310fb3b3f70efb6d24aa34052f7e2e024d",
+  "words": 13255,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

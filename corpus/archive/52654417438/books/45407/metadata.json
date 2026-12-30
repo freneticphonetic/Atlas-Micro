@@ -1,0 +1,15 @@
+{
+  "id": "45407",
+  "title": "The Pansy Magazine, May 1886",
+  "authors": "Various; Pansy, 1841-1930 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45407.rdf",
+  "rights_sha256": "01c7bb666714176f7e98a82116bd65922d5dc296d252103fd8826b0e27049f87",
+  "url": "https://www.gutenberg.org/cache/epub/45407/pg45407.txt",
+  "sha256": "f24f2d0e00d3fd31d96a200328df5b073029383186b0a1e870e1def46541384a",
+  "words": 33907,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

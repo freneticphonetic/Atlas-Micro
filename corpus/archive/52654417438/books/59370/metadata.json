@@ -1,0 +1,15 @@
+{
+  "id": "59370",
+  "title": "The Silver Fox",
+  "authors": "Ross, Martin, 1862-1915; Somerville, E. Oe. (Edith Oenone), 1858-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59370.rdf",
+  "rights_sha256": "b1ba7ca3adc614b5a210f6c4716896a4af4dd26ac9f8e93b5add656d83c1f963",
+  "url": "https://www.gutenberg.org/cache/epub/59370/pg59370.txt",
+  "sha256": "a62e318ae1312dd53c3441fd12d2473a5c42b6efeb8b052ceaec69551671d55a",
+  "words": 31800,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

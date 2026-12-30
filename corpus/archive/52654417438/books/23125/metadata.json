@@ -1,0 +1,15 @@
+{
+  "id": "23125",
+  "title": "The Love Affairs of Pixie",
+  "authors": "Vaizey, George de Horne, Mrs., 1857-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23125.rdf",
+  "rights_sha256": "25bc6854ad3c56d0a7a930e4f301f0b33f38a48647a27ed18ea8621b2efcf97b",
+  "url": "https://www.gutenberg.org/cache/epub/23125/pg23125.txt",
+  "sha256": "e36f4d3601137f125350d39a401a5c6649e299283f7caa39cdb9e449c1a540c6",
+  "words": 74050,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

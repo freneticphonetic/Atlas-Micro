@@ -1,0 +1,15 @@
+{
+  "id": "71376",
+  "title": "The strength of love",
+  "authors": "Miller, Alex. McVeigh, Mrs., 1850-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71376.rdf",
+  "rights_sha256": "cf24b1e02ab4a78e4931be374d7ea89e5edc089da2d27cdfb431387eed8edb86",
+  "url": "https://www.gutenberg.org/cache/epub/71376/pg71376.txt",
+  "sha256": "e06a3aa1530c4d7af72432ca40f5418ecd5ae372a0adacb847f5dd82e4a6c010",
+  "words": 59032,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

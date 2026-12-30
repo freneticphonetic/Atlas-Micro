@@ -1,0 +1,15 @@
+{
+  "id": "40546",
+  "title": "A Fortune Hunter; Or, The Old Stone Corral: A Tale of the Santa Fe Trail",
+  "authors": "Carteret, John Dunloe",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40546.rdf",
+  "rights_sha256": "2bc4e095ea6b8b197b8cbcbe64e1937488f80b1d90c5fd91668755738c1218c8",
+  "url": "https://www.gutenberg.org/cache/epub/40546/pg40546.txt",
+  "sha256": "2df1a22433bbad3db4aa01e19f2986ed089117b99d7a363d3334413ebd685c51",
+  "words": 71495,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

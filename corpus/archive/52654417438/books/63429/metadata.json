@@ -1,0 +1,15 @@
+{
+  "id": "63429",
+  "title": "Joe Carson's Weapon",
+  "authors": "Adams, James R.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63429.rdf",
+  "rights_sha256": "25e3b492ea619d6611dcf1d82076940b893270afb0de872c9ebf0532009a49e7",
+  "url": "https://www.gutenberg.org/cache/epub/63429/pg63429.txt",
+  "sha256": "091de10c8de07842d702fa1d306ace7311204f9f1685f7ff436d04965f21a8a7",
+  "words": 6354,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

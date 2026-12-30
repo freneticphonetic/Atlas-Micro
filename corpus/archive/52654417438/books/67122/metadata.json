@@ -1,0 +1,15 @@
+{
+  "id": "67122",
+  "title": "In the Year Ten Thousand",
+  "authors": "Harben, Will N. (Will Nathaniel), 1858-1919; Flower, B. O. (Benjamin Orange), 1858-1918 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67122.rdf",
+  "rights_sha256": "b38d1c13eee1720e51c535c4bd7895a30cf24188a2c2c6439976acb488f923a7",
+  "url": "https://www.gutenberg.org/cache/epub/67122/pg67122.txt",
+  "sha256": "5ac69d66f6c3bef239c7b52fb7e803a669716635963c4f415e029545a323ed0a",
+  "words": 2875,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

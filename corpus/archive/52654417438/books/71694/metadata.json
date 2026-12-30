@@ -1,0 +1,15 @@
+{
+  "id": "71694",
+  "title": "Even Stephen",
+  "authors": "Stearns, Charles A.; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71694.rdf",
+  "rights_sha256": "4f35459cca2df825e8ced12557bef85e0024bab9655820effc0c2f36aa290278",
+  "url": "https://www.gutenberg.org/cache/epub/71694/pg71694.txt",
+  "sha256": "c20d890eb6be2c30b4d95542867010b16e69d43de63f7e6589bf85c1da711e49",
+  "words": 5434,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

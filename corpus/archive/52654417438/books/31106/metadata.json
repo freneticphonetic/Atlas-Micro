@@ -1,0 +1,15 @@
+{
+  "id": "31106",
+  "title": "Brooke's Daughter: A Novel",
+  "authors": "Sergeant, Adeline, 1851-1904",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31106.rdf",
+  "rights_sha256": "bb713d12483f0ae784ce311bb0db732e6a96de4ab0f513f63eea349d2bb23dde",
+  "url": "https://www.gutenberg.org/cache/epub/31106/pg31106.txt",
+  "sha256": "6edd33dd0eb2a66061805691c6ed26b4f5d3c2d62e800dedd812942bf2785850",
+  "words": 127002,
+  "dialogue_pairs": 129,
+  "split": "train"
+}

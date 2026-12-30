@@ -1,0 +1,15 @@
+{
+  "id": "57798",
+  "title": "'Midst Arctic Perils: A Thrilling Story of Adventure in the Polar Regions",
+  "authors": "Westerman, Percy F. (Percy Francis), 1876-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57798.rdf",
+  "rights_sha256": "c228b1e27aa46a68e67c1c12eaa0b2369c516632f0a9cd1ca589ef3b6985e9e7",
+  "url": "https://www.gutenberg.org/cache/epub/57798/pg57798.txt",
+  "sha256": "d9bee8385517d4346df5750e40d4f0578a160b7e57872275b7e457580e22265d",
+  "words": 47979,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

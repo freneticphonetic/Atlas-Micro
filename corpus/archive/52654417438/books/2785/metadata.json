@@ -1,0 +1,15 @@
+{
+  "id": "2785",
+  "title": "The Elusive Pimpernel",
+  "authors": "Orczy, Emmuska Orczy, Baroness, 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2785.rdf",
+  "rights_sha256": "7f090cf50bd3346ce4b3c6c0fb9be9a75da5f1bac14b4c86cd3d1f98efeb4f23",
+  "url": "https://www.gutenberg.org/cache/epub/2785/pg2785.txt",
+  "sha256": "4bd9724308470f05efb08cabf7af98fb03321106a669cd0773df014e4f8131ca",
+  "words": 83453,
+  "dialogue_pairs": 103,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "37363",
+  "title": "Making Up with Mr. Dog\nHollow Tree Stories",
+  "authors": "Paine, Albert Bigelow, 1861-1937; Cond\u00e9, J. M. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37363.rdf",
+  "rights_sha256": "dc2a2802cba590d76108977f341f2796afd4f44ab59882f4c129a6b115d2f9bc",
+  "url": "https://www.gutenberg.org/cache/epub/37363/pg37363.txt",
+  "sha256": "201b0beda01e9b43186578572a7e00065a49690251aad37211e485868654a2da",
+  "words": 13773,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

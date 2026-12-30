@@ -1,0 +1,15 @@
+{
+  "id": "39926",
+  "title": "\"Puffing Billy\" and the Prize \"Rocket\"\r\nor, the story of the Stephensons and our Railways.",
+  "authors": "Knight, Helen C. (Helen Cross), 1814-1906",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39926.rdf",
+  "rights_sha256": "637108170ec473b23309634e4ff37f1b32691944cb043f6c04e68fbb72884e91",
+  "url": "https://www.gutenberg.org/cache/epub/39926/pg39926.txt",
+  "sha256": "a6ef7b9fad03563ebc806f1035153a247e33df74ef62c3036c625238204d1eb7",
+  "words": 27325,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

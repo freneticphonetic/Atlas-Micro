@@ -1,0 +1,15 @@
+{
+  "id": "77575",
+  "title": "The indiscretions of a lady's maid",
+  "authors": "Le Queux, William, 1864-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77575.rdf",
+  "rights_sha256": "b20bedc7d4583a6968ba510afd778e6dce9dbf3ef4caf47e72c160e1b7d32667",
+  "url": "https://www.gutenberg.org/cache/epub/77575/pg77575.txt",
+  "sha256": "fe823c254950af72de7c210a25a23d29797d1743c56fba8d349c14f4b1497bd6",
+  "words": 64991,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

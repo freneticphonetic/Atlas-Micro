@@ -1,0 +1,15 @@
+{
+  "id": "59516",
+  "title": "The Scamperers",
+  "authors": "Stearns, Charles A.; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59516.rdf",
+  "rights_sha256": "54ab439fee424200814a476c44ba0ba2ee30f1976198695290bc740caa1a9892",
+  "url": "https://www.gutenberg.org/cache/epub/59516/pg59516.txt",
+  "sha256": "e4aae04a1c2ce20f4a89cb081269af45b020177a1bf78453da81be84f50016e3",
+  "words": 5871,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

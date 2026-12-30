@@ -1,0 +1,15 @@
+{
+  "id": "55125",
+  "title": "Madam: A Novel",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55125.rdf",
+  "rights_sha256": "16e7ae325d47f1f66929060927fb43570cc5f2585ff6637c00ac9fcab79ba97e",
+  "url": "https://www.gutenberg.org/cache/epub/55125/pg55125.txt",
+  "sha256": "fa2e94b2e5d6677b675c556c5ec0bfe90754a4beaf2c4c7fa7d2c75308baf071",
+  "words": 172352,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "28873",
+  "title": "Track's End\r\nBeing the Narrative of Judson Pitcher's Strange Winter Spent There as Told by Himself and Edited by Hayden Carruth Including an Accurate Account of His Numerous Adventures, and the Facts Concerning His Several Surprising Escapes from Death Now First Printed in Full",
+  "authors": "Carruth, Hayden, 1862-1932; Carleton, Clifford, 1867-1946 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28873.rdf",
+  "rights_sha256": "9266975f975599184580d696f8375ec2ba77a15550aff00c0b816f284150d68c",
+  "url": "https://www.gutenberg.org/cache/epub/28873/pg28873.txt",
+  "sha256": "0525087e8d5e19ea90f91d5b591c4b84b546b26eadfa66d1b365bc4d4a358052",
+  "words": 47855,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

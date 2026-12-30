@@ -1,0 +1,15 @@
+{
+  "id": "74108",
+  "title": "How little Bessie kept the wolf from the door",
+  "authors": "Coates, Mrs., 1816?-1879",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74108.rdf",
+  "rights_sha256": "ed1c8887e31040840bb92b627d35c29c5cf9b2fd2af29c698f54d3ed6f68bb39",
+  "url": "https://www.gutenberg.org/cache/epub/74108/pg74108.txt",
+  "sha256": "ba83dcb3f319ab8178897d21208ce15940ebcb347611038a4972e35b6fb7cc8b",
+  "words": 22150,
+  "dialogue_pairs": 70,
+  "split": "train"
+}

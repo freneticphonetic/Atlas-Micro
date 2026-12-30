@@ -1,0 +1,15 @@
+{
+  "id": "41524",
+  "title": "Marion Berkley: A Story for Girls",
+  "authors": "Comins, Elizabeth B. (Elizabeth Barker), 1846-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41524.rdf",
+  "rights_sha256": "31faea4d9f6b90400dc2a5ccf08286a02cc3384307e1beabd11c74cc4d553c9c",
+  "url": "https://www.gutenberg.org/cache/epub/41524/pg41524.txt",
+  "sha256": "9dbf7f65e00afe8c4d580e05c3e0c4df36e3f6e4cc51a59903110922f14aa395",
+  "words": 74177,
+  "dialogue_pairs": 46,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "15797",
+  "title": "The Seeker",
+  "authors": "Wilson, Harry Leon, 1867-1939; O'Neill, Rose Cecil, 1874-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15797.rdf",
+  "rights_sha256": "114f0b807edabe0290cf3bccde8687388cd8c263e3c4ad25ea6b875636606b95",
+  "url": "https://www.gutenberg.org/cache/epub/15797/pg15797.txt",
+  "sha256": "8c213d6e600388caa2a7896ff7534424ca45f0424ae5bb01ee1c466511ee0f40",
+  "words": 90221,
+  "dialogue_pairs": 77,
+  "split": "train"
+}

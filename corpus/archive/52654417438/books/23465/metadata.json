@@ -1,0 +1,15 @@
+{
+  "id": "23465",
+  "title": "The Story of the Three Goblins",
+  "authors": "Taggart, Mabel G.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23465.rdf",
+  "rights_sha256": "83b33a8e72164ec70bf561d3a776a4791b3bbe9613809ffabd49c178fd4432d9",
+  "url": "https://www.gutenberg.org/cache/epub/23465/pg23465.txt",
+  "sha256": "234cdedfaaafd07f5ae1fec1b3e87250f5675a9fa3a4ffc245c270c694e52ff3",
+  "words": 2220,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

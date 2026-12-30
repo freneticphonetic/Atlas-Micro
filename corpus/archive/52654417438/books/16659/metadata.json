@@ -1,0 +1,15 @@
+{
+  "id": "16659",
+  "title": "Translations of Shakuntala and Other Works",
+  "authors": "K\u0101lid\u0101sa; Ryder, Arthur W. (Arthur William), 1877-1938 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16659.rdf",
+  "rights_sha256": "b1a0f07a4c4c796b34751f8cb2ed88d533c8e130e8ef0d6d3761fe2e67b3e1f7",
+  "url": "https://www.gutenberg.org/cache/epub/16659/pg16659.txt",
+  "sha256": "fff1b8e50cc545327cfb7ab84b88d629052f4fc91801853f2ebbafa889804f06",
+  "words": 65507,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

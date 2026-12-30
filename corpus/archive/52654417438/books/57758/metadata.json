@@ -1,0 +1,15 @@
+{
+  "id": "57758",
+  "title": "Bess of the Woods",
+  "authors": "Deeping, Warwick, 1877-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57758.rdf",
+  "rights_sha256": "7b6c4e100af9a5f49bb6cce68501d1f1b8e30c51c98508f8c32a5233c842c5aa",
+  "url": "https://www.gutenberg.org/cache/epub/57758/pg57758.txt",
+  "sha256": "2105ae5fe13c6837a8ba45c38a9831709b852a5462dbae880e9fa22d70d38862",
+  "words": 113848,
+  "dialogue_pairs": 463,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "66082",
+  "title": "The Mysterious Box: Nuclear Science and Art",
+  "authors": "Keisch, Bernard, 1932-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66082.rdf",
+  "rights_sha256": "65f283703bee1690dcf64e50e73ec3c3bb38ecddf333b6673f2f1413ea7e1704",
+  "url": "https://www.gutenberg.org/cache/epub/66082/pg66082.txt",
+  "sha256": "becb26e664c3c3057bedcf3fecbf10b2ccf1c4fdbd42cabfa3003a3a959ecb5b",
+  "words": 8752,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

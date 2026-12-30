@@ -1,0 +1,15 @@
+{
+  "id": "78436",
+  "title": "Stories in yellow, black, white, blue, violet and red",
+  "authors": "Gourmont, Remy de, 1858-1915; Haldeman-Julius, E. (Emanuel), 1888-1951 [Editor]; Goldberg, Isaac, 1887-1938 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78436.rdf",
+  "rights_sha256": "03955d0f1173bb34f67702064a98be20ba4a00e54bba5960eda4dfc6356875be",
+  "url": "https://www.gutenberg.org/cache/epub/78436/pg78436.txt",
+  "sha256": "08c8b104c1d74512788236de8b991311f8b395de7052eaaae2fc1694bd2e3e61",
+  "words": 10424,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

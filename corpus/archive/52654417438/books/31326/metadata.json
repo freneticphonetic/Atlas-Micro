@@ -1,0 +1,15 @@
+{
+  "id": "31326",
+  "title": "The Wealth of Echindul",
+  "authors": "Loomis, Noel M., 1905-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31326.rdf",
+  "rights_sha256": "bbc4c587cfaa13da5f4b22a7d0162cf72d6175d3ccf4672f6a8250c4d67b5fef",
+  "url": "https://www.gutenberg.org/cache/epub/31326/pg31326.txt",
+  "sha256": "5d2b01889f6f8d81da5b12868b542cc5aa7adcd59ff9e44fa5dbf45fec4f2502",
+  "words": 7234,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

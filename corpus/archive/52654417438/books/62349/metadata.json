@@ -1,0 +1,15 @@
+{
+  "id": "62349",
+  "title": "The Blue Behemoth",
+  "authors": "Brackett, Leigh, 1915-1978; Leydenfrost, Robert J., 1925-1987 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62349.rdf",
+  "rights_sha256": "8798672380e6324546145ad0648ec34854df43d8739a36ee44fb439187def014",
+  "url": "https://www.gutenberg.org/cache/epub/62349/pg62349.txt",
+  "sha256": "f3ca1876af63c540e13ae1282675c1b73981664f158b37ae116911ef002b17b5",
+  "words": 10867,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

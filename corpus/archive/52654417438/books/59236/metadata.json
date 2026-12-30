@@ -1,0 +1,15 @@
+{
+  "id": "59236",
+  "title": "The Ingoldsby Legends; or, Mirth and Marvels",
+  "authors": "Ingoldsby, Thomas, 1788-1845; Cruikshank, George, 1792-1878 [Illustrator]; Leech, John, 1817-1864 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59236.rdf",
+  "rights_sha256": "f32ba6d71524c927ed1b31589d81ce69dd4cb7c4f26b52b4cf8e6b2b6dfa6776",
+  "url": "https://www.gutenberg.org/cache/epub/59236/pg59236.txt",
+  "sha256": "8ab0066a37d30ea68e21c73ab5be5b08f134d38bac3e4994a5632278776610e3",
+  "words": 177476,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

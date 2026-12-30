@@ -1,0 +1,15 @@
+{
+  "id": "74173",
+  "title": "The return of Lancelot Biggs",
+  "authors": "Bond, Nelson S., 1908-2006; Krupa, Julian S., 1913-1989 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74173.rdf",
+  "rights_sha256": "b1a210592fefed08ed8fbdabe142925dfdb49ab41b872517a23665c2da8d652a",
+  "url": "https://www.gutenberg.org/cache/epub/74173/pg74173.txt",
+  "sha256": "719bf114fa14f640f18a27bfd7fe243aa35533a63f973c58a51794ef75d1b364",
+  "words": 6637,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

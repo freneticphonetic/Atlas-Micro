@@ -1,0 +1,15 @@
+{
+  "id": "77191",
+  "title": "The movie boys under Uncle Sam",
+  "authors": "Appleton, Victor",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77191.rdf",
+  "rights_sha256": "c2813d02ce8785f99ef2964e0dbf2cd22c7907c88c95dd3f6500bd75765e96ab",
+  "url": "https://www.gutenberg.org/cache/epub/77191/pg77191.txt",
+  "sha256": "1ff561522f0ab879d04e07d594f966fd074eee8e9d39ebee3fafc6cd7c96c695",
+  "words": 43466,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

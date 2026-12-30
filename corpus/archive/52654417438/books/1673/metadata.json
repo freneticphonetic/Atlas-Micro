@@ -1,0 +1,15 @@
+{
+  "id": "1673",
+  "title": "Lesser Hippias",
+  "authors": "Plato, 428? BCE-348? BCE [Dubious author]; Jowett, Benjamin, 1817-1893 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1673.rdf",
+  "rights_sha256": "d716b5d16414d74255be732719e8930f45c2438d8bfa0f84c1c4a1dc5157d607",
+  "url": "https://www.gutenberg.org/cache/epub/1673/pg1673.txt",
+  "sha256": "52df684dd14fa9f30fd616423defbfb9695b4c865253d78caab21007d5bd2525",
+  "words": 9399,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

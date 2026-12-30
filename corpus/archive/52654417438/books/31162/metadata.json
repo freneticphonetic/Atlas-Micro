@@ -1,0 +1,15 @@
+{
+  "id": "31162",
+  "title": "The International Monthly, Volume 5, No. 3, March, 1852",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31162.rdf",
+  "rights_sha256": "f692d54a815f5c10caf5e77b6f59e6f9aeb71f3456279d6783238e7869f6b1b6",
+  "url": "https://www.gutenberg.org/cache/epub/31162/pg31162.txt",
+  "sha256": "99b53e6ef23dceb9513feb55f6c02868dee18ae628023a5b3f0c2028faf4bf27",
+  "words": 138184,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

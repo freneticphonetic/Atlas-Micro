@@ -1,0 +1,15 @@
+{
+  "id": "35096",
+  "title": "No Surrender",
+  "authors": "Werner, E., 1838-1918; Tyrrell, Christina [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35096.rdf",
+  "rights_sha256": "93faabaa3d25c295074fa904d98d534b7279812dd4bb6f65c2466230adbec4b9",
+  "url": "https://www.gutenberg.org/cache/epub/35096/pg35096.txt",
+  "sha256": "7e738be1d1f7a38e07c127277628aaa5e06cff0aa487a37bedbd4f2d1e9a2017",
+  "words": 117034,
+  "dialogue_pairs": 49,
+  "split": "train"
+}

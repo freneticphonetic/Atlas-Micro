@@ -1,0 +1,15 @@
+{
+  "id": "27346",
+  "title": "Grandmother Puss; Or, The grateful mouse",
+  "authors": "Unknown",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27346.rdf",
+  "rights_sha256": "95ac57b509ea9b9f7f1549209339833637e9b36817da61a925eeac10ef733305",
+  "url": "https://www.gutenberg.org/cache/epub/27346/pg27346.txt",
+  "sha256": "682d027624e4e1d2628cef8be3f52d75185171bd438530e7ea3fef382bbeae65",
+  "words": 1628,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

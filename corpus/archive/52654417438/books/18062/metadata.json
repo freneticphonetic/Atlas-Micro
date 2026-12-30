@@ -1,0 +1,15 @@
+{
+  "id": "18062",
+  "title": "Stories of Ships and the Sea",
+  "authors": "London, Jack, 1876-1916; Haldeman-Julius, E. (Emanuel), 1888-1951 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18062.rdf",
+  "rights_sha256": "ddaf21a4bd3952b0ce0c93a4677e813755d40af313344528028cc0d2f865a85f",
+  "url": "https://www.gutenberg.org/cache/epub/18062/pg18062.txt",
+  "sha256": "1ff2ac056afaf8c29d4de2f2dc728351d32b989004448efdc13aee7c06bff5e2",
+  "words": 15001,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

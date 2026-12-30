@@ -1,0 +1,15 @@
+{
+  "id": "31146",
+  "title": "Stories by American Authors, Volume 8",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31146.rdf",
+  "rights_sha256": "9b6758188c16ffcda709bdddeb4ea74a843c9bd2444c6fb1376ca5e1d522a0ed",
+  "url": "https://www.gutenberg.org/cache/epub/31146/pg31146.txt",
+  "sha256": "a1eb133673a7971e4e7d8bb1855241d3b93e9ce8adb8fb254edeb00977b0a43c",
+  "words": 48823,
+  "dialogue_pairs": 81,
+  "split": "train"
+}

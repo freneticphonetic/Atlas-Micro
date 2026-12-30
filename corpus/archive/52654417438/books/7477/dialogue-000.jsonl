@@ -1,0 +1,7 @@
+{"prompt": "Its price is all you possess,", "response": "Where did you get it?", "book": "7477", "split": "train", "quality": "heuristic"}
+{"prompt": "Where did you get it?", "response": "I gave all that I possessed for it in the streets of Baghdad.", "book": "7477", "split": "train", "quality": "heuristic"}
+{"prompt": "I gave all that I possessed for it in the streets of Baghdad.", "response": "Did you possess much?", "book": "7477", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you possess much?", "response": "I had all that I wanted,", "book": "7477", "split": "train", "quality": "heuristic"}
+{"prompt": "I had all that I wanted,", "response": "It must be a good window,", "book": "7477", "split": "train", "quality": "heuristic"}
+{"prompt": "It must be a good window,", "response": "It is a magical window,", "book": "7477", "split": "train", "quality": "heuristic"}
+{"prompt": "It is a magical window,", "response": "I have only ten shillings on me, but I have fifteen-and-six at home.", "book": "7477", "split": "train", "quality": "heuristic"}

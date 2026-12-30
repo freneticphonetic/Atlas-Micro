@@ -1,0 +1,15 @@
+{
+  "id": "1466",
+  "title": "Creatures That Once Were Men",
+  "authors": "Gorky, Maksim, 1868-1936; Chesterton, G. K. (Gilbert Keith), 1874-1936 [Author of introduction, etc.]; Shirazi, J. K. M. [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1466.rdf",
+  "rights_sha256": "9881b550076916f5c2a5d07257f69157d08f52a866312c47d0733844a46e37b0",
+  "url": "https://www.gutenberg.org/cache/epub/1466/pg1466.txt",
+  "sha256": "2a106edd54759747767b9a7bdf1d043c74f118851afaf6fd0f0e5f843a4eaa5f",
+  "words": 64701,
+  "dialogue_pairs": 203,
+  "split": "train"
+}

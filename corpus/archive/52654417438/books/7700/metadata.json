@@ -1,0 +1,15 @@
+{
+  "id": "7700",
+  "title": "Lysistrata",
+  "authors": "Aristophanes, 447? BCE-386? BCE; Lindsay, Norman, 1879-1969 [Illustrator]; Lindsay, Jack, 1900-1990 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7700.rdf",
+  "rights_sha256": "cce4b23fa276bfa6310738c62129c7038a74ac55dc1a3271e2da4acb9d4264db",
+  "url": "https://www.gutenberg.org/cache/epub/7700/pg7700.txt",
+  "sha256": "e5864192d94cd714ff76257d02ee2148fdd641225b901dc0ffa1982133cd760f",
+  "words": 14495,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

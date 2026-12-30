@@ -1,0 +1,15 @@
+{
+  "id": "67855",
+  "title": "Godsend to a Lady",
+  "authors": "Bower, B. M., 1871-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67855.rdf",
+  "rights_sha256": "ca4c6fde0763315856579567fea60ab39e7e65f7b3c9672a6900aa974c3fa436",
+  "url": "https://www.gutenberg.org/cache/epub/67855/pg67855.txt",
+  "sha256": "118de07c1275ccc7c04d27b78269c1ed2b2e8834a55354d25ea47a839045ddfe",
+  "words": 9969,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

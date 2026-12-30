@@ -1,0 +1,15 @@
+{
+  "id": "2891",
+  "title": "Howards End",
+  "authors": "Forster, E. M. (Edward Morgan), 1879-1970",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2891.rdf",
+  "rights_sha256": "da97ee6b313d5332552a4275ace24c50deccb8fdc7cfbc0be03ae4ed0479fa62",
+  "url": "https://www.gutenberg.org/cache/epub/2891/pg2891.txt",
+  "sha256": "5eb70bcf8a299f4a546c84b063b8ac0dad2b177a98d5a8348ee3216bd9c98ffa",
+  "words": 108674,
+  "dialogue_pairs": 573,
+  "split": "train"
+}

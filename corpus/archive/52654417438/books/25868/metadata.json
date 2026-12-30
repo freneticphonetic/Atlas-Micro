@@ -1,0 +1,15 @@
+{
+  "id": "25868",
+  "title": "The Young Railroaders\r\nTales of Adventure and Ingenuity",
+  "authors": "Coombs, Francis Lovell",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25868.rdf",
+  "rights_sha256": "f3e1ed3cd4e8e57d04bf2392e848025ea0ddf6397d17184e826cd07dd8701711",
+  "url": "https://www.gutenberg.org/cache/epub/25868/pg25868.txt",
+  "sha256": "1c09cd94df45c5ab5d02431ae85cd5133cbeb8c6960cdfe1547c4231148d77b1",
+  "words": 74823,
+  "dialogue_pairs": 86,
+  "split": "train"
+}

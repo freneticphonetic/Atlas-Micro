@@ -1,0 +1,15 @@
+{
+  "id": "24856",
+  "title": "Odysseus, the Hero of Ithaca\nAdapted from the Third Book of the Primary Schools of Athens, Greece",
+  "authors": "Homer, 751? BCE-651? BCE; Burt, Mary E. (Mary Elizabeth), 1850-1918 [Editor]; Ragozin, Z\u00e9na\u00efde A. (Z\u00e9na\u00efde Alexe\u00efevna), 1835-1924 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24856.rdf",
+  "rights_sha256": "fff2d4af34f33e3904af50b8bbbba5be49c0e48caaf4061a5f5ccdcf79fe7c92",
+  "url": "https://www.gutenberg.org/cache/epub/24856/pg24856.txt",
+  "sha256": "9fb28c2c462a3c06a4ebd2fd4275d826d2c2bf085cdf96913a4d3158411afdd7",
+  "words": 49092,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

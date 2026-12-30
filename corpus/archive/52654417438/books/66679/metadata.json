@@ -1,0 +1,15 @@
+{
+  "id": "66679",
+  "title": "The Adventures of Gil Blas of Santillane, Volume 3 (of 3)",
+  "authors": "Le Sage, Alain Ren\u00e9, 1668-1747; Smollett, T. (Tobias), 1721-1771 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66679.rdf",
+  "rights_sha256": "b30492104cccff6e2bc92570f0d572cc9a5a42009925d0012e9d9683a7e7d732",
+  "url": "https://www.gutenberg.org/cache/epub/66679/pg66679.txt",
+  "sha256": "6b4e6a07aa16d661099091fba2166badd44249b5c6d0ef02c12f5bd9b03cd2cd",
+  "words": 107087,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

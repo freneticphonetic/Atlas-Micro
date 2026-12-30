@@ -1,0 +1,15 @@
+{
+  "id": "42671",
+  "title": "Pride and Prejudice",
+  "authors": "Austen, Jane, 1775-1817; Chapman, R. W. (Robert William), 1881-1960 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42671.rdf",
+  "rights_sha256": "e1fc1fe6616efd9b7a22cfbfe9a622b951f4d482e418250a5061649082030129",
+  "url": "https://www.gutenberg.org/cache/epub/42671/pg42671.txt",
+  "sha256": "3d2d320092e4b501cd0075bbc4fccac2c322d925710a9df05172e9cef86b5863",
+  "words": 121942,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

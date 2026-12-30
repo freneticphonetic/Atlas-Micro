@@ -1,0 +1,15 @@
+{
+  "id": "68557",
+  "title": "You no longer count (Tu n'es plus rien!)",
+  "authors": "Boylesve, Ren\u00e9, 1867-1926; Houghton, Louise Seymour, 1838-1920 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68557.rdf",
+  "rights_sha256": "553f9121136bb8ac09571cf1407e53afa88fa4886d71309f8db6aba6cd27c79b",
+  "url": "https://www.gutenberg.org/cache/epub/68557/pg68557.txt",
+  "sha256": "dcbcaf16e02a38838f91137d216234e7317263df210ba709a6c43be2e9c75ef8",
+  "words": 47247,
+  "dialogue_pairs": 55,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "43152",
+  "title": "The Career of Claudia",
+  "authors": "Peard, Frances Mary, 1835-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43152.rdf",
+  "rights_sha256": "01da7de8182761f5c2677b59884177ac127ac866e2499d3781775945a28b028e",
+  "url": "https://www.gutenberg.org/cache/epub/43152/pg43152.txt",
+  "sha256": "ee492dc6e110adf45e5719a330154cccf5898c9b3bd9931d19735e959b94d184",
+  "words": 55572,
+  "dialogue_pairs": 158,
+  "split": "train"
+}

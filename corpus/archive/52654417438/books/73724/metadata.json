@@ -1,0 +1,15 @@
+{
+  "id": "73724",
+  "title": "The alien intelligence",
+  "authors": "Williamson, Jack, 1908-2006; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73724.rdf",
+  "rights_sha256": "456b4ae10f15932b98b73bd8cadaaf8cd9f9d678bfbf0cc564b037fe40778e38",
+  "url": "https://www.gutenberg.org/cache/epub/73724/pg73724.txt",
+  "sha256": "c2da6adad2e12cf0b22d11e9bce64d92eed751c7da6708c090dc858480b5d752",
+  "words": 28839,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

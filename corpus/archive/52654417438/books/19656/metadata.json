@@ -1,0 +1,15 @@
+{
+  "id": "19656",
+  "title": "One Woman's Life",
+  "authors": "Herrick, Robert, 1868-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19656.rdf",
+  "rights_sha256": "5cbc66eb3221e373f15cf32839227aab7048bfeca9c6b518b3cd47247a463d30",
+  "url": "https://www.gutenberg.org/cache/epub/19656/pg19656.txt",
+  "sha256": "126f69c1f4fd40e4e4b5cc600f39ec428c96fb0a300bf7d72533c2a160abf2b2",
+  "words": 100866,
+  "dialogue_pairs": 133,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "40501",
+  "title": "The Blower of Bubbles",
+  "authors": "Baxter, Beverley, 1891-1964",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40501.rdf",
+  "rights_sha256": "4b85e79fb10e91f64cc2ec4cd8dd59df26ced96300667742ae1782ae3f493971",
+  "url": "https://www.gutenberg.org/cache/epub/40501/pg40501.txt",
+  "sha256": "81b8c345e18b4ee644d67176a3c212ba2c1237e763ef212841a0a5f6f6a14ccd",
+  "words": 61097,
+  "dialogue_pairs": 130,
+  "split": "train"
+}

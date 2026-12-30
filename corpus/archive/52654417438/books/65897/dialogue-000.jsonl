@@ -1,0 +1,9 @@
+{"prompt": "Mademoiselle peut-elle parler Fran\u00e7ais?", "response": "Mais oui, monsieur,", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is that lady?", "response": "Nobody knows,", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "Nobody knows,", "response": "What is her name?", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "How much is the horse-iron\u2014shoe, I mean?", "response": "Sixpence, sir.", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "And where does John Shelley live?", "response": "At Bournemer, about a mile and a half from here.", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "At Bournemer, about a mile and a half from here.", "response": "_Comment?_ How do you call it, Bonnem\u00e8re? How can I get there?", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "I suppose Mark will go,", "response": "He has not made up his mind yet,", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "He has not made up his mind yet,", "response": "Does he dislike the idea of desk work?", "book": "65897", "split": "train", "quality": "heuristic"}
+{"prompt": "I\u2019ve lived along of the missus now these forty year.", "response": "Yes, I know you have, Mallard. Why, I remember you all my life,", "book": "65897", "split": "train", "quality": "heuristic"}

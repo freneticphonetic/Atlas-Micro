@@ -1,0 +1,15 @@
+{
+  "id": "34417",
+  "title": "Walt Whitman: An Address",
+  "authors": "Ingersoll, Robert Green, 1833-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34417.rdf",
+  "rights_sha256": "d65d9a55e0ff52bc52f10a04842a747730a7bd9faf2bf4f3d9355cca94339209",
+  "url": "https://www.gutenberg.org/cache/epub/34417/pg34417.txt",
+  "sha256": "fd6a9c8926c5290a4db260aa4b405432d8c25f0ec3784fc06ff138c5e2107831",
+  "words": 12697,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "57395",
+  "title": "Interim",
+  "authors": "Richardson, Dorothy M. (Dorothy Miller), 1873-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57395.rdf",
+  "rights_sha256": "07287eb997722a42f7b451da1e7d80155a2fedf7377ac6f268f338641904b983",
+  "url": "https://www.gutenberg.org/cache/epub/57395/pg57395.txt",
+  "sha256": "036b510b0fc07912d8b4dff840bbccab1770689fb231554e9cdfdae631a27fd3",
+  "words": 58690,
+  "dialogue_pairs": 111,
+  "split": "train"
+}

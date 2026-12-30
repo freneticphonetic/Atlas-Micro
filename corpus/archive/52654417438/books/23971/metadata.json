@@ -1,0 +1,15 @@
+{
+  "id": "23971",
+  "title": "The Best of the World's Classics, Restricted to Prose, Vol. VI (of X)\u2014Great Britain and Ireland IV",
+  "authors": "Lodge, Henry Cabot, 1850-1924 [Editor]; Halsey, Francis W. (Francis Whiting), 1851-1919 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23971.rdf",
+  "rights_sha256": "12aeaab87e1d092fb5e9c2fc3c670a9f4d405b6dc4e528d1b70f1f3ebabf4d48",
+  "url": "https://www.gutenberg.org/cache/epub/23971/pg23971.txt",
+  "sha256": "3d5a873743affbc5f3df552188334476b4901365acad9b54bd9b9db66163d2a1",
+  "words": 67381,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

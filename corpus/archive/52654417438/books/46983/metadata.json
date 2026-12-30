@@ -1,0 +1,15 @@
+{
+  "id": "46983",
+  "title": "The Memoirs of a White Elephant",
+  "authors": "Gautier, Judith, 1845-1917; Kite, S. B. [Illustrator]; Smith, L. H. [Illustrator]; Harvey, S. A. B. (Sarah A. B.), 1843- [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46983.rdf",
+  "rights_sha256": "10f76b9a6a76126321d975b743efe12c64eb4acdbc304cc3c143921d783b1426",
+  "url": "https://www.gutenberg.org/cache/epub/46983/pg46983.txt",
+  "sha256": "43fe98f47c4c536312bcb25e44cb3e88a25ffab45226caa1d797f81fe0d8eb6d",
+  "words": 37919,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

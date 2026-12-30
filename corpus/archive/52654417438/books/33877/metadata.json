@@ -1,0 +1,15 @@
+{
+  "id": "33877",
+  "title": "The Voice of the Pack",
+  "authors": "Marshall, Edison, 1894-1967",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33877.rdf",
+  "rights_sha256": "658869ceb8fc229f30c4767f21bf988edcf6d01ae4c6a70a9288e93eed4468fc",
+  "url": "https://www.gutenberg.org/cache/epub/33877/pg33877.txt",
+  "sha256": "1f7e61b38a767134f4feeba6c2ea16d525fa6e0d6ef854c7790c76804c252513",
+  "words": 63389,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

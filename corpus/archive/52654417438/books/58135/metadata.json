@@ -1,0 +1,15 @@
+{
+  "id": "58135",
+  "title": "The Saint's Everlasting Rest\r\nA Treatise of the Blessed State of the Saints in Their Enjoyment of God in Heaven",
+  "authors": "Baxter, Richard, 1615-1691; Fawcett, Benjamin, 1715-1780 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58135.rdf",
+  "rights_sha256": "3b200cb56242a89db7b77d67a6b600e6e894d945193de5344a9d9d51cdc988cb",
+  "url": "https://www.gutenberg.org/cache/epub/58135/pg58135.txt",
+  "sha256": "e5a775655eebfede44aea15610e46c33b0bd4d3919bfe04f2f5d8d739727dfad",
+  "words": 122471,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

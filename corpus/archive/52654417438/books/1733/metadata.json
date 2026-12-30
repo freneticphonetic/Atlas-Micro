@@ -1,0 +1,15 @@
+{
+  "id": "1733",
+  "title": "The Red Cross Girl",
+  "authors": "Davis, Richard Harding, 1864-1916; Morris, Gouverneur, 1876-1953 [Author of introduction, etc.]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1733.rdf",
+  "rights_sha256": "c0c0ec79f05b2426314614b7af823c4e94621bd0b85a4722adbf247bcb2899ad",
+  "url": "https://www.gutenberg.org/cache/epub/1733/pg1733.txt",
+  "sha256": "1bc7da4580431e0ddff435ddf830b481ad2230ac5eba1c53ca76f2ec1b304aee",
+  "words": 66920,
+  "dialogue_pairs": 42,
+  "split": "train"
+}

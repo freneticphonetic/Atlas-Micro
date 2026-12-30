@@ -1,0 +1,15 @@
+{
+  "id": "37189",
+  "title": "The Return of the Soldier",
+  "authors": "West, Rebecca, 1892-1983",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37189.rdf",
+  "rights_sha256": "9c216ce55d5139ba7fa7bfb48ca729e7818095bc53c3d66b058a011857da3f04",
+  "url": "https://www.gutenberg.org/cache/epub/37189/pg37189.txt",
+  "sha256": "94db9c039c7e1c08ce6c2144993e82dd273a2c952a2841422f1196927db2b7c2",
+  "words": 29614,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "61014",
+  "title": "Zarah the Cruel",
+  "authors": "Conquest, Joan, 1883-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61014.rdf",
+  "rights_sha256": "cb2cb411fa311927db1ef00d3c4bf2ed206b36af5d823cb152fdef51a720a236",
+  "url": "https://www.gutenberg.org/cache/epub/61014/pg61014.txt",
+  "sha256": "c5fac6fb82def52508109350a3859fd4dec6d0f5b308cd0519a8e95701b318e0",
+  "words": 100109,
+  "dialogue_pairs": 18,
+  "split": "train"
+}

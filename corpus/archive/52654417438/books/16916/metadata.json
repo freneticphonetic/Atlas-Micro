@@ -1,0 +1,15 @@
+{
+  "id": "16916",
+  "title": "The Fatal Jealousie (1673)",
+  "authors": "Payne, Henry Neville, active 1672-1710, -1710?; Thorp, Willard, 1899-1990 [Commentator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16916.rdf",
+  "rights_sha256": "481b20b8d2801ed8fe16304e8ecd89fc9162a8db71f17c4e3354111bd0e1caea",
+  "url": "https://www.gutenberg.org/cache/epub/16916/pg16916.txt",
+  "sha256": "c7a6e29d97fd7aed1ff068c333984208b4bc6bd45de707ae99aca33e39332f75",
+  "words": 26280,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

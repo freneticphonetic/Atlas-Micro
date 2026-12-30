@@ -1,0 +1,15 @@
+{
+  "id": "54767",
+  "title": "The Hard-Scrabble of Elm Island",
+  "authors": "Kellogg, Elijah, 1813-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54767.rdf",
+  "rights_sha256": "ef746665b95c45e1f18b31b008252560e8120b2962b48dff096d77ec14cb2547",
+  "url": "https://www.gutenberg.org/cache/epub/54767/pg54767.txt",
+  "sha256": "272bef8dd21f5ce1cf8028cbd2bd6697dbbf22624e9fadee851a601e0bfb883d",
+  "words": 65867,
+  "dialogue_pairs": 161,
+  "split": "train"
+}

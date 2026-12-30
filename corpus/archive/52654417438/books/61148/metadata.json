@@ -1,0 +1,15 @@
+{
+  "id": "61148",
+  "title": "Hiwa: A Tale of Ancient Hawaii",
+  "authors": "Dole, Edmund P. (Edmund Pearson), 1850-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61148.rdf",
+  "rights_sha256": "7c7e6b77c2476584c586d3665d1c11930102417d283cb047bb1243edf298486b",
+  "url": "https://www.gutenberg.org/cache/epub/61148/pg61148.txt",
+  "sha256": "8a85524aa9953d296d50b83dbea7f4d8e0fde1ecd75611c3c084568c95ced209",
+  "words": 19135,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

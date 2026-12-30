@@ -1,0 +1,15 @@
+{
+  "id": "43937",
+  "title": "Finding the Lost Treasure",
+  "authors": "Persons, Helen M.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43937.rdf",
+  "rights_sha256": "4acc0c59c894a1f03853ff5902d1b112ab4d6b5a62637f8830adb874434270d3",
+  "url": "https://www.gutenberg.org/cache/epub/43937/pg43937.txt",
+  "sha256": "e22bce29ab29a7454a1c8cc21b3d70349ebf6272cdf62c80c9e6555779eba76e",
+  "words": 46820,
+  "dialogue_pairs": 147,
+  "split": "train"
+}

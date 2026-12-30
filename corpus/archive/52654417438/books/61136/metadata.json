@@ -1,0 +1,15 @@
+{
+  "id": "61136",
+  "title": "E Being",
+  "authors": "Stamers, James; Thall [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61136.rdf",
+  "rights_sha256": "4018a689d13751c2038965976ea75ee2a471b512ef2bb9a697022ce75e8ee69f",
+  "url": "https://www.gutenberg.org/cache/epub/61136/pg61136.txt",
+  "sha256": "6339dd34e4993e0ce5c0b9a9ab52b0e93fecb977eea5a3d3a4647d77a127f8cf",
+  "words": 3779,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

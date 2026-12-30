@@ -1,0 +1,15 @@
+{
+  "id": "77807",
+  "title": "Gods of the lightning; Outside looking in",
+  "authors": "Anderson, Maxwell, 1888-1959; Hickerson, Harold (George Harold), 1893-1986; Tully, Jim, 1886-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77807.rdf",
+  "rights_sha256": "c9dbe51a8a88d97edd73b95b0313c0b6f1ee6d826c1c84300162cdbd641b2332",
+  "url": "https://www.gutenberg.org/cache/epub/77807/pg77807.txt",
+  "sha256": "f8161322b255a41b74874adaf4fe244f3cc626d78c2a8a2dbbe0d1196bc68ed7",
+  "words": 41976,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

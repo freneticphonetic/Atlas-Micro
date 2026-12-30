@@ -1,0 +1,15 @@
+{
+  "id": "45078",
+  "title": "How the World Travels",
+  "authors": "Methley, Alice A.; Holloway, W. Herbert (William Herbert), 1878-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45078.rdf",
+  "rights_sha256": "825966fb1e15563d2149350bf77d9e1eb1486b680fbffa8753dbf395d4abc4f9",
+  "url": "https://www.gutenberg.org/cache/epub/45078/pg45078.txt",
+  "sha256": "233fb33d9d89f27fe44d6af797ae8eebc1272383ff50bc76aa5fe4d5435b0e8d",
+  "words": 15290,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

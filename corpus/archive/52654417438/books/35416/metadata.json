@@ -1,0 +1,15 @@
+{
+  "id": "35416",
+  "title": "The Romance of Biography (Vol 2 of 2)\r\nor Memoirs of Women Loved and Celebrated by Poets, from the Days of the Troubadours to the Present Age. 3rd ed. 2 Vols.",
+  "authors": "Jameson, Mrs. (Anna), 1794-1860",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35416.rdf",
+  "rights_sha256": "7352932f50e9ce3fe0971d3ba79beef0214456c7db37336197abbe2720145258",
+  "url": "https://www.gutenberg.org/cache/epub/35416/pg35416.txt",
+  "sha256": "e1cf4595285c0e22502a83c3e70316c23fc7e8aedf1eb03866b84fedb207ece5",
+  "words": 60521,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

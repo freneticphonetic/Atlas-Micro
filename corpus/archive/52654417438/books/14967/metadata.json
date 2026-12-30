@@ -1,0 +1,15 @@
+{
+  "id": "14967",
+  "title": "A Gentleman Vagabond and Some Others",
+  "authors": "Smith, Francis Hopkinson, 1838-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14967.rdf",
+  "rights_sha256": "317a615ba9fe7ad03b2685c277858be7d9870cc83f427b5c392ba3639c227df2",
+  "url": "https://www.gutenberg.org/cache/epub/14967/pg14967.txt",
+  "sha256": "3a21f92ce9a05c4b63269a2e5d065dda9182cf27677dc64792245275a434f517",
+  "words": 36285,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

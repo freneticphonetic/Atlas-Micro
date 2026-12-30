@@ -1,0 +1,15 @@
+{
+  "id": "5442",
+  "title": "Uarda : a Romance of Ancient Egypt \u2014 Volume 04",
+  "authors": "Ebers, Georg, 1837-1898; Bell, Clara, 1834-1927 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5442.rdf",
+  "rights_sha256": "e057a0c0115219fded2f29fd21eeb076861b50307244b3a9850cd54aa1721e3e",
+  "url": "https://www.gutenberg.org/cache/epub/5442/pg5442.txt",
+  "sha256": "e70c1ab1099c309cbd5750eec223036a8f423dce79002823faf16e55b8080868",
+  "words": 17314,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

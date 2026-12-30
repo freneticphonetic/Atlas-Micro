@@ -1,0 +1,15 @@
+{
+  "id": "4965",
+  "title": "Waverley; or, 'Tis sixty years since \u2014 Volume 2",
+  "authors": "Scott, Walter, 1771-1832",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4965.rdf",
+  "rights_sha256": "3395679495c9ff0f112b7b3d6ab3695887c097f85252c57270e172eb30913a6e",
+  "url": "https://www.gutenberg.org/cache/epub/4965/pg4965.txt",
+  "sha256": "03778c42015e9bfc415db74223ad1e7eec0f517bb142ff44227b3d64e62c01e9",
+  "words": 90817,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

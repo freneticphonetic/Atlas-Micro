@@ -1,0 +1,15 @@
+{
+  "id": "2043",
+  "title": "The Lock and Key Library: The most interesting stories of all nations: American",
+  "authors": "Hawthorne, Julian, 1846-1934 [Editor]; Bierce, Ambrose, 1842-1914? [Contributor]; Brown, Charles Brockden, 1771-1810 [Contributor]; Crawford, F. Marion (Francis Marion), 1854-1909 [Contributor]; Freeman, Mary Eleanor Wilkins, 1852-1930 [Contributor]; Hawthorne, Nathaniel, 1804-1864 [Contributor]; Irving, Washington, 1783-1859 [Contributor]; O'Brien, Fitz James, 1828-1862 [Contributor]; Poe, Edgar Allan, 1809-1849 [Contributor]; Post, Melville Davisson, 1869-1930 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2043.rdf",
+  "rights_sha256": "8a5575fed4cbea1196e32f9ffff7acc1afcf7d319fa8c6cf7f3e25016d87758c",
+  "url": "https://www.gutenberg.org/cache/epub/2043/pg2043.txt",
+  "sha256": "94550966d233010f5be4a8c71288e8e74e058068797af1995aebcd66266076e0",
+  "words": 127184,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

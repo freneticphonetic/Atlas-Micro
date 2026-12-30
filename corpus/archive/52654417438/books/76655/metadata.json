@@ -1,0 +1,15 @@
+{
+  "id": "76655",
+  "title": "The daughter of Jorio",
+  "authors": "D'Annunzio, Gabriele, 1863-1938; Henry, Alice, 1857-1943 [Translator]; Isola, Pietro [Translator]; Porter, Charlotte (Charlotte Endymion), 1857-1942 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76655.rdf",
+  "rights_sha256": "08a2251c48eb42a41c7fbf3c868ee261eda53591015004a01cfdfc5b219b4207",
+  "url": "https://www.gutenberg.org/cache/epub/76655/pg76655.txt",
+  "sha256": "dcf5c4efd752bf2a7ecb3ca0d4b9d0143679c38175deece467db145d0e794d76",
+  "words": 32348,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

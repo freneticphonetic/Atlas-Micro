@@ -1,0 +1,15 @@
+{
+  "id": "22151",
+  "title": "A treatise of the cohabitacyon of the faithfull with the vnfaithfull.\r\nWhereunto is added. A sermon made of the confessing of Christe and his gospell, and of the denyinge of the same.",
+  "authors": "Vermigli, Pietro Martire, 1499-1562; Bullinger, Heinrich, 1504-1575; Becon, Thomas, 1512-1567 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22151.rdf",
+  "rights_sha256": "28fc9a6c6bb8ef31b6e38c6314a17f9cf73ab3f5c229e907200c860f74bdba70",
+  "url": "https://www.gutenberg.org/cache/epub/22151/pg22151.txt",
+  "sha256": "86beb307eb6b1cf0331bf25d4d04aee7e1ba40d3ccdea42a36a71e270ecad88d",
+  "words": 51261,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

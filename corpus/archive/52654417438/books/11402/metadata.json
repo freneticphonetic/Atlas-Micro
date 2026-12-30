@@ -1,0 +1,15 @@
+{
+  "id": "11402",
+  "title": "The Sky Line of Spruce",
+  "authors": "Marshall, Edison, 1894-1967",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11402.rdf",
+  "rights_sha256": "c81112e086f265c493ac329fc888063449c880434fd140c469cb802df8229767",
+  "url": "https://www.gutenberg.org/cache/epub/11402/pg11402.txt",
+  "sha256": "c2b4856a84699149275c1d4251c80897f4d4c2e16194c94ae0cada7ecb8a60d7",
+  "words": 89607,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "9772",
+  "title": "Alice, or the Mysteries \u2014 Book 10",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9772.rdf",
+  "rights_sha256": "296ee434daa75f70c91725a78333192ab35a65d3687c627b6771f9aefec3f0d2",
+  "url": "https://www.gutenberg.org/cache/epub/9772/pg9772.txt",
+  "sha256": "6a4f1d02a162813f8c46e8b553b123dee2a5c87af585fcc06605297475623065",
+  "words": 14585,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

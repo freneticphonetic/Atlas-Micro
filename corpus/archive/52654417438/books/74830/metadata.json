@@ -1,0 +1,15 @@
+{
+  "id": "74830",
+  "title": "\"In Sargasso.\" Missing, a romance",
+  "authors": "Chambers, Julius, 1850-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74830.rdf",
+  "rights_sha256": "810e24e0aae5ce11f3f8cab3d8e09becfc89015821e63d6f6d91066e555cdfd9",
+  "url": "https://www.gutenberg.org/cache/epub/74830/pg74830.txt",
+  "sha256": "722a2016450e77a3a307bb5c6255828811bf225d8e957623d90ba7dcd80f71eb",
+  "words": 52421,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

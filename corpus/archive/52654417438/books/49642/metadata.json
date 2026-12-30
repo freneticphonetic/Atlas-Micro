@@ -1,0 +1,15 @@
+{
+  "id": "49642",
+  "title": "The Girl's Own Paper, Vol. XX, No. 983, October 29, 1898",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49642.rdf",
+  "rights_sha256": "fb53dd1e23bead2f08a8894db3fed5d64c74ea57dbc50aad81090da79cf01176",
+  "url": "https://www.gutenberg.org/cache/epub/49642/pg49642.txt",
+  "sha256": "30017aa8c6347833b579be144ace9469e45e9a678c627752c88dbfe2ecab25ea",
+  "words": 18446,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

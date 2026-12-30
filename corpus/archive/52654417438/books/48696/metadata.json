@@ -1,0 +1,15 @@
+{
+  "id": "48696",
+  "title": "Stories of Fortune",
+  "authors": "Johnson, Rossiter, 1840-1931 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48696.rdf",
+  "rights_sha256": "fcd51535800d72c8796f5b4436483c25e8310e8605c73a3d191f42203e905f2a",
+  "url": "https://www.gutenberg.org/cache/epub/48696/pg48696.txt",
+  "sha256": "08a0ae9038f0d773962e75c911ac3bd11aa4f3bdfdbe517377f99ce832f59e7c",
+  "words": 57793,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

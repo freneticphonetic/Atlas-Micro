@@ -1,0 +1,15 @@
+{
+  "id": "1884",
+  "title": "The Exiles",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Bell, Clara, 1834-1927 [Translator]; Waring, James [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1884.rdf",
+  "rights_sha256": "27e8167ee571b87b9b41bd08562adea9c9a4cef47f62adcf4388d8bf0e921271",
+  "url": "https://www.gutenberg.org/cache/epub/1884/pg1884.txt",
+  "sha256": "b1997f144601ae0b4a1f8a973cd4bf67b9b0a4765831bc34383a4a704879790e",
+  "words": 11978,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

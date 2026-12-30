@@ -1,0 +1,15 @@
+{
+  "id": "20914",
+  "title": "A Window in Thrums",
+  "authors": "Barrie, J. M. (James Matthew), 1860-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20914.rdf",
+  "rights_sha256": "e0548cebace0ad7dd6069cb5b130c8d8ff3e21b55a30ed3259526c260e5bb621",
+  "url": "https://www.gutenberg.org/cache/epub/20914/pg20914.txt",
+  "sha256": "dff430455ca5327b46c750a334a0379c437abee394122d02e189b46c0d85f380",
+  "words": 40730,
+  "dialogue_pairs": 63,
+  "split": "train"
+}

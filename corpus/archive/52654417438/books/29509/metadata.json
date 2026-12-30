@@ -1,0 +1,15 @@
+{
+  "id": "29509",
+  "title": "Warm",
+  "authors": "Sheckley, Robert, 1928-2005; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29509.rdf",
+  "rights_sha256": "6dbc4b0eb82d9b25cd052cb74ba635bfe2fc324d3720e463f5ab35c63b9db68e",
+  "url": "https://www.gutenberg.org/cache/epub/29509/pg29509.txt",
+  "sha256": "e53eba15a61a5755ad565f25802f9ade3b44b7f8583ff919b33704de9bb29b84",
+  "words": 3004,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

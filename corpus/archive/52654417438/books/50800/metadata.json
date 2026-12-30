@@ -1,0 +1,15 @@
+{
+  "id": "50800",
+  "title": "Bimmie Says",
+  "authors": "Van Scyoc, Sydney J., 1939-2023",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50800.rdf",
+  "rights_sha256": "8265e6efa68c873987abd92e7a6327173e09d30a272c5110eeb687c9c1c7811e",
+  "url": "https://www.gutenberg.org/cache/epub/50800/pg50800.txt",
+  "sha256": "e79532f54218240ed36f63570fe0502080035118900b916cb22b8498bac7ebf0",
+  "words": 3125,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

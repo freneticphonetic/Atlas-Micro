@@ -1,0 +1,15 @@
+{
+  "id": "8455",
+  "title": "The Saint",
+  "authors": "Fogazzaro, Antonio, 1842-1911; Thayer, William Roscoe, 1859-1923 [Commentator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8455.rdf",
+  "rights_sha256": "10b285b4be6c1d485cc220b341ef9f9e9415d139eec6af8bc9799e4f41d0ee28",
+  "url": "https://www.gutenberg.org/cache/epub/8455/pg8455.txt",
+  "sha256": "b431c200db91ad5cdc1fb9297b4db5c887ab07ac51b2d256ae74f04c12be1345",
+  "words": 119214,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

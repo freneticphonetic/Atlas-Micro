@@ -1,0 +1,15 @@
+{
+  "id": "53193",
+  "title": "Intermere",
+  "authors": "Taylor, William Alexander, 1837-1912",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53193.rdf",
+  "rights_sha256": "ce487fa02580fbe78ac42855958370912fa18bc173e410ada1e9f04c7e7c8aca",
+  "url": "https://www.gutenberg.org/cache/epub/53193/pg53193.txt",
+  "sha256": "5104d21971382da98defc28b22b05e8b0e7b9614a1868fedfc9b50487780ba4a",
+  "words": 19155,
+  "dialogue_pairs": 9,
+  "split": "validation"
+}

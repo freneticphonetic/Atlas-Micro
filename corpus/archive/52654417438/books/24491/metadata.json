@@ -1,0 +1,15 @@
+{
+  "id": "24491",
+  "title": "The Continental Monthly, Vol. 6, No. 6, December 1864\nDevoted To Literature And National Policy",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24491.rdf",
+  "rights_sha256": "4ce5731afb9a17e6adb5971e693bc732614c84989074ff163015de96fbf45a15",
+  "url": "https://www.gutenberg.org/cache/epub/24491/pg24491.txt",
+  "sha256": "4f20f7254cd84d950bf5daca3453a83cadc4abfbc309fe03f5e9c1a12c756422",
+  "words": 72720,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

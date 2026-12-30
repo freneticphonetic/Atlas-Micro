@@ -1,0 +1,15 @@
+{
+  "id": "18951",
+  "title": "Benefits Forgot: A Story of Lincoln and Mother Love",
+  "authors": "Morrow, Honor\u00e9, 1880-1940; Cartwright, Charles E. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18951.rdf",
+  "rights_sha256": "5594eda4e595cf504380b234b88ecda68203fe17a5be0ef66be4f018e0195103",
+  "url": "https://www.gutenberg.org/cache/epub/18951/pg18951.txt",
+  "sha256": "09a19f5af559854266ae6c17b093bf9253c2ceb66ea13fd62e04c9c35ad3be7f",
+  "words": 10698,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

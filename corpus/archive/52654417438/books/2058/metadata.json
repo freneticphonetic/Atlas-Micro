@@ -1,0 +1,15 @@
+{
+  "id": "2058",
+  "title": "Messer Marco Polo",
+  "authors": "Byrne, Donn, 1889-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2058.rdf",
+  "rights_sha256": "8f5942b884e95038af1537091d09e216858465c424b442c7c56f7b055c0e8a2c",
+  "url": "https://www.gutenberg.org/cache/epub/2058/pg2058.txt",
+  "sha256": "cb70d8202688748d5137c75c9b55b3beadaa42c01fba8751c52ccd1804ff2f54",
+  "words": 21237,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

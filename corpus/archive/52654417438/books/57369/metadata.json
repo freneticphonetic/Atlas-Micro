@@ -1,0 +1,15 @@
+{
+  "id": "57369",
+  "title": "All Things are Possible",
+  "authors": "Shestov, Lev, 1866-1938; Lawrence, D. H. (David Herbert), 1885-1930 [Author of introduction, etc.]; Koteliansky, S. S. (Samuel Solomonovitch), 1880-1955 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57369.rdf",
+  "rights_sha256": "e0f271df9e468faf7526eb9a87e1290c86158f40c81f0678505b24197ec7aeb9",
+  "url": "https://www.gutenberg.org/cache/epub/57369/pg57369.txt",
+  "sha256": "310bef465d45481451e241552589931ebef8595ccaa59b59fbefe4feda2616ef",
+  "words": 45252,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

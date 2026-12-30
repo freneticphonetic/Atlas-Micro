@@ -1,0 +1,15 @@
+{
+  "id": "46153",
+  "title": "The Notting Hill Mystery",
+  "authors": "Felix, Charles, 1833-1903; Du Maurier, George, 1834-1896 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46153.rdf",
+  "rights_sha256": "ff43c4492a1a1dc6226c20a45611f3fb0ca08eee5f8982ba321bcf71b1566273",
+  "url": "https://www.gutenberg.org/cache/epub/46153/pg46153.txt",
+  "sha256": "0298bc3f3196f7af855f4de4cdf45c6ff55b100967bc991eaac94af0461735eb",
+  "words": 49656,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "59922",
+  "title": "Stories of the Cave People",
+  "authors": "Marcy, Mary, 1877-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59922.rdf",
+  "rights_sha256": "46547b074fc8a11689649feb083eee55a16d5eb12aa0b9e380790f3ae894c08d",
+  "url": "https://www.gutenberg.org/cache/epub/59922/pg59922.txt",
+  "sha256": "350ec06e2eb7225be6235286ddcefd87db2f9bfad6c226cbf480cfcbf1eb3612",
+  "words": 29482,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

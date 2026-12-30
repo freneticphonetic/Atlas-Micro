@@ -1,0 +1,15 @@
+{
+  "id": "70083",
+  "title": "The tower treasure",
+  "authors": "Dixon, Franklin W.; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70083.rdf",
+  "rights_sha256": "6632fbd42a455a2d9b3df0de2e790428f5e292d5a625f66dc345824b357d2328",
+  "url": "https://www.gutenberg.org/cache/epub/70083/pg70083.txt",
+  "sha256": "863bbb87c582f1d0e420e6b76c14e2a3a721b75cc5ee22fef2688d4c731fcb06",
+  "words": 41441,
+  "dialogue_pairs": 152,
+  "split": "train"
+}

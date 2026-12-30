@@ -1,0 +1,15 @@
+{
+  "id": "14696",
+  "title": "The Wheel of Life",
+  "authors": "Glasgow, Ellen Anderson Gholson, 1873-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14696.rdf",
+  "rights_sha256": "310b7152e9e31771528fbe5d94ac8cdc9b1a12455b0a6f5c774d4f63c37ee76c",
+  "url": "https://www.gutenberg.org/cache/epub/14696/pg14696.txt",
+  "sha256": "4c65730ace34dff3f916d8a77119c6a414b069f7e08d392962dfd099b526a73d",
+  "words": 123481,
+  "dialogue_pairs": 63,
+  "split": "train"
+}

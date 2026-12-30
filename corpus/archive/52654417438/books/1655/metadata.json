@@ -1,0 +1,15 @@
+{
+  "id": "1655",
+  "title": "The God of His Fathers: Tales of the Klondyke",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1655.rdf",
+  "rights_sha256": "fee2844a9fe26dc84f19f8151f5085d3c0bac1a32de70fcaf9011d212d3459f0",
+  "url": "https://www.gutenberg.org/cache/epub/1655/pg1655.txt",
+  "sha256": "775e49baa07e0ce3166c7220e29e9bb6564fb6de28750a67429dfce36e184a8a",
+  "words": 52160,
+  "dialogue_pairs": 42,
+  "split": "validation"
+}

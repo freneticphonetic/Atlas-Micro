@@ -1,0 +1,15 @@
+{
+  "id": "27987",
+  "title": "Glory and the Other Girl",
+  "authors": "Donnell, Annie Hamilton, 1862-1943",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27987.rdf",
+  "rights_sha256": "01112c4e989b107aed98766d764b2e3e23fede2dba46e5c8c84570bcc075dd1f",
+  "url": "https://www.gutenberg.org/cache/epub/27987/pg27987.txt",
+  "sha256": "664d380f0c7bb63b11890c13599a0f4ec5f03b2ff3562ad782113d11b10945b2",
+  "words": 11723,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54761",
+  "title": "Children of Men",
+  "authors": "Lessing, Bruno, 1870-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54761.rdf",
+  "rights_sha256": "bae03bf7dc928eab08f5b60f1b25831b0e3117c46450e230432ed43875bd1050",
+  "url": "https://www.gutenberg.org/cache/epub/54761/pg54761.txt",
+  "sha256": "d7d1c75e5d21fabc09604bb86d39cb68cfd77419b7fa007700a25242e060aad4",
+  "words": 45635,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

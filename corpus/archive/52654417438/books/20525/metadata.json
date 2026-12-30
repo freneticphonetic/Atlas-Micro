@@ -1,0 +1,15 @@
+{
+  "id": "20525",
+  "title": "Isabel Leicester",
+  "authors": "Alma, Maude, -1895",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20525.rdf",
+  "rights_sha256": "fb8f212de4e1fa9fd2004a272024e8e68dfa8e120b59559c787c83d6d241b17a",
+  "url": "https://www.gutenberg.org/cache/epub/20525/pg20525.txt",
+  "sha256": "63c15709b194343c69ab7bd6e7bb1000193f2a122dd15268daf05fa3a7ad96f4",
+  "words": 62572,
+  "dialogue_pairs": 195,
+  "split": "train"
+}

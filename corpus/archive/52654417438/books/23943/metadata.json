@@ -1,0 +1,15 @@
+{
+  "id": "23943",
+  "title": "The Chickens of Fowl Farm",
+  "authors": "Barksdale, Lena, 1887-1964",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23943.rdf",
+  "rights_sha256": "003f75ee51acdefe3b926bd1ed5488751ad8221d90acf952d0546c2e92532746",
+  "url": "https://www.gutenberg.org/cache/epub/23943/pg23943.txt",
+  "sha256": "5c3fec2f1e6bd40655faf70dd3aa771ffa176870042c5654d37e564d4c633c06",
+  "words": 3723,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

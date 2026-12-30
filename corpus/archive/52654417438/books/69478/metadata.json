@@ -1,0 +1,15 @@
+{
+  "id": "69478",
+  "title": "The girls of Rivercliff School; or, Beth Baldwin's resolve",
+  "authors": "Marlowe, Amy Bell; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69478.rdf",
+  "rights_sha256": "9f2d7cadaa5414d952ba97773385b86db365a7779aea64edb5c92a42a99e0884",
+  "url": "https://www.gutenberg.org/cache/epub/69478/pg69478.txt",
+  "sha256": "45f0fec217768d34100b9e88234a44e0ea81d5c08667a23cb37b2ffb6db58aeb",
+  "words": 62056,
+  "dialogue_pairs": 165,
+  "split": "train"
+}

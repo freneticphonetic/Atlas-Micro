@@ -1,0 +1,15 @@
+{
+  "id": "40903",
+  "title": "Motor Boat Boys on the Great Lakes; or, Exploring the Mystic Isle of Mackinac",
+  "authors": "Arundel, Louis",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40903.rdf",
+  "rights_sha256": "0b38bdd99ebe272fde6edd5361d3b37501f95786d69556c12c354df1254b5eb6",
+  "url": "https://www.gutenberg.org/cache/epub/40903/pg40903.txt",
+  "sha256": "787e0fc0566c4a95f39575bc4f00ae303e46980d921281a8f935321996d2f122",
+  "words": 50076,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

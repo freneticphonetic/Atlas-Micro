@@ -1,0 +1,15 @@
+{
+  "id": "79689",
+  "title": "Rattling chains",
+  "authors": "Humphreys, Ray, 1893-1973; Riesenberg, Sidney H., 1885-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79689.rdf",
+  "rights_sha256": "63071202d053a67a12f5fd3aa458af407edf4f72ed2c5ab065a4e424a51b55b6",
+  "url": "https://www.gutenberg.org/cache/epub/79689/pg79689.txt",
+  "sha256": "bc38a357096cb6e260125ec5b847ef30c5f8901df03eaf540bd9cacc4303c845",
+  "words": 3501,
+  "dialogue_pairs": 8,
+  "split": "validation"
+}

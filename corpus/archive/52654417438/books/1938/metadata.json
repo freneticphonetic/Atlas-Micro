@@ -1,0 +1,15 @@
+{
+  "id": "1938",
+  "title": "Resurrection",
+  "authors": "Tolstoy, Leo, graf, 1828-1910; Maude, Louise, 1855-1939 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1938.rdf",
+  "rights_sha256": "9461e9fefea5a2e7cd80dc71f9e8d728761a96b52ba19b53e7ab9e9ec170c50e",
+  "url": "https://www.gutenberg.org/cache/epub/1938/pg1938.txt",
+  "sha256": "fb1b0fe8300545573f736e7ab2923708e65200f567eadc574784289a28c3372f",
+  "words": 173070,
+  "dialogue_pairs": 299,
+  "split": "train"
+}

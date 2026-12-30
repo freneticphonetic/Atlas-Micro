@@ -1,0 +1,15 @@
+{
+  "id": "40463",
+  "title": "The Little Colonel's Holidays",
+  "authors": "Johnston, Annie F. (Annie Fellows), 1863-1931; Bridgman, L. J. (Lewis Jesse), 1857-1931 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40463.rdf",
+  "rights_sha256": "a27a421e2b46305bc3f442bca73157de453c213204c702f814613665a6c06609",
+  "url": "https://www.gutenberg.org/cache/epub/40463/pg40463.txt",
+  "sha256": "74a77e8e7f2336bd667f194b062b8e8da647caf3fae3d4cecc66b6ac13019cc5",
+  "words": 49950,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

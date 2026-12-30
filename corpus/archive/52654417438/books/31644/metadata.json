@@ -1,0 +1,15 @@
+{
+  "id": "31644",
+  "title": "Helpfully Yours",
+  "authors": "Smith, Evelyn E., 1922-2000; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31644.rdf",
+  "rights_sha256": "1fb82bd3661eb299a87edfcf0934d3389f45687d6a0c9556eecbfc1ef17ebe1b",
+  "url": "https://www.gutenberg.org/cache/epub/31644/pg31644.txt",
+  "sha256": "f33ac29d53d3b6506fde1e334f929c5f83d2c56992f4bf053ca96482a951eebe",
+  "words": 14186,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

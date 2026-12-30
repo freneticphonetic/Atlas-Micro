@@ -1,0 +1,15 @@
+{
+  "id": "58269",
+  "title": "6,000 Tons of Gold",
+  "authors": "Chamberlain, Henry Richardson, 1859-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58269.rdf",
+  "rights_sha256": "1e3c0cd4573d791c8756c6437ef1348d7626bb4279db3cb04c1013d9272acfc3",
+  "url": "https://www.gutenberg.org/cache/epub/58269/pg58269.txt",
+  "sha256": "750468cc6ca6ac44bdc3e31c22778a355a81984f75f10239ba8f22d0785b06c4",
+  "words": 77965,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

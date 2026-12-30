@@ -1,0 +1,15 @@
+{
+  "id": "42204",
+  "title": "Our Little Turkish Cousin",
+  "authors": "Wade, Mary Hazelton Blanchard, 1860-1936; Bridgman, L. J. (Lewis Jesse), 1857-1931 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42204.rdf",
+  "rights_sha256": "95dc6131a06a7eacee794096e59d80568d9108e0c471331d97c3edd31e0f674a",
+  "url": "https://www.gutenberg.org/cache/epub/42204/pg42204.txt",
+  "sha256": "a288f8115a409f3dead1d32e0a5118aedd855fd06016a54ef46098b87afcafba",
+  "words": 17888,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

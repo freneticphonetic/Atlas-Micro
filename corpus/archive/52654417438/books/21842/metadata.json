@@ -1,0 +1,15 @@
+{
+  "id": "21842",
+  "title": "The Boy Scouts of Lenox; Or, The Hike Over Big Bear Mountain",
+  "authors": "Webster, Frank V.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21842.rdf",
+  "rights_sha256": "a2a1eacb91b530b52366da72ac92c5e05f552a354716ee228bc31e99185f3611",
+  "url": "https://www.gutenberg.org/cache/epub/21842/pg21842.txt",
+  "sha256": "0a5b63a2a35f7e42ca889f0805a9eaa68c18d3c5ef5b8603d7aa945e1ed2b360",
+  "words": 46644,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

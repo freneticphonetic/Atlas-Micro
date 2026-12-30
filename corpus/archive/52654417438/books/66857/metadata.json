@@ -1,0 +1,15 @@
+{
+  "id": "66857",
+  "title": "A Prevaricated Parade",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66857.rdf",
+  "rights_sha256": "e406532838afc1096f0e0bd9bedf837a231ae9680e725c525a943e7bf3819758",
+  "url": "https://www.gutenberg.org/cache/epub/66857/pg66857.txt",
+  "sha256": "9ef1f230c98d52225221332f9322cb2f3fbde3682bbf7ad7f9eb7b5677e12955",
+  "words": 9436,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

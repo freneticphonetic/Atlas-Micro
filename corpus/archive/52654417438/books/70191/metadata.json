@@ -1,0 +1,15 @@
+{
+  "id": "70191",
+  "title": "Glen's Creek",
+  "authors": "Holmes, Mary Jane, 1825-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70191.rdf",
+  "rights_sha256": "9a862e2d62ed0779f7c71a66992e224022b527e4b223af78eae8ea8784cccfd6",
+  "url": "https://www.gutenberg.org/cache/epub/70191/pg70191.txt",
+  "sha256": "1d0302aca4b462c1c5f6cd2414aeda4a3cd669d5c86e7711560e50176ab2c12a",
+  "words": 14586,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

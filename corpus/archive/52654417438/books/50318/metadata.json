@@ -1,0 +1,15 @@
+{
+  "id": "50318",
+  "title": "After the Pardon",
+  "authors": "Serao, Matilde, 1856-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50318.rdf",
+  "rights_sha256": "2258d60f64b5a1fc305fa8c842980ab9e9aa7433fe23af9ab930a8ecdfbc278f",
+  "url": "https://www.gutenberg.org/cache/epub/50318/pg50318.txt",
+  "sha256": "ca8e17b56475410541b85c80157a754ac569fc4632ec1d3362c3bb90fe991c13",
+  "words": 69429,
+  "dialogue_pairs": 648,
+  "split": "train"
+}

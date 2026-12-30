@@ -1,0 +1,15 @@
+{
+  "id": "30617",
+  "title": "A Danish Parsonage",
+  "authors": "Vicary, John Fulford, 1832-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30617.rdf",
+  "rights_sha256": "f719e0b611160cdd2289570b4a951ded6a63c43baa7aab9ef89506b94c98167c",
+  "url": "https://www.gutenberg.org/cache/epub/30617/pg30617.txt",
+  "sha256": "b00440372864a0bca1a851682fd050f032a5021c5167a6bc0489a32f7e7119d6",
+  "words": 74843,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

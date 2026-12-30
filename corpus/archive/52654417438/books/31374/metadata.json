@@ -1,0 +1,15 @@
+{
+  "id": "31374",
+  "title": "The Dramatist; Or, Stop Him Who Can! A Comedy, in Five Acts",
+  "authors": "Reynolds, Frederick, 1764-1841; Inchbald, Mrs., 1753-1821 [Author of introduction, etc.]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31374.rdf",
+  "rights_sha256": "0b3c8517c149c444f39759a7572e9c8100c7b11d81b54ddd42c4d3e4a00532fc",
+  "url": "https://www.gutenberg.org/cache/epub/31374/pg31374.txt",
+  "sha256": "26824a236606a2b681c1ab74377ae5225838711ddc6ddff05917d1a767ad7032",
+  "words": 17644,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

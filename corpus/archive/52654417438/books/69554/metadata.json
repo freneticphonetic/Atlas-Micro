@@ -1,0 +1,15 @@
+{
+  "id": "69554",
+  "title": "The boy explorers in darkest New Guinea",
+  "authors": "Miller, Warren H. (Warren Hastings), 1876-1960; Spradling, Frank, 1885-1972 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69554.rdf",
+  "rights_sha256": "87f9c43f18af4f99068ed3ebe84e5961c8dfb51ac748b0392e41f08d0cac0ce3",
+  "url": "https://www.gutenberg.org/cache/epub/69554/pg69554.txt",
+  "sha256": "c1aeeaa45eee37fd259e9b4648c34cb8305b73eb6931c43a0bbd86cee3f95424",
+  "words": 47911,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

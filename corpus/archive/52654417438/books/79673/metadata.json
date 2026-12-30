@@ -1,0 +1,15 @@
+{
+  "id": "79673",
+  "title": "Dangling doom",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79673.rdf",
+  "rights_sha256": "73f33164b0c28217d74f9613b13ad245b99627a0a7cbfd4fe3e18abf10b8aa9e",
+  "url": "https://www.gutenberg.org/cache/epub/79673/pg79673.txt",
+  "sha256": "b1ecc20a109e92252a282b32299920abc1f4e0fd35520bb6d19a45d4e57f97ad",
+  "words": 2763,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

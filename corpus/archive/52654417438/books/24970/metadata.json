@@ -1,0 +1,15 @@
+{
+  "id": "24970",
+  "title": "The story of a robin",
+  "authors": "Underwood, Agnes S.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24970.rdf",
+  "rights_sha256": "b455eebaa8704035e02337d47199f98a2b6eeb6ff09543d1fce3435027f65621",
+  "url": "https://www.gutenberg.org/cache/epub/24970/pg24970.txt",
+  "sha256": "2cb192169043f94b05e06639616a4537dfa172af793b0fc6013f65fbc88b22d5",
+  "words": 8552,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

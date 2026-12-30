@@ -1,0 +1,15 @@
+{
+  "id": "35069",
+  "title": "The Sign of Flame",
+  "authors": "Werner, E., 1838-1918; Hart, Eva Freeman [Translator]; Van Gerpen, E. [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35069.rdf",
+  "rights_sha256": "b22b81104be86df6651c3fd0c91998b02babe8215c604ebfaa6e58af703756d8",
+  "url": "https://www.gutenberg.org/cache/epub/35069/pg35069.txt",
+  "sha256": "764751e20900ef1e5a6c9906ab69b9a526ab96a1079d3cb6a1582c0e42876c83",
+  "words": 107597,
+  "dialogue_pairs": 99,
+  "split": "train"
+}

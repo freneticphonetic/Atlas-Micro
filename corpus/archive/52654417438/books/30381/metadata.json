@@ -1,0 +1,15 @@
+{
+  "id": "30381",
+  "title": "Prelude to Space",
+  "authors": "Haseltine, Robert W.; Terry, W. E. (Willis E.), 1921-1992 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30381.rdf",
+  "rights_sha256": "c660ff8ff88ebb049bfef1138353ac27f5fd6fcb64daad78b8098d5b41ac4d3f",
+  "url": "https://www.gutenberg.org/cache/epub/30381/pg30381.txt",
+  "sha256": "ac0cc3d9df5ba07113c5e102b01e26db53b28d402a26de45311823fc47e4085c",
+  "words": 1385,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

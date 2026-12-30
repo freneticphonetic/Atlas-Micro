@@ -1,0 +1,15 @@
+{
+  "id": "8696",
+  "title": "The Jew and Other Stories",
+  "authors": "Turgenev, Ivan Sergeevich, 1818-1883; Garnett, Constance, 1861-1946 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8696.rdf",
+  "rights_sha256": "ccc759bb9c56be25d1002b30725fd0e8bc113ae6dca273bc8f6c08e9683a3ea1",
+  "url": "https://www.gutenberg.org/cache/epub/8696/pg8696.txt",
+  "sha256": "c51eb3dae85839fae227a127a0c2ba16990043a16515439649e1a98d100b6cdb",
+  "words": 67777,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

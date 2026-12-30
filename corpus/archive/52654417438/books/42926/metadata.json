@@ -1,0 +1,15 @@
+{
+  "id": "42926",
+  "title": "The Last of Their Race",
+  "authors": "Swan, Annie S., 1859-1943",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42926.rdf",
+  "rights_sha256": "f76b2c714848c2a363f33f4bc6b068f16a57491f083b9389f187a393adaec7e3",
+  "url": "https://www.gutenberg.org/cache/epub/42926/pg42926.txt",
+  "sha256": "4fbd2352e71425d1f6a63910c608f3f1dfe9bba5bae034d5f206813acb5e78a5",
+  "words": 106276,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

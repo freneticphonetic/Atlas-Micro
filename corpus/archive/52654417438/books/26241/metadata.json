@@ -1,0 +1,15 @@
+{
+  "id": "26241",
+  "title": "Antony Gray,\u2014Gardener",
+  "authors": "LM (Leslie Moore), 1888-1978",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26241.rdf",
+  "rights_sha256": "f4399ffcffbaa8dc1de504d9c8a7593714174c5c5624ec3831dc039a70448bc3",
+  "url": "https://www.gutenberg.org/cache/epub/26241/pg26241.txt",
+  "sha256": "a2af2511c74066358c7a69bf6d98066056857e0ca676bfa23e22270f49cb49b5",
+  "words": 74610,
+  "dialogue_pairs": 140,
+  "split": "train"
+}

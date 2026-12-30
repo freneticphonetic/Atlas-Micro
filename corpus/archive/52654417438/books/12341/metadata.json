@@ -1,0 +1,15 @@
+{
+  "id": "12341",
+  "title": "Against the Grain",
+  "authors": "Huysmans, J.-K. (Joris-Karl), 1848-1907; Howard, John [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12341.rdf",
+  "rights_sha256": "9aafe701ca922dc291025c993e23cb26be97b59c0f70094d04f542556c58c3e7",
+  "url": "https://www.gutenberg.org/cache/epub/12341/pg12341.txt",
+  "sha256": "005a6b83ac500176d4f1127efd250f0456c166e50f84a3a3ed54e2a8e60f4002",
+  "words": 59760,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

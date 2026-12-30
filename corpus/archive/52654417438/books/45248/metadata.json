@@ -1,0 +1,15 @@
+{
+  "id": "45248",
+  "title": "The Winepress",
+  "authors": "Beals, Christine",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45248.rdf",
+  "rights_sha256": "78e2486776d385de4713debd8becf5c3d6f1afa62bedf8f4a9596ae86e81f866",
+  "url": "https://www.gutenberg.org/cache/epub/45248/pg45248.txt",
+  "sha256": "1e3d9294a28f07ca34088ab6d9c367f9bdd847008dbeb02fdfed851889d2db18",
+  "words": 63060,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "11342",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 352, January 17, 1829",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11342.rdf",
+  "rights_sha256": "84d25674c31b94fc4816c25cd06d35b8ab54aa8248fdd1a23c0e69360e45bc27",
+  "url": "https://www.gutenberg.org/cache/epub/11342/pg11342.txt",
+  "sha256": "235e3a076633a394bf6816e521ec1125283751178dca97a441c3ba98c5de8d3c",
+  "words": 13585,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

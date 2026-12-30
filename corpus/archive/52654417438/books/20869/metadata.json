@@ -1,0 +1,15 @@
+{
+  "id": "20869",
+  "title": "The Skylark of Space",
+  "authors": "Smith, E. E. (Edward Elmer), 1890-1965; Garby, Lee Hawkins, 1892-1953",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20869.rdf",
+  "rights_sha256": "9df471fc381fed193a8cfd37c91ac7ca9ef50d1e4116a69e98ac378960caa073",
+  "url": "https://www.gutenberg.org/cache/epub/20869/pg20869.txt",
+  "sha256": "4e2b57d70b258694132f0628643f4de63f1b87f51ceeaf9bd0d618f5f2fb08d1",
+  "words": 85667,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

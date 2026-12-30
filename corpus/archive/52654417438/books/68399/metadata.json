@@ -1,0 +1,15 @@
+{
+  "id": "68399",
+  "title": "The hope of happiness",
+  "authors": "Nicholson, Meredith, 1866-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68399.rdf",
+  "rights_sha256": "881f7523874c08c0c6f291c359e9e37efcc0dc3da046b51aa2af357c8a76708d",
+  "url": "https://www.gutenberg.org/cache/epub/68399/pg68399.txt",
+  "sha256": "88fab22816b55d580539326f1d992ed3b56d6646e198e6c85afa24e79dc10a21",
+  "words": 97872,
+  "dialogue_pairs": 83,
+  "split": "train"
+}

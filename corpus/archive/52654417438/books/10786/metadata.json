@@ -1,0 +1,15 @@
+{
+  "id": "10786",
+  "title": "Odd Man Out\nSailor's Knots, Part 6.",
+  "authors": "Jacobs, W. W. (William Wymark), 1863-1943; Owen, Will, 1869-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10786.rdf",
+  "rights_sha256": "0882c3cad6a838e3cb3d2c2e7e3863c5e0112009837325c734af85ca1fc208de",
+  "url": "https://www.gutenberg.org/cache/epub/10786/pg10786.txt",
+  "sha256": "13b555815733016588bf17e2deeecf15ae1a32c69ca18da521e5c2f0876e2839",
+  "words": 3985,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "55694",
+  "title": "Flash Evans, Camera News Hawk",
+  "authors": "Bell, Frank, 1905-2002",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55694.rdf",
+  "rights_sha256": "aed3f5cfb4d7126ba5d2ed718d906bd5d585a59cc541539cd22fc86fa0e8e1aa",
+  "url": "https://www.gutenberg.org/cache/epub/55694/pg55694.txt",
+  "sha256": "f356634dbd8604d8b20eb6b89ae692c4fd203c2bf10d7c6aa856ce566d10f647",
+  "words": 39068,
+  "dialogue_pairs": 174,
+  "split": "train"
+}

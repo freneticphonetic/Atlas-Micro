@@ -1,0 +1,15 @@
+{
+  "id": "4039",
+  "title": "Volpone; Or, The Fox",
+  "authors": "Jonson, Ben, 1573?-1637",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4039.rdf",
+  "rights_sha256": "89a8da9e41b5bec4a45c49299fc0a83a62aa681da80340edeeccc7913c696115",
+  "url": "https://www.gutenberg.org/cache/epub/4039/pg4039.txt",
+  "sha256": "f9b38be5654d0aee3d453b941ab7b8626f4ce78a22bd88fff0f21bf54792d7aa",
+  "words": 49107,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

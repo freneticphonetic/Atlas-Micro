@@ -1,0 +1,15 @@
+{
+  "id": "1585",
+  "title": "The Wrong Box",
+  "authors": "Stevenson, Robert Louis, 1850-1894; Osbourne, Lloyd, 1868-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1585.rdf",
+  "rights_sha256": "4baf5113647f3aacf7eef22ff7d2f0ec0f55b5b780065ae35d8bd5c8788c1e55",
+  "url": "https://www.gutenberg.org/cache/epub/1585/pg1585.txt",
+  "sha256": "e0f73e2b3fbd102fec9b0e9fa2ee4be8ecb91f82487fe210fed1283feb617685",
+  "words": 57501,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

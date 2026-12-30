@@ -1,0 +1,15 @@
+{
+  "id": "885",
+  "title": "An ideal husband",
+  "authors": "Wilde, Oscar, 1854-1900",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/885.rdf",
+  "rights_sha256": "8b15895dda77749d159a05b0a15c7b004351a304a89bc6581a2dbc7ce7f6e8f2",
+  "url": "https://www.gutenberg.org/cache/epub/885/pg885.txt",
+  "sha256": "c59b8e04974f62a0bb67fd10dc0555932fc837bd57317ecb34801bd20d29943b",
+  "words": 31078,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

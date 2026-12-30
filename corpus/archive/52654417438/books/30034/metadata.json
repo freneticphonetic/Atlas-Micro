@@ -1,0 +1,15 @@
+{
+  "id": "30034",
+  "title": "I'll Kill You Tomorrow",
+  "authors": "Huber, Helen; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30034.rdf",
+  "rights_sha256": "6bcc2f6010608205efbfd3f53827051c814123d3b501c286bfaf6bf49b964825",
+  "url": "https://www.gutenberg.org/cache/epub/30034/pg30034.txt",
+  "sha256": "8ed087b6d5a20f3bbec44d924e1809d4d1acae6eda636680036538a23fd177e4",
+  "words": 2708,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

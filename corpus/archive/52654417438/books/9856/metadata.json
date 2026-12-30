@@ -1,0 +1,15 @@
+{
+  "id": "9856",
+  "title": "The Inn at the Red Oak",
+  "authors": "Griswold, Latta, 1876-1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9856.rdf",
+  "rights_sha256": "e7286e0fccac0ee24c54c5a8e77419375bf61490d45828d3376601ab29138aad",
+  "url": "https://www.gutenberg.org/cache/epub/9856/pg9856.txt",
+  "sha256": "431370e9c23f57c488d0fa72c0193d4315956bbb34e1bbbecae56110c5dcb76a",
+  "words": 55982,
+  "dialogue_pairs": 93,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5063",
+  "title": "The Iphigenia in Tauris of Euripides",
+  "authors": "Euripides, 481? BCE-407 BCE; Murray, Gilbert, 1866-1957 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5063.rdf",
+  "rights_sha256": "4973f8fb41c77f433dd48a28ae04deb7bae6f0e39626297759d44d92a8f878bb",
+  "url": "https://www.gutenberg.org/cache/epub/5063/pg5063.txt",
+  "sha256": "7d7f9961f190866388d0f78cc727bf9222820888c40e0bfb67f02d8a784247ee",
+  "words": 19328,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

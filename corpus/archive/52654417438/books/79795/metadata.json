@@ -1,0 +1,15 @@
+{
+  "id": "79795",
+  "title": "Mistaken identity",
+  "authors": "Williams, Ralph, 1914-1959; Nappi, Rudy, 1923-2015 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79795.rdf",
+  "rights_sha256": "b8cda8b645611f0e0c7e690c7b05e2dfa8bce2a0518739b2a88f5abc4e5fa756",
+  "url": "https://www.gutenberg.org/cache/epub/79795/pg79795.txt",
+  "sha256": "874586452188172ebbcd47bfccd15aed4f20ec7d4cb0c1a17fb8a1792c93ded5",
+  "words": 2797,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

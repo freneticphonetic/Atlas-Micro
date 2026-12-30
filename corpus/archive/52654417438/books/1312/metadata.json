@@ -1,0 +1,15 @@
+{
+  "id": "1312",
+  "title": "Selected Stories of Bret Harte",
+  "authors": "Harte, Bret, 1836-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1312.rdf",
+  "rights_sha256": "789f9affd41aefd220ae9d26de005e909dd808b3de781592bb11f46612341712",
+  "url": "https://www.gutenberg.org/cache/epub/1312/pg1312.txt",
+  "sha256": "c35875b19e7b61b6bc256fad6018a166bc65199f57d5eb9267983f77eea4f7f9",
+  "words": 119034,
+  "dialogue_pairs": 81,
+  "split": "train"
+}

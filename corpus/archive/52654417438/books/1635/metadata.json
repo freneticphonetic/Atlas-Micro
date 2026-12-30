@@ -1,0 +1,15 @@
+{
+  "id": "1635",
+  "title": "Ion",
+  "authors": "Plato, 428? BCE-348? BCE; Jowett, Benjamin, 1817-1893 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1635.rdf",
+  "rights_sha256": "980add3f441ecf4ed1508af920a4b99e10ea97f1eec7090261d867a3b7a66ceb",
+  "url": "https://www.gutenberg.org/cache/epub/1635/pg1635.txt",
+  "sha256": "a432c98e3a8b3e2e461522dd01b41b904de1e03d55caad50f2f80b8880a13895",
+  "words": 6533,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

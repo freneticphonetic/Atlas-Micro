@@ -1,0 +1,15 @@
+{
+  "id": "30528",
+  "title": "The Day of the Dog",
+  "authors": "Horne, Anderson; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30528.rdf",
+  "rights_sha256": "d9bfcf154e89e88503da5b15d457e47c2e796135f07d9560d4d6ce1f100de704",
+  "url": "https://www.gutenberg.org/cache/epub/30528/pg30528.txt",
+  "sha256": "4b1c8248a4cb5e48bee5574f4205c50de72ae46bd626f9bf53d308df19c57ae2",
+  "words": 4010,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

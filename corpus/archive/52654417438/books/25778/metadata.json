@@ -1,0 +1,15 @@
+{
+  "id": "25778",
+  "title": "Polly's Business Venture",
+  "authors": "Roy, Lillian Elizabeth, 1868-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25778.rdf",
+  "rights_sha256": "e399c7b5d8e93f90dede27df1d2a445ca1aadec02e1ad5cbeda76d90b7cdcfe8",
+  "url": "https://www.gutenberg.org/cache/epub/25778/pg25778.txt",
+  "sha256": "6ab44a9b28526ecbd71bb27ca66f5441930e603a7218df3d703b32eb35e283f2",
+  "words": 61933,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

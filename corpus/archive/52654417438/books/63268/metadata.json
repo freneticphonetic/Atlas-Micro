@@ -1,0 +1,15 @@
+{
+  "id": "63268",
+  "title": "The Happy-go-lucky Morgans",
+  "authors": "Thomas, Edward, 1878-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63268.rdf",
+  "rights_sha256": "a9db3470305b03c0b227caf10b7bcde6a09cdc686b261dbf316dcf85a9e91f3b",
+  "url": "https://www.gutenberg.org/cache/epub/63268/pg63268.txt",
+  "sha256": "3f88bdfabed0585bbf0d1da7a3f8f8cd5dfaa643356e89c4eef9ec93ed074c29",
+  "words": 63414,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

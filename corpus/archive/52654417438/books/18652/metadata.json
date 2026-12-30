@@ -1,0 +1,15 @@
+{
+  "id": "18652",
+  "title": "The tale of Henrietta Hen",
+  "authors": "Bailey, Arthur Scott, 1877-1949; Smith, Harry L. (Illustrator) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18652.rdf",
+  "rights_sha256": "2b6e4cda98b368b1c03e6f517996f6d09a612d4d0b6f7e9fa8ffaf1dd7fd3222",
+  "url": "https://www.gutenberg.org/cache/epub/18652/pg18652.txt",
+  "sha256": "fb2f4ed8a1ecbbdb013f71ac93ae9988261f568857bc3dfe329efa70e27f7916",
+  "words": 14066,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

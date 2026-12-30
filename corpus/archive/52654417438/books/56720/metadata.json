@@ -1,0 +1,15 @@
+{
+  "id": "56720",
+  "title": "Lanagan, Amateur Detective",
+  "authors": "Hurlbut, Edward H., 1881?-1954; Steele, Frederic Dorr, 1873-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56720.rdf",
+  "rights_sha256": "9c3316e45640d8fe6b51b872d7cc7cba736739af49fe602a5b50f358ebbe0bf6",
+  "url": "https://www.gutenberg.org/cache/epub/56720/pg56720.txt",
+  "sha256": "c9ddca25921c5e389f8cf781260b726a45f16275dd46dfd782eb784e61ff50b5",
+  "words": 61875,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "62382",
+  "title": "Thralls of the Endless Night",
+  "authors": "Brackett, Leigh, 1915-1978; Leydenfrost, Robert J., 1925-1987 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62382.rdf",
+  "rights_sha256": "6bee3f3348c3764e8e0f04fe3dc7f192c63058cfc972a4c97046b60553d80f14",
+  "url": "https://www.gutenberg.org/cache/epub/62382/pg62382.txt",
+  "sha256": "d2f13ecede1af1682f3d2fcd498e4096665ed215140f6d3e4cfdffb8afc58efd",
+  "words": 12039,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

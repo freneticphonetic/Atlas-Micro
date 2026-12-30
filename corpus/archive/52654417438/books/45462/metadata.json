@@ -1,0 +1,15 @@
+{
+  "id": "45462",
+  "title": "The Wonder of War on Land",
+  "authors": "Rolt-Wheeler, Francis, 1876-1960",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45462.rdf",
+  "rights_sha256": "94a27ac7b243e222ae986072b23778631399a17dd4cb30d69749358801c64f71",
+  "url": "https://www.gutenberg.org/cache/epub/45462/pg45462.txt",
+  "sha256": "e1a190e7ecf48c6434b2b1c5f7d1790fd70db8f9794c140207c026865420a964",
+  "words": 73866,
+  "dialogue_pairs": 130,
+  "split": "train"
+}

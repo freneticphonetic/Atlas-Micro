@@ -1,0 +1,15 @@
+{
+  "id": "43150",
+  "title": "The Constant Prince",
+  "authors": "Coleridge, Christabel R. (Christabel Rose), 1843-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43150.rdf",
+  "rights_sha256": "a1fa6107197c9190b674fefd02e68b5e252b56afa9a7db8dcc5f5f6ace6e5c50",
+  "url": "https://www.gutenberg.org/cache/epub/43150/pg43150.txt",
+  "sha256": "4e5e0a1db845385debb665b368e15c9fe3e1a481fcd1cdaf201aa61109d6ab0e",
+  "words": 48832,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

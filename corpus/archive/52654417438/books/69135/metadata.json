@@ -1,0 +1,15 @@
+{
+  "id": "69135",
+  "title": "Flying Plover: His stories, told him by Squat-by-the-fire",
+  "authors": "Roberts, Theodore Goodridge, 1877-1953; Bull, Charles Livingston, 1874-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69135.rdf",
+  "rights_sha256": "35689dad1bc540af7ab7388b70d495aff33bb7c130c76cdb4fce689c3e048b5a",
+  "url": "https://www.gutenberg.org/cache/epub/69135/pg69135.txt",
+  "sha256": "cb9ab45aceaadc4bd5579c41725fd91c10ed96c31682f207663ff4bfd1b7e4c8",
+  "words": 15526,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

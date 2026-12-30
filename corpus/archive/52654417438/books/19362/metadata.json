@@ -1,0 +1,15 @@
+{
+  "id": "19362",
+  "title": "In the year 2889",
+  "authors": "Verne, Michel, 1861-1925; Verne, Jules, 1828-1905",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19362.rdf",
+  "rights_sha256": "67ad68fce1833217339934d400257d2134f80df049d1cd5b5b69d9a257a2aadb",
+  "url": "https://www.gutenberg.org/cache/epub/19362/pg19362.txt",
+  "sha256": "a0dc0e2c9b56f561160f0ec658349bc0866ae6f6b993aa3bc794f2e1c9e2364f",
+  "words": 5656,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

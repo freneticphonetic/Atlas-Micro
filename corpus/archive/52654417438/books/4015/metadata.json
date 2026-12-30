@@ -1,0 +1,15 @@
+{
+  "id": "4015",
+  "title": "The Hairy Ape",
+  "authors": "O'Neill, Eugene, 1888-1953",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4015.rdf",
+  "rights_sha256": "496c324efedd70c564a89d8248df34cda182a7bfcf4bfe99a61fe4e9fbc0290f",
+  "url": "https://www.gutenberg.org/cache/epub/4015/pg4015.txt",
+  "sha256": "015c2c628a5c8686a0d53f3a096b24900e87c96d71d5a6ab669c90396537d330",
+  "words": 15354,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

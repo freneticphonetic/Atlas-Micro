@@ -1,0 +1,15 @@
+{
+  "id": "69352",
+  "title": "The X Bar X boys on Whirlpool River",
+  "authors": "Ferris, James Cody; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69352.rdf",
+  "rights_sha256": "34f7a501e007929786e16eb270cc85871100cbe6af5a0b625fde472d1e303219",
+  "url": "https://www.gutenberg.org/cache/epub/69352/pg69352.txt",
+  "sha256": "19c6e6918c180737b169f7c69a30467f6fb01c9675d71dd981bb2a9532259c9f",
+  "words": 46030,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

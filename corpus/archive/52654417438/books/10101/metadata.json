@@ -1,0 +1,15 @@
+{
+  "id": "10101",
+  "title": "A Little Boy Lost",
+  "authors": "Hudson, W. H. (William Henry), 1841-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10101.rdf",
+  "rights_sha256": "a29a32cd4d2fadb63f122040b34ce41651acf39832755276fda9821078267b02",
+  "url": "https://www.gutenberg.org/cache/epub/10101/pg10101.txt",
+  "sha256": "271ed3c77cdeba017c484ff695f4e2edec61ac0c8103d6c8c1b36b04c273cc07",
+  "words": 38921,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

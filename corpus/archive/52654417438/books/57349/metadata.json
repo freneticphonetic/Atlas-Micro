@@ -1,0 +1,15 @@
+{
+  "id": "57349",
+  "title": "Table d'H\u00f4te",
+  "authors": "Ridge, W. Pett (William Pett), 1859-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57349.rdf",
+  "rights_sha256": "6ba10bf7fb417c04badb7956eec19ae0791e0c05f97a072f8a808cd403dd8401",
+  "url": "https://www.gutenberg.org/cache/epub/57349/pg57349.txt",
+  "sha256": "73cb2e6b4103c58524c01cb49a07f28fe1170df6772746c88cf2e19102921a93",
+  "words": 42703,
+  "dialogue_pairs": 77,
+  "split": "train"
+}

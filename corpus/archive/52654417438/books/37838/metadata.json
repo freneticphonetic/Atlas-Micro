@@ -1,0 +1,15 @@
+{
+  "id": "37838",
+  "title": "The Story of Louie",
+  "authors": "Onions, Oliver, 1873-1961",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37838.rdf",
+  "rights_sha256": "a731c3e54661e874b54972962dbf437880ae4c3f213f7facaa44d8524d16f3dd",
+  "url": "https://www.gutenberg.org/cache/epub/37838/pg37838.txt",
+  "sha256": "d2809b27a5847ccc2fb1ccdf02b214796f27604cd6157501bd6b2d2883dd2af4",
+  "words": 94553,
+  "dialogue_pairs": 286,
+  "split": "train"
+}

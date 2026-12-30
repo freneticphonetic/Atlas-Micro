@@ -1,0 +1,15 @@
+{
+  "id": "68733",
+  "title": "The kingdom of the blind",
+  "authors": "Smith, George O. (George Oliver), 1911-1981",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68733.rdf",
+  "rights_sha256": "c867010c18f851772c97d14dc07418c5741f17f8a552d497d252a22b60e275fd",
+  "url": "https://www.gutenberg.org/cache/epub/68733/pg68733.txt",
+  "sha256": "daf347d1c7b09cfe9ae5d7b86ba2818276eeb72cf39c1ac28ca6bd91fd4282b8",
+  "words": 30131,
+  "dialogue_pairs": 126,
+  "split": "train"
+}

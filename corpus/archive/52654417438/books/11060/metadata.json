@@ -1,0 +1,15 @@
+{
+  "id": "11060",
+  "title": "The Aspirations of Jean Servien",
+  "authors": "France, Anatole, 1844-1924; Allinson, A. R. (Alfred Richard), 1852-1929 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11060.rdf",
+  "rights_sha256": "4e66445f2c9c57ac465faa5f30593d93740d04849cd2b99490d99e48aeeb0f63",
+  "url": "https://www.gutenberg.org/cache/epub/11060/pg11060.txt",
+  "sha256": "6243bdf140fd43a6f9b3b42d80117ab34aa03c97ad406c01300772ea5318c44d",
+  "words": 33800,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

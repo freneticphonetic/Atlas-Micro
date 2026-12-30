@@ -1,0 +1,15 @@
+{
+  "id": "68523",
+  "title": "Pattern for Conquest",
+  "authors": "Smith, George O. (George Oliver), 1911-1981; Kildale, Malcolm, 1913-1970 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68523.rdf",
+  "rights_sha256": "f606c4cc76b190961e29a437b9303fb0d8bc15b5e0578fc57463dcf25aeade1b",
+  "url": "https://www.gutenberg.org/cache/epub/68523/pg68523.txt",
+  "sha256": "17ba68c0b48b2720a94947215b7ae0747b36d2f4b0d4a89d66d7698c5bbb28ba",
+  "words": 55481,
+  "dialogue_pairs": 348,
+  "split": "train"
+}

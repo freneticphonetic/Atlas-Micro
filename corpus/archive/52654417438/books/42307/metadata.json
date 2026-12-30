@@ -1,0 +1,15 @@
+{
+  "id": "42307",
+  "title": "Frank in the Woods",
+  "authors": "Castlemon, Harry, 1842-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42307.rdf",
+  "rights_sha256": "da2d95148d571d12016721e35b815be0948bfde9bbd034e7f3443e6aab83ac63",
+  "url": "https://www.gutenberg.org/cache/epub/42307/pg42307.txt",
+  "sha256": "59783547a5ae4c659135c520a38310a0e34ea1ef8067943ed819c99814bf0a81",
+  "words": 50523,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

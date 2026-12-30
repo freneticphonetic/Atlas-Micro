@@ -1,0 +1,15 @@
+{
+  "id": "18895",
+  "title": "At Home with the Jardines",
+  "authors": "Bell, Lilian, 1867-1929",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18895.rdf",
+  "rights_sha256": "5773cdee1ab9e52540d34322844298691faaa7c73f838faddaad7bb23c603a8e",
+  "url": "https://www.gutenberg.org/cache/epub/18895/pg18895.txt",
+  "sha256": "864b18a36edd2701274509a83d5edb2ac20ee2ef549bf7a351c9d734383ba277",
+  "words": 59102,
+  "dialogue_pairs": 84,
+  "split": "train"
+}

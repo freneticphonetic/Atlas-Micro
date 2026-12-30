@@ -1,0 +1,15 @@
+{
+  "id": "8914",
+  "title": "England, My England",
+  "authors": "Lawrence, D. H. (David Herbert), 1885-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8914.rdf",
+  "rights_sha256": "88cc63c157c579d8b01a72613859b994d1f0a84de84f9851e46197adfbf27206",
+  "url": "https://www.gutenberg.org/cache/epub/8914/pg8914.txt",
+  "sha256": "14e99b240f8b679d3a8afd5aa96e5fc504e9f3144105eacffbc096473c72ad8a",
+  "words": 64134,
+  "dialogue_pairs": 251,
+  "split": "train"
+}

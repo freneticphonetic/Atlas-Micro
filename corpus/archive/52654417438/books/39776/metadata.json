@@ -1,0 +1,15 @@
+{
+  "id": "39776",
+  "title": "The Three Perils of Man; or, War, Women, and Witchcraft, Vol. 1 (of 3)",
+  "authors": "Hogg, James, 1770-1835",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39776.rdf",
+  "rights_sha256": "7f8d866ecc6683e92dc4cad84d89008caed120a4e9cce2b874b9179fe58d25d6",
+  "url": "https://www.gutenberg.org/cache/epub/39776/pg39776.txt",
+  "sha256": "f16508146c46ea0b26092fcf46da9a251fcdc9bd6fe2e1e485dce6a3a1cf3ac9",
+  "words": 63635,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

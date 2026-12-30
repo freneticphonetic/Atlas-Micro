@@ -1,0 +1,15 @@
+{
+  "id": "64961",
+  "title": "The Fantasy Fan, Volume 2, Number 4, December 1934",
+  "authors": "Various; Hornig, Charles D., 1916-1999 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64961.rdf",
+  "rights_sha256": "10f80a5e3788d8c118bfed9f21819d0ddfd88d258efc075cf0ac837a9716159e",
+  "url": "https://www.gutenberg.org/cache/epub/64961/pg64961.txt",
+  "sha256": "3daa713f1ab0edd9c2432224fe06c19776c238e57602bffe44c224d2e10893be",
+  "words": 7595,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

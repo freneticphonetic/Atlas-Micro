@@ -1,0 +1,15 @@
+{
+  "id": "75098",
+  "title": "Hooking a sky ride",
+  "authors": "Morrissey, Dan",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75098.rdf",
+  "rights_sha256": "3d3f06201aec5c665b64bc88643ad9a14b21a0b769e6b383813c1daecdb470d5",
+  "url": "https://www.gutenberg.org/cache/epub/75098/pg75098.txt",
+  "sha256": "fadabb220ee162b222dbc4821782493fdef17ea6b9c9101c9a5c638f3a512776",
+  "words": 2273,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

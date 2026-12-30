@@ -1,0 +1,15 @@
+{
+  "id": "68669",
+  "title": "Proxy Planeteers",
+  "authors": "Hamilton, Edmond, 1904-1977",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68669.rdf",
+  "rights_sha256": "2a13656cdb0043a8252da21994f3243187ad87f6c6b051cd8103248df8e9eea6",
+  "url": "https://www.gutenberg.org/cache/epub/68669/pg68669.txt",
+  "sha256": "0288aa89ae057790dd6695eee4f6fa1369dc67ebf9d74aa5a04c89d1831932de",
+  "words": 5756,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

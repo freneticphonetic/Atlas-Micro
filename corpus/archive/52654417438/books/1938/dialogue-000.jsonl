@@ -1,0 +1,299 @@
+{"prompt": "Send to fetch an isvostchik, please.", "response": "Yes, sir.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is the Law Court?", "response": "Which? There is the Civil Court and the Criminal Court.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Which? There is the Civil Court and the Criminal Court.", "response": "I am on the jury.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Not yet.", "response": "And Breve?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And Breve?", "response": "He is here,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Ivan Semionovitch Ivanoff, retired colonel!", "response": "Here!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Here!", "response": "Merchant of the Second Guild, Peter Baklasheff!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Lieutenant of the Guards, Prince Dmitri Nekhludoff!", "response": "I am he,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What class do you belong to?", "response": "Peasant.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Peasant.", "response": "What government, district, and parish?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Your age?", "response": "Thirty-three; born in the year one thousand eight--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Thirty-three; born in the year one thousand eight--", "response": "What religion?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What religion?", "response": "Of the Russian religion, orthodox.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Of the Russian religion, orthodox.", "response": "Married?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Married?", "response": "Oh, no, sir.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, no, sir.", "response": "Your occupation?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Your occupation?", "response": "I had a place in the Hotel Mauritania.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I had a place in the Hotel Mauritania.", "response": "Have you ever been tried before?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you ever been tried before?", "response": "I never got tried before, because, as we used to live formerly--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I never got tried before, because, as we used to live formerly--", "response": "So you never were tried before?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "So you never were tried before?", "response": "God forbid, never.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "God forbid, never.", "response": "Have you received a copy of the indictment?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you received a copy of the indictment?", "response": "I have.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have.", "response": "Sit down.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What is your name?", "response": "Lubov,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I want your real name.", "response": "What is your baptismal name?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What is your baptismal name?", "response": "Formerly I used to be called Katerina.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I am illegitimate.", "response": "Well, were you not called by your godfather\u2019s name?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, were you not called by your godfather\u2019s name?", "response": "Yes, Mikhaelovna.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Your family name--your surname, I mean?", "response": "They used to call me by my mother\u2019s surname, Maslova.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "They used to call me by my mother\u2019s surname, Maslova.", "response": "What class?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What class?", "response": "Meschanka.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Meschanka.", "response": "Religion--orthodox?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Religion--orthodox?", "response": "Orthodox.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Orthodox.", "response": "Occupation. What was your occupation?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you ever been tried before?", "response": "Never,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Never,", "response": "Have you received a copy of the indictment?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you received a copy of the indictment?", "response": "I have,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have,", "response": "Sit down.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Not nohow, because our business is to attend on the lodgers, and--", "response": "You\u2019ll tell us that afterwards. Do you plead guilty?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You\u2019ll tell us that afterwards. Do you plead guilty?", "response": "Oh, no, sir. I only,--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "So you do not plead guilty?", "response": "Never.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Never.", "response": "Very well.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, and then?", "response": "Well, what then? I remained a bit, and went home again.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I did not count it, but only saw some 100-rouble notes.", "response": "Ah! The prisoner saw 100-rouble notes. That\u2019s all?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I did.", "response": "Well, and then?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, and then?", "response": "Then he took me back with him,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Then he took me back with him,", "response": "Well, and how did you give him the powder? In his drink?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, and how did you give him the powder? In his drink?", "response": "How did I give it? I put them in and gave it him.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "How did I give it? I put them in and gave it him.", "response": "Why did you give it him?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I went in to rest a bit, and to wait for an isvostchik.", "response": "And was Kartinkin in the room with the prisoner, or not?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And was Kartinkin in the room with the prisoner, or not?", "response": "He came in.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "He came in.", "response": "Why did he come in?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You have nothing more to say?", "response": "I have told everything,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Katusha, wait,", "response": "What do you want?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "The president\u2019s summing up was good,", "response": "Good? Why, it nearly sent me to sleep!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "They are a nice lot, all of them,", "response": "But she says she never went into the room.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But she says she never went into the room.", "response": "Oh, believe her by all means.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, believe her by all means.", "response": "I should not believe that jade, not for the world.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "The girl had the key,", "response": "What if she had?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What if she had?", "response": "And the ring?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I, too, think it should be done,", "response": "And you?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I never imagined this,", "response": "Oh, you didn\u2019t?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, you didn\u2019t?", "response": "Oh, well, we can get it put right,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, well, we can get it put right,", "response": "Oh, dear no; it\u2019s finished.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Are there any strangers?", "response": "Mr. Kolosoff and Michael Sergeivitch only, besides the family.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why are you in low spirits?", "response": "Allow me not to speak about that,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "A lady--what lady?", "response": "You just take it. I\u2019m not going to talk to you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "Sokoloff, take her in!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What\u2019s he like?", "response": "Dark, with moustaches.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Dark, with moustaches.", "response": "It must be him.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "It must be him.", "response": "Him--who?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Him--who?", "response": "Why, Schegloff; him as has just gone by.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, Schegloff; him as has just gone by.", "response": "What\u2019s he, this Schegloff?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No one\u2019s speaking to you; what do you stick your nose in for?", "response": "It\u2019s vodka you want; that\u2019s why you come wriggling yourself in here.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Convict fright!", "response": "That\u2019s her as says it.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "That\u2019s her as says it.", "response": "Slut!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Slut!", "response": "I? A slut? Convict! Murderess!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, yes. Why, I taught her how to sew.", "response": "Well, this Katusha was tried in the Court and I was on the jury.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Murder; and it is I have done it all.", "response": "Well, now this is very strange; how could you do it all?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Mine! that\u2019s why I want to put it right.", "response": "It is hard to put right.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You don\u2019t mean to say so.", "response": "That\u2019s what he told me. And in such a strange state of excitement!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "That\u2019s what he told me. And in such a strange state of excitement!", "response": "There is something abnormal in the young men of to-day.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "There is something abnormal in the young men of to-day.", "response": "Oh, but he is not so very young.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Come in, please. . . . What is it you want?", "response": "I want to see a prisoner in this prison.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I want to see a prisoner in this prison.", "response": "A political one, I suppose?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "A political one, I suppose?", "response": "No, not a political one. I have a permission from the Procureur.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Come home, dear,", "response": "When a train passes--then under a carriage, and there will be an end,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why--don\u2019t they admit us yet?", "response": "The service is going on. When the mass is over, you\u2019ll be admitted.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I want to see a prisoner called Katerina Maslova.", "response": "Is she a political one?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Is she a political one?", "response": "No, she is simply . . .", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No, she is simply . . .", "response": "What! Is she sentenced?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Now, in a moment it will be decided,", "response": "How shall I call her? Or will she come herself?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Katerina Maslova,", "response": "Katerina Maslova, some one to see you,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "There was a child, was there not?", "response": "Thank God! he died at once,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Thank God! he died at once,", "response": "What do you mean? Why?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No money ought to be spared; it should be a good one,", "response": "I shall do all that is possible.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You are more than a sister to me,", "response": "That\u2019s odd,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Your own fault, you know, my dear sir,", "response": "We\u2019d all be in \u2018eaven were it not for hour sins.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "We\u2019d all be in \u2018eaven were it not for hour sins.", "response": "Oh, yes, yes; we all know that,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But he won\u2019t agree.", "response": "Well, no matter,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Then why did the president not do it?", "response": "I, too, should like to know why,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I, too, should like to know why,", "response": "Then the Senate will, of course, correct this error?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Thank you. Now as to your fees?", "response": "My assistant will hand you the petition and tell you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it Meslennikoff?", "response": "Yes.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No, no,", "response": "In the office?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "In the office?", "response": "No, here in the interviewing-room.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No, here in the interviewing-room.", "response": "Why, is it a visiting day to-day?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, is it a visiting day to-day?", "response": "No; it\u2019s special business.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No; it\u2019s special business.", "response": "I should like to see him. What am I to do?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have a family.", "response": "But, if it is so hard--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "May she sign it here?", "response": "It\u2019s all right, it\u2019s all right! Sit down. Here\u2019s a pen; you can write?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I said I had come to ask you to forgive me,", "response": "What\u2019s the use of that? Forgive, forgive, where\u2019s the good of--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What\u2019s that for?", "response": "I feel that it is my duty before God to do it.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And I say you sha\u2019n\u2019t,", "response": "Katusha,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What are you kicking up this row for?\u2019 That won\u2019t--", "response": "Let her alone, please,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Then will you give me an order that will enable me to see her?", "response": "It\u2019s a woman?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "It\u2019s a woman?", "response": "Yes.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "What is she there for?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What is she there for?", "response": "Poisoning, but she has been unjustly condemned.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And whom have you for an advocate?", "response": "I have spoken to Fanarin.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "She\u2019s a political one?", "response": "Yes, I have been told so.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And won\u2019t you go in to see my wife?", "response": "No, pray excuse me; I have no time now.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, then, if I may, I shall go.", "response": "It\u2019s not very convenient to see Maslova to-day,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "It\u2019s not very convenient to see Maslova to-day,", "response": "How\u2019s that?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is it you want to see?", "response": "Doukhova.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Doukhova.", "response": "Oh, she\u2019s in the tower. You\u2019ll have to wait a little,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, yes. Cell No. 21. Yes, they can be sent for.", "response": "But might I not see Menshoff in his cell?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But might I not see Menshoff in his cell?", "response": "Oh, you\u2019ll find the waiting-room more pleasant.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, you\u2019ll find the waiting-room more pleasant.", "response": "No. I should prefer the cell. It is more interesting.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No. I should prefer the cell. It is more interesting.", "response": "Well, you have found something to be interested in!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is Menshoff?", "response": "The eighth cell to the left.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "The eighth cell to the left.", "response": "And these? Are they occupied?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And these? Are they occupied?", "response": "Yes, all but one.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Here\u2019s a gentleman wants to inquire into your affair.", "response": "Thank you kindly.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Worse than dogs,", "response": "Now, now; not too much of this. Hold your tongue, or you know--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Punished? How?", "response": "Flogged with a birch-rod, by order.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Flogged with a birch-rod, by order.", "response": "But corporal punishment is abolished.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Is she, then, your sister?", "response": "No, not my sister,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No, not my sister,", "response": "And with whom are you here?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And with whom are you here?", "response": "I? With mamma; she is a political one,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it possible?", "response": "Yes, and now he is going to Siberia with her.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, and now he is going to Siberia with her.", "response": "And that young girl?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, yes. Well, what is it?", "response": "Let us come in here.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "There are two matters I wish to ask you about.", "response": "Dear me!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I am again come about that same woman,", "response": "Oh, yes; I know. The one innocently condemned.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have been told that there were many sick, and help was needed.", "response": "All right, all right. I shall let you know in any case.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "All right, all right. I shall let you know in any case.", "response": "Please do,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "This is _a la Francaise_,", "response": "_A la Francaise_, indeed--it is _a la Zoulou_.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "_A la Francaise_, indeed--it is _a la Zoulou_.", "response": "Oh, but he\u2019s always been like that.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why should I leave you?", "response": "So.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "So.", "response": "But why so?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, I think so.", "response": "Such a splendid old woman,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "To let it to you, that you might have the use of it, at a low rent.", "response": "A very agreeable thing,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "A very agreeable thing,", "response": "If only the pay is such as we can afford,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "If only the pay is such as we can afford,", "response": "There\u2019s no reason why we should not rent the land.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "There\u2019s no reason why we should not rent the land.", "response": "We are accustomed to live by tilling the ground.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You are our ladies\u2019 nephew, aren\u2019t you?", "response": "Yes, I am their nephew.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, I am their nephew.", "response": "You\u2019ve kindly come to look us up, eh?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You\u2019ve kindly come to look us up, eh?", "response": "Yes, I have. Well, how are you getting on?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Here is our master come to see us,", "response": "I\u2019m sure he\u2019s very welcome,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I\u2019m sure he\u2019s very welcome,", "response": "I would like to see how you live.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What Matrona is that? Is she old?", "response": "Yes, she is old.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, but the horses?", "response": "They\u2019ll be all right, I dare say.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I only ran to my little one for a bit, and they got away.", "response": "Don\u2019t run away when you have undertaken to watch the cows.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "That can be done,", "response": "Well, then, would you mind calling them here to-morrow?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "That\u2019s true,", "response": "Just so,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Then, look here. To-night, at the races--will you be there?", "response": "No, I shall not be there.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course; you always were a crank. But you will come to the races?", "response": "No. I neither can nor wish to come. Please do not be angry with me.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "This is really too terrible,", "response": "What are you surprised at?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why is that?", "response": "They\u2019ve increased. There\u2019s no room for them.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I saw your aunt there,", "response": "Did you?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you?", "response": "Are you all right here?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you all right here?", "response": "Oh, yes, it\u2019s all right,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, yes, it\u2019s all right,", "response": "Not too difficult?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Not too difficult?", "response": "Oh, no. But I am not used to it yet.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, no. But I am not used to it yet.", "response": "I am glad, for your sake. Anyhow, it is better than there.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I am glad, for your sake. Anyhow, it is better than there.", "response": "Than where--there?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Than where--there?", "response": "There--in the prison,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "There--in the prison,", "response": "Why better?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Whether it is repealed or not won\u2019t matter now,", "response": "Why not now?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why not now?", "response": "So,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You should not speak like that,", "response": "I am saying it so that you should know.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And who\u2019s this?", "response": "Himself.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Himself.", "response": "And is this his mother?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And is this his mother?", "response": "No, his aunt. Would you not have known me?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "No, his aunt. Would you not have known me?", "response": "Never. The whole face is altered. Why, it must be 10 years since then.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But what is this I have heard about your intention of marrying her?", "response": "Yes, it was my intention, but she does not wish it.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Most certainly.", "response": "After her having been what she was?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "After her having been what she was?", "response": "All the more, since I was the cause of it.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Dear me, and where do you appeal to in this case?", "response": "To the Senate.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Not to teach but simply to help the people.", "response": "One knows whom to help and whom not to help without them.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes; it is dreadful,", "response": "Go along, then, and talk to him. I must write some letters.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Shall I write to Mariette, then?", "response": "Please, ma tante.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes. I have heard of it.", "response": "No, I had better go, and you must come again, to-night or to-morrow,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What is her name?", "response": "Lydia Shoustova. It\u2019s in the note.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What is the prisoner\u2019s name?", "response": "Maslova.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Then may I telegraph to the advocate?", "response": "The advocate! What\u2019s that for? But if you like, why not?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, I\u2019m going to see him,", "response": "That\u2019s good; we can go together. I shall give you a lift.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But I have already told you that I should do all I can.", "response": "Baron, for the love of God! You will save the mother?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Is the Princess, your mother, well?", "response": "My mother is dead.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "My mother is dead.", "response": "Forgive me; I am very sorry. My son told me he had met you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have a request to make, General.", "response": "Very pleased. In what way can I be of service to you?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes. Why?", "response": "I know him well. He is a fine fellow.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have already told you: Maslova\u2019s case.", "response": "Yes, quite so. It is to be heard to-day, but--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, quite so. It is to be heard to-day, but--", "response": "But what?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "The case was spoiled in the Criminal Court,", "response": "And Selenin, too, was in favour of the rejection. Terrible! terrible!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What woman?", "response": "The one whose case has just been decided.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Not _may be_, but is.", "response": "How do you know?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "How do you know?", "response": "Because I was on the jury. I know how we made the mistake.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You must go, most decidedly; she is wonderful.", "response": "Whom am I to see first, ma tante--the actress or the preacher?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Whom am I to see first, ma tante--the actress or the preacher?", "response": "Please don\u2019t catch at my words.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You, ma tante, preach better than any preacher.", "response": "Do you know what?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you know what?", "response": "I am afraid I shall not be able to.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is she, then?", "response": "In the cell again.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "In the cell again.", "response": "Why has she been removed?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But I have a petition to the Emperor, which I want signed.", "response": "You can give it to me.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You can give it to me.", "response": "I must see the prisoner myself. I was always allowed to before.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Think what you will want on the way--", "response": "I don\u2019t know of anything in particular, thank you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have,", "response": "Well, then, tell me, how do you spell \u2018leg\u2019?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, then, tell me, how do you spell \u2018leg\u2019?", "response": "A dog\u2019s leg, or what kind of leg?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And you have grown thinner.", "response": "Well, and how is your husband?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What of that? l am glad you know.", "response": "How can you hope to reform her after the life she has led?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I cannot believe you will be happy,", "response": "It\u2019s not my happiness that is the point.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "She does not wish it.", "response": "I understand; but life--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I understand; but life--", "response": "Yes--life?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes--life?", "response": "Demands something different.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Am I not interrupting your conversation?", "response": "No, I do not wish to hide what I am saying or doing from any one.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I hear not only to accompany her, but more than that.", "response": "Yes, and to marry her if she wishes it.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Can you really remember it all?", "response": "Yes, and just fancy, they play in the very same way.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, and what good would that be?", "response": "It would be just.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "It would be just.", "response": "As if justice were the aim of the law,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "As if justice were the aim of the law,", "response": "What else?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But I happen to take part in it,", "response": "That is your business. But to me it is incomprehensible.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What has happened?", "response": "Something the matter with a convict.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well?", "response": "Well! He must be put into the mortuary.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well! He must be put into the mortuary.", "response": "Are you sure? Mind,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you want?", "response": "Nothing.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing.", "response": "Nothing? Then go away.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "From the Gorbatovskaya,", "response": "A prisoner?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "A prisoner?", "response": "Yes. It\u2019s the second to-day.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, it is hot,", "response": "Did you get the things?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you get the things?", "response": "Yes, thank you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I want nothing, thank you.", "response": "If we could get a drink?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "If we could get a drink?", "response": "Yes, if we could get a drink,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, if we could get a drink,", "response": "Why, have you not got any water?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, have you not got any water?", "response": "They put some in, but it is all gone.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it you want?", "response": "You\u2019ve got a woman there who is being confined, so I thought best--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "We looked for you everywhere.", "response": "And I had fallen asleep here. How glad I am that you have come,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And I had fallen asleep here. How glad I am that you have come,", "response": "Really?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Impossible! What, to-day? just now?", "response": "Yes, just now. I have seen their bodies.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, just now. I have seen their bodies.", "response": "But why done to death? Who killed them?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I\u2019ll teach you the law. Who spoke. You? You?", "response": "Everybody says so, because-", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Will you allow me to carry the little girl?", "response": "Who are you?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Who are you?", "response": "A political prisoner.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "How could he run away with the child in his arms?", "response": "I have no time to talk with you. Take her if you like.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I have no time to talk with you. Take her if you like.", "response": "Shall I give her?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Shall I give her?", "response": "Yes, give her.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You\u2019ll find your way alone? Won\u2019t get lost, will you?", "response": "I shall find it all right.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "He has come, your honour.", "response": "Well, ask him in,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, ask him in,", "response": "Go in at the door,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Bernoff, the somovar! What are you about?", "response": "Coming at once.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "A political one? That\u2019s forbidden by the law,", "response": "The woman I mean is not a political prisoner,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "The woman I mean is not a political prisoner,", "response": "Yes. But pray take a scat,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "But could I not see her where she is? Why need she be sent for?", "response": "In to the political prisoners? It is against the law.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Won\u2019t you take some more tea?", "response": "No, thank you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Where to?", "response": "Into the separate cell, No. 5.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What has happened to you?", "response": "Yes, something did happen,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "She is combing out her adopted daughter\u2019s hair,", "response": "But won\u2019t she let the insects loose on us?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "How can one see what does not exist!", "response": "How does it not exist, when a man risks dying a terrible death?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I cannot talk to him,", "response": "And it is much better not to talk,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you wish to sleep with us?", "response": "Yes, I wish. And daddy, too.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Could you listen to me now?", "response": "Of course,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I tell you, blockhead, they are not mine,", "response": "May you choke, you devil,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What do you mean?", "response": "I mean that I should like to marry Katerina Maslova--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I mean that I should like to marry Katerina Maslova--", "response": "How strange!", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What can I do? It depends on her,", "response": "Yes; but she will not come to any decision without you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes; but she will not come to any decision without you.", "response": "Why?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, but she does not wish to accept your sacrifice.", "response": "It is no sacrifice.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "It is no sacrifice.", "response": "And I know that this decision of hers is final.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And I know that this decision of hers is final.", "response": "Well, then, there is no need to speak to me,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Well, then, there is no need to speak to me,", "response": "She wants you to acknowledge that you think as she does.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What did he say?", "response": "He told me he wanted to marry you.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You must decide,", "response": "What am I to decide? Everything has long been decided.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "The decision does not lie with me,", "response": "Did you get my note? Will you do it?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Where? In heaven, of course.", "response": "And have you been up there?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And have you been up there?", "response": "Whether I\u2019ve been or not, every one knows that you must pray to God.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "And have you long held this faith?", "response": "I? A long time. This is the twenty-third year that they persecute me.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I? A long time. This is the twenty-third year that they persecute me.", "response": "Persecute you? How?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "I do not accept this sort of thing--bread I do accept.", "response": "Well, then, excuse me.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Which hotel am I to drive to?", "response": "Which is the best?", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Which is the best?", "response": "Nothing could be better than the Siberian, but Dukeoff\u2019s is also good.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Nothing could be better than the Siberian, but Dukeoff\u2019s is also good.", "response": "Drive to whichever you like.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "What is she sentenced to?", "response": "She? To hard labour.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Is she not pretty? She\u2019s only two years old, you know.", "response": "Lovely.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You know that a mitigation has come?", "response": "Yes, the jailer told me.", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "We do not want anything,", "response": "You have done so much for me as it is. If it had not been for you--", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "You have done so much for me as it is. If it had not been for you--", "response": "You certainly have no reason to thank me,", "book": "1938", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you ready?", "response": "Directly,", "book": "1938", "split": "train", "quality": "heuristic"}

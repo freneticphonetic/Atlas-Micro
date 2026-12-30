@@ -1,0 +1,15 @@
+{
+  "id": "43021",
+  "title": "Baseball Joe on the Giants; or, Making Good as a Ball Twirler in the Metropolis",
+  "authors": "Chadwick, Lester, 1873-1962",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43021.rdf",
+  "rights_sha256": "23abec2a08f913a2dbe1ac8e32c3b94e3e181098b749a2c977d79f29b3413e1a",
+  "url": "https://www.gutenberg.org/cache/epub/43021/pg43021.txt",
+  "sha256": "96c96fa3a3dfddadc69fda3bd68002202765f5157681890d1ca393a95299a572",
+  "words": 54775,
+  "dialogue_pairs": 51,
+  "split": "train"
+}

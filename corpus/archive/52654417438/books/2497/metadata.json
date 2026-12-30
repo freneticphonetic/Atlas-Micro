@@ -1,0 +1,15 @@
+{
+  "id": "2497",
+  "title": "Put Yourself in His Place",
+  "authors": "Reade, Charles, 1814-1884",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2497.rdf",
+  "rights_sha256": "547c90099b7a7e718e6b3cc45e0f4433b67135827887154c1148ff4bdf1fd7c8",
+  "url": "https://www.gutenberg.org/cache/epub/2497/pg2497.txt",
+  "sha256": "cd39c7a7ff42cec9d94e09f5ff7d44d5823f4d3a239390cbc4cc790b82ffc0b7",
+  "words": 204181,
+  "dialogue_pairs": 515,
+  "split": "train"
+}

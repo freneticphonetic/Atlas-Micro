@@ -1,0 +1,3 @@
+{"prompt": "Who\u2019s \u2018Dapple\u2019?", "response": "She\u2019s our tame fawn!", "book": "69923", "split": "train", "quality": "heuristic"}
+{"prompt": "She\u2019s our tame fawn!", "response": "I\u2019m so sorry,", "book": "69923", "split": "train", "quality": "heuristic"}
+{"prompt": "I\u2019m so sorry,", "response": "Oh, then you didn\u2019t mean to do it,", "book": "69923", "split": "train", "quality": "heuristic"}

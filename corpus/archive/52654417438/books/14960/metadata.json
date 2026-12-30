@@ -1,0 +1,15 @@
+{
+  "id": "14960",
+  "title": "The silent places",
+  "authors": "White, Stewart Edward, 1873-1946; Goodwin, Philip R., 1881-1935 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14960.rdf",
+  "rights_sha256": "b0407d7e897728cde2d8c3a218b68d74c5494265126fa05a204a4253efce8dd1",
+  "url": "https://www.gutenberg.org/cache/epub/14960/pg14960.txt",
+  "sha256": "af7e5c73ab6c9f527e336c775402627069fcee6194a5b65f1c600163e7401037",
+  "words": 53664,
+  "dialogue_pairs": 85,
+  "split": "train"
+}

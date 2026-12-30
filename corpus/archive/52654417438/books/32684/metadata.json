@@ -1,0 +1,15 @@
+{
+  "id": "32684",
+  "title": "The Invader",
+  "authors": "Coppel, Alfred, 1921-2004",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32684.rdf",
+  "rights_sha256": "f05bef74e62d8f2d4ff901111aebc29f21db22eef6ef6fb0860914bac861fe20",
+  "url": "https://www.gutenberg.org/cache/epub/32684/pg32684.txt",
+  "sha256": "1f875c80cbaf8b44f8f6a2bad5fb0c69f490da701f41d3c4334fea3fd8dd53f2",
+  "words": 2700,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

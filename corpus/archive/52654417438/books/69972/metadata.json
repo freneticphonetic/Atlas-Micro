@@ -1,0 +1,15 @@
+{
+  "id": "69972",
+  "title": "The changed brides",
+  "authors": "Southworth, Emma Dorothy Eliza Nevitte, 1819-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69972.rdf",
+  "rights_sha256": "c2a95d679a76dc3cd503bf3498c34ff86ddeba55c90cb7471da44c2ea4a1e6e2",
+  "url": "https://www.gutenberg.org/cache/epub/69972/pg69972.txt",
+  "sha256": "67ec797bda93f46dab0184e922051daa2485d7d68a6e7d0633fe03c012a564c6",
+  "words": 149668,
+  "dialogue_pairs": 304,
+  "split": "train"
+}

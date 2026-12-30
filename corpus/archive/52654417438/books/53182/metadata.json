@@ -1,0 +1,15 @@
+{
+  "id": "53182",
+  "title": "The Sorceress, v. 3 of 3",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53182.rdf",
+  "rights_sha256": "0a2464387e5bb2cd785e5a3a015bb5ee51be921a44c0f579397e16d46f9557f0",
+  "url": "https://www.gutenberg.org/cache/epub/53182/pg53182.txt",
+  "sha256": "7f1dc2a89bae69a54ea7cb7fa72ff6b4d62426cf07ea042b03fa0c0e88bb274a",
+  "words": 49393,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

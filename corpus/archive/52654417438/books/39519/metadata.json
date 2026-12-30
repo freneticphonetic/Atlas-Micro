@@ -1,0 +1,15 @@
+{
+  "id": "39519",
+  "title": "Agincourt: A Romance\r\nThe Works of G. P. R. James, Volume XX",
+  "authors": "James, G. P. R. (George Payne Rainsford), 1801?-1860",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39519.rdf",
+  "rights_sha256": "d79baaf36d2014375e8ce104d640aa9a3a3bae6197786cb7052cf8f5fddb52d8",
+  "url": "https://www.gutenberg.org/cache/epub/39519/pg39519.txt",
+  "sha256": "261f6d6a01b8b24684af65bb422be4143f30b3b4977d2c8af15e930680129290",
+  "words": 174177,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

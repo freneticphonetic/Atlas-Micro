@@ -1,0 +1,15 @@
+{
+  "id": "16371",
+  "title": "Bluebell\nA Novel",
+  "authors": "Huddleston, G. C., Mrs.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16371.rdf",
+  "rights_sha256": "1bc77a2d4d2aca5097ed6262186242cd74f9c90191dace309e654ff3a2e0fdf7",
+  "url": "https://www.gutenberg.org/cache/epub/16371/pg16371.txt",
+  "sha256": "271010238227b2268f0dac91e21d00c7be3548634b3b6ea088445ebf2ab192f9",
+  "words": 107327,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "2691",
+  "title": "Nan Sherwood at Pine Camp; Or, The Old Lumberman's Secret",
+  "authors": "Carr, Annie Roe",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2691.rdf",
+  "rights_sha256": "8e99c34e60bcd17a02ccb5946419d2cbe8ed649f58cc1641e113d5c0cd9eb287",
+  "url": "https://www.gutenberg.org/cache/epub/2691/pg2691.txt",
+  "sha256": "36228dcc627ac1eaa981eea0b01c6bfdeff5967401318a270bd1e74efafbd61c",
+  "words": 51368,
+  "dialogue_pairs": 84,
+  "split": "train"
+}

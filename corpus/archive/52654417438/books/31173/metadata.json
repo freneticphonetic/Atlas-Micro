@@ -1,0 +1,15 @@
+{
+  "id": "31173",
+  "title": "Anxious Audrey",
+  "authors": "Quiller-Couch, Mabel, 1865-1924; Jacobs, Helen, 1888-1970 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31173.rdf",
+  "rights_sha256": "3a5297b05d410060d562c21c090be58ffa78268fe97572f7c18c559e03f24555",
+  "url": "https://www.gutenberg.org/cache/epub/31173/pg31173.txt",
+  "sha256": "72e6935ca652ac57fc10ba9f65faeb3ce35874dca7ced85196752421d52fae23",
+  "words": 61895,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

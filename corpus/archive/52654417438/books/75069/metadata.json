@@ -1,0 +1,15 @@
+{
+  "id": "75069",
+  "title": "From Tenderfoot to Golden Eaglet",
+  "authors": "Blanchard, Amy Ella, 1856-1926; Merrill, Frank T., 1848-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75069.rdf",
+  "rights_sha256": "521bbf5ac2bc852ab554f7ce39da1e02ffe20b55ce9fc96a3b976892a49e73b9",
+  "url": "https://www.gutenberg.org/cache/epub/75069/pg75069.txt",
+  "sha256": "7496cc536513d165a95bb9e6e8c59d40cf33127974cd65b33e859f0db47b6bee",
+  "words": 74425,
+  "dialogue_pairs": 108,
+  "split": "train"
+}

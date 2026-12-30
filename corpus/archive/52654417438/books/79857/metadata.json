@@ -1,0 +1,15 @@
+{
+  "id": "79857",
+  "title": "Double take",
+  "authors": "Marks, Winston K. (Winston Kinney), 1915-1979; Schomburg, Alex, 1905-1998 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79857.rdf",
+  "rights_sha256": "b4435a4f719ac2ded42260d7ffdaffadfdaa9dc6b3b907be112f11d0bf65eb51",
+  "url": "https://www.gutenberg.org/cache/epub/79857/pg79857.txt",
+  "sha256": "4dcf04dcf8dcddde0f163c00d3c50970378248ed4aa1749b202f0943fc5a8fd0",
+  "words": 1534,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

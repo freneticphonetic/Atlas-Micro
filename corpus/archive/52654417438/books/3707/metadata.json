@@ -1,0 +1,15 @@
+{
+  "id": "3707",
+  "title": "The Trimmed Lamp, and Other Stories of the Four Million",
+  "authors": "Henry, O., 1862-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3707.rdf",
+  "rights_sha256": "25f34d93551df061548bea6fdf214e232c7f60b977b2abadee2a9316401db3a1",
+  "url": "https://www.gutenberg.org/cache/epub/3707/pg3707.txt",
+  "sha256": "cce090386057bb1fd68bdcda1323a6119c733e42b89cf02c31b35bf4eaff9884",
+  "words": 56768,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

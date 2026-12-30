@@ -1,0 +1,15 @@
+{
+  "id": "48883",
+  "title": "Sea-gift: A Novel",
+  "authors": "Fuller, Edwin W. (Edwin Wiley), 1847-1876",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48883.rdf",
+  "rights_sha256": "40230692a28bc9ba8374b37191c8f4726fcdac83ec3f4d4c12cd0b8338f8901f",
+  "url": "https://www.gutenberg.org/cache/epub/48883/pg48883.txt",
+  "sha256": "8e28267d7b30ab6908adb0792e56f44148e7352d95eee154cb155f7ee3a525e0",
+  "words": 135785,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

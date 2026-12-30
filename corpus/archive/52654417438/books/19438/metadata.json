@@ -1,0 +1,15 @@
+{
+  "id": "19438",
+  "title": "The Hero of Esthonia and Other Studies in the Romantic Literature of That Country",
+  "authors": "Kirby, W. F. (William Forsell), 1844-1912",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19438.rdf",
+  "rights_sha256": "6337ae274d727e1795de1d8d4dcccd0db6d8d782d821be66317b63600a301e60",
+  "url": "https://www.gutenberg.org/cache/epub/19438/pg19438.txt",
+  "sha256": "5ce305d0759f71a5f8c345513adb79b02cd3a534780b148128b2a582f1ee241b",
+  "words": 142807,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

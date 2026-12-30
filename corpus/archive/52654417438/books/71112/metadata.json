@@ -1,0 +1,15 @@
+{
+  "id": "71112",
+  "title": "Far above rubies (Vol. 1 of 3)",
+  "authors": "Riddell, J. H., Mrs., 1832-1906",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71112.rdf",
+  "rights_sha256": "66a490464ff4e0877ccfc8e141534aac8f54e4f60872a76bfc9220857f6194c0",
+  "url": "https://www.gutenberg.org/cache/epub/71112/pg71112.txt",
+  "sha256": "e3965aa1cd5ea3c1a89bfd30b336ca3b0b1d616fc5128d76876b3dbcc0606ca9",
+  "words": 59807,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

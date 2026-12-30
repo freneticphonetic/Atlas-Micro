@@ -1,0 +1,15 @@
+{
+  "id": "30547",
+  "title": "The Thirteen Little Black Pigs, and Other Stories",
+  "authors": "Molesworth, Mrs., 1839-1921; Morgan, Walter Jenks, 1847-1924 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30547.rdf",
+  "rights_sha256": "f6d4c885f1714bec542888cb8cbf523b3d8a234d39a373a54bc10aed88947a86",
+  "url": "https://www.gutenberg.org/cache/epub/30547/pg30547.txt",
+  "sha256": "eb0ea83be7aff006d0b8dfa756978906013f29483d7872576091efdc02e921ea",
+  "words": 15813,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

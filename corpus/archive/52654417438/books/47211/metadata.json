@@ -1,0 +1,15 @@
+{
+  "id": "47211",
+  "title": "The Idol of the Blind: A Novel",
+  "authors": "Gallon, Tom, 1866-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47211.rdf",
+  "rights_sha256": "546c07bfd7226fc11184dde3b7d560f306d7d239eb2d7e8e4796a405cf93efa7",
+  "url": "https://www.gutenberg.org/cache/epub/47211/pg47211.txt",
+  "sha256": "3878d0ca6171cb70add4dc609eb96dfee38f40cc98b15f4b2bc8c9c9b250fed6",
+  "words": 144633,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

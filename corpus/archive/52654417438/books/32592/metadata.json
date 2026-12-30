@@ -1,0 +1,15 @@
+{
+  "id": "32592",
+  "title": "Let There Be Light",
+  "authors": "Fyfe, H. B. (Horace Bowne), 1918-1997",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32592.rdf",
+  "rights_sha256": "f4f415a2f3afbaa58c97f474481194f5645108702a2758f53987561e88e93c30",
+  "url": "https://www.gutenberg.org/cache/epub/32592/pg32592.txt",
+  "sha256": "a96d5c6753a3bb1f120ec50dc734a82fbc86f7824f916f188974afe9d248ee8b",
+  "words": 2373,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

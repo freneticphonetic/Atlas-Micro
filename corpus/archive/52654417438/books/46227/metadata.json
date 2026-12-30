@@ -1,0 +1,15 @@
+{
+  "id": "46227",
+  "title": "The Life and Times of Col. Daniel Boone, Hunter, Soldier, and Pioneer\nWith Sketches of Simon Kenton, Lewis Wetzel, and Other Leaders in the Settlement of the West",
+  "authors": "Ellis, Edward Sylvester, 1840-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46227.rdf",
+  "rights_sha256": "c6c383ed77a833e247d5e7dc4cb0b6d8809a8d240ccb0139ba20004f9e2dcee4",
+  "url": "https://www.gutenberg.org/cache/epub/46227/pg46227.txt",
+  "sha256": "56dc8364254ce3eaeb2e6bcd84c3ac11a11f6d3bfa376e67d90f1e711680b961",
+  "words": 73135,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

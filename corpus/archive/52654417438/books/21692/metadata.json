@@ -1,0 +1,15 @@
+{
+  "id": "21692",
+  "title": "The Pirate City: An Algerine Tale",
+  "authors": "Ballantyne, R. M. (Robert Michael), 1825-1894",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21692.rdf",
+  "rights_sha256": "443a4995193ea739442cb77f91c3dded6087147860be80b4dcf6de38853992e6",
+  "url": "https://www.gutenberg.org/cache/epub/21692/pg21692.txt",
+  "sha256": "febc02af3a4611e942d1a51ff26136c3762edc9a6da90f10016dad16abafa8d1",
+  "words": 86124,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

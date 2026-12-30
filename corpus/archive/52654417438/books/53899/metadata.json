@@ -1,0 +1,15 @@
+{
+  "id": "53899",
+  "title": "Eva's Adventures in Shadow-Land",
+  "authors": "Nauman, Mary D. (Mary Dummett), 1839-1920; Guernsey, Clara F. (Clara Florida), 1836-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53899.rdf",
+  "rights_sha256": "c78bf656ce31123ef150df7a07c54574126fe669cb6731fa7c2698dd781eb7f2",
+  "url": "https://www.gutenberg.org/cache/epub/53899/pg53899.txt",
+  "sha256": "cb0c0d946d9a643dd5e22b1ebfba449ea02534d654b0d6d026aefb35e02efce4",
+  "words": 50958,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "22524",
+  "title": "The Hunters",
+  "authors": "Samachson, Joseph, 1906-1980; Van Dongen, H. R., 1920-2010 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22524.rdf",
+  "rights_sha256": "09d2f36d2a5c88ddc4c0950148c77ddbb803e78fc807bdce7af6883ab70b9285",
+  "url": "https://www.gutenberg.org/cache/epub/22524/pg22524.txt",
+  "sha256": "90033032850e8c2ca4cd4d9f239d74188b21f622b10911f3c542c567002a2acb",
+  "words": 5191,
+  "dialogue_pairs": 41,
+  "split": "train"
+}

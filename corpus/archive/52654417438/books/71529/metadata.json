@@ -1,0 +1,15 @@
+{
+  "id": "71529",
+  "title": "A call",
+  "authors": "Ford, Ford Madox, 1873-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71529.rdf",
+  "rights_sha256": "0818cc96cb2843fa0d24e918570dfa0a4a1ff93ccf7a9c71df4b6c02ac09ab27",
+  "url": "https://www.gutenberg.org/cache/epub/71529/pg71529.txt",
+  "sha256": "0124723a055c764fede4289634e9972132451e1dde5a2022bb96c81d6d291513",
+  "words": 51621,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

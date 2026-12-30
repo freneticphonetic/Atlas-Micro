@@ -1,0 +1,15 @@
+{
+  "id": "78214",
+  "title": "Jubilee Hall",
+  "authors": "Greene, Mrs. (Louisa Lilias), 1833-1891",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78214.rdf",
+  "rights_sha256": "ccd8985aed4065150d75adf6e1eb8c72e33990fb701816e5b779f2b0cb1cfc5e",
+  "url": "https://www.gutenberg.org/cache/epub/78214/pg78214.txt",
+  "sha256": "866b450afc3f4754a220ef487dba39f8c78864816ba840ce4671ffa04e12dd82",
+  "words": 46222,
+  "dialogue_pairs": 53,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "11461",
+  "title": "Armenian Literature: Comprising Poetry, Drama, Folk-lore and Classic Traditions;\r\nTranslated into English for the First Time",
+  "authors": "Arnot, Robert, 1860- [Translator]; Sundukyan, Gabriel, 1825-1912 [Contributor]; Collins, F. B. (Florence Belle), 1867-1921 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11461.rdf",
+  "rights_sha256": "91fdd7923a48fda9fee16e03cb65125fe2e877b3e242278a5f59a1eebb0d21e9",
+  "url": "https://www.gutenberg.org/cache/epub/11461/pg11461.txt",
+  "sha256": "f026cef2f05ded7787c253c1b6c429db5f13602007c5a5b227ee5cff2fb7c83b",
+  "words": 48059,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

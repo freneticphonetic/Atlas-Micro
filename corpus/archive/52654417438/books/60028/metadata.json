@@ -1,0 +1,15 @@
+{
+  "id": "60028",
+  "title": "Mary: The Queen of the House of David and Mother of Jesus\nThe Story of Her Life",
+  "authors": "Walsh, A. Stewart (Alexander Stewart), 1841-1918; Talmage, T. De Witt (Thomas De Witt), 1832-1902 [Author of introduction, etc.]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60028.rdf",
+  "rights_sha256": "a3909f2e2bd1b65acb33454cad53dcf1343b80c29b9753808ff5950141e73201",
+  "url": "https://www.gutenberg.org/cache/epub/60028/pg60028.txt",
+  "sha256": "28a42d8172d985262bfb49cd167bffd89ec1914bfbdbe07df280bf373f9b37c5",
+  "words": 163395,
+  "dialogue_pairs": 378,
+  "split": "train"
+}

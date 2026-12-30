@@ -1,0 +1,15 @@
+{
+  "id": "43536",
+  "title": "None so deaf as those who won't hear",
+  "authors": "Curtis, Herbert Pelham",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43536.rdf",
+  "rights_sha256": "1a619f114379ce6c5bf989b038b715f3a7d53e32ceeb30c8a626f8544c86eeae",
+  "url": "https://www.gutenberg.org/cache/epub/43536/pg43536.txt",
+  "sha256": "9cd426c4fb814e8b5e41389e2787d8aead97b029d3949d272e5707574824754d",
+  "words": 8469,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

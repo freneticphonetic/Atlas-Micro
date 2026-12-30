@@ -1,0 +1,15 @@
+{
+  "id": "44503",
+  "title": "The Ocean Wireless Boys on the Pacific",
+  "authors": "Goldfrap, John Henry, 1879-1917; Scott, A. O. (Arthur Orange), 1882?-1946 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44503.rdf",
+  "rights_sha256": "0f58dcd4ada3904c22fbf0c400e7b10c89d650ffa0e37741e5e87713c94a0e62",
+  "url": "https://www.gutenberg.org/cache/epub/44503/pg44503.txt",
+  "sha256": "4ae386e8bc254eef3fce0b4f3cdc40c63ea4cbbc820ce7cf63e4d0950b0a6d8e",
+  "words": 46955,
+  "dialogue_pairs": 64,
+  "split": "train"
+}

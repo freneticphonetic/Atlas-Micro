@@ -1,0 +1,15 @@
+{
+  "id": "60395",
+  "title": "Going West",
+  "authors": "King, Basil, 1859-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60395.rdf",
+  "rights_sha256": "d459d92697771a9f06efd449915863283f04ff6e40d9b6deb9bc70d019781009",
+  "url": "https://www.gutenberg.org/cache/epub/60395/pg60395.txt",
+  "sha256": "1fa16eb15c4249b144e319d20913aee8ec40581eaea2b0e250c81b1281e629e9",
+  "words": 9097,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

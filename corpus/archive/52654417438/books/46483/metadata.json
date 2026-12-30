@@ -1,0 +1,15 @@
+{
+  "id": "46483",
+  "title": "Our Little Boer Cousin",
+  "authors": "Ennis, Luna May, 1869-1924; Goss, John, 1886-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46483.rdf",
+  "rights_sha256": "931ef86833c4042f62c5883f2f3065678a8ae86d81eff5db9b69659e5980a729",
+  "url": "https://www.gutenberg.org/cache/epub/46483/pg46483.txt",
+  "sha256": "50891266eba48600023d2485bfc02da03b3494a353f76b7e2d59a9bee4c1df50",
+  "words": 22224,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

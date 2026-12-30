@@ -1,0 +1,15 @@
+{
+  "id": "1144",
+  "title": "In the Cage",
+  "authors": "James, Henry, 1843-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1144.rdf",
+  "rights_sha256": "83c073fb74a5dfc725542da8ea7ea3410f6e970e296e51cfc024ab82194543a8",
+  "url": "https://www.gutenberg.org/cache/epub/1144/pg1144.txt",
+  "sha256": "79d153edaf51ca1c8e752c950ecebd98cc58bfacea2f10545539f9ad4bf871fb",
+  "words": 34852,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

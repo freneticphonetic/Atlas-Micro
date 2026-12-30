@@ -1,0 +1,15 @@
+{
+  "id": "74409",
+  "title": "Blowing weather",
+  "authors": "McIntyre, John T. (John Thomas), 1871-1951; Mabie, George H. (George Harold), 1892- [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74409.rdf",
+  "rights_sha256": "f785221cd4380cc53dffecfec0ea4375ed67468121da8f1972aced274ee07751",
+  "url": "https://www.gutenberg.org/cache/epub/74409/pg74409.txt",
+  "sha256": "3527e9fd0db723c50d636cd34aaf6475ec64329aac64be65ae139f03cce96e43",
+  "words": 119742,
+  "dialogue_pairs": 82,
+  "split": "train"
+}

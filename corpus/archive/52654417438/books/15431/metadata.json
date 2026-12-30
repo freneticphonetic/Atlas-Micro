@@ -1,0 +1,15 @@
+{
+  "id": "15431",
+  "title": "Success: A Novel",
+  "authors": "Adams, Samuel Hopkins, 1871-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15431.rdf",
+  "rights_sha256": "b531b267b99323bd09b42384b51303a5d87deceaf8dcfc873056469ba5ab89c3",
+  "url": "https://www.gutenberg.org/cache/epub/15431/pg15431.txt",
+  "sha256": "a5d67ffe0e433dfc6dc8f2d9f1ebbd160060937cbd92cf547efa7bce8a6497aa",
+  "words": 173018,
+  "dialogue_pairs": 1151,
+  "split": "train"
+}

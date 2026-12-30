@@ -1,0 +1,15 @@
+{
+  "id": "79846",
+  "title": "The written leaves",
+  "authors": "Belleville, Belle",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79846.rdf",
+  "rights_sha256": "a61aefd5628a9583d6c664a60c77e3f3579895a79a290bc321dac3942cc499ee",
+  "url": "https://www.gutenberg.org/cache/epub/79846/pg79846.txt",
+  "sha256": "26d307312a09aeeecd4b05ce1a5c2d50e4626f1db71355e494d0640394dd9046",
+  "words": 11734,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

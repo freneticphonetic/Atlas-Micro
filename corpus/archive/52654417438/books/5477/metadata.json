@@ -1,0 +1,15 @@
+{
+  "id": "5477",
+  "title": "Cleopatra \u2014 Volume 05",
+  "authors": "Ebers, Georg, 1837-1898; Safford, Mary J. (Mary Joanna), 1842-1916 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5477.rdf",
+  "rights_sha256": "1cde5fff71bbb8bf7d23debf874ffd7e476f0dd60ef26835edcad759e3ce2c42",
+  "url": "https://www.gutenberg.org/cache/epub/5477/pg5477.txt",
+  "sha256": "a8699aad15d7bc7ca5e8267a6fba52549240f478ad93751eb21050d7d426a9d7",
+  "words": 9618,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

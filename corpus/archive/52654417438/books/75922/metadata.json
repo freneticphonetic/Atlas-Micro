@@ -1,0 +1,15 @@
+{
+  "id": "75922",
+  "title": "The amazing adventures of Letitia Carberry",
+  "authors": "Rinehart, Mary Roberts, 1876-1958; Christy, Howard Chandler, 1873-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75922.rdf",
+  "rights_sha256": "3e7475ae8f4828c160d69a740c5ba6496a274dde63269a6d170fe321b4b87b7e",
+  "url": "https://www.gutenberg.org/cache/epub/75922/pg75922.txt",
+  "sha256": "01ff5b6fddf0f507b29620673b38559e95580007a9cd42d15300daa737edb3cf",
+  "words": 52978,
+  "dialogue_pairs": 70,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "11343",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 369, May 9, 1829",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11343.rdf",
+  "rights_sha256": "df6645ff37a0909ca289583dfc2a77d173320b5f3ea5997c007864148f0ba2c4",
+  "url": "https://www.gutenberg.org/cache/epub/11343/pg11343.txt",
+  "sha256": "0d24435b533a1965aeaef917024f340535a9ebda4b8724612993a1f838b80204",
+  "words": 11924,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

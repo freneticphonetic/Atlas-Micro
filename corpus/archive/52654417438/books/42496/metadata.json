@@ -1,0 +1,15 @@
+{
+  "id": "42496",
+  "title": "Miracle Gold: A Novel (Vol. 2 of 3)",
+  "authors": "Dowling, Richard, 1846-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42496.rdf",
+  "rights_sha256": "48e92fe784337fc750768e6b05f69f4bfa9a4157aa6bea017233fa89e637aa9a",
+  "url": "https://www.gutenberg.org/cache/epub/42496/pg42496.txt",
+  "sha256": "1c62eefa38d8bdb4e12d7229f53b6f8e62cfae1228b96dd585af5be58f10ae62",
+  "words": 43666,
+  "dialogue_pairs": 57,
+  "split": "train"
+}

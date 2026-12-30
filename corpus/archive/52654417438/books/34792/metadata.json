@@ -1,0 +1,15 @@
+{
+  "id": "34792",
+  "title": "Where Duty Called; or, In Honor Bound",
+  "authors": "Browne, George Waldo, 1851-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34792.rdf",
+  "rights_sha256": "d052cb59d692b0a2d12134f99003d1f11557293ea7dd091e2dee1788ca0bcc8a",
+  "url": "https://www.gutenberg.org/cache/epub/34792/pg34792.txt",
+  "sha256": "8e27247596d83d9e7c79945f9b34f3ea9ee5fcfd5acefb3208080d40db633f69",
+  "words": 53539,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

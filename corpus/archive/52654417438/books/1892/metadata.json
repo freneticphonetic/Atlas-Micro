@@ -1,0 +1,15 @@
+{
+  "id": "1892",
+  "title": "Extracts from Adam's Diary, translated from the original ms.",
+  "authors": "Twain, Mark, 1835-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1892.rdf",
+  "rights_sha256": "9b69d86e188bf142b76d198db819c9044134ab7bc4f71dca59b98c81275175b7",
+  "url": "https://www.gutenberg.org/cache/epub/1892/pg1892.txt",
+  "sha256": "1c12d0bf2fe788a6637bc947dc31235502270313e333452cc1830879a7a9d7c2",
+  "words": 4374,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "52255",
+  "title": "The Brownie Scouts and Their Tree House",
+  "authors": "Wirt, Mildred A. (Mildred Augustine), 1905-2002",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52255.rdf",
+  "rights_sha256": "dba49980261be06293190e795f0e030de2a52571f925f7fc5eb7bbd9e608b1f5",
+  "url": "https://www.gutenberg.org/cache/epub/52255/pg52255.txt",
+  "sha256": "374c5f6551ca2000b37b65926630956500cf5aeadf40c181c519b4ff40f35b2c",
+  "words": 35040,
+  "dialogue_pairs": 83,
+  "split": "train"
+}

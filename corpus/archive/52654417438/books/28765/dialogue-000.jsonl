@@ -1,0 +1,4 @@
+{"prompt": "Is it the St. Mark who wrote one of the books of the New Testament?", "response": "Yes, Signora,", "book": "28765", "split": "train", "quality": "heuristic"}
+{"prompt": "I prefer the winged lions of Venice to the golden dove of Verona,", "response": "You will find a stone lion in the forum in Verona,", "book": "28765", "split": "train", "quality": "heuristic"}
+{"prompt": "You will find a stone lion in the forum in Verona,", "response": "In the forum!", "book": "28765", "split": "train", "quality": "heuristic"}
+{"prompt": "What does it mean?", "response": "It means 'I will not take it at any price,'", "book": "28765", "split": "train", "quality": "heuristic"}

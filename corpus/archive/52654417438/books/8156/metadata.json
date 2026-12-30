@@ -1,0 +1,15 @@
+{
+  "id": "8156",
+  "title": "Twilight and Dawn; Or, Simple Talks on the Six Days of Creation",
+  "authors": "Pridham, Caroline",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8156.rdf",
+  "rights_sha256": "6eaccc0fd2bde8b1af6d412d07c66299cefac84e15f6cd4aee12cbbca836c304",
+  "url": "https://www.gutenberg.org/cache/epub/8156/pg8156.txt",
+  "sha256": "f01acffff976e3b92dde0f88e61b6e3c1f37b86006305d51dfb23b33c5d99261",
+  "words": 111094,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

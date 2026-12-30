@@ -1,0 +1,15 @@
+{
+  "id": "77324",
+  "title": "The dark year of Dundee",
+  "authors": "Alcock, Deborah, 1835-1913",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77324.rdf",
+  "rights_sha256": "fbdc513005bc37ef785a649f01902c98e824269406b52bff85348afc5e8ee6d7",
+  "url": "https://www.gutenberg.org/cache/epub/77324/pg77324.txt",
+  "sha256": "1d01138d378033ce8cab342f7d4493f4c8020fc7922117b674671fb74b072e11",
+  "words": 68754,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

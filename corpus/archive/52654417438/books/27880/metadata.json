@@ -1,0 +1,15 @@
+{
+  "id": "27880",
+  "title": "Evening Dress\nFarce",
+  "authors": "Howells, William Dean, 1837-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27880.rdf",
+  "rights_sha256": "650d9babc972e29374e51e322b686efa7e6e00d5de9100dd0fc50022a9a8bbe7",
+  "url": "https://www.gutenberg.org/cache/epub/27880/pg27880.txt",
+  "sha256": "0422421172fc3f31c734ac32906dbcd52b2b5f652edf48f3bd1191c0a8e89440",
+  "words": 7499,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

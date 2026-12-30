@@ -1,0 +1,15 @@
+{
+  "id": "65205",
+  "title": "The Bravest Girl in School",
+  "authors": "Talbot, Ethel, 1880-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65205.rdf",
+  "rights_sha256": "180aa011eec9f6cf3ff1c347a9b4aecef6e8ff1847345d9d62e879449fee4e35",
+  "url": "https://www.gutenberg.org/cache/epub/65205/pg65205.txt",
+  "sha256": "a61aff15015c84e2bb74441b3a7632cb95c7946e3d0c9abbc667eae41b2098f0",
+  "words": 39107,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

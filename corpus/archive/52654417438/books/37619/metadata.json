@@ -1,0 +1,15 @@
+{
+  "id": "37619",
+  "title": "Luck at the Diamond Fields",
+  "authors": "Belgrave, Dalrymple J., 1851-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37619.rdf",
+  "rights_sha256": "9fbc0b87314984945da9840cea53838e37bd805dd66aa7bb5d30bbc39af07f79",
+  "url": "https://www.gutenberg.org/cache/epub/37619/pg37619.txt",
+  "sha256": "30cb3e8fee19c97efc486bdfc2fa1822502ba91bdb50ca85062adad79c1008e0",
+  "words": 90307,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

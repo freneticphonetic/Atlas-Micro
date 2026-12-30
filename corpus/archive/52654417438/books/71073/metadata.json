@@ -1,0 +1,15 @@
+{
+  "id": "71073",
+  "title": "The Starvel Hollow tragedy",
+  "authors": "Crofts, Freeman Wills, 1879-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71073.rdf",
+  "rights_sha256": "4707a6b27f954a6c1b23835459857aac04a90cd891992424553ff7f8d380b083",
+  "url": "https://www.gutenberg.org/cache/epub/71073/pg71073.txt",
+  "sha256": "0e8cc4e05ad74c42908f2b0d0a4c46478d00804befbb812425eefb8e3bd86a8d",
+  "words": 88595,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

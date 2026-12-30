@@ -1,0 +1,15 @@
+{
+  "id": "17101",
+  "title": "Anglo-Saxon Literature",
+  "authors": "Earle, John, 1824-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17101.rdf",
+  "rights_sha256": "58ba54a3e2bee39585205a1d7fc527f44b4063483d9f7f3d8c811064869bc881",
+  "url": "https://www.gutenberg.org/cache/epub/17101/pg17101.txt",
+  "sha256": "95a33fde224e5b4bc3824c219f9bf14db89f6e324953155dd7f7555393ecbfc7",
+  "words": 70912,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

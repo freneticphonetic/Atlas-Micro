@@ -1,0 +1,15 @@
+{
+  "id": "46258",
+  "title": "Thorley Weir",
+  "authors": "Benson, E. F. (Edward Frederic), 1867-1940",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46258.rdf",
+  "rights_sha256": "289aee1b16549afd68c29b2d2b5f36923a93063245f32e9641f90f59f69bf06a",
+  "url": "https://www.gutenberg.org/cache/epub/46258/pg46258.txt",
+  "sha256": "affa3feb2ec69a4efe4e1bd1ea1f28920fceabb542b308d8b44c9efa04d73d90",
+  "words": 90174,
+  "dialogue_pairs": 35,
+  "split": "train"
+}

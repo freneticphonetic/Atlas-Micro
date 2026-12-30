@@ -1,0 +1,15 @@
+{
+  "id": "45765",
+  "title": "Harper's New Monthly Magazine, Vol. V, No. XXIX., October, 1852",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45765.rdf",
+  "rights_sha256": "90bf6bbcc6ad4722c735cc941cbffa900c5bab7c3dacf40dcdb28317e88b9e4e",
+  "url": "https://www.gutenberg.org/cache/epub/45765/pg45765.txt",
+  "sha256": "199679df4007c4e1ed78922aa914f629206a128b21c8ff73861c315a6ea287f3",
+  "words": 134782,
+  "dialogue_pairs": 72,
+  "split": "train"
+}

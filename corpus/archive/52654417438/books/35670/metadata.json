@@ -1,0 +1,15 @@
+{
+  "id": "35670",
+  "title": "No Quarter!",
+  "authors": "Reid, Mayne, 1818-1883",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35670.rdf",
+  "rights_sha256": "a2dda22d3f65ad31e46c4c616c87115ce47197e5b67d9abd6936aac621dc8ffb",
+  "url": "https://www.gutenberg.org/cache/epub/35670/pg35670.txt",
+  "sha256": "3f7aa73388175bfe5dde23e4c1fa8827e6b8d6f8df4aaada85cc979235bddc25",
+  "words": 115829,
+  "dialogue_pairs": 200,
+  "split": "train"
+}

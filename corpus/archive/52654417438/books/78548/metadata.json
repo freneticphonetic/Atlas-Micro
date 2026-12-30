@@ -1,0 +1,15 @@
+{
+  "id": "78548",
+  "title": "Joshua Haggard's daughter, Vol. 1 (of 3)",
+  "authors": "Braddon, M. E. (Mary Elizabeth), 1835-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78548.rdf",
+  "rights_sha256": "b6a4bc414640c63947e5460297dfa56522ca53530106f8347b81bd067be9953c",
+  "url": "https://www.gutenberg.org/cache/epub/78548/pg78548.txt",
+  "sha256": "817e28ebd78ce93641905216145940f2463ccba884b21c2f7d296f88a41bad94",
+  "words": 58230,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

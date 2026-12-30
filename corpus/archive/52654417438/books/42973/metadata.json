@@ -1,0 +1,15 @@
+{
+  "id": "42973",
+  "title": "The House of the White Shadows",
+  "authors": "Farjeon, B. L. (Benjamin Leopold), 1833-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42973.rdf",
+  "rights_sha256": "207b1112944dc4fe1e3599d4007e0750803cc04016d30bef4c29f11f1aec36e1",
+  "url": "https://www.gutenberg.org/cache/epub/42973/pg42973.txt",
+  "sha256": "53d2fe6e0efe26197d9fbc7a423532b00bc2d0a21b3490fe5a3a35b05d4486e5",
+  "words": 131900,
+  "dialogue_pairs": 551,
+  "split": "train"
+}

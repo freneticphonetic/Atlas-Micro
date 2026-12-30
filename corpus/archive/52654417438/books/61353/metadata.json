@@ -1,0 +1,15 @@
+{
+  "id": "61353",
+  "title": "Saline Solution",
+  "authors": "Laumer, Keith, 1925-1993; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61353.rdf",
+  "rights_sha256": "3355de69739e028e386d3b18e848fc41e99bfde63634ba9da2d2f76f06ff8eaa",
+  "url": "https://www.gutenberg.org/cache/epub/61353/pg61353.txt",
+  "sha256": "200f80f9ef6f44d1c62ba41d4dafac10fdfc79d992d665952ec619b188044e27",
+  "words": 6222,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

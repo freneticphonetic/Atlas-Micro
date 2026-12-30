@@ -1,0 +1,15 @@
+{
+  "id": "20303",
+  "title": "The best short stories of 1915, and the yearbook of the American short story",
+  "authors": "O'Brien, Edward J. (Edward Joseph), 1890-1941 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20303.rdf",
+  "rights_sha256": "9ac178cf5792181f3463d8b252e4e75fe01c4ee6d95f0a4f422d4ce108ab63fb",
+  "url": "https://www.gutenberg.org/cache/epub/20303/pg20303.txt",
+  "sha256": "63a29015228f9c51e2367dcc6ef2a2051bc50345dd4c2e1aff4d64d54fe9b09e",
+  "words": 106683,
+  "dialogue_pairs": 176,
+  "split": "train"
+}

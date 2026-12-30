@@ -1,0 +1,15 @@
+{
+  "id": "7463",
+  "title": "Darkness and Dawn",
+  "authors": "England, George Allan, 1877-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7463.rdf",
+  "rights_sha256": "f72b36d77337d63c1580de6f3f73d6fdf0a30a700b3d82e21d2f52e4204f8040",
+  "url": "https://www.gutenberg.org/cache/epub/7463/pg7463.txt",
+  "sha256": "121bf7722a4c3d705aed1d00c65c4e350873e97a775ed238ad7603ad42f82bb4",
+  "words": 188345,
+  "dialogue_pairs": 158,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5757",
+  "title": "The Maid of Maiden Lane",
+  "authors": "Barr, Amelia E., 1831-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5757.rdf",
+  "rights_sha256": "248ef81b395ee768eadca44b307540cad79903acdd6b3aa9e3c53e3be6518189",
+  "url": "https://www.gutenberg.org/cache/epub/5757/pg5757.txt",
+  "sha256": "1e285d25f5a0924277e038edc6995e30486e9e8af87445018902c1cd7b63ee6a",
+  "words": 80509,
+  "dialogue_pairs": 110,
+  "split": "train"
+}

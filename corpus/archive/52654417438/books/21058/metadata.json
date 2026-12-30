@@ -1,0 +1,15 @@
+{
+  "id": "21058",
+  "title": "The Strange Adventures of Eric Blackburn",
+  "authors": "Collingwood, Harry, 1851-1922; Padday, C. M. (Charles Murray), 1868-1954 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21058.rdf",
+  "rights_sha256": "24d17a612d7f40d006258ed3c659e651a3bcad29d7a60cbaa2741c9ccc6ad72b",
+  "url": "https://www.gutenberg.org/cache/epub/21058/pg21058.txt",
+  "sha256": "ed0265e0d0973be202f65d4d00d2fe1ea5e6c9cd0ead69ee262acc32d85b5309",
+  "words": 75445,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

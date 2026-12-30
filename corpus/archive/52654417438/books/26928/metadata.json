@@ -1,0 +1,15 @@
+{
+  "id": "26928",
+  "title": "Ladies-In-Waiting",
+  "authors": "Wiggin, Kate Douglas Smith, 1856-1923; Curtiss, Christine Tucke [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26928.rdf",
+  "rights_sha256": "f3ab1c2798fc848a7647fac8a4e40a54bcd8d0d87558fa8e89e72e1297c1f0c6",
+  "url": "https://www.gutenberg.org/cache/epub/26928/pg26928.txt",
+  "sha256": "77114f885d9386719c1b9403641b897337673b2f4c9c01a37e5ec4a67700ead8",
+  "words": 52614,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

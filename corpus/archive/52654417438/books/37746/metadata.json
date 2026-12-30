@@ -1,0 +1,15 @@
+{
+  "id": "37746",
+  "title": "The Angel of the Gila: A Tale of Arizona",
+  "authors": "Marsland, Cora, 1859-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37746.rdf",
+  "rights_sha256": "46177eb362ec116bdd799dd732c50b79ab8ca61533cfbaf742febf7a3baf0095",
+  "url": "https://www.gutenberg.org/cache/epub/37746/pg37746.txt",
+  "sha256": "cf730d2aea19fb8a2467fae8e94c044b1b4d498e708be14e34b4398da59743c3",
+  "words": 72873,
+  "dialogue_pairs": 260,
+  "split": "train"
+}

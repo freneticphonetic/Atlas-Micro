@@ -1,0 +1,15 @@
+{
+  "id": "24878",
+  "title": "Lucy Maud Montgomery Short Stories, 1909 to 1922",
+  "authors": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24878.rdf",
+  "rights_sha256": "a3479014ca980f81c70a628207ba251bc2e6c7204dc2b49bbf5daa303fc23e0f",
+  "url": "https://www.gutenberg.org/cache/epub/24878/pg24878.txt",
+  "sha256": "0b97b49fe042cf8ee04b0ac4d4d04bbd94a1fdd7896bb0fc159d1f5f2d78c231",
+  "words": 107643,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

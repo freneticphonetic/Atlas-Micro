@@ -1,0 +1,15 @@
+{
+  "id": "20962",
+  "title": "Sandman's Goodnight Stories",
+  "authors": "Walker, Abbie Phillips, 1867-; Chase, Rhoda, 1881-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20962.rdf",
+  "rights_sha256": "59ee941a7c43421117bb586c532ab8ea84d69f97ba5d77115bffa06c8ff7719c",
+  "url": "https://www.gutenberg.org/cache/epub/20962/pg20962.txt",
+  "sha256": "3fb05fdacd4c02bbc5c23b681a4f3ddc0b3df942967e1e73f95464282f401212",
+  "words": 26593,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

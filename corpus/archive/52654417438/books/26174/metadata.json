@@ -1,0 +1,15 @@
+{
+  "id": "26174",
+  "title": "The Machine That Saved The World",
+  "authors": "Leinster, Murray, 1896-1975",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26174.rdf",
+  "rights_sha256": "5d97681f6e5ff4836e6c461adff9765c88d25449e7817279afa18e2bf786ae8d",
+  "url": "https://www.gutenberg.org/cache/epub/26174/pg26174.txt",
+  "sha256": "a940dda2221e489943096f3cbb0986b6487e590cfe5f5c2805305556d739937a",
+  "words": 14039,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

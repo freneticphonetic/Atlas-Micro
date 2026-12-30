@@ -1,0 +1,15 @@
+{
+  "id": "14813",
+  "title": "The Life and Death of Richard Yea-and-Nay",
+  "authors": "Hewlett, Maurice, 1861-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14813.rdf",
+  "rights_sha256": "cd0ec4fdbe20616b152ce9123f1d24cb3299f859175757f0fab4600f4ff7c7e3",
+  "url": "https://www.gutenberg.org/cache/epub/14813/pg14813.txt",
+  "sha256": "4eb05c3c13806df5ea865428e077fa85b9da623e6b7d0711699bdd7e0f8f3f56",
+  "words": 108534,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

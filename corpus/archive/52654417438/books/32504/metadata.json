@@ -1,0 +1,15 @@
+{
+  "id": "32504",
+  "title": "All About the Three Little Pigs",
+  "authors": "Anonymous; Hartley, Dick [Illustrator]; Kirby-Parrish, L. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32504.rdf",
+  "rights_sha256": "98eeb6e1b154d4b90340f9316e4f5cda87deef65b7199db00e836043d9c1c551",
+  "url": "https://www.gutenberg.org/cache/epub/32504/pg32504.txt",
+  "sha256": "3e401fc053e674f343a437ec153b7fc90ab5926fcdc9ea8a64ea10e5d05b948d",
+  "words": 1194,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

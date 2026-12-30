@@ -1,0 +1,47 @@
+{"prompt": "Where is Mr. Calladine?", "response": "I have shown him into the library.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "I have shown him into the library.", "response": "Good,", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Half-past one,", "response": "And when did you go home?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "And when did you go home?", "response": "True,", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Shut the door,", "response": "Your cab?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Your cab?", "response": "It has gone.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "What is it?", "response": "Nothing. Go on.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "And is that all you have to tell me?", "response": "Yes.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "You are quite sure?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "With your servants, of course?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you mean that you sleep here alone?", "response": "Yes.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "But your valet?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "What name?", "response": "Mescal.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Why?", "response": "Mescal is a drug.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "You see nothing?", "response": "Nothing!", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "What's the matter?", "response": "Listen,", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Mr. Calladine is in?", "response": "I will ask,", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "But you have heard it,", "response": "Not from you,", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Yet when he telephoned, you had gone out?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Yet when he telephoned, you had gone out?", "response": "Yes.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "You had locked it away?", "response": "Yes. My maid did not see it.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "You had your wits about you, I see,", "response": "What if the envelope gets lost?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you know that, Miss Carew?", "response": "No,", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "When was that?", "response": "A fortnight ago.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "A fortnight ago.", "response": "Why didn't you come with your story then?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "And it did vanish?", "response": "Three nights afterwards.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Three nights afterwards.", "response": "And you did know the man?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "I know,", "response": "And what was being given?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "And what was being given?", "response": "_The Jewels of the Madonna_.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Now,", "response": "Yes.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "You crossed on the _Lucania_ from New York?", "response": "Yes.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Was it at breakfast that you saw him?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Was it at breakfast that you saw him?", "response": "No.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "No.", "response": "At luncheon?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "At luncheon?", "response": "No.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "No.", "response": "At dinner?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "No.", "response": "Not in the dining-table at all, then?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Not in the dining-table at all, then?", "response": "No.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you remember to whom?", "response": "No.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "No.", "response": "Did he notice you, do you think?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "How long have you known?", "response": "Since ten o'clock to-night.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Since ten o'clock to-night.", "response": "But you will have to find the necklace before you can prove it.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "But you will have to find the necklace before you can prove it.", "response": "The necklace!", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "It's found?", "response": "Yes.", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "You know, of course, that we go to the opera to-night?", "response": "Yes. Do we?", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "Mrs. Blumenstein's jewels were quite famous in New York.", "response": "But to hide them here!", "book": "38663", "split": "train", "quality": "heuristic"}
+{"prompt": "We will not go in, I think, eh?", "response": "Why?", "book": "38663", "split": "train", "quality": "heuristic"}

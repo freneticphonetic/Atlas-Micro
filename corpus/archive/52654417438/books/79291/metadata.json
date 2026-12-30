@@ -1,0 +1,15 @@
+{
+  "id": "79291",
+  "title": "The mysterious locket",
+  "authors": "Lynn, Ruth, active approximately 1876-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79291.rdf",
+  "rights_sha256": "5b951544a20a7994dd63c2e62f8574268fb1c381ad9f78688885e22148a2372a",
+  "url": "https://www.gutenberg.org/cache/epub/79291/pg79291.txt",
+  "sha256": "5e69c256227a688957e16a717c0730921aef5ee8c6a77174650c3d02a53a2810",
+  "words": 67606,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

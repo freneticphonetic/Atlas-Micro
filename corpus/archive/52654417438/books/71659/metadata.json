@@ -1,0 +1,15 @@
+{
+  "id": "71659",
+  "title": "Toffee haunts a ghost",
+  "authors": "Farrell, Henry, 1920-2006; Sharp, Enoch [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71659.rdf",
+  "rights_sha256": "f69194fd8d3a90776d325c339bbb8fd97e0ecb9d88710172502135408497ce8f",
+  "url": "https://www.gutenberg.org/cache/epub/71659/pg71659.txt",
+  "sha256": "117e67a5afca9ede335492ad1d0525a7d3eade1f9ca98425b9616019bdbe8cda",
+  "words": 21734,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

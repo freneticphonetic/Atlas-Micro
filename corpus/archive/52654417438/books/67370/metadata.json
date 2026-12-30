@@ -1,0 +1,15 @@
+{
+  "id": "67370",
+  "title": "From Missouri",
+  "authors": "Grey, Zane, 1872-1939; Howard, Oscar, 1888-1942 [Illustrator]; McMein, Neysa, 1889-1949 [Illustrator]; Street, Frank, 1893-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67370.rdf",
+  "rights_sha256": "0ff2490a66a609bc264aaa983cc3abba45d467bdb41f90517b363a092ea17d6a",
+  "url": "https://www.gutenberg.org/cache/epub/67370/pg67370.txt",
+  "sha256": "7db0bb8f35f3cd94d0575c02379232eecf812986f1c0d9363c70789a49235cfa",
+  "words": 10368,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

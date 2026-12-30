@@ -1,0 +1,15 @@
+{
+  "id": "13006",
+  "title": "Representative Plays by American Dramatists: 1856-1911: Paul Kauvar; or, Anarchy",
+  "authors": "MacKaye, Steele, 1842-1894; Moses, Montrose Jonas, 1878-1934 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13006.rdf",
+  "rights_sha256": "7e115b4ef3bb2a49038f784a88830ddb4637c8c2b9159210f95c6a4b634c52ca",
+  "url": "https://www.gutenberg.org/cache/epub/13006/pg13006.txt",
+  "sha256": "d31e020972b16125103586ac94ba79741afe3624a3f4b808a1cbdc00f384fcfe",
+  "words": 21505,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

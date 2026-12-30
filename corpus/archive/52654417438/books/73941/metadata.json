@@ -1,0 +1,15 @@
+{
+  "id": "73941",
+  "title": "Empty bottles",
+  "authors": "Spears, Raymond S. (Raymond Smiley), 1876-1950; Pyles, V. E. (Virgil Evans), 1891-1965 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73941.rdf",
+  "rights_sha256": "c9bd5dfc6598405dfb4d672fb0c61a8e787d4a127c57fc84cc6a698eede9cba2",
+  "url": "https://www.gutenberg.org/cache/epub/73941/pg73941.txt",
+  "sha256": "f48fedb9e81f1773f2b4dbf4fed064ae918bf4935db6b1f5bcea6ed8b4e79532",
+  "words": 2690,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "25654",
+  "title": "Stories of King Arthur's Knights, Told to the Children",
+  "authors": "Macgregor, Mary; Malory, Thomas, Sir, -1471 [Contributor]; Chisholm, Louey, 1863-1948 [Editor]; Cameron, Katharine, 1874-1965 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25654.rdf",
+  "rights_sha256": "ffdbcd7d63a02d725e6923063f649aa150429c6631fb0acb9f5da7c05fb45f0a",
+  "url": "https://www.gutenberg.org/cache/epub/25654/pg25654.txt",
+  "sha256": "8632d2df6abe03a9c922de551eae1ae67ffcf40f3436443ae9d72cc0f10b88f4",
+  "words": 20519,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

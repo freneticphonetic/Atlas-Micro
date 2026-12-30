@@ -1,0 +1,15 @@
+{
+  "id": "77839",
+  "title": "The Countess Fanny",
+  "authors": "Bowen, Marjorie, 1888-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77839.rdf",
+  "rights_sha256": "a227bddcd392e675a9a74ad6b2eaacc8f502340c6b4790db2eb299c500d5b12c",
+  "url": "https://www.gutenberg.org/cache/epub/77839/pg77839.txt",
+  "sha256": "462c134459d654327f9fc45986813e7412400a40fd96a85ac36fa8fe1095c186",
+  "words": 109048,
+  "dialogue_pairs": 43,
+  "split": "train"
+}

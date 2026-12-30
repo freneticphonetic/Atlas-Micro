@@ -1,0 +1,15 @@
+{
+  "id": "3938",
+  "title": "A Woodland Queen ('Reine des Bois') \u2014 Complete",
+  "authors": "Theuriet, Andr\u00e9, 1833-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3938.rdf",
+  "rights_sha256": "3c33a588cdaa48d99cfdd99d6e16d5bdf89167da431c07ceb67da3aa050d1c33",
+  "url": "https://www.gutenberg.org/cache/epub/3938/pg3938.txt",
+  "sha256": "17e00f09af05bab4c450723cb6c5cbb77acd624ee8bbde3d118d929d497b978e",
+  "words": 61774,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

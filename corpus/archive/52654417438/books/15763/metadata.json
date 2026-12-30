@@ -1,0 +1,15 @@
+{
+  "id": "15763",
+  "title": "Count Hannibal: A Romance of the Court of France",
+  "authors": "Weyman, Stanley John, 1855-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15763.rdf",
+  "rights_sha256": "e278b044d93b53aa8e18db2694c064f74a9fdb311f00e51eb4a1b4bb8e4eca2b",
+  "url": "https://www.gutenberg.org/cache/epub/15763/pg15763.txt",
+  "sha256": "7af2f7edb085ad78e532de23a575e98811f2aaaae3cc0c5a32803e432033abfa",
+  "words": 109940,
+  "dialogue_pairs": 236,
+  "split": "train"
+}

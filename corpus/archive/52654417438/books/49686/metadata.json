@@ -1,0 +1,15 @@
+{
+  "id": "49686",
+  "title": "Little Prudy's Cousin Grace",
+  "authors": "May, Sophie, 1833-1906",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49686.rdf",
+  "rights_sha256": "f07366e8a3f2393799aafdd128f7a6adc6b0891476850d44a85795c5d4c27d83",
+  "url": "https://www.gutenberg.org/cache/epub/49686/pg49686.txt",
+  "sha256": "0ebfc9d8d05d73a0d9837f47b13a8b94ca824bfacea83059f7c6d4ce2880bd6a",
+  "words": 23460,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

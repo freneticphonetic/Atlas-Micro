@@ -1,0 +1,15 @@
+{
+  "id": "52560",
+  "title": "The Fortune of the Landrays",
+  "authors": "Kester, Vaughan, 1869-1911; Kinney, Margaret West, 1872-1952 [Illustrator]; Kinney, Troy, 1871-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52560.rdf",
+  "rights_sha256": "acf6160960508afc3b46970ef7ae0b35b1860823c3d922dfa8b3a69ca3f390f5",
+  "url": "https://www.gutenberg.org/cache/epub/52560/pg52560.txt",
+  "sha256": "a509e94ac95efc1655f42e7d6aa1a56c3e16a75e05c36f28401d7fb1e91810ce",
+  "words": 182903,
+  "dialogue_pairs": 1784,
+  "split": "train"
+}

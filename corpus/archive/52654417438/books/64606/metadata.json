@@ -1,0 +1,15 @@
+{
+  "id": "64606",
+  "title": "A China cup, and other stories for children",
+  "authors": "Volkhovskii, F. (Feliks), 1846-1914; Malyshev, Mikhail Egorovich, 1852-1912 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64606.rdf",
+  "rights_sha256": "3fa559086abf084d707f377f6b0030dc7b1faf5feee1b3d95ff2f495424bfb0a",
+  "url": "https://www.gutenberg.org/cache/epub/64606/pg64606.txt",
+  "sha256": "7a0ec5b76f7f8b838437feeb1e8beffb6e9ad7fc3a79d267cbed1f6ef7b90aba",
+  "words": 23815,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

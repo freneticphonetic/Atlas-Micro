@@ -1,0 +1,15 @@
+{
+  "id": "40848",
+  "title": "The Gully of Bluemansdyke, and Other stories",
+  "authors": "Doyle, Arthur Conan, 1859-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40848.rdf",
+  "rights_sha256": "69d01a9bd4d46e546c02188fa14304f76c2b884c821b43566c240dd6c0fdc92a",
+  "url": "https://www.gutenberg.org/cache/epub/40848/pg40848.txt",
+  "sha256": "d74351e302cd706633190cb337ba1d463d0bf7433117048e7ce7a03dc9416cc8",
+  "words": 49088,
+  "dialogue_pairs": 75,
+  "split": "train"
+}

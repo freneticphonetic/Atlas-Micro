@@ -1,0 +1,15 @@
+{
+  "id": "34796",
+  "title": "William Shakespeare as He Lived: An Historical Tale",
+  "authors": "Curling, Henry, 1803-1864",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34796.rdf",
+  "rights_sha256": "6850abdb71864395803b3cd7573b44a1aa019adbac090a76dd3c245f026e2aa2",
+  "url": "https://www.gutenberg.org/cache/epub/34796/pg34796.txt",
+  "sha256": "a279aba9459c8dc0b983d83fb6fde7c4038b0ab977a576a18871a97ccec4db75",
+  "words": 165737,
+  "dialogue_pairs": 80,
+  "split": "train"
+}

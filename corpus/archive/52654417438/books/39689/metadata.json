@@ -1,0 +1,15 @@
+{
+  "id": "39689",
+  "title": "Satan Sanderson",
+  "authors": "Rives, Hallie Erminie, 1876-1956; Wenzell, A. B. (Albert Beck), 1864-1917 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39689.rdf",
+  "rights_sha256": "9e38c3c6cbcff17505967cbcfe1c1af43bb3ef1dd7aadc3b5c3fbff53e2a21ae",
+  "url": "https://www.gutenberg.org/cache/epub/39689/pg39689.txt",
+  "sha256": "9ce79d2d48148e29348d55e140935070f22fd194614723a504feb2c1377d5add",
+  "words": 82118,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

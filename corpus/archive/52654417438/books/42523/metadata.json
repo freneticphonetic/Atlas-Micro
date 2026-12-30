@@ -1,0 +1,15 @@
+{
+  "id": "42523",
+  "title": "Box and Cox: A Romance of Real Life in One Act.",
+  "authors": "Morton, John Maddison, 1811-1891",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42523.rdf",
+  "rights_sha256": "0d6d79e0c4190e6dde65ed825f3df43a6b16462c21deebd76c414768eb65080a",
+  "url": "https://www.gutenberg.org/cache/epub/42523/pg42523.txt",
+  "sha256": "cfe18d0d085e95cdd28bc7bb9aa167075d773a1c9bd7cf3f25eca3f703ff4221",
+  "words": 6923,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

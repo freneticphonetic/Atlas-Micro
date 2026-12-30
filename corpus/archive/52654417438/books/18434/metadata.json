@@ -1,0 +1,15 @@
+{
+  "id": "18434",
+  "title": "A Melody in Silver",
+  "authors": "Abbott, Keene, 1876-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18434.rdf",
+  "rights_sha256": "e032ebf5ad8467337dc940e6c85888ee73863c9790a85b8f6c190db918695c4d",
+  "url": "https://www.gutenberg.org/cache/epub/18434/pg18434.txt",
+  "sha256": "0ba965708316473d535a03749b5da994f76b61f27413cbaa5fc5b6bf2547eac8",
+  "words": 19467,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

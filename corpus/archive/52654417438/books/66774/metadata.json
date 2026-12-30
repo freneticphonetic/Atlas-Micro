@@ -1,0 +1,15 @@
+{
+  "id": "66774",
+  "title": "Let Us Kiss and Part; or, A Shattered Tie",
+  "authors": "Miller, Alex. McVeigh, Mrs., 1850-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66774.rdf",
+  "rights_sha256": "60b63899356b0d72f8486c533926956ff6a047b3fba939ef14bb9ff768bcb1f0",
+  "url": "https://www.gutenberg.org/cache/epub/66774/pg66774.txt",
+  "sha256": "3e239ccd0ba714ea08052112b6e3a6a3d37adcaed57e6cbc7fce05da04f3b8e6",
+  "words": 77621,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

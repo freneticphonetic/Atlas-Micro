@@ -1,0 +1,15 @@
+{
+  "id": "70039",
+  "title": "First harvests",
+  "authors": "Stimson, Frederic Jesup, 1855-1943",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70039.rdf",
+  "rights_sha256": "f2a09aac06b1d53b26fae71e0ab6f2e5f5a68a7d6b2e254833698dba5287c176",
+  "url": "https://www.gutenberg.org/cache/epub/70039/pg70039.txt",
+  "sha256": "0cbf6d99c84da145e562cc5ce0da72eff42a87dd1b12478f0acee5186d7de293",
+  "words": 119836,
+  "dialogue_pairs": 55,
+  "split": "train"
+}

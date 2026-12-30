@@ -1,0 +1,15 @@
+{
+  "id": "7617",
+  "title": "Pelham \u2014 Volume 03",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7617.rdf",
+  "rights_sha256": "ea23562548a55c290f66f8f54e517fa6de1e82aac0cb03a19e200f92802c6172",
+  "url": "https://www.gutenberg.org/cache/epub/7617/pg7617.txt",
+  "sha256": "973bdf4d40be7063221b0f8652a43206fb994b072486c22961be20f6c13f363b",
+  "words": 22186,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

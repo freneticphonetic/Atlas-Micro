@@ -1,0 +1,15 @@
+{
+  "id": "74625",
+  "title": "Cinderella's prince",
+  "authors": "Hurrell, Marian Isabel",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74625.rdf",
+  "rights_sha256": "6d1671ac4d98ec37f17bc9dd205572e014443b0e0f86d9e3ccf2e20db799ab2b",
+  "url": "https://www.gutenberg.org/cache/epub/74625/pg74625.txt",
+  "sha256": "24c0fe04b45cc5e46e27166e6a91af4e8a97c2774c4ee0ab1351dbfbe65d5429",
+  "words": 16818,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

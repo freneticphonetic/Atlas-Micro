@@ -1,0 +1,15 @@
+{
+  "id": "1391",
+  "title": "Penelope's Irish Experiences",
+  "authors": "Wiggin, Kate Douglas Smith, 1856-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1391.rdf",
+  "rights_sha256": "b9fc7e26853dc7fd220919de149947534ebce06ebcb12af1ab7b1650976e5ad8",
+  "url": "https://www.gutenberg.org/cache/epub/1391/pg1391.txt",
+  "sha256": "dc165966b121835ee796b766d65ce9dbfaf72fade4fe27d08e9453f455fa6991",
+  "words": 71661,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

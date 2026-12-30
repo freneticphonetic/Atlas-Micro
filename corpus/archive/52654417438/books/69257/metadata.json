@@ -1,0 +1,15 @@
+{
+  "id": "69257",
+  "title": "Time out for redheads",
+  "authors": "De Ford, Miriam Allen, 1888-1975; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69257.rdf",
+  "rights_sha256": "0711844e0c53307f7498da435520ca078956a9a53949253816d0e775a671be18",
+  "url": "https://www.gutenberg.org/cache/epub/69257/pg69257.txt",
+  "sha256": "c56840be96fb2c5bd75fc91352a199cf48008a66462415f5013f867f369566a7",
+  "words": 5776,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

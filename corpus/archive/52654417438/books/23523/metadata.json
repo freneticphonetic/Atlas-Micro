@@ -1,0 +1,15 @@
+{
+  "id": "23523",
+  "title": "Adventures in Toyland; What the Marionette Told Molly",
+  "authors": "Hall, Edith King",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23523.rdf",
+  "rights_sha256": "33e8c9678fdc603209284990af980a756c8ad9db964b235f5e9952423d426370",
+  "url": "https://www.gutenberg.org/cache/epub/23523/pg23523.txt",
+  "sha256": "5ee6143684589e3d11a75a7d2a5c50346155fecec38d3bcd9d57f057f21705ed",
+  "words": 22962,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

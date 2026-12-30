@@ -1,0 +1,15 @@
+{
+  "id": "36433",
+  "title": "Chronicles of the Schonberg-Cotta Family",
+  "authors": "Charles, Elizabeth Rundle, 1828-1896",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36433.rdf",
+  "rights_sha256": "ea549f3b9db29539bf77e269ecee8183032ed14fd328530f6c519fc02e5b49fa",
+  "url": "https://www.gutenberg.org/cache/epub/36433/pg36433.txt",
+  "sha256": "2580771db711337752abbae066a669361350b74d4d155a7177cc0732c661394b",
+  "words": 172718,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

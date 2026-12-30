@@ -1,0 +1,15 @@
+{
+  "id": "6311",
+  "title": "A Knight of the Nineteenth Century",
+  "authors": "Roe, Edward Payson, 1838-1888",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6311.rdf",
+  "rights_sha256": "6cf240cbbfd52626c1911efae615808db933da2b05012ae32d0779a922de1410",
+  "url": "https://www.gutenberg.org/cache/epub/6311/pg6311.txt",
+  "sha256": "6d2125127d2d842352a835b286834c3c7560dc056381c495ac5a9ee357582dbf",
+  "words": 146190,
+  "dialogue_pairs": 129,
+  "split": "train"
+}

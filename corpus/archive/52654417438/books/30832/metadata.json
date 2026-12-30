@@ -1,0 +1,15 @@
+{
+  "id": "30832",
+  "title": "Nor Iron Bars a Cage....",
+  "authors": "Garrett, Randall, 1927-1987; Schoenherr, John, 1935-2010 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30832.rdf",
+  "rights_sha256": "5fb59f25f3b5ac547804db48b1e149d8c48d2ace6cabe66f599ebea92476339a",
+  "url": "https://www.gutenberg.org/cache/epub/30832/pg30832.txt",
+  "sha256": "36fa570a7e3bf41f65db5256e780d2de0f6335b772815b1c5a345c38c2cea366",
+  "words": 16898,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

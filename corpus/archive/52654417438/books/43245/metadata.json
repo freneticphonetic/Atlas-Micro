@@ -1,0 +1,15 @@
+{
+  "id": "43245",
+  "title": "Luke Barnicott, and Other Stories",
+  "authors": "Howitt, William, 1792-1879; Wildermuth, Ottilie, 1817-1877 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43245.rdf",
+  "rights_sha256": "aa772a589b81258a573008fb72582a9e890c2746d8acdc1f475140dfbb737a5a",
+  "url": "https://www.gutenberg.org/cache/epub/43245/pg43245.txt",
+  "sha256": "2f72708a595dc581209461db004a6a825f1564ab6c95045192b80277ef4fce29",
+  "words": 32466,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

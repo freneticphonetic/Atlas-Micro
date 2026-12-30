@@ -1,0 +1,15 @@
+{
+  "id": "60384",
+  "title": "The Poors",
+  "authors": "Lorayne, Harry; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60384.rdf",
+  "rights_sha256": "3369664cfd556ad19524817254e9385411f17689bfbce12e4ee4ddb9ebcf139a",
+  "url": "https://www.gutenberg.org/cache/epub/60384/pg60384.txt",
+  "sha256": "d93b6f4882a9d3ed20c364ef48498f791c57bf20d2a8407e937175698f9ee72f",
+  "words": 4262,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "43071",
+  "title": "The Alternative",
+  "authors": "McCutcheon, George Barr, 1866-1928; Fisher, Harrison, 1875-1934 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43071.rdf",
+  "rights_sha256": "62c185691509171006fdb9cb98bbc93eee715e789aad7903f583db0fe43f66f3",
+  "url": "https://www.gutenberg.org/cache/epub/43071/pg43071.txt",
+  "sha256": "dbf04fb009db69f7c320b79ef2768c6a03ff947f0c0d211441d927e13bb5440f",
+  "words": 29848,
+  "dialogue_pairs": 81,
+  "split": "train"
+}

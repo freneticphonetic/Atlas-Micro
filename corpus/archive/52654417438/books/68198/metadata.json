@@ -1,0 +1,15 @@
+{
+  "id": "68198",
+  "title": "Forest Friends",
+  "authors": "Dixon, Royal, 1885-1962; McCourt, Robert Shepard, 1890- [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68198.rdf",
+  "rights_sha256": "473db0bebd5109fc0b45f3197703a0deb8fea4fb0a98a4f98dedcd37fe52fc80",
+  "url": "https://www.gutenberg.org/cache/epub/68198/pg68198.txt",
+  "sha256": "2766dca6f7f883fcbcb44faef3c7646769e12d853c8e7b01a029bd929a0fe53e",
+  "words": 41678,
+  "dialogue_pairs": 4,
+  "split": "validation"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "38715",
+  "title": "A Singular Metamorphosis",
+  "authors": "Skiles, May Evelyn",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38715.rdf",
+  "rights_sha256": "c84e384c1c6e5f318f4acd13939952e7ea89e469094434d74963c7bcd8f3364d",
+  "url": "https://www.gutenberg.org/cache/epub/38715/pg38715.txt",
+  "sha256": "97bedd870092f31f2b376be264c32b435d5625160ebadb2f512a84f982d5b42e",
+  "words": 14617,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

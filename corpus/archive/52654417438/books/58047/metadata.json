@@ -1,0 +1,15 @@
+{
+  "id": "58047",
+  "title": "The Red Court Farm: A Novel (Vol. 2 of 2)",
+  "authors": "Wood, Henry, Mrs., 1814-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58047.rdf",
+  "rights_sha256": "b260d88bf42a76071fb8f988eb8c0948affeed43324b3ebbbf098f70514a8716",
+  "url": "https://www.gutenberg.org/cache/epub/58047/pg58047.txt",
+  "sha256": "286273b0fd76a07ae52fd2e6b2352825d852d5b71e0b72d1b58a73bd2a6273be",
+  "words": 81342,
+  "dialogue_pairs": 156,
+  "split": "train"
+}

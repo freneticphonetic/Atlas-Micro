@@ -1,0 +1,10 @@
+{"prompt": "ALL ABOUT THE THREE BEARS.", "response": "ALL ABOUT THE THREE LITTLE PIGS.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "ALL ABOUT THE THREE LITTLE PIGS.", "response": "ALL ABOUT MOTHER GOOSE.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "ALL ABOUT MOTHER GOOSE.", "response": "ALL ABOUT CINDERELLA.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "ALL ABOUT CINDERELLA.", "response": "ALL ABOUT LITTLE RED RIDING HOOD.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "ALL ABOUT LITTLE RED RIDING HOOD.", "response": "ALL ABOUT THE LITTLE SMALL RED HEN.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "ALL ABOUT THE LITTLE SMALL RED HEN.", "response": "ALL ABOUT LITTLE BLACK SAMBO.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "ALL ABOUT LITTLE BLACK SAMBO.", "response": "ALL ABOUT HANSEL AND GRETHEL.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "ALL ABOUT HANSEL AND GRETHEL.", "response": "ALL ABOUT THE NIGHT BEFORE CHRISTMAS.", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "Little pig, little pig, let me come in!", "response": "No, no, by the hair on my chinny-chin-chin!", "book": "32504", "split": "train", "quality": "heuristic"}
+{"prompt": "No, no, by the hair on my chinny-chin-chin!", "response": "Then I'll puff, and I'll huff, and I'll blow your house in!", "book": "32504", "split": "train", "quality": "heuristic"}

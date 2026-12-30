@@ -1,0 +1,15 @@
+{
+  "id": "55652",
+  "title": "A Colonial Reformer, Vol. 2 (of 3)",
+  "authors": "Boldrewood, Rolf, 1826-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55652.rdf",
+  "rights_sha256": "b895c746256427ed3a17d2b9e12c5a29cdcc7e02b7897bebe31e32787b5fb833",
+  "url": "https://www.gutenberg.org/cache/epub/55652/pg55652.txt",
+  "sha256": "964c69ebecdec2cb7a9f7afb372bfebbe5500d32957737f8e37ace3f40405c07",
+  "words": 76226,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

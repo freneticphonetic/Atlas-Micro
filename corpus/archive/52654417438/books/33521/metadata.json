@@ -1,0 +1,15 @@
+{
+  "id": "33521",
+  "title": "Little Frankie at His Plays",
+  "authors": "Leslie, Madeline, 1815-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33521.rdf",
+  "rights_sha256": "71bd69460b1225785248df2bcc5f72c750e07d4be997aebdefd2f8f9ab29f34f",
+  "url": "https://www.gutenberg.org/cache/epub/33521/pg33521.txt",
+  "sha256": "0f9edc5563a2b97f608fe2d6826452e68148b74196ed170cb93e633e5b27824c",
+  "words": 7927,
+  "dialogue_pairs": 11,
+  "split": "validation"
+}

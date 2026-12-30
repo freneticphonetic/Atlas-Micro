@@ -1,0 +1,15 @@
+{
+  "id": "11759",
+  "title": "The Bicyclers and Three Other Farces",
+  "authors": "Bangs, John Kendrick, 1862-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11759.rdf",
+  "rights_sha256": "ec21a3a11f4fc33546b7d8a422e6fc0e262228f78b5450e602dbd39fa9f8189e",
+  "url": "https://www.gutenberg.org/cache/epub/11759/pg11759.txt",
+  "sha256": "6cd98c5e094cca84fe8253b0a36ed2999318694787cdc3ea53134ab67e95b449",
+  "words": 24901,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

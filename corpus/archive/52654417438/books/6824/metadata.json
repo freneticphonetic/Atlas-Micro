@@ -1,0 +1,15 @@
+{
+  "id": "6824",
+  "title": "Mary Anerley: A Yorkshire Tale",
+  "authors": "Blackmore, R. D. (Richard Doddridge), 1825-1900",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6824.rdf",
+  "rights_sha256": "1e1ada83fc8eb91b9b69019917828149dc7842f8ea61c4a44591e335e99f75d2",
+  "url": "https://www.gutenberg.org/cache/epub/6824/pg6824.txt",
+  "sha256": "d909b9ca3d500a21e1d27c431b73ac7edde9f05683661b8da2d61391c1302500",
+  "words": 198854,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

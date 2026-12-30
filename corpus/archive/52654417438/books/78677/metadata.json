@@ -1,0 +1,15 @@
+{
+  "id": "78677",
+  "title": "Magpie\u2014diplomat",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78677.rdf",
+  "rights_sha256": "24188b976c0efbe5c20b35615437daecd4805281c4f5e777a0225c85f5e9a8d5",
+  "url": "https://www.gutenberg.org/cache/epub/78677/pg78677.txt",
+  "sha256": "f99e831586aa11bc3c35134ef918aa3b28ecd20863371931b9be202303386857",
+  "words": 6470,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

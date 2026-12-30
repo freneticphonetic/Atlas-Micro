@@ -1,0 +1,15 @@
+{
+  "id": "38307",
+  "title": "Great Hike; or, The Pride of the Khaki Troop",
+  "authors": "Douglas, Alan, Captain",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38307.rdf",
+  "rights_sha256": "64f9f75121a22f04014ed982e766340f9c12f11d68f884a94f9ec3ab0acc0ace",
+  "url": "https://www.gutenberg.org/cache/epub/38307/pg38307.txt",
+  "sha256": "23615a9c2c7fbb5b8e534f6838c8d3eff94ad7b543fd0af129b858a5520a8455",
+  "words": 43292,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "49098",
+  "title": "Larkspur",
+  "authors": "Abbott, Jane, 1881-1968",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49098.rdf",
+  "rights_sha256": "2433530530904b980f5a00a2d343d521ebcadfe8e2828e2b1fdc395f57e5bfb4",
+  "url": "https://www.gutenberg.org/cache/epub/49098/pg49098.txt",
+  "sha256": "fa05d55bd0140908a93b492d10e2f0fc1bd65468b48606225e59871059223266",
+  "words": 52472,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "48197",
+  "title": "Hester: A Story of Contemporary Life, Volume 1 (of 3)",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48197.rdf",
+  "rights_sha256": "cc9f4b2e12f3793385515ecf3a0f9ed822eb495bf3b2a8890398ec781ba8a61b",
+  "url": "https://www.gutenberg.org/cache/epub/48197/pg48197.txt",
+  "sha256": "5f13959257a57a9b273505b156bfed3cffc4a1799a3fe281adb4b7ab7b06494d",
+  "words": 67000,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

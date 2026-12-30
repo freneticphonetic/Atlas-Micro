@@ -1,0 +1,15 @@
+{
+  "id": "4733",
+  "title": "When Egypt Went Broke: A Novel",
+  "authors": "Day, Holman, 1865-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4733.rdf",
+  "rights_sha256": "42f65e1eeaf1a6780097036f83387507b172e3c642394006ae21313ed2300790",
+  "url": "https://www.gutenberg.org/cache/epub/4733/pg4733.txt",
+  "sha256": "af63e8f3192439ed4bc6a3d993039310e5a78bd8605368fce7af56058a9f0963",
+  "words": 81903,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

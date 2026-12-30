@@ -1,0 +1,15 @@
+{
+  "id": "72019",
+  "title": "Frankie's dog Tony",
+  "authors": "Leslie, Madeline, 1815-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72019.rdf",
+  "rights_sha256": "5da10ea3fa50c6d9675f3f60ec42605c285cd45492085de6eae4f4a428385ec7",
+  "url": "https://www.gutenberg.org/cache/epub/72019/pg72019.txt",
+  "sha256": "66501fd934a0391a7fb2377a9e4a50cb61349d8f538238145f84616381a6d2da",
+  "words": 7294,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

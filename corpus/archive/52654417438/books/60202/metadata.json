@@ -1,0 +1,15 @@
+{
+  "id": "60202",
+  "title": "Graham's Magazine, Vol. XL, No. 6, June 1852",
+  "authors": "Various; Graham, George R., 1813-1894 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60202.rdf",
+  "rights_sha256": "f0f51ceb9edfe87eb593be3496fefa631088c7554513deda574d333479405cf4",
+  "url": "https://www.gutenberg.org/cache/epub/60202/pg60202.txt",
+  "sha256": "1bb1e0800ba2d5d42bbb02afa2de772a30dadccbecd42d90b9f045837ed4ecb2",
+  "words": 107833,
+  "dialogue_pairs": 101,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "19907",
+  "title": "Around the World in Ten Days",
+  "authors": "Fraser, Chelsea Curtis, 1876-1954",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19907.rdf",
+  "rights_sha256": "b8d64cc5a5326a6eba7ce0411b2a0efedca5b3f7a0e0d24176ab92283755d766",
+  "url": "https://www.gutenberg.org/cache/epub/19907/pg19907.txt",
+  "sha256": "c566e82033023f5d92f3346fd945e0dd86c6ddbdcda570ab8a22b47fccaf6075",
+  "words": 65761,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3605",
+  "title": "On the Firing Line",
+  "authors": "Ray, Anna Chapin, 1865-1945; Fuller, Hamilton Brock",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3605.rdf",
+  "rights_sha256": "68426344c4bc9f53e3ef73568a44cff7d7ce1386d034c297618ca4c1a2414ca0",
+  "url": "https://www.gutenberg.org/cache/epub/3605/pg3605.txt",
+  "sha256": "be2c71fec370a119dda57de2f972f5be37ddc1e047bfd4154cc102854624e5d9",
+  "words": 63501,
+  "dialogue_pairs": 180,
+  "split": "validation"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "78403",
+  "title": "Brazilian short stories",
+  "authors": "Lobato, Jos\u00e9 Bento Monteiro, 1882-1948; Goldberg, Isaac, 1887-1938 [Author of introduction, etc.]; Haldeman-Julius, E. (Emanuel), 1888-1951 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78403.rdf",
+  "rights_sha256": "7bd67394b681f085e2590d3417ad497807d1e40bd2c66dbfd2acdb9f088c44ff",
+  "url": "https://www.gutenberg.org/cache/epub/78403/pg78403.txt",
+  "sha256": "27374eb0a77da45a244f4f8f36dd6b0d2664aa485ee9b3568c770e87f9bd569d",
+  "words": 13884,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

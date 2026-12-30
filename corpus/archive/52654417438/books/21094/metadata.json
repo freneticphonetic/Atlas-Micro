@@ -1,0 +1,15 @@
+{
+  "id": "21094",
+  "title": "The Girl in the Golden Atom",
+  "authors": "Cummings, Ray, 1887-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21094.rdf",
+  "rights_sha256": "3f1286f64b2296f6c50f33eb61296a4eaf6648ab1cd58180f5f250ead35ae41a",
+  "url": "https://www.gutenberg.org/cache/epub/21094/pg21094.txt",
+  "sha256": "119492e16395f35e6b69f10d57f69192b01d6e27377491578a0fa0aa654d02d1",
+  "words": 96232,
+  "dialogue_pairs": 56,
+  "split": "train"
+}

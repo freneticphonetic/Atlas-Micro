@@ -1,0 +1,15 @@
+{
+  "id": "64799",
+  "title": "Equation for Time",
+  "authors": "Winterbotham, R. R. (Russell Robert), 1904-1971; Binder, Jack, 1902-1986 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64799.rdf",
+  "rights_sha256": "c8a5f0965a843d9a9b3cbe83f19d76913a157c7f6b355c0ae3bad0a4dbeda3a7",
+  "url": "https://www.gutenberg.org/cache/epub/64799/pg64799.txt",
+  "sha256": "817b47a4080a178f515ec17bdbff1c402b73582572ef765f17228cbd33b8c5b1",
+  "words": 5309,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

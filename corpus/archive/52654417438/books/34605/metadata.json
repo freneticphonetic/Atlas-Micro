@@ -1,0 +1,15 @@
+{
+  "id": "34605",
+  "title": "Betty Lee, Freshman",
+  "authors": "Grove, Harriet Pyne",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34605.rdf",
+  "rights_sha256": "e87c9fc5617d7ccce5bbfad3988b12528664b99c01402419beb2b2f9df9151a1",
+  "url": "https://www.gutenberg.org/cache/epub/34605/pg34605.txt",
+  "sha256": "e764f542d492e6df897405a6ce50b4a44a59fa4899a1d7cd16b52723304b49e0",
+  "words": 49299,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

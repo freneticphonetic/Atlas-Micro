@@ -1,0 +1,15 @@
+{
+  "id": "66415",
+  "title": "The Lake of Wine",
+  "authors": "Capes, Bernard, 1854-1918",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66415.rdf",
+  "rights_sha256": "98deee22b723bce3de28654c8ced2cfe48d89eacc749f0ddbf99e1b4a90b9668",
+  "url": "https://www.gutenberg.org/cache/epub/66415/pg66415.txt",
+  "sha256": "9a1e40c9ca1fcb3ec4f99ad58a926fc40527456423f04283c24c2c5c82de1dba",
+  "words": 118106,
+  "dialogue_pairs": 300,
+  "split": "train"
+}

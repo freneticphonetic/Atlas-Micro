@@ -1,0 +1,15 @@
+{
+  "id": "15120",
+  "title": "The Broadway Anthology",
+  "authors": "Bernays, Edward L., 1891-1995; Hoffenstein, Samuel, 1890?-1947; Kingsley, Walter J.; Pemberton, Murdock, 1888-1982",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15120.rdf",
+  "rights_sha256": "baec0ca2d6152c181522a02ccc99f7a45ab4097c2ee10ce780a709781e5a0493",
+  "url": "https://www.gutenberg.org/cache/epub/15120/pg15120.txt",
+  "sha256": "c9662c0abae56c11f0a9dfa904e475324f870fca4db25997a6fce2c9fe58c35c",
+  "words": 7776,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

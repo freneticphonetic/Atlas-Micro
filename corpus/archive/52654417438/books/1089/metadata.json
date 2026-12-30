@@ -1,0 +1,15 @@
+{
+  "id": "1089",
+  "title": "Moon-Face, and Other Stories",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1089.rdf",
+  "rights_sha256": "c38400d3969d586a01dca58bde42f0f7334a668a5883d865ee93574c6fb8c37f",
+  "url": "https://www.gutenberg.org/cache/epub/1089/pg1089.txt",
+  "sha256": "cd4923c02fc199ed4c5529078890fc7d7fd55f3e7b391d8bd33a76d02249ca3d",
+  "words": 47928,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "39732",
+  "title": "Budd Boyd's Triumph; or, The Boy-Firm of Fox Island",
+  "authors": "Chipman, William P. (William Pendleton), 1854-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39732.rdf",
+  "rights_sha256": "11a6acfe4e3f747eb4db90f8512c6538ca2706e2dde801aa8b1bc02b3a04ab04",
+  "url": "https://www.gutenberg.org/cache/epub/39732/pg39732.txt",
+  "sha256": "4fe9cc380679d553b345a9caac6292e29b902826cff7549a2e50b3b0e0d1a7af",
+  "words": 65882,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

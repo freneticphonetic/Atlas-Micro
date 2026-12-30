@@ -1,0 +1,15 @@
+{
+  "id": "26623",
+  "title": "The Brass Bell; or, The Chariot of Death",
+  "authors": "Sue, Eug\u00e8ne, 1804-1857; De Leon, Solon, 1883-1975 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26623.rdf",
+  "rights_sha256": "245dd6fd249671703f13c88400d36290da4c25730113cf65d84e19ef16c8d1a3",
+  "url": "https://www.gutenberg.org/cache/epub/26623/pg26623.txt",
+  "sha256": "bf734145382285352d896fc04ad3b5d404103ad54cb979e6a90e4a3d60e2b4e8",
+  "words": 36036,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

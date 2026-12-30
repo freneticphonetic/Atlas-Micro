@@ -1,0 +1,15 @@
+{
+  "id": "1622",
+  "title": "The Law and the Lady",
+  "authors": "Collins, Wilkie, 1824-1889",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1622.rdf",
+  "rights_sha256": "a836d2576cfc1fdffc79031be82b0e8010c6e72e7093c831a6428e83ff124308",
+  "url": "https://www.gutenberg.org/cache/epub/1622/pg1622.txt",
+  "sha256": "1b92ebae0bd548ac071da593409b0da746d8a4e44bbfef8e61a654f56bbafbc1",
+  "words": 139838,
+  "dialogue_pairs": 134,
+  "split": "train"
+}

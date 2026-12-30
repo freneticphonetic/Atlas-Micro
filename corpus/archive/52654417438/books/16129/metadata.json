@@ -1,0 +1,15 @@
+{
+  "id": "16129",
+  "title": "In Luck at Last",
+  "authors": "Besant, Walter, 1836-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16129.rdf",
+  "rights_sha256": "561e6bf63433544950e735b57bddb7b8dfc5919b4dcf1ea13fb236ddcef39605",
+  "url": "https://www.gutenberg.org/cache/epub/16129/pg16129.txt",
+  "sha256": "3cd7a8893c5e252edb8eec1fa171fa064bb2051db3c729fe78063bf9b895aafa",
+  "words": 61857,
+  "dialogue_pairs": 90,
+  "split": "train"
+}

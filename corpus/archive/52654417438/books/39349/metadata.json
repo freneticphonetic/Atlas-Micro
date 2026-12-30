@@ -1,0 +1,15 @@
+{
+  "id": "39349",
+  "title": "Wyndham's Pal",
+  "authors": "Bindloss, Harold, 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39349.rdf",
+  "rights_sha256": "00b112079a78bf51645edfb97ff4d0da9391e5c8807eb96e7c37db2c12990ddb",
+  "url": "https://www.gutenberg.org/cache/epub/39349/pg39349.txt",
+  "sha256": "adddedcc3fcb6651befe8369e7e4fa7e5360bc0c2b86b3096f4f36c9d657614b",
+  "words": 81342,
+  "dialogue_pairs": 47,
+  "split": "train"
+}

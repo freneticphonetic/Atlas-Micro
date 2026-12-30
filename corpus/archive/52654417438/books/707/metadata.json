@@ -1,0 +1,15 @@
+{
+  "id": "707",
+  "title": "Raffles: Further Adventures of the Amateur Cracksman",
+  "authors": "Hornung, E. W. (Ernest William), 1866-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/707.rdf",
+  "rights_sha256": "a4a55fc3fa14a452cd02b4da0625db0b22726e89031a58ab3c44942b770c77a6",
+  "url": "https://www.gutenberg.org/cache/epub/707/pg707.txt",
+  "sha256": "67d8d9cb3bc98af9ee2e5fc7b80d8bf6306464c3624d2458fae68ec6036a59ff",
+  "words": 54863,
+  "dialogue_pairs": 152,
+  "split": "train"
+}

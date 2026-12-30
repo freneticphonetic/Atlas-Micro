@@ -1,0 +1,15 @@
+{
+  "id": "51436",
+  "title": "Bullet with His Name",
+  "authors": "Leiber, Fritz, 1910-1992; Dillon, Diane, 1933- [Illustrator]; Dillon, Leo, 1933-2012 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51436.rdf",
+  "rights_sha256": "3ab3335602ed358e98a096bd5e5b8a638c6f79791dfe4a7b4a9cca66566a95e8",
+  "url": "https://www.gutenberg.org/cache/epub/51436/pg51436.txt",
+  "sha256": "f386350b2722e7de8b6ac9a2d857686a8061fb6ba3bffd81ca10e3866c112fd0",
+  "words": 12018,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

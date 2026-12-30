@@ -1,0 +1,4 @@
+{"prompt": "Cinderella, would you like to go to the ball?", "response": "Alas!", "book": "77727", "split": "train", "quality": "heuristic"}
+{"prompt": "What is the matter?", "response": "I wish I could--I wish I could", "book": "77727", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you wish to go to the ball?", "response": "Yes,", "book": "77727", "split": "train", "quality": "heuristic"}
+{"prompt": "Let me try, please.", "response": "Stupid girl!", "book": "77727", "split": "train", "quality": "heuristic"}

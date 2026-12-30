@@ -1,0 +1,15 @@
+{
+  "id": "3366",
+  "title": "A Hazard of New Fortunes \u2014 Volume 1",
+  "authors": "Howells, William Dean, 1837-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3366.rdf",
+  "rights_sha256": "40fae84469999841e274321877e17263cfb1b6c1345d81cfd918fd69212b249c",
+  "url": "https://www.gutenberg.org/cache/epub/3366/pg3366.txt",
+  "sha256": "5870980a70b2e20ef6bca2faa1034671e2032a4c949c1cfcb8d0b1baae09b005",
+  "words": 33978,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

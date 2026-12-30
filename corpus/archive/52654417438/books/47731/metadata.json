@@ -1,0 +1,15 @@
+{
+  "id": "47731",
+  "title": "Graham's Magazine, Vol. XLI, No. 1, July 1852",
+  "authors": "Various; Graham, George R., 1813-1894 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47731.rdf",
+  "rights_sha256": "4d3bab49b5d90e97f1bdc54a26e082664364dc14a3a9f1c22a0e677b1a3988ce",
+  "url": "https://www.gutenberg.org/cache/epub/47731/pg47731.txt",
+  "sha256": "d1529759b853ace76aa64032bf50d19b3351586ba06473162bcf37dbaff110b7",
+  "words": 108689,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6045",
+  "title": "The Hollow of Her Hand",
+  "authors": "McCutcheon, George Barr, 1866-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6045.rdf",
+  "rights_sha256": "131a848cdb9a13f670add6e0b4b7080b68e39f6180ee82910eb97b560ef5b284",
+  "url": "https://www.gutenberg.org/cache/epub/6045/pg6045.txt",
+  "sha256": "eafde9a2ed7f7c918795ef7303ee8854cf2584740c2cbda0c78145aab695cd1c",
+  "words": 116733,
+  "dialogue_pairs": 272,
+  "split": "train"
+}

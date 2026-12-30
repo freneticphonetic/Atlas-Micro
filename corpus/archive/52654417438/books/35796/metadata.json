@@ -1,0 +1,15 @@
+{
+  "id": "35796",
+  "title": "I Walked in Arden",
+  "authors": "Crawford, Jack Randall, 1878-1968",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35796.rdf",
+  "rights_sha256": "45338c9b891560c9c2613d4140b190bb04a9b3a8b8e871bdd08a31f8d385dd97",
+  "url": "https://www.gutenberg.org/cache/epub/35796/pg35796.txt",
+  "sha256": "7441ef6c5f72f133ceee75906b5ddf21a57640272f32cee9fc99733a747f1a0f",
+  "words": 98378,
+  "dialogue_pairs": 175,
+  "split": "train"
+}

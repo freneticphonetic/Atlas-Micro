@@ -1,0 +1,15 @@
+{
+  "id": "7166",
+  "title": "The Home and the World",
+  "authors": "Tagore, Rabindranath, 1861-1941; Tagore, Surendranath, 1872-1940 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7166.rdf",
+  "rights_sha256": "aa34310bf6a34ac64cc094bc45a20a1c106e1528e4d36c576825a0be512bcad4",
+  "url": "https://www.gutenberg.org/cache/epub/7166/pg7166.txt",
+  "sha256": "21fb3a8b6e600fb4ce9c50d5c00eee9e8669c0f7f2c151a12a838e020c7874c1",
+  "words": 68152,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

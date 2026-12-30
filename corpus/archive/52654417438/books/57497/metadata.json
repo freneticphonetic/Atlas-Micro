@@ -1,0 +1,15 @@
+{
+  "id": "57497",
+  "title": "The Land of Joy",
+  "authors": "Barbour, Ralph Henry, 1870-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57497.rdf",
+  "rights_sha256": "f562e9938df75b00b9d00161edf4d39fc306ad6b2f33488ee72f7adb3c7887e9",
+  "url": "https://www.gutenberg.org/cache/epub/57497/pg57497.txt",
+  "sha256": "1c20e829c25d04c78b4357c3cbae73dd0f3d92ddb2c5e5ce4f542a1c4d0a19c9",
+  "words": 78750,
+  "dialogue_pairs": 277,
+  "split": "train"
+}

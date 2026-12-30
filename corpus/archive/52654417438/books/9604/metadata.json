@@ -1,0 +1,15 @@
+{
+  "id": "9604",
+  "title": "Hung Lou Meng, or, the Dream of the Red Chamber, a Chinese Novel, Book II",
+  "authors": "Cao, Xueqin, 1717?-1763; Joly, H. Bencraft, 1857-1898 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9604.rdf",
+  "rights_sha256": "2c042cc7d63ed3a191b3a47e9868b22d419a588ac1390ac7318a3bff5757ade1",
+  "url": "https://www.gutenberg.org/cache/epub/9604/pg9604.txt",
+  "sha256": "3f73ddc245da226dc32d8a6e48c136e5ad55901da35486d3d0eb7481bb355966",
+  "words": 259592,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

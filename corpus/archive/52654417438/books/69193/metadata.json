@@ -1,0 +1,15 @@
+{
+  "id": "69193",
+  "title": "Children of destiny",
+  "authors": "Seawell, Molly Elliot, 1860-1916; Wenzell, A. B. (Albert Beck), 1864-1917 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69193.rdf",
+  "rights_sha256": "571384c3088dd84405b02c51b15126b67f9baec6c0f192700643dc944a83a7e4",
+  "url": "https://www.gutenberg.org/cache/epub/69193/pg69193.txt",
+  "sha256": "f80e38fe48466b1e0b45197d2f7d0f70f2848d156cfb9590e3a23a4eca781cc9",
+  "words": 91512,
+  "dialogue_pairs": 43,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "45536",
+  "title": "Little Fishers: and Their Nets",
+  "authors": "Pansy, 1841-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45536.rdf",
+  "rights_sha256": "b9d01be13c2b14c321c1f8f8ac80718e7b1528946b8679d16af6c07be50c92e1",
+  "url": "https://www.gutenberg.org/cache/epub/45536/pg45536.txt",
+  "sha256": "c83a825be448a9459973045f7ab094bbbf408818ca148900ddf981032364e888",
+  "words": 92303,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

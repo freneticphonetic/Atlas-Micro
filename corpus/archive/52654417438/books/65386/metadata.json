@@ -1,0 +1,15 @@
+{
+  "id": "65386",
+  "title": "The Little French Girl",
+  "authors": "Sedgwick, Anne Douglas, 1873-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65386.rdf",
+  "rights_sha256": "1576238e91718c2842b1a6a9cd8225c75971681ec59eff1e32aeba3565bb8619",
+  "url": "https://www.gutenberg.org/cache/epub/65386/pg65386.txt",
+  "sha256": "c0e35d70656db400adb5f4f3d838b2922e725cf0576d5e55fd6f5fdcd5718c74",
+  "words": 126062,
+  "dialogue_pairs": 77,
+  "split": "train"
+}

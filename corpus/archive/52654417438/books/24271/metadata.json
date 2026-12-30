@@ -1,0 +1,15 @@
+{
+  "id": "24271",
+  "title": "Children's Rhymes, Children's Games, Children's Songs, Children's Stories\nA Book for Bairns and Big Folk",
+  "authors": "Ford, Robert, 1846-1905",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24271.rdf",
+  "rights_sha256": "b96e6b572d5f3b5ae790030a9c0ea5c17e696a08991f04f076513c61fe0f5418",
+  "url": "https://www.gutenberg.org/cache/epub/24271/pg24271.txt",
+  "sha256": "1919a0cf5ffe772d839f9c2f330537d0f4664e05fce7631fc4cea3821fb8316d",
+  "words": 72074,
+  "dialogue_pairs": 63,
+  "split": "train"
+}

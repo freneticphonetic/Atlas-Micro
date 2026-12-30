@@ -1,0 +1,15 @@
+{
+  "id": "1801",
+  "title": "The Tempest",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1801.rdf",
+  "rights_sha256": "27da8f71257c5a537253795f6eaa054b93fe614d856b7c8c0e3c9c155bff0623",
+  "url": "https://www.gutenberg.org/cache/epub/1801/pg1801.txt",
+  "sha256": "7821f4e32428b39080a315fd817ec2de782efcad9eb402484d927f7e73b2082f",
+  "words": 19352,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

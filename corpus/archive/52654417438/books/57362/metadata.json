@@ -1,0 +1,15 @@
+{
+  "id": "57362",
+  "title": "Captain Lucy in the Home Sector",
+  "authors": "Havard, Aline, 1889-; Coleman, Ralph P. (Ralph Pallen), 1892-1968 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57362.rdf",
+  "rights_sha256": "277bfc89b742a988a76295581dc3808fa250f5d502e126d18ef54220957c4069",
+  "url": "https://www.gutenberg.org/cache/epub/57362/pg57362.txt",
+  "sha256": "353f64df1b6004f639993dd15659a3062f60d86d1d5fb2f5e5c838344fee1a6e",
+  "words": 62436,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

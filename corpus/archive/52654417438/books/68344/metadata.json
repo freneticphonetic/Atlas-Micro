@@ -1,0 +1,15 @@
+{
+  "id": "68344",
+  "title": "The battle of the Swash and the capture of Canada",
+  "authors": "Barton, Samuel, 1839-1895",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68344.rdf",
+  "rights_sha256": "11868c8fb4bb1a0fa670f288b5052b92ace3f1512913d6fc51ff476eaa672049",
+  "url": "https://www.gutenberg.org/cache/epub/68344/pg68344.txt",
+  "sha256": "f63f6cc7b565ce3d5542e3f02085e0890d95792be3202bc8e0ba2f7f48081d3c",
+  "words": 37068,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

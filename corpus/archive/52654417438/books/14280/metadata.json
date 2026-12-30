@@ -1,0 +1,15 @@
+{
+  "id": "14280",
+  "title": "Holidays at Roselands\r\nA Sequel to Elsie Dinsmore",
+  "authors": "Finley, Martha, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14280.rdf",
+  "rights_sha256": "70fe16e0088efb7573ce472df681b517cb6e3e70724adeb929901cad85521cf1",
+  "url": "https://www.gutenberg.org/cache/epub/14280/pg14280.txt",
+  "sha256": "bf1ee7032647e1ac2e34e01a3fe30989e1dcec18dbe13034eeb06971ef405ac7",
+  "words": 92414,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

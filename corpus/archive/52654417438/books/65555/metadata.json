@@ -1,0 +1,15 @@
+{
+  "id": "65555",
+  "title": "Green Timber Thoroughbreds",
+  "authors": "Roberts, Theodore Goodridge, 1877-1953",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65555.rdf",
+  "rights_sha256": "d97f0dd126bf361ce0ae939d7e2d169af8a47e58789918f6cc2e590347257bef",
+  "url": "https://www.gutenberg.org/cache/epub/65555/pg65555.txt",
+  "sha256": "9cbb9d27bd55ccbf0b8c45f0acefdd8653b68ef74effa83607af89ba20d8c7a0",
+  "words": 26984,
+  "dialogue_pairs": 96,
+  "split": "train"
+}

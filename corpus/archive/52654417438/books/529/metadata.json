@@ -1,0 +1,15 @@
+{
+  "id": "529",
+  "title": "Knights of Art: Stories of the Italian Painters",
+  "authors": "Steedman, Amy",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/529.rdf",
+  "rights_sha256": "813f83f05e4f970eb65b94872a62f07a1856df9a2566a7b0eb9faf3854679c3e",
+  "url": "https://www.gutenberg.org/cache/epub/529/pg529.txt",
+  "sha256": "724795f7fb1f2e624c88a5d18802b71156914b00cf7ad652bf0f5264836094ba",
+  "words": 46827,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

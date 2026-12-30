@@ -1,0 +1,15 @@
+{
+  "id": "50613",
+  "title": "My Short Story Book",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50613.rdf",
+  "rights_sha256": "fea83467ba69e3b203b4e78346ef2aa2378b8d6a021cda899c6200cbf0eb7688",
+  "url": "https://www.gutenberg.org/cache/epub/50613/pg50613.txt",
+  "sha256": "3948848823da414977875bab24160354dc166fc1decc2e9082474617ac5b1f3c",
+  "words": 17138,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

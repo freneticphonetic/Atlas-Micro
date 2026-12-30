@@ -1,0 +1,15 @@
+{
+  "id": "24433",
+  "title": "The Wit and Humor of America, Volume IX (of X)",
+  "authors": "Wilder, Marshall P. (Marshall Pinckney), 1859-1915 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24433.rdf",
+  "rights_sha256": "7244cacd77c7a76a46755335695f315ef3bdc2b4987160b2b48485ca0f0b1e57",
+  "url": "https://www.gutenberg.org/cache/epub/24433/pg24433.txt",
+  "sha256": "8c0fe6f24a10268b9d5b7eaaf689a95643c061ef1065f60bdda23152b4299787",
+  "words": 40090,
+  "dialogue_pairs": 144,
+  "split": "train"
+}

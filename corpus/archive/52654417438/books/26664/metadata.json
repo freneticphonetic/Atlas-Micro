@@ -1,0 +1,15 @@
+{
+  "id": "26664",
+  "title": "The Live Corpse",
+  "authors": "Tolstoy, Leo, graf, 1828-1910; Maude, Aylmer, 1858-1938 [Translator]; Maude, Louise, 1855-1939 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26664.rdf",
+  "rights_sha256": "6dfeb52995828a54a7c2bb5763277fd089ad7e3385235a77938167167060cfec",
+  "url": "https://www.gutenberg.org/cache/epub/26664/pg26664.txt",
+  "sha256": "56c2c36977a8303f62698fb5f64e21a52f9b1d1386479e40bf6b6c654642931d",
+  "words": 18179,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

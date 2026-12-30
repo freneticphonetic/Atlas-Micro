@@ -1,0 +1,15 @@
+{
+  "id": "69342",
+  "title": "Troubled Waters",
+  "authors": "Raine, William MacLeod, 1871-1954",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69342.rdf",
+  "rights_sha256": "a395477aa12b4c9cc5bf5285593b93d530f42b65680424ac1c28a28bb534e474",
+  "url": "https://www.gutenberg.org/cache/epub/69342/pg69342.txt",
+  "sha256": "8fb48617b8420b1829fc33b462d811a5044218db1fff855b64761eff544c93a4",
+  "words": 63635,
+  "dialogue_pairs": 154,
+  "split": "train"
+}

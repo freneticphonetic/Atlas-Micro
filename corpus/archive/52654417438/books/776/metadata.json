@@ -1,0 +1,15 @@
+{
+  "id": "776",
+  "title": "Hermione and Her Little Group of Serious Thinkers",
+  "authors": "Marquis, Don, 1878-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/776.rdf",
+  "rights_sha256": "b1ad8b28e0d6eeda1ed0217c921fc36b6de8e2b0da204fec629cf6cad4dcd340",
+  "url": "https://www.gutenberg.org/cache/epub/776/pg776.txt",
+  "sha256": "d92b5bdbb53f8e3ef1ba1e0ac73b28224dda1fd51e59363115161f2e72f098c7",
+  "words": 31698,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "71181",
+  "title": "Hitting the line",
+  "authors": "Barbour, Ralph Henry, 1870-1944; Rockwell, Norman, 1894-1978 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71181.rdf",
+  "rights_sha256": "1c0ce9085b223e541ed6ddce1dfb024303bd46ed1947ddb9404a0dbc30372125",
+  "url": "https://www.gutenberg.org/cache/epub/71181/pg71181.txt",
+  "sha256": "02244e2f3b40f5adf520f148a65d861fd3e6792e4f34454ae33dc8b7e2bd310b",
+  "words": 73932,
+  "dialogue_pairs": 117,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "63176",
+  "title": "Buffalo Bill's girl pard",
+  "authors": "Ingraham, Prentiss, 1843-1904",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63176.rdf",
+  "rights_sha256": "337ade630433038ba2cb20da264d3f3fb7d1caed1e0191cd27d6f764d4de80c0",
+  "url": "https://www.gutenberg.org/cache/epub/63176/pg63176.txt",
+  "sha256": "23e6cf8c298a226fa6e6ca7b434c4f4219d978866e0b8a237d691831076bc45e",
+  "words": 81180,
+  "dialogue_pairs": 266,
+  "split": "train"
+}

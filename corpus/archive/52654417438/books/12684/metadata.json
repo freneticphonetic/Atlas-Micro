@@ -1,0 +1,15 @@
+{
+  "id": "12684",
+  "title": "Dorian",
+  "authors": "Anderson, Nephi, 1865-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12684.rdf",
+  "rights_sha256": "8cbe9312bc740ecca457068ba88ff8e7ce59618cf1c5dccc08439d98e86cc99f",
+  "url": "https://www.gutenberg.org/cache/epub/12684/pg12684.txt",
+  "sha256": "7ee2a7f7124909fe4d33f58b4cf71c462e61ca352b79247d321428c7aafeb018",
+  "words": 49369,
+  "dialogue_pairs": 253,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54702",
+  "title": "A Translation of Octavia, a Latin Tragedy, with Notes and Introduction",
+  "authors": "Seneca, Lucius Annaeus, 5? BCE-65 [Dubious author]; Hall, Elizabeth Twining [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54702.rdf",
+  "rights_sha256": "ed2c15f04fd4ecef6009fc5081a5f2e4e322097981d400483c26c0bab5381cc6",
+  "url": "https://www.gutenberg.org/cache/epub/54702/pg54702.txt",
+  "sha256": "d88f4681cbf8ebb478819b70c18e96a38718f483f528aff10d250a58c128a3e9",
+  "words": 10906,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

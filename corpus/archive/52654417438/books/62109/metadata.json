@@ -1,0 +1,15 @@
+{
+  "id": "62109",
+  "title": "The Star Mouse",
+  "authors": "Brown, Fredric, 1906-1972; Lynch, Don (Artist) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62109.rdf",
+  "rights_sha256": "630df61fc5e3d7467989646debe7a74694e9eb33676dacf8dbc72a3ec3212833",
+  "url": "https://www.gutenberg.org/cache/epub/62109/pg62109.txt",
+  "sha256": "0d6a8cc4c0b7d7b09276b9a6e968b53faa38f8bb2e03cf533f78519fd3285349",
+  "words": 7701,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

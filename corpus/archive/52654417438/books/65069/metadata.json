@@ -1,0 +1,15 @@
+{
+  "id": "65069",
+  "title": "The Brave Walk Alone",
+  "authors": "McGreevey, John, 1922-2010; Terry, W. E. (Willis E.), 1921-1992 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65069.rdf",
+  "rights_sha256": "cb5e1e6f52e8e7e22c2e1ccf4858abb82c33922a3bff1498612dce3cd88f079f",
+  "url": "https://www.gutenberg.org/cache/epub/65069/pg65069.txt",
+  "sha256": "20f504d03a9dfd18f43529c6c98290966c3eeeb8d1f421a74283a9ae89c63ac8",
+  "words": 5924,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

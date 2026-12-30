@@ -1,0 +1,15 @@
+{
+  "id": "30910",
+  "title": "The Queen Against Owen",
+  "authors": "Upward, Allen, 1863-1926",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30910.rdf",
+  "rights_sha256": "a143a7071257d7d64457da7999f6f6ca8fa9fef0da672ca224598a88e93f54ae",
+  "url": "https://www.gutenberg.org/cache/epub/30910/pg30910.txt",
+  "sha256": "6ef7a5454380b6f8619f04aaf5d5105a4a3280316d450300b0ccf37681056303",
+  "words": 44309,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

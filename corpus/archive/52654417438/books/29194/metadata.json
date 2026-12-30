@@ -1,0 +1,15 @@
+{
+  "id": "29194",
+  "title": "G-r-r-r...!",
+  "authors": "Locke, Robert Donald",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29194.rdf",
+  "rights_sha256": "80cd6a2813367b355c0e75ff99a32619965b942f141bfcbed1797ff0c068bcd3",
+  "url": "https://www.gutenberg.org/cache/epub/29194/pg29194.txt",
+  "sha256": "4eb6d1bc20101e28d2e2a5cf17fb376ed058dd7523bcfe2628734b9f06acd813",
+  "words": 2874,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

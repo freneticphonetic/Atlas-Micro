@@ -1,0 +1,15 @@
+{
+  "id": "142",
+  "title": "The $30,000 Bequest, and Other Stories",
+  "authors": "Twain, Mark, 1835-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/142.rdf",
+  "rights_sha256": "60c1862898bb09a9ea37a830a08814fa05305f3c111aea3dbca28e01326aa7c6",
+  "url": "https://www.gutenberg.org/cache/epub/142/pg142.txt",
+  "sha256": "050e4399e00a3412fead132f6a74545faadac251d010b254fea388a221425be6",
+  "words": 94441,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "467",
+  "title": "The Princess of Cleves",
+  "authors": "La Fayette, Madame de (Marie-Madeleine Pioche de La Vergne), 1634-1693",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/467.rdf",
+  "rights_sha256": "e53db845c602f331adf25a51fc77bb649ab666e621ae122dea130621d9998e43",
+  "url": "https://www.gutenberg.org/cache/epub/467/pg467.txt",
+  "sha256": "b59f954dec09b226577fff4f5298c38ad91a86d30ed9ffc08f92591e096f1e0e",
+  "words": 61568,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

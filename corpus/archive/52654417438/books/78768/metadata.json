@@ -1,0 +1,15 @@
+{
+  "id": "78768",
+  "title": "The terrible meek",
+  "authors": "Kennedy, Charles Rann, 1871-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78768.rdf",
+  "rights_sha256": "6a43176df4ed435373493403c3841a0b19349e98ad36124631b6441794ee36e5",
+  "url": "https://www.gutenberg.org/cache/epub/78768/pg78768.txt",
+  "sha256": "4ea2a4f7e3b8ab1efc424709b706ef3a31569fe48fcb9810ef1ac0eccb9b79d5",
+  "words": 6310,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

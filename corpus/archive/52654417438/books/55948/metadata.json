@@ -1,0 +1,15 @@
+{
+  "id": "55948",
+  "title": "The Abysmal Brute",
+  "authors": "London, Jack, 1876-1916; Grant, Gordon, 1875-1962 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55948.rdf",
+  "rights_sha256": "1ee6c3ecbea738b686b290837cb272449499dccb956ae8fb62b014c3212c3755",
+  "url": "https://www.gutenberg.org/cache/epub/55948/pg55948.txt",
+  "sha256": "47cb14620c0fff0d56e674b4a6fe2b6400cccadb96bcf13625d850a1aa0fff2a",
+  "words": 23490,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

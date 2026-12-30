@@ -1,0 +1,15 @@
+{
+  "id": "64874",
+  "title": "Space Blackout",
+  "authors": "Carson, Sam; Forte, John R. (John Robert), 1918-1966 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64874.rdf",
+  "rights_sha256": "0ae3e33e5f9b946fd5267e78cee6a78d716540a1dfc4e869e26e959faef21315",
+  "url": "https://www.gutenberg.org/cache/epub/64874/pg64874.txt",
+  "sha256": "fc3538f5c7f98f099f4d961269f7a38d889ed3b9804e190d3c0647f0d8ef1964",
+  "words": 6693,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

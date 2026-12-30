@@ -1,0 +1,15 @@
+{
+  "id": "77161",
+  "title": "Sophie Kennedy's experience",
+  "authors": "Guernsey, Lucy Ellen, 1826-1899; Orr, Nathaniel [Engraver]; Thwaites, W. H. (William H.) [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77161.rdf",
+  "rights_sha256": "cd81161c8a813a2053bee362bde85eff7e0b366e7c42946a94b6fbb9bb12fb0a",
+  "url": "https://www.gutenberg.org/cache/epub/77161/pg77161.txt",
+  "sha256": "3c7e5ade9c8fcd50c58bae8b08821e8e32e8b77410140caae9f45df13874066e",
+  "words": 42998,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

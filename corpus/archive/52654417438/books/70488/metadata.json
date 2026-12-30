@@ -1,0 +1,15 @@
+{
+  "id": "70488",
+  "title": "The keeper of Red Horse Pass",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70488.rdf",
+  "rights_sha256": "468ecaea433572107a3653c243a2d4eb9a713c17b645a3bd7d869d76a13eef25",
+  "url": "https://www.gutenberg.org/cache/epub/70488/pg70488.txt",
+  "sha256": "c301505e620b9b28ac0f201cb9d64cb34680618c4bdcde6052f8f7933cbb98f0",
+  "words": 58152,
+  "dialogue_pairs": 366,
+  "split": "train"
+}

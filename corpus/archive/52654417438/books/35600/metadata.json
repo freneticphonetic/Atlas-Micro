@@ -1,0 +1,15 @@
+{
+  "id": "35600",
+  "title": "The Woodcraft Girls in the City",
+  "authors": "Roy, Lillian Elizabeth, 1868-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35600.rdf",
+  "rights_sha256": "7de85551506e31a21d24f8c114caaec58ccd3c05578231eba356e4e5177a947d",
+  "url": "https://www.gutenberg.org/cache/epub/35600/pg35600.txt",
+  "sha256": "c7a5c732f554d0ecfa666bfbeba25a95ed5aff09bb7ccc5fa12b970a912354b1",
+  "words": 76242,
+  "dialogue_pairs": 73,
+  "split": "train"
+}

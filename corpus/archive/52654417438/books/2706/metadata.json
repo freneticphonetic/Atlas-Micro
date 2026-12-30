@@ -1,0 +1,15 @@
+{
+  "id": "2706",
+  "title": "The Bravo of Venice: A Romance",
+  "authors": "Zschokke, Heinrich, 1771-1848; Morley, Henry, 1822-1894 [Editor]; Lewis, M. G. (Matthew Gregory), 1775-1818 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2706.rdf",
+  "rights_sha256": "fccf868b96fd25d4318272e43aa279ccd8ae663645f08c70abe5ff78ff145998",
+  "url": "https://www.gutenberg.org/cache/epub/2706/pg2706.txt",
+  "sha256": "472a3217d351e869113818b665afebcd72e3c6d0627ed4991f75ebb424989eb7",
+  "words": 34081,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

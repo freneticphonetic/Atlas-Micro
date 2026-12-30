@@ -1,0 +1,15 @@
+{
+  "id": "5156",
+  "title": "Beechcroft at Rockstone",
+  "authors": "Yonge, Charlotte M. (Charlotte Mary), 1823-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5156.rdf",
+  "rights_sha256": "d32ff3b40631d437e47df5464cc4a38f3d61ed1c5cb0f9e05c4b2ca0d36adaa2",
+  "url": "https://www.gutenberg.org/cache/epub/5156/pg5156.txt",
+  "sha256": "d530159d6461b7f49274eb84ca6d6dafcccd5586833085fc61a07afa374bed6b",
+  "words": 122107,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

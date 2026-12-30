@@ -1,0 +1,15 @@
+{
+  "id": "31607",
+  "title": "In the Brooding Wild",
+  "authors": "Cullum, Ridgwell, 1867-1943; Bull, Charles Livingston, 1874-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31607.rdf",
+  "rights_sha256": "b35f834f03bc150c6cc312b6ca160f48690f9a2937cc1840f3d33a69a353e19f",
+  "url": "https://www.gutenberg.org/cache/epub/31607/pg31607.txt",
+  "sha256": "b25f945ea6e0d6030c647722c52816ed90b8dfeb855253b16509d16c8e795712",
+  "words": 52486,
+  "dialogue_pairs": 43,
+  "split": "train"
+}

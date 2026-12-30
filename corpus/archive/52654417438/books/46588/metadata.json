@@ -1,0 +1,15 @@
+{
+  "id": "46588",
+  "title": "Jack Harkaway in New York; or, The Adventures of the Travelers' Club",
+  "authors": "Hemyng, Bracebridge, 1841-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46588.rdf",
+  "rights_sha256": "918c56f86bdd60098e7a20226809b7b1cde9bff47a48f2fd83fe56c9322ced54",
+  "url": "https://www.gutenberg.org/cache/epub/46588/pg46588.txt",
+  "sha256": "1014f532dd9a4937d1a0477f3cf9b8d5d6d6f81353e0fb6ca90ed4f88d669af4",
+  "words": 32548,
+  "dialogue_pairs": 297,
+  "split": "train"
+}

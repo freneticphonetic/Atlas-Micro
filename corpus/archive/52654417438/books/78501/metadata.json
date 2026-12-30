@@ -1,0 +1,15 @@
+{
+  "id": "78501",
+  "title": "My mortal enemy",
+  "authors": "Cather, Willa, 1873-1947; Dwiggins, W. A. (William Addison), 1880-1956 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78501.rdf",
+  "rights_sha256": "dd1c564903ac3b0cdbe7bdfc116ccb1b7ac4322c225339ca4c797aedec34e42c",
+  "url": "https://www.gutenberg.org/cache/epub/78501/pg78501.txt",
+  "sha256": "66f428641a55ead8ea20bfeea88b8779acd9ee8b55f724e8fe4bdefee08c6a27",
+  "words": 18074,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "75276",
+  "title": "A crown of shame, volume 3 (of 3)",
+  "authors": "Marryat, Florence, 1833-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75276.rdf",
+  "rights_sha256": "09307301f649018fa4437070c378b9572680737b835172728e1aa1f350e6f0c1",
+  "url": "https://www.gutenberg.org/cache/epub/75276/pg75276.txt",
+  "sha256": "dfa30548ba609752256b00bb0136eeabbbaa949b3bdd4cd1a6676fa179bef118",
+  "words": 33792,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

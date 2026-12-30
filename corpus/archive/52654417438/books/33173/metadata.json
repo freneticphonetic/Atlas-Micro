@@ -1,0 +1,15 @@
+{
+  "id": "33173",
+  "title": "A Thief in the Night: Further adventures of A. J. Raffles, Cricketer and Cracksman",
+  "authors": "Hornung, E. W. (Ernest William), 1866-1921; Cuneo, Cyrus, 1879-1916 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33173.rdf",
+  "rights_sha256": "542b9555bdad2d15b826d94f8f285588ccfc3a087324f45d9394db4d401f5699",
+  "url": "https://www.gutenberg.org/cache/epub/33173/pg33173.txt",
+  "sha256": "712be4d9cd2f26cdd8b52a78267c7d6a180c2c14ccc419032558151a13a2d9a2",
+  "words": 63918,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

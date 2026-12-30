@@ -1,0 +1,15 @@
+{
+  "id": "2909",
+  "title": "The Eldest Son",
+  "authors": "Galsworthy, John, 1867-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2909.rdf",
+  "rights_sha256": "4bfd511ae4cababa4b8c291e1c9526adc66ebc2002d4e23031323115c40b089a",
+  "url": "https://www.gutenberg.org/cache/epub/2909/pg2909.txt",
+  "sha256": "5ab0e05dda4e3e3c9b712e48a9fea5117fe9cab30fc769094fea7941b943b4ff",
+  "words": 14716,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

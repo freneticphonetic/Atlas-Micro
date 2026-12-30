@@ -1,0 +1,15 @@
+{
+  "id": "5467",
+  "title": "Joshua \u2014 Volume 1",
+  "authors": "Ebers, Georg, 1837-1898; Safford, Mary J. (Mary Joanna), 1842-1916 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5467.rdf",
+  "rights_sha256": "63d5bd4b477a2a4e1dd4a8ba835ce298f90d2ae49ffff43bf92e4f7c81651777",
+  "url": "https://www.gutenberg.org/cache/epub/5467/pg5467.txt",
+  "sha256": "6d3e72a1b9700370b9e0ee722dd2e5f244bf0c42a59ff1b8e4d4b1ba0b4e5d1c",
+  "words": 21557,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

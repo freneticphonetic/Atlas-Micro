@@ -1,0 +1,15 @@
+{
+  "id": "41330",
+  "title": "Mrs. Dorriman: A Novel. Volume 2 of 3",
+  "authors": "Chetwynd, Henry Wayland, Mrs., -1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41330.rdf",
+  "rights_sha256": "91224cb75986fced3e5ab8619e0467dc4d1e2d48b569150956f1094686898068",
+  "url": "https://www.gutenberg.org/cache/epub/41330/pg41330.txt",
+  "sha256": "4689f1caa837689ea046e9aa40b60832881befc5a4ecb4b1e9906c50cda7ef3a",
+  "words": 49639,
+  "dialogue_pairs": 46,
+  "split": "train"
+}

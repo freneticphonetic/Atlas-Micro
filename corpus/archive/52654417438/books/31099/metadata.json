@@ -1,0 +1,15 @@
+{
+  "id": "31099",
+  "title": "'Jena' or 'Sedan'?",
+  "authors": "Beyerlein, Franz Adam, 1871-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31099.rdf",
+  "rights_sha256": "95636b03b563037f6f9577348814d4dc99275862b2e036104f0a883627b75ee1",
+  "url": "https://www.gutenberg.org/cache/epub/31099/pg31099.txt",
+  "sha256": "138831605c40cc3518116be2b357cbb0d00963753569f382d178ec2516eff06a",
+  "words": 128076,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

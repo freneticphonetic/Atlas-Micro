@@ -1,0 +1,15 @@
+{
+  "id": "51715",
+  "title": "A Whim, and Its Consequences\nCollection of British Authors Vol. CXIV",
+  "authors": "James, G. P. R. (George Payne Rainsford), 1801?-1860",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51715.rdf",
+  "rights_sha256": "424ff3c0407a34c71e818b1b368fbe0ace018954a843a6926ee4205dfc42d501",
+  "url": "https://www.gutenberg.org/cache/epub/51715/pg51715.txt",
+  "sha256": "004828fcd49108de6b2a229f7943e0ae61590553df2857fd24b5bdce1f271eb7",
+  "words": 163813,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

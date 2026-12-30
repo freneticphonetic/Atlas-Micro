@@ -1,0 +1,15 @@
+{
+  "id": "2637",
+  "title": "Youth",
+  "authors": "Tolstoy, Leo, graf, 1828-1910; Hogarth, C. J. (Charles James), 1869-1942 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2637.rdf",
+  "rights_sha256": "d2533cd1bf9b40b825935758a4913d8dc9a6f79bf1aec983dac5bb23b00aef97",
+  "url": "https://www.gutenberg.org/cache/epub/2637/pg2637.txt",
+  "sha256": "bd7f7921c66c9926ad034837a2b99e73b44beada6a0d99730a0d3bc5b4ef2424",
+  "words": 65430,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

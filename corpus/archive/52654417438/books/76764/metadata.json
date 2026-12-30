@@ -1,0 +1,15 @@
+{
+  "id": "76764",
+  "title": "Landscape with figures",
+  "authors": "Fraser, Ronald, 1888-1974",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76764.rdf",
+  "rights_sha256": "21abadd1d6abc67ce29c5fa6c198f976119f013aae1ac41208da651fa75a4d3a",
+  "url": "https://www.gutenberg.org/cache/epub/76764/pg76764.txt",
+  "sha256": "779eb07a125afa227ed0154e8a868cacb78c822450bd999a2917556c9efc4305",
+  "words": 61871,
+  "dialogue_pairs": 84,
+  "split": "train"
+}

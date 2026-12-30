@@ -1,0 +1,15 @@
+{
+  "id": "12792",
+  "title": "The Young Captives: A Story of Judah and Babylon",
+  "authors": "Jones, Erasmus W., 1817-1909; Hayne, Mark [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12792.rdf",
+  "rights_sha256": "42457780eb098b82e04c6758aa85f6ddd62b2d2e0a0bfb8b087821006fd82578",
+  "url": "https://www.gutenberg.org/cache/epub/12792/pg12792.txt",
+  "sha256": "17e843f86212e14787e985d24e8c7b3ec5a9f9fe3e4f09bf426802dfbfe3f421",
+  "words": 58596,
+  "dialogue_pairs": 35,
+  "split": "train"
+}

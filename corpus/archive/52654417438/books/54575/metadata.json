@@ -1,0 +1,15 @@
+{
+  "id": "54575",
+  "title": "Redcoat Captain: A Story of That Country",
+  "authors": "Ollivant, Alfred, 1874-1927; Robertson, W. Graham (Walford Graham), 1866-1948 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54575.rdf",
+  "rights_sha256": "0f94942ff932a3188158f32812591b78c89d5fdef6a62bd105209b9e3205d686",
+  "url": "https://www.gutenberg.org/cache/epub/54575/pg54575.txt",
+  "sha256": "6a550f9a2dfc608b952661589e4e2970de491a6cdd86db4592de57d24b7469d4",
+  "words": 24927,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4595",
+  "title": "Heart-Histories and Life-Pictures",
+  "authors": "Arthur, T. S. (Timothy Shay), 1809-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4595.rdf",
+  "rights_sha256": "725baf0f6fea736175b8fc65dcdba8f62b8c5525818a25efcdee748a5b001d94",
+  "url": "https://www.gutenberg.org/cache/epub/4595/pg4595.txt",
+  "sha256": "8fb6d5bfdd1f6f36525595fdf5b5198c72e3f7dc370ac8c44ebdd38d6bb36e35",
+  "words": 71506,
+  "dialogue_pairs": 252,
+  "split": "train"
+}

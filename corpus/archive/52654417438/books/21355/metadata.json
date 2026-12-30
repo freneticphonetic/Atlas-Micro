@@ -1,0 +1,15 @@
+{
+  "id": "21355",
+  "title": "Middy and Ensign",
+  "authors": "Fenn, George Manville, 1831-1909; Rowlandson, G. D. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21355.rdf",
+  "rights_sha256": "cc6fc2e817310a697896f8fe14ee135acae9b0a9f45d50ca2b3cb2559c73e2e5",
+  "url": "https://www.gutenberg.org/cache/epub/21355/pg21355.txt",
+  "sha256": "d7cda8edc5e3f0494061629ad470358859f927f4b672153e5d71eb9509696b37",
+  "words": 143525,
+  "dialogue_pairs": 267,
+  "split": "train"
+}

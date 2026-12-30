@@ -1,0 +1,15 @@
+{
+  "id": "15536",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 579, December 8, 1832",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15536.rdf",
+  "rights_sha256": "7e1554f820fdec3b5a21b457fc946188a9b6208a6917abbe54e342dd2e613cbe",
+  "url": "https://www.gutenberg.org/cache/epub/15536/pg15536.txt",
+  "sha256": "a253226db307903c36c4742f9e532add80863f1828197bda2e2396fa6434ab5f",
+  "words": 14077,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

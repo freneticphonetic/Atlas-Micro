@@ -1,0 +1,15 @@
+{
+  "id": "32914",
+  "title": "Tales of South Africa",
+  "authors": "Bryden, H. A. (Henry Anderson), 1854-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32914.rdf",
+  "rights_sha256": "9f9bce4b8501eda20d1d88f922c474a5adeb3da9c148d0f549498909235a3f59",
+  "url": "https://www.gutenberg.org/cache/epub/32914/pg32914.txt",
+  "sha256": "e6802d1ee9ea8d6cd8110cd943c8331697dfaea6ac1130ac933b5d7c090bd540",
+  "words": 57680,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

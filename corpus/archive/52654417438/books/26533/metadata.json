@@ -1,0 +1,15 @@
+{
+  "id": "26533",
+  "title": "Rainbow Hill",
+  "authors": "Lawrence, Josephine, 1897?-1978; Gooch, Thelma, 1895-1973 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26533.rdf",
+  "rights_sha256": "0ebd6e005f7255fe9c5b3e8e5103b2d000db46c33b267f06a14a5e59b123521e",
+  "url": "https://www.gutenberg.org/cache/epub/26533/pg26533.txt",
+  "sha256": "558a86df8e10804a400bf8b0edff9d9bc2dc1acbb774c911a767705819e8a18b",
+  "words": 58338,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

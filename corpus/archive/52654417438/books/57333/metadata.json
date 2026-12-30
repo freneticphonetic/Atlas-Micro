@@ -1,0 +1,15 @@
+{
+  "id": "57333",
+  "title": "Project Gutenberg Compilation of Short Stories by Chekhov",
+  "authors": "Chekhov, Anton Pavlovich, 1860-1904; Widger, David, 1932-2021 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57333.rdf",
+  "rights_sha256": "c20b80c6e55d77283d82db480591d3f4c46ba6ae3163dac058ff28f550ed0896",
+  "url": "https://www.gutenberg.org/cache/epub/57333/pg57333.txt",
+  "sha256": "8d2190db558be703e8e23623087932679c48700d77b54780615244af4c4eac1f",
+  "words": 957687,
+  "dialogue_pairs": 984,
+  "split": "train"
+}

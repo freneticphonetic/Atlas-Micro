@@ -1,0 +1,15 @@
+{
+  "id": "824",
+  "title": "Speeches: Literary and Social",
+  "authors": "Dickens, Charles, 1812-1870",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/824.rdf",
+  "rights_sha256": "23d359595f4c86da376c444ad1f255954c2e24ed6f75c557e37cf8eeb14f92a0",
+  "url": "https://www.gutenberg.org/cache/epub/824/pg824.txt",
+  "sha256": "ae6a966a571f8704350b8fc6b67fef529bf8dfe9abfab31867b9b387b2021d65",
+  "words": 98420,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "11671",
+  "title": "The Rudder Grangers Abroad and Other Stories",
+  "authors": "Stockton, Frank R., 1834-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11671.rdf",
+  "rights_sha256": "a50f2f16a928ab4c883d4ba8c947ed42cc73640a486948d4a731aee47280cac6",
+  "url": "https://www.gutenberg.org/cache/epub/11671/pg11671.txt",
+  "sha256": "a1ad30033e4ddfb9163c760d5026a7726d6720f4e6120d0661b7d99910be7ba1",
+  "words": 53818,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

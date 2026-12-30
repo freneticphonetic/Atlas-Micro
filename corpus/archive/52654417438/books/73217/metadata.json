@@ -1,0 +1,15 @@
+{
+  "id": "73217",
+  "title": "Mission",
+  "authors": "Mason, John Hollis",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73217.rdf",
+  "rights_sha256": "a77096173b19fd6260c86d2d77bf66818d18011cc119234d9bd424e5a4e52a89",
+  "url": "https://www.gutenberg.org/cache/epub/73217/pg73217.txt",
+  "sha256": "a4ea0dee14659cb7f78df6672f204c012d0896aa93b5d93e10bb863ef6fb6294",
+  "words": 1623,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

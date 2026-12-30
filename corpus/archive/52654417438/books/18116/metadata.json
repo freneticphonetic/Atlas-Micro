@@ -1,0 +1,15 @@
+{
+  "id": "18116",
+  "title": "The Freebooters of the Wilderness",
+  "authors": "Laut, Agnes C., 1871-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18116.rdf",
+  "rights_sha256": "2fbc9c7ee70111c8305fdddf3a587b411f80a86e484d66aa13c151fc41da130f",
+  "url": "https://www.gutenberg.org/cache/epub/18116/pg18116.txt",
+  "sha256": "50d9066310c8fa2c79bd90e8424193f269dac99de5f23c4a913f7eebe2c20951",
+  "words": 103530,
+  "dialogue_pairs": 94,
+  "split": "validation"
+}

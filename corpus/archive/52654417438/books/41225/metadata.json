@@ -1,0 +1,15 @@
+{
+  "id": "41225",
+  "title": "The Bashful Lover (Novels of Paul de Kock Volume XIX)",
+  "authors": "Kock, Paul de, 1793-1871",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41225.rdf",
+  "rights_sha256": "fb7fd6099876c30c41b8d2f90eaf96a5dcd2d007f66f65d42b1ff0c3f52e6bdf",
+  "url": "https://www.gutenberg.org/cache/epub/41225/pg41225.txt",
+  "sha256": "6857b0286167fcd24cc56b452e1ec13e7492ad38d5a7df19fec1f591f9ba721d",
+  "words": 113739,
+  "dialogue_pairs": 191,
+  "split": "validation"
+}

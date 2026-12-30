@@ -1,0 +1,15 @@
+{
+  "id": "60601",
+  "title": "The Flame",
+  "authors": "D'Annunzio, Gabriele, 1863-1938; Ranous, Dora Knowlton, 1859-1916 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60601.rdf",
+  "rights_sha256": "b4aeb312db62115170ef197f1a1f887c9e054e2d513b91f11022754a56fcd701",
+  "url": "https://www.gutenberg.org/cache/epub/60601/pg60601.txt",
+  "sha256": "a8d06f86d41205d306b4eeb750766f4afbfe7e86ab78643b885b26648ccd985a",
+  "words": 87172,
+  "dialogue_pairs": 106,
+  "split": "train"
+}

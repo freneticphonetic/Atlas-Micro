@@ -1,0 +1,15 @@
+{
+  "id": "73986",
+  "title": "The Cornhill Magazine (Vol. XLI, No. 241 new series, July 1916)",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73986.rdf",
+  "rights_sha256": "99671aad1c8a4272bc18281379d93bd03fa8cbe5fb6752b1f9c61d7157cc06f3",
+  "url": "https://www.gutenberg.org/cache/epub/73986/pg73986.txt",
+  "sha256": "87d013ba68d42212dd6aa71f18096ce8734f9a246138e87732c87c768e55ae27",
+  "words": 54078,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

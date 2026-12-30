@@ -1,0 +1,15 @@
+{
+  "id": "24078",
+  "title": "Bonaventure: A Prose Pastoral of Acadian Louisiana",
+  "authors": "Cable, George Washington, 1844-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24078.rdf",
+  "rights_sha256": "55e67e403dd07a08720e634f1c1542bc0a53298374719ff7400f336c651ab59e",
+  "url": "https://www.gutenberg.org/cache/epub/24078/pg24078.txt",
+  "sha256": "702f1971d41fd7c47362f2b7b5e46794753484dea0f3ec2374e34f5b1d3aa020",
+  "words": 80181,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

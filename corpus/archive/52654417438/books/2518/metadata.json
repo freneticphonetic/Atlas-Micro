@@ -1,0 +1,15 @@
+{
+  "id": "2518",
+  "title": "The Hungry Stones, and Other Stories",
+  "authors": "Tagore, Rabindranath, 1861-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2518.rdf",
+  "rights_sha256": "812065509e4f65395fe6c213f628d1a88b5fa0cfbffff504ac3f2e20fa8adec4",
+  "url": "https://www.gutenberg.org/cache/epub/2518/pg2518.txt",
+  "sha256": "b998f1c836608d9c524da499f05b0e699103f8a9d28cceb3c57b0c4211340b10",
+  "words": 48358,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

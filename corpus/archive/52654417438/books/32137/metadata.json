@@ -1,0 +1,15 @@
+{
+  "id": "32137",
+  "title": "The Men of the Moss-Hags\r\nBeing a history of adventure taken from the papers of William Gordon of Earlstoun in Galloway",
+  "authors": "Crockett, S. R. (Samuel Rutherford), 1860-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32137.rdf",
+  "rights_sha256": "92644cd01c56168f81ca34eba5e5df5715482028f3612201f5eb57c9f826c624",
+  "url": "https://www.gutenberg.org/cache/epub/32137/pg32137.txt",
+  "sha256": "3e633b62bd1dcbda9b12e7fedc47c4d46acb7807a1e75b4039bacbbd4f225f77",
+  "words": 112981,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "15779",
+  "title": "Joanna Godden",
+  "authors": "Kaye-Smith, Sheila, 1887-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15779.rdf",
+  "rights_sha256": "dc8f5b08d08102b364e127a183ee5237d3ea4a2f667d5edf115aca0633cd793a",
+  "url": "https://www.gutenberg.org/cache/epub/15779/pg15779.txt",
+  "sha256": "5927f171149d08399a34c8f20c602c329eced6385c9c36aae95a691c6f434e3f",
+  "words": 113529,
+  "dialogue_pairs": 304,
+  "split": "train"
+}

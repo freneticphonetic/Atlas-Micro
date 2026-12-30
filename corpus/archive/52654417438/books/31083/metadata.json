@@ -1,0 +1,15 @@
+{
+  "id": "31083",
+  "title": "The Recipe for Diamonds",
+  "authors": "Hyne, C. J. Cutcliffe, 1866-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31083.rdf",
+  "rights_sha256": "13c7812d8fff78715b71fc24e5b98debb7e44c1a42d78ec5a16da925107f6566",
+  "url": "https://www.gutenberg.org/cache/epub/31083/pg31083.txt",
+  "sha256": "fb5d1e0964d1a42d626edbe770201bee2e03ea9d6727c5068d616f25670062c4",
+  "words": 56684,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

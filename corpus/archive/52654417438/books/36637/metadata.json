@@ -1,0 +1,15 @@
+{
+  "id": "36637",
+  "title": "A Key to Lord Tennyson's 'In Memoriam'",
+  "authors": "Gatty, Alfred, 1813-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36637.rdf",
+  "rights_sha256": "2d4ef865d7320ef870fc91b8fb27b7f2893552a741a3918471c91a7f3f59a818",
+  "url": "https://www.gutenberg.org/cache/epub/36637/pg36637.txt",
+  "sha256": "aa1252565dc0dc5a46bdd1aeb1ee5454eb278528798d69c1d576885be15bc2e6",
+  "words": 24906,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

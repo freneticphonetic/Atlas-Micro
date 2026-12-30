@@ -1,0 +1,15 @@
+{
+  "id": "65655",
+  "title": "Billy Whiskers at the Circus",
+  "authors": "Montgomery, Frances Trego, 1858-1925; DeBebian, Arthur, 1887-1967 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65655.rdf",
+  "rights_sha256": "139ba6b6086aa9bb64c46b1157da0f26724e84ca066bab3b95d3db0f6a6b5fe7",
+  "url": "https://www.gutenberg.org/cache/epub/65655/pg65655.txt",
+  "sha256": "921de62e2f51a8daba4843580b5c105f1c87072bee460c1d9b7d4cf079f64ac0",
+  "words": 28055,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

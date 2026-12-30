@@ -1,0 +1,15 @@
+{
+  "id": "68790",
+  "title": "A haunted life",
+  "authors": "Grant, James, 1822-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68790.rdf",
+  "rights_sha256": "df45e9239a1dae02f4967e015acf497c49da751a1400e10478993b4734748850",
+  "url": "https://www.gutenberg.org/cache/epub/68790/pg68790.txt",
+  "sha256": "9693f5235302978fe46c54ac6a54323474ad72572c3568789d62a1f3a5ceafee",
+  "words": 51112,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

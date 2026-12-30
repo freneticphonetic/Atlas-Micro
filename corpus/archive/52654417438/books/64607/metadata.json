@@ -1,0 +1,15 @@
+{
+  "id": "64607",
+  "title": "Seeking his fortune, and other dialogues",
+  "authors": "Alger, Horatio, Jr., 1832-1899; Cheney, O. Augusta (Olive Augusta), 1833-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64607.rdf",
+  "rights_sha256": "f0e1a627f9768957a001caaf571e5369f1b76bae5a085bf7c7eff194824e3d8a",
+  "url": "https://www.gutenberg.org/cache/epub/64607/pg64607.txt",
+  "sha256": "677983f362026f1f80b245061038856012180aa8fdbdc643da5a3fcbab985349",
+  "words": 54223,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

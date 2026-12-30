@@ -1,0 +1,15 @@
+{
+  "id": "33513",
+  "title": "The Frightened Planet",
+  "authors": "Austen, Sidney",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33513.rdf",
+  "rights_sha256": "a96950ca44386e2a8a9ff68bb6992cb041739d11225ac782aa110c7f82557f4e",
+  "url": "https://www.gutenberg.org/cache/epub/33513/pg33513.txt",
+  "sha256": "a04b19dba2b798f0ed2fdafc770f30655295e19575feaf0e99bcc9b20005f0f4",
+  "words": 5493,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

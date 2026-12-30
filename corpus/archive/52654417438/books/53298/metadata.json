@@ -1,0 +1,15 @@
+{
+  "id": "53298",
+  "title": "Taking the Census: A Farce",
+  "authors": "Guptill, Elizabeth F. (Elizabeth Frances), 1870-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53298.rdf",
+  "rights_sha256": "5cabf08b35a9765c85db60cfcc4ff63582a67d17d484289b4f478395f3900b93",
+  "url": "https://www.gutenberg.org/cache/epub/53298/pg53298.txt",
+  "sha256": "1d7d7eaa4aefe181b21531874e1c09ae24ab1023b813a61af4ed5aae3ed497b8",
+  "words": 5176,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

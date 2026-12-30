@@ -1,0 +1,15 @@
+{
+  "id": "22307",
+  "title": "The Grammar School Boys of Gridley; or, Dick & Co. Start Things Moving",
+  "authors": "Hancock, H. Irving (Harrie Irving), 1868-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22307.rdf",
+  "rights_sha256": "6da655f9a980918f973f9a0583512433f1a54116f017211458a7ac448e14ae59",
+  "url": "https://www.gutenberg.org/cache/epub/22307/pg22307.txt",
+  "sha256": "ae82d37f2d4ee02d0f6b13384b1748645252a0ceb6747a56530a160c03da3b23",
+  "words": 49773,
+  "dialogue_pairs": 306,
+  "split": "train"
+}

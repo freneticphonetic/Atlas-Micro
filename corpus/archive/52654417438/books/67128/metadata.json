@@ -1,0 +1,15 @@
+{
+  "id": "67128",
+  "title": "Black Hawk's Warpath",
+  "authors": "Risteen, Herbert L., 1899-1984; Schaare, C. R. (Christian Richard), 1893-1980 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67128.rdf",
+  "rights_sha256": "69a2d5f92dd2d8063080d378e11206b43096611296f9a3f6c7403276fba15b8c",
+  "url": "https://www.gutenberg.org/cache/epub/67128/pg67128.txt",
+  "sha256": "c0c8a63906d5c3488948c921ec425120f18f2fd91afe079488bf010684bcb759",
+  "words": 44304,
+  "dialogue_pairs": 177,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "33471",
+  "title": "Stories and Ballads of the Far Past\r\nTranslated from the Norse (Icelandic and Faroese) with Introductions and Notes",
+  "authors": "Chadwick, Nora K. (Nora Kershaw), 1891-1972",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33471.rdf",
+  "rights_sha256": "6381a724bb7bd7038aa262dc6eae0917549539123e217641dab64ec49db3ac9c",
+  "url": "https://www.gutenberg.org/cache/epub/33471/pg33471.txt",
+  "sha256": "7c8dec9894cfebe846377db09aff9012a791a5578335339a3961eb2f75fdd165",
+  "words": 67331,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

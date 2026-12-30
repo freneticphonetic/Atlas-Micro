@@ -1,0 +1,15 @@
+{
+  "id": "36079",
+  "title": "Love and hatred",
+  "authors": "Lowndes, Marie Belloc, 1868-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36079.rdf",
+  "rights_sha256": "8937ceb6c70cb5246a2bec129cbe8e16767c533d862e903ed9f64aa0209ae9c5",
+  "url": "https://www.gutenberg.org/cache/epub/36079/pg36079.txt",
+  "sha256": "6ed43d4348d2c28cfc679faa2caa8892ae61c7fa324f9c989fa0522b5248a42f",
+  "words": 92733,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

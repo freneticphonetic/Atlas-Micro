@@ -1,0 +1,15 @@
+{
+  "id": "26144",
+  "title": "The Unicorn from the Stars and Other Plays",
+  "authors": "Yeats, W. B. (William Butler), 1865-1939; Gregory, Lady, 1852-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26144.rdf",
+  "rights_sha256": "b80f27bc63b1690ac93db7a56bbc547e560b7c64eb9b45da55fcacfd03af31de",
+  "url": "https://www.gutenberg.org/cache/epub/26144/pg26144.txt",
+  "sha256": "f03f60d98a9faae588b8ac8ab0a0597ee01966c7bf139effd630ebffee9897b7",
+  "words": 25703,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

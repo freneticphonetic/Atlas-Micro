@@ -1,0 +1,15 @@
+{
+  "id": "5895",
+  "title": "The Honor of the Big Snows",
+  "authors": "Curwood, James Oliver, 1878-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5895.rdf",
+  "rights_sha256": "c51ac88a8431cc6caf012994f7a97d3cb0e322f2f264519526cce5f6ac88cf1e",
+  "url": "https://www.gutenberg.org/cache/epub/5895/pg5895.txt",
+  "sha256": "4ce05a3487300ec0012dd3fb0fed9e5b481e727c325938a44c75a241f59dee63",
+  "words": 58384,
+  "dialogue_pairs": 39,
+  "split": "train"
+}

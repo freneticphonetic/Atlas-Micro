@@ -1,0 +1,15 @@
+{
+  "id": "37244",
+  "title": "Kitty's Conquest",
+  "authors": "King, Charles, 1844-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37244.rdf",
+  "rights_sha256": "6d130185c33f813ec018edc358c512fec29c892d23185ce56467750e1f447d0f",
+  "url": "https://www.gutenberg.org/cache/epub/37244/pg37244.txt",
+  "sha256": "d0f8a2c49dc32afab6a3d8283c4c8282e79f4749fc9d3630717351f76824770a",
+  "words": 69718,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "66821",
+  "title": "The Dead-Line",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66821.rdf",
+  "rights_sha256": "f1aa5b33f2f2f9a40837e516806fdc4d4f223574705c4ba2925e33018633582d",
+  "url": "https://www.gutenberg.org/cache/epub/66821/pg66821.txt",
+  "sha256": "5bff740d6899f179bbd05bc48424a3b6d70d1ef3c23af2147d912a8cf5c06a86",
+  "words": 53096,
+  "dialogue_pairs": 277,
+  "split": "train"
+}

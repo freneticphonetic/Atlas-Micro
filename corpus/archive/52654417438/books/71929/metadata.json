@@ -1,0 +1,15 @@
+{
+  "id": "71929",
+  "title": "The black Flemings",
+  "authors": "Norris, Kathleen Thompson, 1880-1966",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71929.rdf",
+  "rights_sha256": "ebfa0ff999fb08ad0cc6388dccdea32903af6f7d711e0ffad82c7a2233e2daa3",
+  "url": "https://www.gutenberg.org/cache/epub/71929/pg71929.txt",
+  "sha256": "15e62cdbb05c96f3dabb804f65cd089841d6a6e05ca5b2e099f02bae42168047",
+  "words": 92771,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

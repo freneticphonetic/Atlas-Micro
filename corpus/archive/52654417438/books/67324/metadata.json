@@ -1,0 +1,15 @@
+{
+  "id": "67324",
+  "title": "Placebo",
+  "authors": "Mason, David, 1924-1974",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67324.rdf",
+  "rights_sha256": "8ae472393f57ae027bb97951fb566bd78b21d5024d17e24cd385f45b5801725a",
+  "url": "https://www.gutenberg.org/cache/epub/67324/pg67324.txt",
+  "sha256": "d14666091fea0409704b1b07b311243e16aef9d9e4c1546305965bbf01ce89ee",
+  "words": 1577,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

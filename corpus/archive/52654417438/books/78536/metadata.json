@@ -1,0 +1,15 @@
+{
+  "id": "78536",
+  "title": "The adventures of Andolocia, with the purse and cap of his father Fortunatus",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78536.rdf",
+  "rights_sha256": "c6b0954a9f9e9292bd87406933f24c50df92bde75d40c971f434eb07e064ecb9",
+  "url": "https://www.gutenberg.org/cache/epub/78536/pg78536.txt",
+  "sha256": "4d71c70e1ac7a4fb603a8c5d2a03daa2ee00563da955ba831b375b43975ae4a7",
+  "words": 2654,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "47030",
+  "title": "Kophetua the Thirteenth",
+  "authors": "Corbett, Julian Stafford, 1854-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47030.rdf",
+  "rights_sha256": "15084f94c951081b9ccc205c08f1e11a4e5c97769c18a6a511c5007a85fbf416",
+  "url": "https://www.gutenberg.org/cache/epub/47030/pg47030.txt",
+  "sha256": "e1d7e568cf6d06d9c6886d3b38998a825500c79569eb9a8268fee8e9b2a4e601",
+  "words": 76293,
+  "dialogue_pairs": 79,
+  "split": "train"
+}

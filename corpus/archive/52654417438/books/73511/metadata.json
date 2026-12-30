@@ -1,0 +1,15 @@
+{
+  "id": "73511",
+  "title": "The Hartley brothers",
+  "authors": "A. L. O. E., 1821-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73511.rdf",
+  "rights_sha256": "14fc2b8399957f8fb8d15338283a9b7f4b44bd893f52455221107e6f5298435d",
+  "url": "https://www.gutenberg.org/cache/epub/73511/pg73511.txt",
+  "sha256": "771a0e56fd4a5469900cf35cd082e8e582dfdf1f369c31209aee78662c9b7cb8",
+  "words": 47056,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

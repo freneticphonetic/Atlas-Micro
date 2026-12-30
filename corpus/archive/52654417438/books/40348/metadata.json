@@ -1,0 +1,15 @@
+{
+  "id": "40348",
+  "title": "The Crime and the Criminal",
+  "authors": "Marsh, Richard, 1857-1915; Piffard, Harold, 1867-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40348.rdf",
+  "rights_sha256": "b7e7aa39a44797191cdc783be25b791defc989e13646288fead7c68cc12d6b1c",
+  "url": "https://www.gutenberg.org/cache/epub/40348/pg40348.txt",
+  "sha256": "422179bf1addba29ec30794cf36734cc605a80008321eda215cb1d19fa87b1c7",
+  "words": 106410,
+  "dialogue_pairs": 430,
+  "split": "train"
+}

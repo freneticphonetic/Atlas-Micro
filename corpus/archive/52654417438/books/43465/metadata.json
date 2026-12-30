@@ -1,0 +1,15 @@
+{
+  "id": "43465",
+  "title": "The Kangaroo Hunters; Or, Adventures in the Bush",
+  "authors": "Bowman, Anne, active 19th century",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43465.rdf",
+  "rights_sha256": "dced2d00da273a8c0110a6fae7c4971c63b0e4f81f904b7f744b475076c002af",
+  "url": "https://www.gutenberg.org/cache/epub/43465/pg43465.txt",
+  "sha256": "a069ea1259a5655911b768aa97485a44dd337a4725abfd46a5f13bcc16918feb",
+  "words": 130995,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

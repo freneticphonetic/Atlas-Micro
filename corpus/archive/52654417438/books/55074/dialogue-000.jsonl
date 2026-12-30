@@ -1,0 +1,7 @@
+{"prompt": "What's your name?", "response": "Tom Falonna.", "book": "55074", "split": "train", "quality": "heuristic"}
+{"prompt": "Tom Falonna.", "response": "Where do you live?", "book": "55074", "split": "train", "quality": "heuristic"}
+{"prompt": "There's somebody with him.", "response": "Yes, it's Uncle Ben.", "book": "55074", "split": "train", "quality": "heuristic"}
+{"prompt": "That's the 'Sally D.'!", "response": "Cap'en Doak is comin' here after me, just as I was afraid he would!", "book": "55074", "split": "train", "quality": "heuristic"}
+{"prompt": "Cap'en Doak is comin' here after me, just as I was afraid he would!", "response": "How do you know that is his schooner?", "book": "55074", "split": "train", "quality": "heuristic"}
+{"prompt": "Ever since I can remember.", "response": "Did you like it out there?", "book": "55074", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you like it out there?", "response": "It wasn't very nice,", "book": "55074", "split": "train", "quality": "heuristic"}

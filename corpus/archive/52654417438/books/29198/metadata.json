@@ -1,0 +1,15 @@
+{
+  "id": "29198",
+  "title": "Astounding Stories of Super-Science July 1930",
+  "authors": "Various; Bates, Harry, 1900-1981 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29198.rdf",
+  "rights_sha256": "a9db802366b3635a8803be5545d8fab1a08ec1bebdcccf880623f30efbd2077a",
+  "url": "https://www.gutenberg.org/cache/epub/29198/pg29198.txt",
+  "sha256": "03938b8f8271468f12701f9b911cf88ba45f1394257d46caea46e5147c34624b",
+  "words": 81224,
+  "dialogue_pairs": 35,
+  "split": "train"
+}

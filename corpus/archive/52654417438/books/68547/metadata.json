@@ -1,0 +1,15 @@
+{
+  "id": "68547",
+  "title": "He",
+  "authors": "Lovecraft, H. P. (Howard Phillips), 1890-1937; Olinick, G. O. (George Ochterlony), 1888-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68547.rdf",
+  "rights_sha256": "422313fd59cffbba19dcb3fea2f4fa95782a77dc1267da5070f7a37b9edd1e83",
+  "url": "https://www.gutenberg.org/cache/epub/68547/pg68547.txt",
+  "sha256": "66f58a597fbe23269fcc753e8c8a313215e66bdde5634dabd7c818a69821546a",
+  "words": 4289,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

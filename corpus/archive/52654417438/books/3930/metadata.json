@@ -1,0 +1,15 @@
+{
+  "id": "3930",
+  "title": "Prince Zilah \u2014 Complete",
+  "authors": "Claretie, Jules, 1840-1913",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3930.rdf",
+  "rights_sha256": "58161c8645447e85d607832229e582c7c3af2757abf0d317294fd3d1e7d40bcd",
+  "url": "https://www.gutenberg.org/cache/epub/3930/pg3930.txt",
+  "sha256": "7988bb487639f8b42905d6f04fb5f912c7ce5831d35143f88bafdb9020217d98",
+  "words": 77593,
+  "dialogue_pairs": 105,
+  "split": "train"
+}

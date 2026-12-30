@@ -1,0 +1,15 @@
+{
+  "id": "29760",
+  "title": "The Dominant Strain",
+  "authors": "Ray, Anna Chapin, 1865-1945; Edwards, H. C. (Harry C.), 1868-1922 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29760.rdf",
+  "rights_sha256": "cb2326e329e0191f487ab5a6592e517fa402e2a89723162a6536b68efeb23d38",
+  "url": "https://www.gutenberg.org/cache/epub/29760/pg29760.txt",
+  "sha256": "86ad5d9d2aa76afce6f7f10527db4313745e2670efae75ae36dc351b1ca0e8e2",
+  "words": 70635,
+  "dialogue_pairs": 211,
+  "split": "train"
+}

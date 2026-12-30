@@ -1,0 +1,15 @@
+{
+  "id": "72375",
+  "title": "The historical novel",
+  "authors": "Butterfield, Herbert, 1900-1979",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72375.rdf",
+  "rights_sha256": "91eedc7bd17c6689691b0196ca786e24c061b8a2ad668650ecb4e87ceb637090",
+  "url": "https://www.gutenberg.org/cache/epub/72375/pg72375.txt",
+  "sha256": "31d86a1705c8904c770f466e886d4cdbfa6714fdad25a42fc926543a0315a39b",
+  "words": 29246,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

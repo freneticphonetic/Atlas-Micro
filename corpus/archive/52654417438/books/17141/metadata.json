@@ -1,0 +1,15 @@
+{
+  "id": "17141",
+  "title": "Destiny",
+  "authors": "Buck, Charles Neville, 1879-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17141.rdf",
+  "rights_sha256": "a832da1a000e229c1981a65f0291f5be266fabf5082e8f84429d1135925b350f",
+  "url": "https://www.gutenberg.org/cache/epub/17141/pg17141.txt",
+  "sha256": "97769d36b7dcee2a9c718c2d6e1daf3d85cd6d1b21291f3dd475fa916141245a",
+  "words": 122082,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

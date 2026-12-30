@@ -1,0 +1,15 @@
+{
+  "id": "33984",
+  "title": "The Man from Jericho",
+  "authors": "Litsey, Edwin Carlile, 1874-1970",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33984.rdf",
+  "rights_sha256": "c5014becd37fdb75d4467a34f02f9b3dc14da71ffd3a48d023cab8bb8574a0a8",
+  "url": "https://www.gutenberg.org/cache/epub/33984/pg33984.txt",
+  "sha256": "6ce3ffb1b28c595de39ec7498d6e3b03c2940db0ecb9a49db954e1f07dd36540",
+  "words": 72870,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

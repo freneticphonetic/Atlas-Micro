@@ -1,0 +1,15 @@
+{
+  "id": "27508",
+  "title": "The King's Warrant: A Story of Old and New France",
+  "authors": "Engelbach, Alfred H.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27508.rdf",
+  "rights_sha256": "84a45f3d1d9ea864490765a2e094a97b46ad154b3dd0bccbb01a3288cae8c71c",
+  "url": "https://www.gutenberg.org/cache/epub/27508/pg27508.txt",
+  "sha256": "cee6e1e2825689c3eb58bc627e313cdd45431ca0a0abc19d759af38334387913",
+  "words": 64353,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

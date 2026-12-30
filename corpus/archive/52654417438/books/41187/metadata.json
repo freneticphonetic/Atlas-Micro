@@ -1,0 +1,15 @@
+{
+  "id": "41187",
+  "title": "This House to Let",
+  "authors": "Le Queux, William, 1864-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41187.rdf",
+  "rights_sha256": "c8dbf9b89765fbe9ac05981a97aab72abb08ab5374ff811e4148356d2689cfbd",
+  "url": "https://www.gutenberg.org/cache/epub/41187/pg41187.txt",
+  "sha256": "667a7f3e680dd7d3ed2444ece60c7bb7abbe41df9cd10c88badb39d28088b6ef",
+  "words": 74579,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

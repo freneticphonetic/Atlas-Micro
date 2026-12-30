@@ -1,0 +1,15 @@
+{
+  "id": "36174",
+  "title": "French Classics",
+  "authors": "Wilkinson, William Cleaver, 1833-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36174.rdf",
+  "rights_sha256": "d4f438cac55e971593baec79e96468f527e70e0f75073aac6a68d260d214bf7e",
+  "url": "https://www.gutenberg.org/cache/epub/36174/pg36174.txt",
+  "sha256": "e1a36383ebd8a6817e4c67436cdb8597fb0656a14db3ee6cbe36eefcbab760a5",
+  "words": 121192,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

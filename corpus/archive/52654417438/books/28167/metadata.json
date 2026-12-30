@@ -1,0 +1,15 @@
+{
+  "id": "28167",
+  "title": "A Modern Mercenary",
+  "authors": "Prichard, K. (Kate); Hesketh-Prichard, H. (Hesketh), 1876-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28167.rdf",
+  "rights_sha256": "c44bd8f434fe071dccdfc03e2aab4b6f9642e9da479aaba0ae86b807fac7a0f9",
+  "url": "https://www.gutenberg.org/cache/epub/28167/pg28167.txt",
+  "sha256": "30596178ea604235816954b4c34998ca24585900b719f949da500dfb0daba057",
+  "words": 68063,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

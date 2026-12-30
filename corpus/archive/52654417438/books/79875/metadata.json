@@ -1,0 +1,15 @@
+{
+  "id": "79875",
+  "title": "Riders of the wind",
+  "authors": "Thane, Elswyth, 1900-1984",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79875.rdf",
+  "rights_sha256": "7a658476bf64f67ad6367c90e4ee16b0313e17e4617c20822ec674db4e045901",
+  "url": "https://www.gutenberg.org/cache/epub/79875/pg79875.txt",
+  "sha256": "a0df74e861c56a8ca8601d44d8daea2946684b7a13cd977ac284f5f3e8358e79",
+  "words": 70631,
+  "dialogue_pairs": 307,
+  "split": "train"
+}

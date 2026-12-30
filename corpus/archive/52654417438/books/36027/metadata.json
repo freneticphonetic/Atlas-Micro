@@ -1,0 +1,15 @@
+{
+  "id": "36027",
+  "title": "Silent Struggles",
+  "authors": "Stephens, Ann S. (Ann Sophia), 1810-1886",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36027.rdf",
+  "rights_sha256": "3008028d6229fe799dd79ed93d0ddb20d4b298e9dfd8a302572ed64d5609cf83",
+  "url": "https://www.gutenberg.org/cache/epub/36027/pg36027.txt",
+  "sha256": "ceb7132d14b2079c3820754cbfd557d60dfcf969fa70c440480e5adc2ce73fbf",
+  "words": 125193,
+  "dialogue_pairs": 109,
+  "split": "train"
+}

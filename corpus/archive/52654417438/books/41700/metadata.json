@@ -1,0 +1,15 @@
+{
+  "id": "41700",
+  "title": "Hi Jolly!",
+  "authors": "Kjelgaard, Jim, 1910-1959; Rossi, Kendall [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41700.rdf",
+  "rights_sha256": "e7c649e817ec06125cb361b776e70797324b20dcb99ed9cc6910d3ece41e3841",
+  "url": "https://www.gutenberg.org/cache/epub/41700/pg41700.txt",
+  "sha256": "b72d1eac476e55e62fd605f0706237c54518abfa5a8279142da5673c0e4e4c49",
+  "words": 38646,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

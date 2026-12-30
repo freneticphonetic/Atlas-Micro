@@ -1,0 +1,15 @@
+{
+  "id": "1784",
+  "title": "King Henry V",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1784.rdf",
+  "rights_sha256": "d9a0d36358887ac2f00b1523a71d73801c40b66ccbd05f4cf07a118bb87c0f1f",
+  "url": "https://www.gutenberg.org/cache/epub/1784/pg1784.txt",
+  "sha256": "e6b29e734e820f3f73eaf84958e345c993829891bd8e82dd98607003903deff0",
+  "words": 29469,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

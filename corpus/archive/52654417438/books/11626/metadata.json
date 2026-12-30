@@ -1,0 +1,15 @@
+{
+  "id": "11626",
+  "title": "The Dawn of All",
+  "authors": "Benson, Robert Hugh, 1871-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11626.rdf",
+  "rights_sha256": "92a3334b39981c722d9bd5ca529e66d0eb60244110b2c6d13c7e2a92e25c9def",
+  "url": "https://www.gutenberg.org/cache/epub/11626/pg11626.txt",
+  "sha256": "4ec699457b66bf214f2fbaf433104e1feb27f7b7f9762f02a07e0cfe9aed7e64",
+  "words": 88841,
+  "dialogue_pairs": 139,
+  "split": "train"
+}

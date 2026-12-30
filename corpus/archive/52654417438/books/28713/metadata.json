@@ -1,0 +1,15 @@
+{
+  "id": "28713",
+  "title": "Beside Still Waters",
+  "authors": "Benson, Arthur Christopher, 1862-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28713.rdf",
+  "rights_sha256": "61adb76ecb558df644f877ace77bedbd81d62827d4aa79d8a8390df4066e7e1a",
+  "url": "https://www.gutenberg.org/cache/epub/28713/pg28713.txt",
+  "sha256": "516f54ee39da0f8df001e488527b21a0508bef051c9f2ae47c951a0974a8d1ed",
+  "words": 88345,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

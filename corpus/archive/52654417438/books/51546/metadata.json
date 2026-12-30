@@ -1,0 +1,15 @@
+{
+  "id": "51546",
+  "title": "Handyman",
+  "authors": "Banta, Frank",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51546.rdf",
+  "rights_sha256": "7030882e67da29a679fb5e69c787571060d7900d537ae0d386605c6586a42652",
+  "url": "https://www.gutenberg.org/cache/epub/51546/pg51546.txt",
+  "sha256": "e5fc87cad75098cb45db85f9c17dce85c6d2abdce6efc5a0c4e17650053170f9",
+  "words": 1069,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

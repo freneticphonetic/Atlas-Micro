@@ -1,0 +1,15 @@
+{
+  "id": "69700",
+  "title": "The case-book of Sherlock Holmes",
+  "authors": "Doyle, Arthur Conan, 1859-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69700.rdf",
+  "rights_sha256": "b360a9a85069fbf16c61586a80da8b1a3883223ccfec7df99e89af8e0ed278a3",
+  "url": "https://www.gutenberg.org/cache/epub/69700/pg69700.txt",
+  "sha256": "102ffb6874f57e1d8cdcc45696380e312d672a96c4b9e50f7ec41cf160570602",
+  "words": 82828,
+  "dialogue_pairs": 245,
+  "split": "train"
+}

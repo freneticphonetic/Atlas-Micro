@@ -1,0 +1,15 @@
+{
+  "id": "3952",
+  "title": "Cinq Mars \u2014 Volume 6",
+  "authors": "Vigny, Alfred de, 1797-1863",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3952.rdf",
+  "rights_sha256": "0cb87e8f247afad9814a99545e745e38b4ea1991dd803c3ce1910df2af7584e2",
+  "url": "https://www.gutenberg.org/cache/epub/3952/pg3952.txt",
+  "sha256": "bc1cbcfb16aeddfbb99d5f7965f613617970ad89929b22954c17c46c924ef547",
+  "words": 30853,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

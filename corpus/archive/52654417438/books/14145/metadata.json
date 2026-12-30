@@ -1,0 +1,15 @@
+{
+  "id": "14145",
+  "title": "If Winter Comes",
+  "authors": "Hutchinson, A. S. M. (Arthur Stuart-Menteth), 1880-1971",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14145.rdf",
+  "rights_sha256": "b6a6e8a225696bcb69cd6dde3d27fa7f90b15ca5afc41fc178ad5866bb99a4a4",
+  "url": "https://www.gutenberg.org/cache/epub/14145/pg14145.txt",
+  "sha256": "e0943eea6c44848f2a7ceaa1bde3e958a8ea59116c2871d72e3d04d237c08b71",
+  "words": 115818,
+  "dialogue_pairs": 74,
+  "split": "train"
+}

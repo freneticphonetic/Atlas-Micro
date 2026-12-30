@@ -1,0 +1,7 @@
+{"prompt": "What happened to you?", "response": "I was attacked,", "book": "64690", "split": "train", "quality": "heuristic"}
+{"prompt": "I was attacked,", "response": "By what?", "book": "64690", "split": "train", "quality": "heuristic"}
+{"prompt": "By what?", "response": "An aero.", "book": "64690", "split": "train", "quality": "heuristic"}
+{"prompt": "Was that what you saw yesterday?", "response": "Uh-huh,", "book": "64690", "split": "train", "quality": "heuristic"}
+{"prompt": "Why do you hate them so?", "response": "They're evil. They want to rule the world.", "book": "64690", "split": "train", "quality": "heuristic"}
+{"prompt": "Wait!", "response": "I'll give you peace,", "book": "64690", "split": "train", "quality": "heuristic"}
+{"prompt": "One bomb?", "response": "No more will be needed.", "book": "64690", "split": "train", "quality": "heuristic"}

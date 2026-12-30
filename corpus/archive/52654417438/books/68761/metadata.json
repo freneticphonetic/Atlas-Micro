@@ -1,0 +1,15 @@
+{
+  "id": "68761",
+  "title": "Hearts to mend: A fantasy in one act",
+  "authors": "Overstreet, H. A. (Harry Allen), 1875-1970",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68761.rdf",
+  "rights_sha256": "9c30d19bd50c4821436bc719fb8c115199224c408513123ac94a345ff29e6b0e",
+  "url": "https://www.gutenberg.org/cache/epub/68761/pg68761.txt",
+  "sha256": "8707f382e73dda8b367efd6a34e21c0eaa9dff6f9b1b46265314e864065d9947",
+  "words": 5285,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

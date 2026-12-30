@@ -1,0 +1,15 @@
+{
+  "id": "1796",
+  "title": "Antony and Cleopatra",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1796.rdf",
+  "rights_sha256": "02ec54dd241d197705c30d5b8333539179065d54bcf6e6d694f42bf314a79585",
+  "url": "https://www.gutenberg.org/cache/epub/1796/pg1796.txt",
+  "sha256": "249c7f2388fe1d915a5308df0261b96af3407b5bcff6de1e9b5af831d0d77875",
+  "words": 28187,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "75041",
+  "title": "His to fly",
+  "authors": "Watkins, Richard Howells",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75041.rdf",
+  "rights_sha256": "4b5d3a2c7e7ec5b48ee39a319c3db14234fd637862236dd272cc079847e0e01a",
+  "url": "https://www.gutenberg.org/cache/epub/75041/pg75041.txt",
+  "sha256": "426c65a487fe9014d05661138ea90aea9a80123caffd6fd98e649eb4e579b438",
+  "words": 5788,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

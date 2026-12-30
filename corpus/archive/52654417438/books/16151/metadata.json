@@ -1,0 +1,15 @@
+{
+  "id": "16151",
+  "title": "The Continental Monthly, Vol. 1, No. 6, June, 1862\r\nDevoted To Literature and National Policy",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16151.rdf",
+  "rights_sha256": "1c459e7bfec97be1ab93987be8b61083bed3e3eb315ac8acc88af1031559675b",
+  "url": "https://www.gutenberg.org/cache/epub/16151/pg16151.txt",
+  "sha256": "59ae10b74951f7028194985144aa12f7c0f8bf1870016bfe147236a5254e5a91",
+  "words": 82267,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

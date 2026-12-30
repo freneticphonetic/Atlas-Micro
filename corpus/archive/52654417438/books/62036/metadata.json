@@ -1,0 +1,15 @@
+{
+  "id": "62036",
+  "title": "The Unforgiving Offender",
+  "authors": "Scott, John Reed, 1869-1942; Underwood, Clarence F., 1871-1929 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62036.rdf",
+  "rights_sha256": "25e79988f8324454343f16d2c9ebe5898af3b7d4f4fb025497711f1fdd583d79",
+  "url": "https://www.gutenberg.org/cache/epub/62036/pg62036.txt",
+  "sha256": "46ca063319502444bb63930f3d222f056dc482a2243e2530fd79c880224cdcba",
+  "words": 84769,
+  "dialogue_pairs": 568,
+  "split": "train"
+}

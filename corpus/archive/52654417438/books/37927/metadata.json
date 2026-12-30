@@ -1,0 +1,15 @@
+{
+  "id": "37927",
+  "title": "The Boy Volunteers with the French Airmen",
+  "authors": "Ward, Kenneth",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37927.rdf",
+  "rights_sha256": "ba606dfaaebca2552c195eacd6b356b2b06ef48eef116f3ebae7fb5e77862c62",
+  "url": "https://www.gutenberg.org/cache/epub/37927/pg37927.txt",
+  "sha256": "9679aaaa45611680e8fd2e57078738167d77ada7d6b13ebdce3e4e586f742b32",
+  "words": 36108,
+  "dialogue_pairs": 131,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "13459",
+  "title": "The Waters of Edera",
+  "authors": "Ouida, 1839-1908",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13459.rdf",
+  "rights_sha256": "35e49f018da117b2d485ceea50e536ae44bbb30ba361122b1c67e3e07231acc4",
+  "url": "https://www.gutenberg.org/cache/epub/13459/pg13459.txt",
+  "sha256": "23f8c43b596a00c09275d227e80a960cda86a358b6b74d7fa638493c829cc4a4",
+  "words": 71982,
+  "dialogue_pairs": 122,
+  "split": "train"
+}

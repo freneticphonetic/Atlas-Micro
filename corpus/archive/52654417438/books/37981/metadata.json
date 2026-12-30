@@ -1,0 +1,15 @@
+{
+  "id": "37981",
+  "title": "May Flowers",
+  "authors": "Alcott, Louisa May, 1832-1888",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37981.rdf",
+  "rights_sha256": "6871db606f3c4a9fecc1efe3ffda11443291b2d69f6db98b45a9d03fed110cc8",
+  "url": "https://www.gutenberg.org/cache/epub/37981/pg37981.txt",
+  "sha256": "fa73aa0754eee836dc0fd754f521923c4e9a982ae609b9bcb27390b187ed3df8",
+  "words": 12647,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

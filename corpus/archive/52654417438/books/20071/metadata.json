@@ -1,0 +1,15 @@
+{
+  "id": "20071",
+  "title": "Sue, A Little Heroine",
+  "authors": "Meade, L. T., 1854-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20071.rdf",
+  "rights_sha256": "5365ff9bb74ffd50110d3955708c3677ad1c4250e81df0486c9be668afd7bb35",
+  "url": "https://www.gutenberg.org/cache/epub/20071/pg20071.txt",
+  "sha256": "bd96e0d8713464d72d71644f48871e900db0feecd60166be53ddaabf7e235e43",
+  "words": 73437,
+  "dialogue_pairs": 224,
+  "split": "train"
+}

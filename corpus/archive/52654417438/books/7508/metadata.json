@@ -1,0 +1,15 @@
+{
+  "id": "7508",
+  "title": "A Mummer's Wife",
+  "authors": "Moore, George, 1852-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7508.rdf",
+  "rights_sha256": "668ecac27b6d6f40a669e3aa5af00323d1957845b7e0166202b56580214556e6",
+  "url": "https://www.gutenberg.org/cache/epub/7508/pg7508.txt",
+  "sha256": "744edfb5a24f564bb19509899e9fe0095740dc2658cd6780b2c1568353ee6fa9",
+  "words": 142242,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

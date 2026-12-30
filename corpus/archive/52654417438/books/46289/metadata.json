@@ -1,0 +1,15 @@
+{
+  "id": "46289",
+  "title": "Jack the Young Canoeman: An Eastern Boy's Voyage in a Chinook Canoe",
+  "authors": "Grinnell, George Bird, 1849-1938; Deming, Edwin Willard, 1860-1942 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46289.rdf",
+  "rights_sha256": "e22d0d618c1c5a228d685b74a818ef6790fa79bb947287ed3af32aac57649c81",
+  "url": "https://www.gutenberg.org/cache/epub/46289/pg46289.txt",
+  "sha256": "a675d82db59b6bdc7d6ec612dc4e7e20452ca1696000303021ab266c3d29a98d",
+  "words": 92423,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

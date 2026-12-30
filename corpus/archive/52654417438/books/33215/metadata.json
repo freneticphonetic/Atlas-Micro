@@ -1,0 +1,15 @@
+{
+  "id": "33215",
+  "title": "The White Plumes of Navarre: A Romance of the Wars of Religion",
+  "authors": "Crockett, S. R. (Samuel Rutherford), 1860-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33215.rdf",
+  "rights_sha256": "abc43ac5b693c6167a9e1a80084024952d5e080d349e6ac3bca151ac724f22fd",
+  "url": "https://www.gutenberg.org/cache/epub/33215/pg33215.txt",
+  "sha256": "80fb70bea77024dbad7c18a5c82edcfe94cd88576ae9819c9a7eeaf95d98c53b",
+  "words": 94538,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

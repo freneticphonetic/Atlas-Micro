@@ -1,0 +1,15 @@
+{
+  "id": "57370",
+  "title": "The Mysteries of Heron Dyke: A Novel of Incident. Volume 2 (of 3)",
+  "authors": "Speight, T. W. (Thomas Wilkinson), 1830-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57370.rdf",
+  "rights_sha256": "65f70ffd1c58ce560af1edff680902c924b9101628bddbc7344f9632c47dc6ea",
+  "url": "https://www.gutenberg.org/cache/epub/57370/pg57370.txt",
+  "sha256": "5b4562a61c223e574ddb012e0e43dd661a876bc4bf4f9b722a13bd605fde8424",
+  "words": 49977,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

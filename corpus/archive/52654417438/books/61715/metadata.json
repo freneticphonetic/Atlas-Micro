@@ -1,0 +1,15 @@
+{
+  "id": "61715",
+  "title": "Captain John Crane, 1800-1815",
+  "authors": "Knox, Thomas Wallace, 1835-1896; Boutwood, Charles Edward, 1860-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61715.rdf",
+  "rights_sha256": "ef43f1f305326b7a650b0a930e45b33ac2c9e8eb62408b08f3ad41a00d8df11d",
+  "url": "https://www.gutenberg.org/cache/epub/61715/pg61715.txt",
+  "sha256": "23d2170bc4fa64a1068c5196a16bcb5e2ab4a6ec73104cbfcb508c438fb1c01c",
+  "words": 70397,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "41624",
+  "title": "Futuria Fantasia, Fall 1939",
+  "authors": "Bradbury, Ray, 1920-2012",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41624.rdf",
+  "rights_sha256": "3fb53bae2341976f0c3595290e9db9d0f51ecaf639f0302b90470665847cc5a0",
+  "url": "https://www.gutenberg.org/cache/epub/41624/pg41624.txt",
+  "sha256": "c294f9b778efe4b10975ada7bf1ba4b0bb58ddbf06cda42d3097e150f071a490",
+  "words": 9359,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

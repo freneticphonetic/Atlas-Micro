@@ -1,0 +1,15 @@
+{
+  "id": "61514",
+  "title": "Captain Sparkle, Pirate; Or, A Hard Man to Catch",
+  "authors": "Carter, Nicholas (House name)",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61514.rdf",
+  "rights_sha256": "45e15ad9b7c954d57db80aa405adbefabcb1379b1ce64faed8a7bab03468394c",
+  "url": "https://www.gutenberg.org/cache/epub/61514/pg61514.txt",
+  "sha256": "2278b93a4cae7b6e93c5dda00b4102a6826367ec13498eb0389e8770aa25dd13",
+  "words": 55193,
+  "dialogue_pairs": 220,
+  "split": "train"
+}

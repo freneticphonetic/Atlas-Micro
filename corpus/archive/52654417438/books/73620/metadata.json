@@ -1,0 +1,15 @@
+{
+  "id": "73620",
+  "title": "The island",
+  "authors": "Whiteing, Richard, 1840-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73620.rdf",
+  "rights_sha256": "590021fb47e1d3ec4035d51baba451dd17ea110901c5d1c58330548e69339d7e",
+  "url": "https://www.gutenberg.org/cache/epub/73620/pg73620.txt",
+  "sha256": "1d49cbbd0060a8441c177bebdc2471f4e05f34cb3b8e220607cd7d776776dc32",
+  "words": 54618,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

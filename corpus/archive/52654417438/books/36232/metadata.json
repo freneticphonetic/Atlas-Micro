@@ -1,0 +1,15 @@
+{
+  "id": "36232",
+  "title": "The Shooting of Dan McGrew, A Novel. Based on the Famous Poem of Robert Service",
+  "authors": "Dana, Marvin, 1867-1926; Service, Robert W. (Robert William), 1874-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36232.rdf",
+  "rights_sha256": "5e62aa9e20e2776b20470e4ecf6a12ca191de9b7dfd7f55e59ad6c22a5a628dc",
+  "url": "https://www.gutenberg.org/cache/epub/36232/pg36232.txt",
+  "sha256": "8cefaa14a05a65958b3d3455e4c29628f7dd02188d64b229836a7815093f3a30",
+  "words": 53338,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

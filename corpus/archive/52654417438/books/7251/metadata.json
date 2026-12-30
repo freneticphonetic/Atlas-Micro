@@ -1,0 +1,15 @@
+{
+  "id": "7251",
+  "title": "Sweet Cicely \u2014 or Josiah Allen as a Politician",
+  "authors": "Holley, Marietta, 1836-1926",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7251.rdf",
+  "rights_sha256": "fe56e778d866d9f2e9e152a27218565cbf2f4706ba10e7f61f7322fbc19ac0b8",
+  "url": "https://www.gutenberg.org/cache/epub/7251/pg7251.txt",
+  "sha256": "ad8b402982243795b82481dbaf15789915e34dcf136a88a174e4b0b9ce88fde1",
+  "words": 89002,
+  "dialogue_pairs": 48,
+  "split": "train"
+}

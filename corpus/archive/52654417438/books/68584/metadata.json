@@ -1,0 +1,15 @@
+{
+  "id": "68584",
+  "title": "Lost in the backwoods",
+  "authors": "Kenyon, E. C. (Edith C.); Rainey, W. (William), 1852-1936 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68584.rdf",
+  "rights_sha256": "9f6ae9e674c3a71518d598030ca8ba37ecb2a114334e43d8d146bdef7803d5b3",
+  "url": "https://www.gutenberg.org/cache/epub/68584/pg68584.txt",
+  "sha256": "bf0b4ea6626d3cadeb0c39b2ace33599d1e25cb9408bc0e3c5a28bf7fe0b2c8b",
+  "words": 21848,
+  "dialogue_pairs": 23,
+  "split": "train"
+}

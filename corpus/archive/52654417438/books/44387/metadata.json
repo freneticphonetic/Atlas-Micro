@@ -1,0 +1,15 @@
+{
+  "id": "44387",
+  "title": "Brothers of Peril: A Story of old Newfoundland",
+  "authors": "Roberts, Theodore Goodridge, 1877-1953; Edwards, H. C. (Harry C.), 1868-1922 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44387.rdf",
+  "rights_sha256": "41e6fa064e77302cd5fb2b7ef69b3f78a61c367d13b095eb9e9dc506c1d98e33",
+  "url": "https://www.gutenberg.org/cache/epub/44387/pg44387.txt",
+  "sha256": "0b1a659ef1255b70640ed501e0c148656d3b0b12254f8106df86ebc4f261f370",
+  "words": 66963,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

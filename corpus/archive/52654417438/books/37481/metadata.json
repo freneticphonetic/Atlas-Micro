@@ -1,0 +1,15 @@
+{
+  "id": "37481",
+  "title": "The Tangled Skein",
+  "authors": "Orczy, Emmuska Orczy, Baroness, 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37481.rdf",
+  "rights_sha256": "18487bea4590e1d2e83ed7875f707ccfbe90b9986e7f7f5f9da85fde65322218",
+  "url": "https://www.gutenberg.org/cache/epub/37481/pg37481.txt",
+  "sha256": "1813140a627e637ecf2ac246bf7f93ad978e085b922dcef4a2f1ec6f2a6fe96f",
+  "words": 88471,
+  "dialogue_pairs": 179,
+  "split": "train"
+}

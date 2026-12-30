@@ -1,0 +1,15 @@
+{
+  "id": "52535",
+  "title": "Wide Awake Magazine, Volume 4, Number 3, January 10, 1916",
+  "authors": "Various; Standish, Burt L., 1866-1945 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52535.rdf",
+  "rights_sha256": "e983b6dac490944e3fe380f4d3bee3981bdb3d98a0e12f4eccd02bbd43dc5af3",
+  "url": "https://www.gutenberg.org/cache/epub/52535/pg52535.txt",
+  "sha256": "ebcc8d0cfa2c495e9fa1e5f5ce5cfbbc2e17dd8b250a82f8e0d4b4310f998a05",
+  "words": 77157,
+  "dialogue_pairs": 66,
+  "split": "train"
+}

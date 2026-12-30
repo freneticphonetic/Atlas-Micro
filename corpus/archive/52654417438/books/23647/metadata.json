@@ -1,0 +1,15 @@
+{
+  "id": "23647",
+  "title": "Shining Ferry",
+  "authors": "Quiller-Couch, Arthur, 1863-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23647.rdf",
+  "rights_sha256": "a2cb4dec06e9ac041dfe8931765f80d0c3868ab4108f793b404509504a894675",
+  "url": "https://www.gutenberg.org/cache/epub/23647/pg23647.txt",
+  "sha256": "c3e1b6b41ff813c06a90ae0f0a3cd98e355e822d3226f4b7983c0c6c25ed76e1",
+  "words": 84428,
+  "dialogue_pairs": 131,
+  "split": "train"
+}

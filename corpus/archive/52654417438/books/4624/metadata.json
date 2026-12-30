@@ -1,0 +1,15 @@
+{
+  "id": "4624",
+  "title": "Off-Hand Sketches, a Little Dashed with Humor",
+  "authors": "Arthur, T. S. (Timothy Shay), 1809-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4624.rdf",
+  "rights_sha256": "8aef64de07c7042dd089228fd5905d5d995dcec0fc392dc552ba30717dc66673",
+  "url": "https://www.gutenberg.org/cache/epub/4624/pg4624.txt",
+  "sha256": "3bdb2252328b1e5de962ae66221f870bfcfd18dfe608ebf74f2a41552ad547e2",
+  "words": 45863,
+  "dialogue_pairs": 367,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "29047",
+  "title": "Captain Brand of the \"Centipede\"\nA Pirate of Eminence in the West Indies: His Love and Exploits, Together with Some Account of the Singular Manner by Which He Departed This Life",
+  "authors": "Wise, H. A. (Henry Augustus), 1819-1869",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29047.rdf",
+  "rights_sha256": "1a5167886f39f1187538f86c484066ec9fe02088f9e90e0cce97da07862d8c60",
+  "url": "https://www.gutenberg.org/cache/epub/29047/pg29047.txt",
+  "sha256": "a7466afc81a3d477d09627c8458933b25b69e753bd827b26fc7d7484fa734e29",
+  "words": 110566,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

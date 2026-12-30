@@ -1,0 +1,15 @@
+{
+  "id": "42280",
+  "title": "Popery: The Accommodation of Christianity to the Natural Heart",
+  "authors": "Hoare, Edward, 1812-1894",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42280.rdf",
+  "rights_sha256": "d56ebc4b2e8d3894e24c493f7eca3036ebacaea83ed22e2444a22ca51c66661a",
+  "url": "https://www.gutenberg.org/cache/epub/42280/pg42280.txt",
+  "sha256": "2632907d46acaa31f2e7c60643fa3964ac0927fbcceb1990e171b1115491a37f",
+  "words": 12948,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "16766",
+  "title": "All on the Irish Shore: Irish Sketches",
+  "authors": "Somerville, E. Oe. (Edith Oenone), 1858-1949; Ross, Martin, 1862-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16766.rdf",
+  "rights_sha256": "c8c454442673cf8696e70d1753c312494ca0a75ea1f2189f5f497a1396301e98",
+  "url": "https://www.gutenberg.org/cache/epub/16766/pg16766.txt",
+  "sha256": "4def797664e8757d4056a48630739f967cef2924cab753991e6200e516b819cd",
+  "words": 57827,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

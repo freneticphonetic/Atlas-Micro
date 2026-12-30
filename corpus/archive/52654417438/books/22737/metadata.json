@@ -1,0 +1,15 @@
+{
+  "id": "22737",
+  "title": "John Gayther's Garden and the Stories Told Therein",
+  "authors": "Stockton, Frank R., 1834-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22737.rdf",
+  "rights_sha256": "830ed965899dcb50c39792423caf91f3acfa85ddac9ea6789cc96aaaea7351e2",
+  "url": "https://www.gutenberg.org/cache/epub/22737/pg22737.txt",
+  "sha256": "5c08e5c2f34652a3b246779de00d5cb2418e20c38679d04604758ebaec1135e3",
+  "words": 98446,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

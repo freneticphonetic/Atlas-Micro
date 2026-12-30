@@ -1,0 +1,15 @@
+{
+  "id": "8121",
+  "title": "Ghosts",
+  "authors": "Ibsen, Henrik, 1828-1906; Archer, William, 1856-1924 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8121.rdf",
+  "rights_sha256": "e2dc54e2ef989556d0d14be2a9c4403532dd9005de7f8ca39e29b0f8e41ff411",
+  "url": "https://www.gutenberg.org/cache/epub/8121/pg8121.txt",
+  "sha256": "18ad9988c51fdba4961ddda0ec9cb7a6280595895e24aac5095918d558d6f434",
+  "words": 24257,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

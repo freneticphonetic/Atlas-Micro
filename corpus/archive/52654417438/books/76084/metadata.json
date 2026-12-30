@@ -1,0 +1,15 @@
+{
+  "id": "76084",
+  "title": "The Nowadays Girls in the Adirondacks",
+  "authors": "Brownell, Gertrude Hall, 1863-1961; Caswell, Edward C., 1879-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76084.rdf",
+  "rights_sha256": "f770bbcb775ce77c38998d9ba069016d73906e14c55dfb0a44787d4cdbd572a4",
+  "url": "https://www.gutenberg.org/cache/epub/76084/pg76084.txt",
+  "sha256": "f3e382222c05718cf4782f1344aa277a5b304c8a8f5fa0335c332324b9dae0af",
+  "words": 65835,
+  "dialogue_pairs": 281,
+  "split": "train"
+}

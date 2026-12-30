@@ -1,0 +1,15 @@
+{
+  "id": "45651",
+  "title": "Mildred and Elsie",
+  "authors": "Finley, Martha, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45651.rdf",
+  "rights_sha256": "1d2c73109e62aa0d661f9ed8866d3d7ef181cfde6c7441c2e8d7fa5562a565dd",
+  "url": "https://www.gutenberg.org/cache/epub/45651/pg45651.txt",
+  "sha256": "bf1f2444218c015e871ce7e18cd56440ea2ec623ee6b8a64589dd13caf46077e",
+  "words": 63116,
+  "dialogue_pairs": 34,
+  "split": "validation"
+}

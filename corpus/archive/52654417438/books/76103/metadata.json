@@ -1,0 +1,15 @@
+{
+  "id": "76103",
+  "title": "Goethe's literary essays",
+  "authors": "Goethe, Johann Wolfgang von, 1749-1832; Haldane, R. B. Haldane (Richard Burdon Haldane), Viscount, 1856-1928 [Author of introduction, etc.]; Spingarn, Joel Elias, 1875-1939 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76103.rdf",
+  "rights_sha256": "6e070c7ba23c9285784601dca159643f6ca60002a7d499b7af642344bfc79d3b",
+  "url": "https://www.gutenberg.org/cache/epub/76103/pg76103.txt",
+  "sha256": "dd2bd40db08a381e3c254a1f80e5af3bfc247dcfea326cfc7fd6825696089172",
+  "words": 74398,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

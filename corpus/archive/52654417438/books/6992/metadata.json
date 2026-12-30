@@ -1,0 +1,15 @@
+{
+  "id": "6992",
+  "title": "Belinda: An April Folly in Three Acts",
+  "authors": "Milne, A. A. (Alan Alexander), 1882-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6992.rdf",
+  "rights_sha256": "3669f657ae80ca36c0735b4503fb5ea602f0e69039c6d11ec18ee74abb7dca9a",
+  "url": "https://www.gutenberg.org/cache/epub/6992/pg6992.txt",
+  "sha256": "04c4e0424cffe06396524ca6693c0426bd789ce9bd4c24bad9eb82e5a4ed6d89",
+  "words": 19408,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

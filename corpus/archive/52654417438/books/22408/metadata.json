@@ -1,0 +1,15 @@
+{
+  "id": "22408",
+  "title": "Chatterbox Stories of Natural History",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22408.rdf",
+  "rights_sha256": "5dc4039001b37391955d9d68ce5011fbe8f943488c47b550edda3701cfdf26ef",
+  "url": "https://www.gutenberg.org/cache/epub/22408/pg22408.txt",
+  "sha256": "f4e70d2ba8b161512859316dd0e9ac7f2f24420e7f7b33ebbcd5168574043b45",
+  "words": 12561,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

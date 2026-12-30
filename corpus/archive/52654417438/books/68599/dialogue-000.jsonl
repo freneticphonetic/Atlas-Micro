@@ -1,0 +1,3 @@
+{"prompt": "Whereabouts?", "response": "Knights Road.", "book": "68599", "split": "train", "quality": "heuristic"}
+{"prompt": "Knights Road.", "response": "Knights Road? You sure?", "book": "68599", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh--", "response": "A new what?", "book": "68599", "split": "train", "quality": "heuristic"}

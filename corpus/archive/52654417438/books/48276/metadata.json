@@ -1,0 +1,15 @@
+{
+  "id": "48276",
+  "title": "The hand of Providence",
+  "authors": "Ward, J. H. (Joseph Harvey)",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48276.rdf",
+  "rights_sha256": "9019fcffd923b28afdc3cd89c27742af1c3d0742de47bcc5d84a296c08544dcd",
+  "url": "https://www.gutenberg.org/cache/epub/48276/pg48276.txt",
+  "sha256": "dbe61a248ca338d16ac918af9f3bdcc010894d039e7e69462726d3161012363d",
+  "words": 61962,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

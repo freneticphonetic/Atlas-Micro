@@ -1,0 +1,15 @@
+{
+  "id": "1467",
+  "title": "Some Christmas Stories",
+  "authors": "Dickens, Charles, 1812-1870",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1467.rdf",
+  "rights_sha256": "1a7b0b7f292d53c63047a776af7b4fafa715257d1e39324c9f9f62b9df346214",
+  "url": "https://www.gutenberg.org/cache/epub/1467/pg1467.txt",
+  "sha256": "07aa52e643a11c45ba8e229bddc948e679f9d1bb5d626fea8c69703431f28413",
+  "words": 20867,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "39660",
+  "title": "Sylvia & Michael: The later adventures of Sylvia Scarlett",
+  "authors": "Mackenzie, Compton, 1883-1972",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39660.rdf",
+  "rights_sha256": "4dd69af87824341337076fd08995399a46d6f882db060d6d49bc271bd7e0b0b6",
+  "url": "https://www.gutenberg.org/cache/epub/39660/pg39660.txt",
+  "sha256": "8f9523cd4683629e4542a5bafec033e07ac634b3959c8bbe43bf6b291ec7cfa9",
+  "words": 107866,
+  "dialogue_pairs": 121,
+  "split": "train"
+}

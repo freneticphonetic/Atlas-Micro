@@ -1,0 +1,15 @@
+{
+  "id": "30796",
+  "title": "The Dueling Machine",
+  "authors": "Bova, Ben, 1932-2020; Lewis, Myron R.; Schoenherr, John, 1935-2010 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30796.rdf",
+  "rights_sha256": "7a622a4052ae57e79f972d0b830d55dea0e63a783735f576d36bcf99174dbd0c",
+  "url": "https://www.gutenberg.org/cache/epub/30796/pg30796.txt",
+  "sha256": "44fb3a92048052f0106e3a5a8682bc2b1e4241b9040dc27e94d9861ecf7f19f6",
+  "words": 21518,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

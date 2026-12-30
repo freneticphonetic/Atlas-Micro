@@ -1,0 +1,15 @@
+{
+  "id": "39578",
+  "title": "The Broncho Rider Boys on the Wyoming Trail\r\nOr, A Mystery of the Prairie Stampede",
+  "authors": "Fowler, Frank",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39578.rdf",
+  "rights_sha256": "11a549cbf8ece9c6014a61c53d2544c0786de26e2d21fd3106cdc25fdfad7d81",
+  "url": "https://www.gutenberg.org/cache/epub/39578/pg39578.txt",
+  "sha256": "d5f6b96fb7d829ceb6162f6ab1ddac64b1cd636fd8d4a8f369c9344beef043e1",
+  "words": 59938,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

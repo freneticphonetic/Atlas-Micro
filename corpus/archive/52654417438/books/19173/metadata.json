@@ -1,0 +1,15 @@
+{
+  "id": "19173",
+  "title": "The Cow Puncher",
+  "authors": "Stead, Robert J. C., 1880-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19173.rdf",
+  "rights_sha256": "8a39c9a9a0b7f8eadffdee8d258918f6c437cc0d56689c44edf30f501685dc67",
+  "url": "https://www.gutenberg.org/cache/epub/19173/pg19173.txt",
+  "sha256": "b9786796d681682df767a2d4f5483774a3b44f48cff15602f51fca9795a4f7c1",
+  "words": 80710,
+  "dialogue_pairs": 60,
+  "split": "train"
+}

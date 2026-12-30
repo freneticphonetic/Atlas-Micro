@@ -1,0 +1,15 @@
+{
+  "id": "9838",
+  "title": "Strong Hearts",
+  "authors": "Cable, George Washington, 1844-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9838.rdf",
+  "rights_sha256": "620cd032fc65ab52e2c9518e1e53a5003ce09428f9171cc918e131dbb85e334b",
+  "url": "https://www.gutenberg.org/cache/epub/9838/pg9838.txt",
+  "sha256": "f745b8b52c5257674f81d5030642549fa047e1dabf0027d695ef5a7a0a8fc81c",
+  "words": 36497,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

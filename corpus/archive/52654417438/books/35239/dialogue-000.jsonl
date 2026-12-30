@@ -1,0 +1,3 @@
+{"prompt": "Now you raise him,", "response": "Now I raise you,", "book": "35239", "split": "train", "quality": "heuristic"}
+{"prompt": "Now I raise you,", "response": "Ah, he calls you and takes the pot.", "book": "35239", "split": "train", "quality": "heuristic"}
+{"prompt": "Ah, he calls you and takes the pot.", "response": "He calls me and takes the pot.", "book": "35239", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "32583",
+  "title": "Tape Jockey",
+  "authors": "Leahy, Tom",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32583.rdf",
+  "rights_sha256": "ee16b95da46d5469a425ba14e7feee45c96e93bff5f89f6c3d311af4e30b9c9c",
+  "url": "https://www.gutenberg.org/cache/epub/32583/pg32583.txt",
+  "sha256": "68393d05a7b34cc0adafc94278dd36ed823ad3f264a4feff9b16883dfe7987aa",
+  "words": 2369,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

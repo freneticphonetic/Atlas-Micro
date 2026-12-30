@@ -1,0 +1,15 @@
+{
+  "id": "23067",
+  "title": "Stories of Animal Sagacity",
+  "authors": "Kingston, William Henry Giles, 1814-1880; Weir, Harrison, 1824-1906 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23067.rdf",
+  "rights_sha256": "e9a044618b63008c7c9d6c1ca83aa486920eb32ea4d99114c342e1b3c4035649",
+  "url": "https://www.gutenberg.org/cache/epub/23067/pg23067.txt",
+  "sha256": "8c8e92bdde81cca1f5f5c8e534a0f00b139578df18cbacc5e4cb6bc119dc2e58",
+  "words": 48769,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

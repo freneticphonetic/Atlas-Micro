@@ -1,0 +1,15 @@
+{
+  "id": "19310",
+  "title": "Happy Pollyooly: The Rich Little Poor Girl",
+  "authors": "Jepson, Edgar, 1863-1938; Birch, Reginald B. (Reginald Bathurst), 1856-1943 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/19310.rdf",
+  "rights_sha256": "315602a536eb0d0131a834943c24b9143d5b6158ab6d814d3caeea89435aeebc",
+  "url": "https://www.gutenberg.org/cache/epub/19310/pg19310.txt",
+  "sha256": "a46065622fd54a3db6a0eb433b833c09720507f5ddbfcc3bb21e8f362e212d08",
+  "words": 56833,
+  "dialogue_pairs": 71,
+  "split": "train"
+}

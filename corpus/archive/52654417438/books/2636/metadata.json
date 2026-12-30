@@ -1,0 +1,15 @@
+{
+  "id": "2636",
+  "title": "The Historical Nights' Entertainment: First Series",
+  "authors": "Sabatini, Rafael, 1875-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2636.rdf",
+  "rights_sha256": "77de17ba4f9a2dbb7574b191af4b9830a7b3cc3c97e0d995e803d585c70434e8",
+  "url": "https://www.gutenberg.org/cache/epub/2636/pg2636.txt",
+  "sha256": "c8620198f6a1559f2a940865f9931b3e2be964de07dcf0fd7bba198658e5f7fd",
+  "words": 104311,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

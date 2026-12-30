@@ -1,0 +1,15 @@
+{
+  "id": "7609",
+  "title": "Eugene Aram \u2014 Volume 01",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7609.rdf",
+  "rights_sha256": "051ee24f1df3f1fa906c5d7b7e4bab2c4a7eebf4a5dd2592a820e353ab11bdc2",
+  "url": "https://www.gutenberg.org/cache/epub/7609/pg7609.txt",
+  "sha256": "91ce70b4205a637f3d6f0e341059a5afd57f4a8cb9980cfc9d491035242a76e6",
+  "words": 44998,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

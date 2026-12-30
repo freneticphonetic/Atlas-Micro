@@ -1,0 +1,15 @@
+{
+  "id": "6809",
+  "title": "The Doctor's Daughter",
+  "authors": "Vera, 1865-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6809.rdf",
+  "rights_sha256": "05484dee14ab0bdbf00038d01b5f0c769e51b3285c7e996fae8089e1d058ac6a",
+  "url": "https://www.gutenberg.org/cache/epub/6809/pg6809.txt",
+  "sha256": "58e966da11ba16cea0b9dabfb5631e2642282ea889340557c6c39b4a22b6d8af",
+  "words": 87674,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

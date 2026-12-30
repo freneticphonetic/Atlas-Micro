@@ -1,0 +1,15 @@
+{
+  "id": "74075",
+  "title": "The space visitors",
+  "authors": "Hamilton, Edmond, 1904-1977; Paul, Frank R. (Frank Rudolph), 1884-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74075.rdf",
+  "rights_sha256": "3ffaf27258bb5bc2798178fde899c632801a3c750d32debdfd5b827ad5ba1af7",
+  "url": "https://www.gutenberg.org/cache/epub/74075/pg74075.txt",
+  "sha256": "20551f6889fc41e82c3f07f6848c8fb25a0be9fb8dc8c8e1ffca44770dcdf3ce",
+  "words": 8959,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

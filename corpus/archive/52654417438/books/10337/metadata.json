@@ -1,0 +1,15 @@
+{
+  "id": "10337",
+  "title": "Lady into Fox",
+  "authors": "Garnett, David, 1892-1981; Garnett, R. A. (Rachel Alice), 1891-1940 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10337.rdf",
+  "rights_sha256": "1e0dcc6c1500b151138fa04e8e694c134c6abb04a9c7b5b6f5420734cfa511f9",
+  "url": "https://www.gutenberg.org/cache/epub/10337/pg10337.txt",
+  "sha256": "5aab866aca14a0fb4c8aa057e6556e8cc91838eb69190192f7201dbd4203425d",
+  "words": 24533,
+  "dialogue_pairs": 1,
+  "split": "validation"
+}

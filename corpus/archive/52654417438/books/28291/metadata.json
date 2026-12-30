@@ -1,0 +1,15 @@
+{
+  "id": "28291",
+  "title": "Our Home in the Silver West: A Story of Struggle and Adventure",
+  "authors": "Stables, Gordon, 1840-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28291.rdf",
+  "rights_sha256": "0a3cfa459fd0826f5be2e56a11bb7c326da802aed2616d7f2e2ba6b8557a3b43",
+  "url": "https://www.gutenberg.org/cache/epub/28291/pg28291.txt",
+  "sha256": "81db9d38667e6ea8a59e5f4c64bafc5c2088ed5e804ebea084fa1ca343450c2f",
+  "words": 83284,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "63562",
+  "title": "Harry Joscelyn; vol. 3 of 3",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63562.rdf",
+  "rights_sha256": "c4475538d2705e2257813851690de1ffc4a62437bf9aa73bbebc1431347e3e44",
+  "url": "https://www.gutenberg.org/cache/epub/63562/pg63562.txt",
+  "sha256": "ec191815b42babdac98d0b0cfbf07501e39588a6c43c57a11ef78b96fe148906",
+  "words": 64602,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

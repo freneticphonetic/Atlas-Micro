@@ -1,0 +1,15 @@
+{
+  "id": "66463",
+  "title": "Don't Panic!",
+  "authors": "Krepps, Robert W., 1919-1980; Terry, W. E. (Willis E.), 1921-1992 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66463.rdf",
+  "rights_sha256": "c99f62f8dcbede269061112cac05ce691b3552c597aca5965702b23f3efcf5da",
+  "url": "https://www.gutenberg.org/cache/epub/66463/pg66463.txt",
+  "sha256": "7df361c1a37fb9607ed88b146c0581b2e9d182e30526d0ba79b83d7ed490430b",
+  "words": 20459,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

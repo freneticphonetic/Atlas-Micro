@@ -1,0 +1,15 @@
+{
+  "id": "36368",
+  "title": "If Any Man Sin",
+  "authors": "Cody, H. A. (Hiram Alfred), 1872-1948",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36368.rdf",
+  "rights_sha256": "22e9bacf69b1380c6a13ddb87c6c477a22b39504d86ebdee6b017782c8c303d6",
+  "url": "https://www.gutenberg.org/cache/epub/36368/pg36368.txt",
+  "sha256": "66d87cda91e542990f6a56b9641b461627f6c3bdb2e9436d6d4f255b2c7210a2",
+  "words": 85077,
+  "dialogue_pairs": 140,
+  "split": "train"
+}

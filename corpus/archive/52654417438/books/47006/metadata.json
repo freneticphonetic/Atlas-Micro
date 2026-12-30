@@ -1,0 +1,15 @@
+{
+  "id": "47006",
+  "title": "In the Days of Queen Elizabeth",
+  "authors": "Tappan, Eva March, 1854-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47006.rdf",
+  "rights_sha256": "fe1b068e49fe4de74a846bd7a31bbf0428f868f6f99946ba2e730771ed235ea7",
+  "url": "https://www.gutenberg.org/cache/epub/47006/pg47006.txt",
+  "sha256": "b719c63f3a0bc7c61501882becde1b73a8ffae79581ab47b79624550046f4e11",
+  "words": 57013,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

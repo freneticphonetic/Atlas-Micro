@@ -1,0 +1,15 @@
+{
+  "id": "71631",
+  "title": "His darling sin",
+  "authors": "Braddon, M. E. (Mary Elizabeth), 1835-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71631.rdf",
+  "rights_sha256": "dadf9b32ca41c463b51769f3e632fa0b5509e88ffc18dd9c5c1ceab2aa46eb62",
+  "url": "https://www.gutenberg.org/cache/epub/71631/pg71631.txt",
+  "sha256": "c121721c0615d64fb5e7e160c122760654d25f12e729f505620f62d6f0fe349f",
+  "words": 59772,
+  "dialogue_pairs": 86,
+  "split": "train"
+}

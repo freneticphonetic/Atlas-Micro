@@ -1,0 +1,15 @@
+{
+  "id": "48228",
+  "title": "Averil",
+  "authors": "Carey, Rosa Nouchette, 1840-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48228.rdf",
+  "rights_sha256": "f0dc10d544dc368b387a541068ec16259c9baba511ec5331003d1ceea0b7d9fb",
+  "url": "https://www.gutenberg.org/cache/epub/48228/pg48228.txt",
+  "sha256": "e1f6392585f2d75c33a5fb9d01f27596d6b124f9c4124559d2816d9a48913dcb",
+  "words": 67247,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

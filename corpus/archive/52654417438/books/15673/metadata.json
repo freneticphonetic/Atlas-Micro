@@ -1,0 +1,15 @@
+{
+  "id": "15673",
+  "title": "The Day of the Beast",
+  "authors": "Grey, Zane, 1872-1939",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15673.rdf",
+  "rights_sha256": "936f1954ff2af28e3479ef3fe287d21953de5d53df95a219d3ea12981f34f97e",
+  "url": "https://www.gutenberg.org/cache/epub/15673/pg15673.txt",
+  "sha256": "bfbef64509d48f6ffd04ced172327ec18610107cfdba369be36768107b4a86fb",
+  "words": 88763,
+  "dialogue_pairs": 269,
+  "split": "train"
+}

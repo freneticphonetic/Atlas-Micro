@@ -1,0 +1,15 @@
+{
+  "id": "58270",
+  "title": "Blue Jackets; or, The Adventures of J. Thompson, A.B., Among \"the Heathen Chinee\"\r\nA Nautical Novel",
+  "authors": "Greey, Edward, 1835-1888",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58270.rdf",
+  "rights_sha256": "fd8ffa28951812db9851398130de34d0b404e5feddef0c4e1f18a84110f5ee8f",
+  "url": "https://www.gutenberg.org/cache/epub/58270/pg58270.txt",
+  "sha256": "f34b37ada36a83ae94259eac78823a04a4146ab05b9add9b7251545f37eca9c1",
+  "words": 139775,
+  "dialogue_pairs": 163,
+  "split": "train"
+}

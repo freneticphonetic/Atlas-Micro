@@ -1,0 +1,15 @@
+{
+  "id": "12559",
+  "title": "The Automobile Girls at Washington; Or, Checkmating the Plots of Foreign Spies",
+  "authors": "Crane, Laura Dent",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12559.rdf",
+  "rights_sha256": "45084da10cad4a4e6da146c0544a61f3d947f0bf831620c106eb72b082e12c8e",
+  "url": "https://www.gutenberg.org/cache/epub/12559/pg12559.txt",
+  "sha256": "4da393072f352334ae8aa5a4fa0e89c27b74aad861d56ed0dc704374b07efeb7",
+  "words": 51657,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

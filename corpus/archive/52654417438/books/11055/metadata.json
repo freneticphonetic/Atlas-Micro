@@ -1,0 +1,15 @@
+{
+  "id": "11055",
+  "title": "Lord Dolphin",
+  "authors": "Cheever, Harriet A. (Harriet Anna); Horne, Diantha W., 1879-1966 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11055.rdf",
+  "rights_sha256": "19fbeb4cce5d66a53fdeae23dfa6fcbd433cb3a4890278a484e12cb0d280e569",
+  "url": "https://www.gutenberg.org/cache/epub/11055/pg11055.txt",
+  "sha256": "c3438aa71e3941bd5ab4daee13d16b959fb3731072c966190a38dd06a5e7f73a",
+  "words": 18180,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "3023",
+  "title": "Faust \u2014 Part 1",
+  "authors": "Goethe, Johann Wolfgang von, 1749-1832",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3023.rdf",
+  "rights_sha256": "1ae507597b0425d333e166d7ad0aeea2830ec7ba224a3bcef2c48962d98c6457",
+  "url": "https://www.gutenberg.org/cache/epub/3023/pg3023.txt",
+  "sha256": "5f526493b9a6566718e1d1d8095ce13595e3e9a34aa968cfc8ffd1e9ffcc263c",
+  "words": 35776,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

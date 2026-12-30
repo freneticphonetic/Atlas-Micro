@@ -1,0 +1,15 @@
+{
+  "id": "27923",
+  "title": "Betty Leicester: A Story For Girls",
+  "authors": "Jewett, Sarah Orne, 1849-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27923.rdf",
+  "rights_sha256": "7f2e882ece4422c73ff0492fec11f561cbc4ec56f956e245c47fa8f815444144",
+  "url": "https://www.gutenberg.org/cache/epub/27923/pg27923.txt",
+  "sha256": "ba6b7d71947f0be397fa48be0c6f9abd2bbf0f609d899488df10059dddaa8991",
+  "words": 56770,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

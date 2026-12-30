@@ -1,0 +1,15 @@
+{
+  "id": "1147",
+  "title": "A Journey from This World to the Next",
+  "authors": "Fielding, Henry, 1707-1754",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1147.rdf",
+  "rights_sha256": "3ec200e04aef1d14337ece52cdb9f199a8242f835880240474eeac45fb6438e7",
+  "url": "https://www.gutenberg.org/cache/epub/1147/pg1147.txt",
+  "sha256": "d6455bbdc2cfe53e035de7f42fbbdc3be9fe79030ea997ff58dd40258d7935d1",
+  "words": 46183,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

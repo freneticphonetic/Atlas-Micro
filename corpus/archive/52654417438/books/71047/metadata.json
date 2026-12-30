@@ -1,0 +1,15 @@
+{
+  "id": "71047",
+  "title": "Lewis and Irene",
+  "authors": "Morand, Paul, 1888-1976; Holland, Vyvyan Beresford, 1886-1967 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71047.rdf",
+  "rights_sha256": "38cdfb07155c089b49476e91120dfd5c8a8269208c3e3eae79383fab887b3e00",
+  "url": "https://www.gutenberg.org/cache/epub/71047/pg71047.txt",
+  "sha256": "e7b3768e73a8b878c3c12831c91365914a867bf6e5cf9b1d604c47a9d16dfb8b",
+  "words": 32639,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

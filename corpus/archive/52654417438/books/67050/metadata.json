@@ -1,0 +1,15 @@
+{
+  "id": "67050",
+  "title": "The Perilous Seat",
+  "authors": "Snedeker, Caroline Dale, 1871-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67050.rdf",
+  "rights_sha256": "5c2c0614b7e41edadf29ee538e16edbce5970b09097af88395bc4ae0b69d7ddd",
+  "url": "https://www.gutenberg.org/cache/epub/67050/pg67050.txt",
+  "sha256": "890b37703550eb7d526d7ad3768748cd1e3303796cae0ca915bb582ef9846f37",
+  "words": 77326,
+  "dialogue_pairs": 123,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "44153",
+  "title": "The Adventures of a Suburbanite",
+  "authors": "Butler, Ellis Parker, 1869-1937; Phelan, A. B. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44153.rdf",
+  "rights_sha256": "65c7fc4d6b9688d04f01b8ad86ddd196ff0d2905adab199b0f99e4b0dc2a096c",
+  "url": "https://www.gutenberg.org/cache/epub/44153/pg44153.txt",
+  "sha256": "5c7103775965ae7df7b68cf0ca5c56c6559a6348219e63c6c3cdb71877c5214f",
+  "words": 32893,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

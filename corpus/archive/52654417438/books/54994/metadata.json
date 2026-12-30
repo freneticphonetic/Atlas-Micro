@@ -1,0 +1,15 @@
+{
+  "id": "54994",
+  "title": "Squib and His Friends",
+  "authors": "Everett-Green, Evelyn, 1856-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54994.rdf",
+  "rights_sha256": "42c5a0053b065d239f5387f538d4618f3eb85cabcfc995e3f2786fc2dc9fab8d",
+  "url": "https://www.gutenberg.org/cache/epub/54994/pg54994.txt",
+  "sha256": "767fd9bc766796c8f5a63f870e29741d6b5690830863cd5ec05daf4b02f46610",
+  "words": 70123,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

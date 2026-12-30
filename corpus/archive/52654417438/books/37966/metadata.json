@@ -1,0 +1,15 @@
+{
+  "id": "37966",
+  "title": "Between the Dark and the Daylight",
+  "authors": "Marsh, Richard, 1857-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37966.rdf",
+  "rights_sha256": "a1336939793448580762a022acef086010c80442e2f31f4d1b292341ead7e6cd",
+  "url": "https://www.gutenberg.org/cache/epub/37966/pg37966.txt",
+  "sha256": "e8ec3740ec0d77704ae5755dbf802d1bc9a090eff2d58e164cad524e1df93240",
+  "words": 71067,
+  "dialogue_pairs": 212,
+  "split": "train"
+}

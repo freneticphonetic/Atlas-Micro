@@ -1,0 +1,15 @@
+{
+  "id": "42011",
+  "title": "Pabo, the Priest: A Novel",
+  "authors": "Baring-Gould, S. (Sabine), 1834-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42011.rdf",
+  "rights_sha256": "4bc4788a6ca5d246f9915f2baf7c67dace61c870d70f1b929fa8c8e2d98453be",
+  "url": "https://www.gutenberg.org/cache/epub/42011/pg42011.txt",
+  "sha256": "7236316e768556bcb1c5af8909c677445386d517b2b472657d3949c3d43af05e",
+  "words": 51773,
+  "dialogue_pairs": 90,
+  "split": "train"
+}

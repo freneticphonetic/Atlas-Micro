@@ -1,0 +1,15 @@
+{
+  "id": "68242",
+  "title": "A Commentary",
+  "authors": "Galsworthy, John, 1867-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68242.rdf",
+  "rights_sha256": "a63acc0d6093e00c980e7650988806983b84ddc2a7a40eac8608c8560e1ee6ad",
+  "url": "https://www.gutenberg.org/cache/epub/68242/pg68242.txt",
+  "sha256": "d61fdfedd3e157cc95330553ead7f5f82a1d5bc1df66db0528059259e51e5e33",
+  "words": 36126,
+  "dialogue_pairs": 91,
+  "split": "train"
+}

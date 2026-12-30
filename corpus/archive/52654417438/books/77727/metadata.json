@@ -1,0 +1,15 @@
+{
+  "id": "77727",
+  "title": "Cinderella",
+  "authors": "Neill, John R. (John Rea), 1877-1943 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77727.rdf",
+  "rights_sha256": "6593adbf21fbfd8a30030cf1270729299500d530367c205765e0ad3febb6a1f2",
+  "url": "https://www.gutenberg.org/cache/epub/77727/pg77727.txt",
+  "sha256": "b2c52e947697d9ae2a5ed49dbd2c0f422e8056db46693c49a2bf401252948056",
+  "words": 2678,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

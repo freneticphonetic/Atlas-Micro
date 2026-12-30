@@ -1,0 +1,15 @@
+{
+  "id": "26237",
+  "title": "Vixen, Volume II.",
+  "authors": "Braddon, M. E. (Mary Elizabeth), 1835-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26237.rdf",
+  "rights_sha256": "bbbd4531af8526aee24de7113c9e1a54d4808af7a162dd8120591a4099c6fa7e",
+  "url": "https://www.gutenberg.org/cache/epub/26237/pg26237.txt",
+  "sha256": "b5105bf073bb81a49d491b020ea9df2c4e35c8a9232df324ece612aac430e94e",
+  "words": 58163,
+  "dialogue_pairs": 44,
+  "split": "train"
+}

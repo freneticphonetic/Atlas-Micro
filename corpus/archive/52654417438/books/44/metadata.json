@@ -1,0 +1,15 @@
+{
+  "id": "44",
+  "title": "The Song of the Lark",
+  "authors": "Cather, Willa, 1873-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44.rdf",
+  "rights_sha256": "a1f07668b0192f4b223958246f859f6b08d9dce092cd7cf13b14985d38856dae",
+  "url": "https://www.gutenberg.org/cache/epub/44/pg44.txt",
+  "sha256": "69b91d6fb1304445ad0604e00cd8199d160823aa80af5c9fc47eea746590342f",
+  "words": 151113,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

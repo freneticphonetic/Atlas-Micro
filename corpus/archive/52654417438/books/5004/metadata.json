@@ -1,0 +1,15 @@
+{
+  "id": "5004",
+  "title": "The Motor Boys on the Pacific; Or, the Young Derelict Hunters",
+  "authors": "Young, Clarence",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5004.rdf",
+  "rights_sha256": "27d5172f8cc350524c3f147c16374539a2e271eec47491a4fe0a3cf58aef155a",
+  "url": "https://www.gutenberg.org/cache/epub/5004/pg5004.txt",
+  "sha256": "aceecff9818b4daa687ee311e2c99472e9644c364f78fcbb9d0d251fe3e0872c",
+  "words": 46597,
+  "dialogue_pairs": 105,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24826",
+  "title": "Hildegarde's Holiday: A Story for Girls",
+  "authors": "Richards, Laura Elizabeth Howe, 1850-1943; Bruce, Josephine [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24826.rdf",
+  "rights_sha256": "cbf4706710cd8bccbb93ad3fa566bfd0254ae9c973b8d498032417f65f626d32",
+  "url": "https://www.gutenberg.org/cache/epub/24826/pg24826.txt",
+  "sha256": "7f883ecbc9a9d3f1c419caa13ebd9a4f1aa26f4412b694add63664968d34466e",
+  "words": 54137,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

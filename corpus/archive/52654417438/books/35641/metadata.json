@@ -1,0 +1,15 @@
+{
+  "id": "35641",
+  "title": "Uncanny Tales",
+  "authors": "Molesworth, Mrs., 1839-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35641.rdf",
+  "rights_sha256": "36b6241dbf6c880fc2674de1f905db22a4e6f215c3b3e045c79668f3e5d5778f",
+  "url": "https://www.gutenberg.org/cache/epub/35641/pg35641.txt",
+  "sha256": "afdd63e76d067f9e01f677acf1e3f24e97ac3a9a27838c822d4d06cb3793f98b",
+  "words": 44877,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

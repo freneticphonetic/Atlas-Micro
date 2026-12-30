@@ -1,0 +1,15 @@
+{
+  "id": "47272",
+  "title": "The Potter and the Clay: A Romance of Today",
+  "authors": "Peterson, Maud Howard; Harding, Charlotte, 1873-1951 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/47272.rdf",
+  "rights_sha256": "8cc9b9f8b6626a60ccc8f66a45c4454de93277ce1cbecd4f3d04321b205ef898",
+  "url": "https://www.gutenberg.org/cache/epub/47272/pg47272.txt",
+  "sha256": "b8e2b924229c7bf00ec4fbdbde67fb5b73d6f4eff6d8707e75eec9678c628318",
+  "words": 57672,
+  "dialogue_pairs": 100,
+  "split": "train"
+}

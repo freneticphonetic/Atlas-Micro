@@ -1,0 +1,15 @@
+{
+  "id": "73838",
+  "title": "The Vatican swindle",
+  "authors": "Gide, Andr\u00e9, 1869-1951; Bussy, Dorothy, 1865-1960 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73838.rdf",
+  "rights_sha256": "aae18ed4acbd2009b15845ac6a63249a2cf6a7271bf21339dae637818abf7c2e",
+  "url": "https://www.gutenberg.org/cache/epub/73838/pg73838.txt",
+  "sha256": "eb1835ef813c0b36c71e8c54f99b753b7c85fbfd61b55374038025282869623b",
+  "words": 73385,
+  "dialogue_pairs": 134,
+  "split": "train"
+}

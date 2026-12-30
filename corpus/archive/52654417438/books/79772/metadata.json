@@ -1,0 +1,15 @@
+{
+  "id": "79772",
+  "title": "Jeff Clayton's surprise",
+  "authors": "Ward, William (Author at Arthur Westbrook Co. (Cleveland, Ohio))",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79772.rdf",
+  "rights_sha256": "c32fa93f7f61460e3d596b06fa28f25ce953b25c5f07948decc1efe784d6c586",
+  "url": "https://www.gutenberg.org/cache/epub/79772/pg79772.txt",
+  "sha256": "3f502a332c3fe2577e0678c07f749e4a3fdbf4d50e6262a44f789ffd275e2b39",
+  "words": 41351,
+  "dialogue_pairs": 457,
+  "split": "validation"
+}

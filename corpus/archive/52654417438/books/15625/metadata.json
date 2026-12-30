@@ -1,0 +1,15 @@
+{
+  "id": "15625",
+  "title": "The Lookout Man",
+  "authors": "Bower, B. M., 1871-1940; Taylor, Henry Weston, 1881-1978 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15625.rdf",
+  "rights_sha256": "daf5cb45d75df05a4b1fe21b9a4aaf7843d7347047a45962e0702323fa5adf73",
+  "url": "https://www.gutenberg.org/cache/epub/15625/pg15625.txt",
+  "sha256": "43134f55cf2af16ec2709227c285bd12259ca63f7ae4735515d52fc6b645f049",
+  "words": 73567,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "12398",
+  "title": "Clarissa Harlowe; or the history of a young lady \u2014 Volume 9",
+  "authors": "Richardson, Samuel, 1689-1761",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12398.rdf",
+  "rights_sha256": "bed7f9fdbb77a54ebea7dda971882de71ab1ba39eab7dc04fda941d45681f3c1",
+  "url": "https://www.gutenberg.org/cache/epub/12398/pg12398.txt",
+  "sha256": "7acf7b0be1b544518067d361f30e3bd10a735386cef2f78a907cff4ec48a203a",
+  "words": 101665,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

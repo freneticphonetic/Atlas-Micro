@@ -1,0 +1,15 @@
+{
+  "id": "50893",
+  "title": "The Great Nebraska Sea",
+  "authors": "Danzig, Allan; Wood, Wallace, 1927-1981 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50893.rdf",
+  "rights_sha256": "80dd38e65dc95f9614704ef5f000cc2109bcd2e3a3aa50efb252c349338d0107",
+  "url": "https://www.gutenberg.org/cache/epub/50893/pg50893.txt",
+  "sha256": "992296c88b937f0a77ba8074d2cacb460a32db775a58dfe6aeacf7b4fb15a8b4",
+  "words": 4310,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

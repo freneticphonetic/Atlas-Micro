@@ -1,0 +1,15 @@
+{
+  "id": "77880",
+  "title": "The Druid Path",
+  "authors": "Ryan, Marah Ellis, 1866-1934; Vreeland, Will [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77880.rdf",
+  "rights_sha256": "e591dbe20de9f1247f8f7f606c050fe91b6c512557cf2c2bbe88dcafd6100cb7",
+  "url": "https://www.gutenberg.org/cache/epub/77880/pg77880.txt",
+  "sha256": "8aaeedd5ea96e38642e234a46b5f4e7604e66a655514cab5dbc0dad99e9fdae3",
+  "words": 93997,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

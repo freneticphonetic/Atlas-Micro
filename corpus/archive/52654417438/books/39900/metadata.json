@@ -1,0 +1,15 @@
+{
+  "id": "39900",
+  "title": "The Slipper Point Mystery",
+  "authors": "Seaman, Augusta Huiell, 1879-1950; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39900.rdf",
+  "rights_sha256": "46e32fe582ce245b5ff85ee853379a5974e5bfabda0270d232c5820c24e612a1",
+  "url": "https://www.gutenberg.org/cache/epub/39900/pg39900.txt",
+  "sha256": "9fa3c1f02a201056cd08af060adcde48d2daff1ae54ef7545016c669d551a3fa",
+  "words": 35270,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

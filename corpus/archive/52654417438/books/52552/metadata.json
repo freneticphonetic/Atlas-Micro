@@ -1,0 +1,15 @@
+{
+  "id": "52552",
+  "title": "Venna Hastings: Story of an Eastern Mormon Convert",
+  "authors": "Farr, Julia",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52552.rdf",
+  "rights_sha256": "446830d7e830e681b51447c1216a912c697a35183631096c2be4dc86691fcc7e",
+  "url": "https://www.gutenberg.org/cache/epub/52552/pg52552.txt",
+  "sha256": "fe71870488ee8a913f6fbba41d146d71a1ce66ebaac7b0662da790759e29a533",
+  "words": 43013,
+  "dialogue_pairs": 48,
+  "split": "train"
+}

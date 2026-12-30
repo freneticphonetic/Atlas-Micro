@@ -1,0 +1,15 @@
+{
+  "id": "17266",
+  "title": "The Banner Boy Scouts; or, The Struggle for Leadership",
+  "authors": "Warren, George A.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17266.rdf",
+  "rights_sha256": "57aee7980992ab1cadd548eb8c011aaa0bce1686b641190eb4cbfef11b5a767f",
+  "url": "https://www.gutenberg.org/cache/epub/17266/pg17266.txt",
+  "sha256": "4194a390773c1eee79493d4442245b2b1257335fde2caa809585abc93745b75a",
+  "words": 63188,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

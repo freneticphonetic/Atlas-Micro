@@ -1,0 +1,15 @@
+{
+  "id": "334",
+  "title": "Episodes in Van Bibber's Life",
+  "authors": "Davis, Richard Harding, 1864-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/334.rdf",
+  "rights_sha256": "67e55a390b42504b4551dd1ffa9103d3770b63e06db8e24d437867d61eb5599e",
+  "url": "https://www.gutenberg.org/cache/epub/334/pg334.txt",
+  "sha256": "6b9641c83b785e951ddfff104fa337378aea09cb8147c77c0fe64bfa26f5bb72",
+  "words": 13041,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24686",
+  "title": "Chips from a German Workshop, Volume 1\r\nEssays on the Science of Religion",
+  "authors": "M\u00fcller, F. Max (Friedrich Max), 1823-1900",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24686.rdf",
+  "rights_sha256": "9d6ec41e9d1eb59308a298664dff1b7c6e6e2474610e977e6965421d853ef7c6",
+  "url": "https://www.gutenberg.org/cache/epub/24686/pg24686.txt",
+  "sha256": "44d0d7edbe45bbb8b52fed11ba0781bbdbb6ed660753d9c19da3511e0b8322eb",
+  "words": 115152,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

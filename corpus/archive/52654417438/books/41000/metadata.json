@@ -1,0 +1,15 @@
+{
+  "id": "41000",
+  "title": "Her Majesty's Minister",
+  "authors": "Le Queux, William, 1864-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41000.rdf",
+  "rights_sha256": "79286d54961547e28d3443c5e42ef08bfa1896e0021acd570638288ee60bb741",
+  "url": "https://www.gutenberg.org/cache/epub/41000/pg41000.txt",
+  "sha256": "4b21cee9169a74aa8565063a734dc38a4b0951dd80a6372d819f4edfd886f307",
+  "words": 93673,
+  "dialogue_pairs": 187,
+  "split": "train"
+}

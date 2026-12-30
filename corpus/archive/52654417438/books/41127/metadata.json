@@ -1,0 +1,15 @@
+{
+  "id": "41127",
+  "title": "Rose in Bloom\nA Sequel to 'Eight Cousins'",
+  "authors": "Alcott, Louisa May, 1832-1888",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41127.rdf",
+  "rights_sha256": "f956fb2c81cd02977698a733582538627201d40a49ffc884d37adcc4b3e3ea7e",
+  "url": "https://www.gutenberg.org/cache/epub/41127/pg41127.txt",
+  "sha256": "994c061c4ac7eece0587b6f9bad2db0d0de210ce15dfddfabf99a17ecf0b3acb",
+  "words": 94384,
+  "dialogue_pairs": 66,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "54630",
+  "title": "Camp Lenape on the Long Trail",
+  "authors": "Saxon, Carl",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54630.rdf",
+  "rights_sha256": "7ef61932dfb5c13701f53ae2895f3bb34592411bc64f73b27d06eb27887a8137",
+  "url": "https://www.gutenberg.org/cache/epub/54630/pg54630.txt",
+  "sha256": "9dab19603e1141aebc39f1c302683d411c584e162aa1a6f2e9330586343fca69",
+  "words": 44016,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

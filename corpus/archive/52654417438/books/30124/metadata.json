@@ -1,0 +1,15 @@
+{
+  "id": "30124",
+  "title": "Astounding Stories, February, 1931",
+  "authors": "Various; Bates, Harry, 1900-1981 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30124.rdf",
+  "rights_sha256": "343d9a999ede824e368de98fc415e2f88012f49417e589589ce2245d87bd6be7",
+  "url": "https://www.gutenberg.org/cache/epub/30124/pg30124.txt",
+  "sha256": "e3e4a4227460678642189e6c29ea9c21e49dd30541e4164d79cfa20c6a51c593",
+  "words": 77118,
+  "dialogue_pairs": 43,
+  "split": "train"
+}

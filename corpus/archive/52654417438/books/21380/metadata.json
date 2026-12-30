@@ -1,0 +1,15 @@
+{
+  "id": "21380",
+  "title": "A Young Hero",
+  "authors": "Fenn, George Manville, 1831-1909; Webb, Archibald, 1887-1944 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21380.rdf",
+  "rights_sha256": "c1805a6f4104d910b04fce74bcea9fcfd7f40c3d8c47e682f6ac30d423566ef1",
+  "url": "https://www.gutenberg.org/cache/epub/21380/pg21380.txt",
+  "sha256": "c03f40925e32ece57bb06cdc7cbd983054f6ddf52d740eeb5bcfc74333c1fe82",
+  "words": 9689,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

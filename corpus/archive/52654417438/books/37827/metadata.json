@@ -1,0 +1,15 @@
+{
+  "id": "37827",
+  "title": "The Open Question: A Tale of Two Temperaments",
+  "authors": "Robins, Elizabeth, 1862-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37827.rdf",
+  "rights_sha256": "0d3fba0fd42a1bb7bef72680d765ba7ace952140cc3bba542ea330b34640b8c5",
+  "url": "https://www.gutenberg.org/cache/epub/37827/pg37827.txt",
+  "sha256": "5e5196d7e5349867fff48bbb07073c7c4d298f8f1c01757b958cca777e88447d",
+  "words": 162304,
+  "dialogue_pairs": 1006,
+  "split": "train"
+}

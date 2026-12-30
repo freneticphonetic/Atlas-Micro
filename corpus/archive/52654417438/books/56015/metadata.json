@@ -1,0 +1,15 @@
+{
+  "id": "56015",
+  "title": "Idols",
+  "authors": "Locke, William John, 1863-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56015.rdf",
+  "rights_sha256": "a71a85c533b5e88d7cf2dc6b1c182bb0849c880f878b2d90af6d2147c7087805",
+  "url": "https://www.gutenberg.org/cache/epub/56015/pg56015.txt",
+  "sha256": "885a7fc0d5a9adb63669ef8ce1632baadbeb4d62473a0b3dbc4bd9988ebcc087",
+  "words": 79247,
+  "dialogue_pairs": 226,
+  "split": "train"
+}

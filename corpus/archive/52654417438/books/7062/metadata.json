@@ -1,0 +1,15 @@
+{
+  "id": "7062",
+  "title": "A Daughter of Fife",
+  "authors": "Barr, Amelia E., 1831-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7062.rdf",
+  "rights_sha256": "4975dc3a0171f4adde868a8c99e6af989c78ebefd402a6bb7473ba7f0935434a",
+  "url": "https://www.gutenberg.org/cache/epub/7062/pg7062.txt",
+  "sha256": "1f7a2e14003ae496c6c7cdd6023f80be124c884229405b633f1d9d794a90ccc1",
+  "words": 64775,
+  "dialogue_pairs": 125,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5904",
+  "title": "The History of Don Quixote, Volume 1, Part 02",
+  "authors": "Cervantes Saavedra, Miguel de, 1547-1616; Dor\u00e9, Gustave, 1832-1883 [Illustrator]; Ormsby, John, 1829-1895 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5904.rdf",
+  "rights_sha256": "3e134f4a704478f420380847d7ad7b129e8664bedd977c6fbbb3477f900f74ce",
+  "url": "https://www.gutenberg.org/cache/epub/5904/pg5904.txt",
+  "sha256": "9b2de0cfd82e44ade7653d0071d6d3fdb15614a6e14957583f33677cd9743678",
+  "words": 4334,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

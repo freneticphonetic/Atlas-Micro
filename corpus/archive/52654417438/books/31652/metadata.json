@@ -1,0 +1,15 @@
+{
+  "id": "31652",
+  "title": "Conquest Over Time",
+  "authors": "Shaara, Michael, 1929?-1988",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31652.rdf",
+  "rights_sha256": "2e91f0b548c765c01b5b0ce30aa3d27ad5ee7802803d3a0a47e95b5e2202cf55",
+  "url": "https://www.gutenberg.org/cache/epub/31652/pg31652.txt",
+  "sha256": "069715f0e98a6f8fe7dbc5a18d2d9bdfb8b8e814723fa754dcef1e1ab623aa8d",
+  "words": 11700,
+  "dialogue_pairs": 11,
+  "split": "validation"
+}

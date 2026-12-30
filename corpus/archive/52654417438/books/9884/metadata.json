@@ -1,0 +1,15 @@
+{
+  "id": "9884",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 10, No. 264, July 14, 1827",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9884.rdf",
+  "rights_sha256": "2f4d3d5363113c8608db2fecd06ff09453b6da4730a5d32f0cabed9e9eededd8",
+  "url": "https://www.gutenberg.org/cache/epub/9884/pg9884.txt",
+  "sha256": "12e8da21e95a69f016529afc49bc84c4ea100b44c17d5db7e694d814761b000a",
+  "words": 12175,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

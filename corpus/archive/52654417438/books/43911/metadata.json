@@ -1,0 +1,15 @@
+{
+  "id": "43911",
+  "title": "A dreadful temptation",
+  "authors": "Miller, Alex. McVeigh, Mrs., 1850-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43911.rdf",
+  "rights_sha256": "22b28b0c52214fd71fc5a216add1f7b7b8ea87231d7cc5f89d42dc0cd377d2d8",
+  "url": "https://www.gutenberg.org/cache/epub/43911/pg43911.txt",
+  "sha256": "fb38b8df394ed4c7e8c77efc9e422d0600059ea4292935bca508c9c0ac9e7ffc",
+  "words": 39412,
+  "dialogue_pairs": 23,
+  "split": "validation"
+}

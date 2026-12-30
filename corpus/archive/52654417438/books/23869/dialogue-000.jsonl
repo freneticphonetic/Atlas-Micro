@@ -1,0 +1,39 @@
+{"prompt": "She's pulled all my hair out!", "response": "She's mashed my nose flat!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "She's mashed my nose flat!", "response": "She's put one of my eyes out!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "She's put one of my eyes out!", "response": "She's put chalk all over me!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "She hasn't hurt me!", "response": "She's made a hole in my back, and the sawdust is all running out!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is she now?", "response": "She's asleep in the bed, Granny,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "She's asleep in the bed, Granny,", "response": "Pinch her good, Granny!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Pinch her good, Granny!", "response": "Scratch her, Granny! Pull out her hair!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Do I know you?", "response": "I know you,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "I know you,", "response": "What is your name?", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "I have found what I was hunting for,", "response": "There's a rat gnawing in the pantry.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "There's a rat gnawing in the pantry.", "response": "He'll be fatter when I catch him.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "He'll be fatter when I catch him.", "response": "There's a piece of cheese in the dining-room.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "There's a piece of cheese in the dining-room.", "response": "It won't spoil until I eat it.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "It won't spoil until I eat it.", "response": "There's a pan of milk in the kitchen.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "There's a pan of milk in the kitchen.", "response": "It won't turn sour till I drink it.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "It won't turn sour till I drink it.", "response": "There's catnip in the garden.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "There's catnip in the garden.", "response": "It will grow till I want it.", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "That's so,", "response": "He's a witch, dat what he is,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Come on, sis. It's splendid down here.", "response": "Is it wet?", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Is it wet?", "response": "No!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "But how are we to get out, please?", "response": "The same way you came in,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Dem what wuz in de tale?", "response": "Yes,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "But this isn't in the world,", "response": "Well, it's next door, as you may say,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Dinner!", "response": "Dinner'll be ready directly,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Dinner'll be ready directly,", "response": "But the story?", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Tell it! tell it!", "response": "I suppose you have no pie to-day?", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Who is that crying?", "response": "I hear no crying,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "I hear no crying,", "response": "I certainly thought I heard crying,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "I certainly thought I heard crying,", "response": "It is Chickamy Crany Crow and Tickle-My-Toes singing. Listen!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Are there any lions over there?", "response": "No, honey, not a living one,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "She doesn't know anything about lions,", "response": "Why, I do!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, we shan't mind that,", "response": "Why, of course not,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Why, of course not,", "response": "La! we all done hear folks brag, till we got hardened ter braggin'!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Whose fault is it but yours?", "response": "Yes, whose fault is it?", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, whose fault is it?", "response": "Come, come!", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, did it kill him?", "response": "That's what the neighbors said,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "To think of the poor little pigs Brother Bear killed and ate!", "response": "Yes,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "I'm glad he had his head cut off,", "response": "Me too, honey,", "book": "23869", "split": "train", "quality": "heuristic"}
+{"prompt": "Won't he get angry?", "response": "Try him,", "book": "23869", "split": "train", "quality": "heuristic"}

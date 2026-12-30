@@ -1,0 +1,15 @@
+{
+  "id": "34587",
+  "title": "Mrs. Halliburton's Troubles",
+  "authors": "Wood, Henry, Mrs., 1814-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34587.rdf",
+  "rights_sha256": "bf6461e46a6dfe05728ddc499073f233b8aa2d916628c518f956436f76d1cc44",
+  "url": "https://www.gutenberg.org/cache/epub/34587/pg34587.txt",
+  "sha256": "7b16f67fa2a1fc7b647696c8a05f0ef6dd9d7ce2e74c437b5c11260c58fdbea5",
+  "words": 220555,
+  "dialogue_pairs": 380,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6235",
+  "title": "The Battle of the Strong: A Romance of Two Kingdoms \u2014 Volume 6",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6235.rdf",
+  "rights_sha256": "b36ad19e4907b308151b1e542e234c529e39d50df93c2ccfc78e8df38776c5a7",
+  "url": "https://www.gutenberg.org/cache/epub/6235/pg6235.txt",
+  "sha256": "af5d9e87c46121ef462857b4f3a26b558345ab6564093a08d925468f3e696b4b",
+  "words": 21031,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

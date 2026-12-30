@@ -1,0 +1,15 @@
+{
+  "id": "73707",
+  "title": "Playmate Polly",
+  "authors": "Blanchard, Amy Ella, 1856-1926; Otis, Elizabeth [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73707.rdf",
+  "rights_sha256": "c8951fd98f62c0b3f68a498aa14667b1be22e67c50b99985bb3f220acf99c64e",
+  "url": "https://www.gutenberg.org/cache/epub/73707/pg73707.txt",
+  "sha256": "8c67f1026e3988599810d8eca8e50aff16032a28f2b0be96fc0f3260e3f8bfef",
+  "words": 36816,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

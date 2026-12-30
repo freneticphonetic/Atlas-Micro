@@ -1,0 +1,15 @@
+{
+  "id": "27157",
+  "title": "Historic Boys: Their Endeavours, Their Achievements, and Their Times",
+  "authors": "Brooks, Elbridge S. (Elbridge Streeter), 1846-1902; Birch, Reginald B. (Reginald Bathurst), 1856-1943 [Illustrator]; Sch\u00f6nberg, John [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27157.rdf",
+  "rights_sha256": "306e45a741b7745d20ffdd5ff3171f121ea63c22b9bf923e724a2301c8377510",
+  "url": "https://www.gutenberg.org/cache/epub/27157/pg27157.txt",
+  "sha256": "0ae0198b6d251ba3ef882b67e563aed39122cb96b251e86f185c354accc03b18",
+  "words": 82623,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "6226",
+  "title": "The Seats of the Mighty, Volume 3",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6226.rdf",
+  "rights_sha256": "b273bbc1effcf1eb8a72c903463760adbfc4e5a3bad894f547084bd991f5a8a7",
+  "url": "https://www.gutenberg.org/cache/epub/6226/pg6226.txt",
+  "sha256": "6f5fc89e051ff867d07bc9a0b51095eb79a2b29b9da544fcf048fa807dea3b9b",
+  "words": 25500,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

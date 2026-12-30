@@ -1,0 +1,15 @@
+{
+  "id": "4267",
+  "title": "Abbeychurch; Or, Self-Control and Self-Conceit",
+  "authors": "Yonge, Charlotte M. (Charlotte Mary), 1823-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4267.rdf",
+  "rights_sha256": "ca202d1675bc2ffcdae5127d31174160c571ace3875dc1be7dde56cfb4a0b16b",
+  "url": "https://www.gutenberg.org/cache/epub/4267/pg4267.txt",
+  "sha256": "d1c1ab4be4fb3b94d2b4cea6699e77dd86762192e776448e82cab7a0d2779f91",
+  "words": 72873,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

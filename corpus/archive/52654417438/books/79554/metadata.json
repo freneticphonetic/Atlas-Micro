@@ -1,0 +1,15 @@
+{
+  "id": "79554",
+  "title": "Valiant dust",
+  "authors": "Gerould, Katharine Fullerton, 1879-1944",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79554.rdf",
+  "rights_sha256": "1fcb91d20d981c1210dc790f52a581df200f7fb5f42c96d7186891f74ca7e649",
+  "url": "https://www.gutenberg.org/cache/epub/79554/pg79554.txt",
+  "sha256": "787d5548aaec974d9c5cfccc13cfb75d58e50f0c115d8fae54fcb61f71cf29a0",
+  "words": 103935,
+  "dialogue_pairs": 116,
+  "split": "train"
+}

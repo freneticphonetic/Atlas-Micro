@@ -1,0 +1,15 @@
+{
+  "id": "62917",
+  "title": "Tommy Remington's Battle",
+  "authors": "Stevenson, Burton Egbert, 1872-1962; Relyea, C. M. (Charles M.), 1863-1932 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62917.rdf",
+  "rights_sha256": "36b1b5f20a696cb620a578f832a8264bcde1e091c2c6fc712318871ae7a38e7d",
+  "url": "https://www.gutenberg.org/cache/epub/62917/pg62917.txt",
+  "sha256": "e708b1802c85f2b0880ef050b93967d18352acaa7fa55e766c99d13778e11cc5",
+  "words": 37890,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

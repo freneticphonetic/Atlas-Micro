@@ -1,0 +1,15 @@
+{
+  "id": "50441",
+  "title": "Master of Life and Death",
+  "authors": "Silverberg, Robert, 1935-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50441.rdf",
+  "rights_sha256": "9aca52c5b74662e76da8a0e7d5e3625567bd2343a5b526a311980bd5523e5d73",
+  "url": "https://www.gutenberg.org/cache/epub/50441/pg50441.txt",
+  "sha256": "b74e94413d24f2670738fe9fc1133e7adc542ebfbfd64a5f7cdd6eb6497563d0",
+  "words": 44602,
+  "dialogue_pairs": 71,
+  "split": "train"
+}

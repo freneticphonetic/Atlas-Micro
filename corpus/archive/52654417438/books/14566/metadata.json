@@ -1,0 +1,15 @@
+{
+  "id": "14566",
+  "title": "Elsie's Motherhood",
+  "authors": "Finley, Martha, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14566.rdf",
+  "rights_sha256": "f746fb0c90a22be3bbe1641d6f1aa7cb18d9d10c4f9a7524e98d028db5d4ecf7",
+  "url": "https://www.gutenberg.org/cache/epub/14566/pg14566.txt",
+  "sha256": "da8b10fe16eb3eda7ca22c4e5d7a92dcb1fbe4a7f1cc49d3af1c11ed44191ed5",
+  "words": 78661,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

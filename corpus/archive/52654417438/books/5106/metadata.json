@@ -1,0 +1,15 @@
+{
+  "id": "5106",
+  "title": "The Canadian Brothers; Or, The Prophecy Fulfilled: A Tale of the Late American War \u2014 Volume 1",
+  "authors": "Richardson, Major (John), 1796-1852",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5106.rdf",
+  "rights_sha256": "f0a833c9e4d7639b56c8c62650360aeb601306f1d205711f5efbc3b49ad96dca",
+  "url": "https://www.gutenberg.org/cache/epub/5106/pg5106.txt",
+  "sha256": "434be891efe50eed9141a2445ef4d950a6e005334d4fba555264a7bdd67ee672",
+  "words": 75203,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

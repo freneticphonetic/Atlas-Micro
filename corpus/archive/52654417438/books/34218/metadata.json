@@ -1,0 +1,15 @@
+{
+  "id": "34218",
+  "title": "Hildegarde's Home",
+  "authors": "Richards, Laura Elizabeth Howe, 1850-1943; Merrill, Frank T., 1848-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34218.rdf",
+  "rights_sha256": "ec452be15bd53be9ec23b391db37bace671d31043143835d5674f5da537c9d44",
+  "url": "https://www.gutenberg.org/cache/epub/34218/pg34218.txt",
+  "sha256": "79e4d744a40014c6bd863cde6c3d83d9dd5a6a6d4fc65f872da7b87965b4b6c3",
+  "words": 42854,
+  "dialogue_pairs": 35,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "10926",
+  "title": "Saxe Holm's Stories\r\nFirst Series",
+  "authors": "Jackson, Helen Hunt, 1830-1885",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10926.rdf",
+  "rights_sha256": "157711c1c898a967dd7a28d84aad7b0809429b2f7f5610b29cd917c3f504f619",
+  "url": "https://www.gutenberg.org/cache/epub/10926/pg10926.txt",
+  "sha256": "a4949b5c673f39b8f2c5773bc89a0f9f3a833b3f7b242ec2786f9c6a0a73702c",
+  "words": 98614,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

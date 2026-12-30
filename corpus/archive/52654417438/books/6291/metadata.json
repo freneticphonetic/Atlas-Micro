@@ -1,0 +1,15 @@
+{
+  "id": "6291",
+  "title": "Wild Youth, Complete",
+  "authors": "Parker, Gilbert, 1862-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6291.rdf",
+  "rights_sha256": "7b0414665168a821c4a82ca3bbc998ad1d6a4374790f01fd8517a6a8018850e1",
+  "url": "https://www.gutenberg.org/cache/epub/6291/pg6291.txt",
+  "sha256": "8eedbb17562b3fa91ffe5dc033292d5c61eac2fe30c371ad7ac20b54f2f1390f",
+  "words": 46356,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

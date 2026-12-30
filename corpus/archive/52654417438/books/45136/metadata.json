@@ -1,0 +1,15 @@
+{
+  "id": "45136",
+  "title": "He Comes Up Smiling",
+  "authors": "Sherman, Charles, 1882-; Brown, Arthur William, 1881-1966 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45136.rdf",
+  "rights_sha256": "93d2695d067d24b693d5555cae46f2baa97718ce075bd82b4ba257af6c7f758d",
+  "url": "https://www.gutenberg.org/cache/epub/45136/pg45136.txt",
+  "sha256": "7cd920fee2670302567b4a0bf89a78d021430496f6a02d09c328c957f9b686a1",
+  "words": 54663,
+  "dialogue_pairs": 176,
+  "split": "train"
+}

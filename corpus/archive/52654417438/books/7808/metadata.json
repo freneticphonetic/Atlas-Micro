@@ -1,0 +1,15 @@
+{
+  "id": "7808",
+  "title": "Grand-Daddy Whiskers, M.D.",
+  "authors": "Leonard, Nellie M. (Nellie Mabel), 1875-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7808.rdf",
+  "rights_sha256": "ef9b04dae75f88f24ca63d1cc57f920a6fc79a6933bc465310fff829b4598480",
+  "url": "https://www.gutenberg.org/cache/epub/7808/pg7808.txt",
+  "sha256": "e3296816ed772ac46e58e8681ec7a8d429aa44fccb6c0b35cf817d9e8b0eb19d",
+  "words": 12106,
+  "dialogue_pairs": 26,
+  "split": "validation"
+}

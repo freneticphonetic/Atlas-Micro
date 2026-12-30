@@ -1,0 +1,15 @@
+{
+  "id": "79687",
+  "title": "Never saner",
+  "authors": "Humphreys, Ray, 1893-1973",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79687.rdf",
+  "rights_sha256": "fe9ac095e4652cc5de0e4245d078ccc43bedac9236ded02f0abdf09aa224e4ee",
+  "url": "https://www.gutenberg.org/cache/epub/79687/pg79687.txt",
+  "sha256": "c785f534e8e111baf7407bcda9639fe666603bbb9f506bbe137ff340c16d7413",
+  "words": 2098,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

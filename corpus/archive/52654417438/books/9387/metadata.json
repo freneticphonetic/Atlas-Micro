@@ -1,0 +1,15 @@
+{
+  "id": "9387",
+  "title": "Theresa Marchmont, or, the Maid of Honour: A Tale",
+  "authors": "Gore, Mrs. (Catherine Grace Frances), 1799-1861",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9387.rdf",
+  "rights_sha256": "92f18d7d45640ebc02c8900d15e4d31319c301a8a63208763b17ec96fde4a3c4",
+  "url": "https://www.gutenberg.org/cache/epub/9387/pg9387.txt",
+  "sha256": "6fcbd551f84d522c84bbfc49aa24de9cce371cda4994e66381bca4883e2e81d8",
+  "words": 15861,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

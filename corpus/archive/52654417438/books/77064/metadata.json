@@ -1,0 +1,15 @@
+{
+  "id": "77064",
+  "title": "Wood Cottage",
+  "authors": "Drewsen, M. E. (Mary Emma), 1847-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77064.rdf",
+  "rights_sha256": "9dc68fce932a591f3ad389de96a7d70db2a69f7b79fbb54be183b4e54e5c622a",
+  "url": "https://www.gutenberg.org/cache/epub/77064/pg77064.txt",
+  "sha256": "00f3d6463076c5f650758da3980bf07c736045dc213e5cf74ed2a9fefe7cec25",
+  "words": 18799,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

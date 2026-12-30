@@ -1,0 +1,15 @@
+{
+  "id": "79191",
+  "title": "Groping",
+  "authors": "Hull, Helen R. (Helen Rose), 1888-1971",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79191.rdf",
+  "rights_sha256": "55d925b434e7e0728f9a230283c730c788e9b42a38c9f4b37df4c61c7507a631",
+  "url": "https://www.gutenberg.org/cache/epub/79191/pg79191.txt",
+  "sha256": "e447bfe30aad6db9fb17d4736d6d0e485787049e067abf2493087857535a4863",
+  "words": 5697,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

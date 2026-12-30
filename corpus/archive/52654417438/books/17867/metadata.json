@@ -1,0 +1,15 @@
+{
+  "id": "17867",
+  "title": "The Helpmate",
+  "authors": "Sinclair, May, 1863-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17867.rdf",
+  "rights_sha256": "1eca9200768d2515889e71239bf417c7fdfa22494b624fa2c4942dee66cb45ca",
+  "url": "https://www.gutenberg.org/cache/epub/17867/pg17867.txt",
+  "sha256": "dfb4c99a327686abe61010fa6fb2cc8ee8de970409d083ec633a03bfa427930f",
+  "words": 114608,
+  "dialogue_pairs": 829,
+  "split": "train"
+}

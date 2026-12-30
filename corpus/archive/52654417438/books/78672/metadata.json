@@ -1,0 +1,15 @@
+{
+  "id": "78672",
+  "title": "Honest to Doughgod",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78672.rdf",
+  "rights_sha256": "d6620f93b7f42680c24f9e60673d859e2f9941a97b953ab64518b9e188ffa4fd",
+  "url": "https://www.gutenberg.org/cache/epub/78672/pg78672.txt",
+  "sha256": "e84133d6828bc8a89821a1878623a23e5d4bc371cccd88260b89dd6c3a5f8ee6",
+  "words": 9287,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

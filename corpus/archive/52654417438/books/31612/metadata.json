@@ -1,0 +1,15 @@
+{
+  "id": "31612",
+  "title": "The Very Secret Agent",
+  "authors": "Wolf, Mari, 1927-; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31612.rdf",
+  "rights_sha256": "55b1d1b4c678cd15477642db642c31fb7367c46bdbe8796cfa8a1bb3359fa148",
+  "url": "https://www.gutenberg.org/cache/epub/31612/pg31612.txt",
+  "sha256": "029a92c4bcbb54d9f5089bbc1b19d3415854e95495a394fd4bfbed1c9c1ffb3e",
+  "words": 5205,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

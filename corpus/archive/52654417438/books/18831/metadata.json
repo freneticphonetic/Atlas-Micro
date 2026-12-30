@@ -1,0 +1,15 @@
+{
+  "id": "18831",
+  "title": "Time and Time Again",
+  "authors": "Piper, H. Beam, 1904-1964; Napoli, Vincent, 1907-1981 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18831.rdf",
+  "rights_sha256": "9c6aa257695fcd6a5a7cd7c6b676e0d05856f290ff3457dd54428f7ea22fa083",
+  "url": "https://www.gutenberg.org/cache/epub/18831/pg18831.txt",
+  "sha256": "eaf9434d5e9826c22aabb5d1a16b1b5df6806c8fc645f0c475c7fe6cb9026e0e",
+  "words": 6928,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

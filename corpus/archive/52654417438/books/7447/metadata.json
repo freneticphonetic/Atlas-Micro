@@ -1,0 +1,15 @@
+{
+  "id": "7447",
+  "title": "The Rising of the Court",
+  "authors": "Lawson, Henry, 1867-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7447.rdf",
+  "rights_sha256": "ec40a067f67a2c54867f654b8f6b3e197438197c8f7d9dd98c92dee947a4f281",
+  "url": "https://www.gutenberg.org/cache/epub/7447/pg7447.txt",
+  "sha256": "ca1377e00d84804632d5430102bf7f39bdcbdf22d3952c311f98f67c6eb63724",
+  "words": 28538,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "51346",
+  "title": "Poem Outlines",
+  "authors": "Lanier, Sidney, 1842-1881",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51346.rdf",
+  "rights_sha256": "1433e84f9b7dc9e65d9111d8faff662bd3334b9621a3937c7546eedc297c55d7",
+  "url": "https://www.gutenberg.org/cache/epub/51346/pg51346.txt",
+  "sha256": "aa2ed86746f80797265c12c6825df889084844d4d779a0c4a8f7db2eebdf1a22",
+  "words": 8254,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

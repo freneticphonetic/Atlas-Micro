@@ -1,0 +1,15 @@
+{
+  "id": "36046",
+  "title": "Vacation with the Tucker Twins",
+  "authors": "Speed, Nell, 1878-1913; Scott, A. O. (Arthur Orange), 1882?-1946 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36046.rdf",
+  "rights_sha256": "8ed53db0aeb9fc6bf53b823499fc1cef62a1158d0062a0000b918f4c5a8f08c6",
+  "url": "https://www.gutenberg.org/cache/epub/36046/pg36046.txt",
+  "sha256": "de48c7f12cb33b6c5c221d2df2121bbce6faa62958241b74b549f2f81c93646c",
+  "words": 59325,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

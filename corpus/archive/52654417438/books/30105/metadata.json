@@ -1,0 +1,15 @@
+{
+  "id": "30105",
+  "title": "The Strand Magazine, Vol. 05, Issue 26, February 1893\r\nAn Illustrated Monthly",
+  "authors": "Various; Newnes, George, 1851-1910 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30105.rdf",
+  "rights_sha256": "a0fed9fe9668f26cdfe64dd6aefbdbdcb195d8fd3671e39821c4e878ad60cbf5",
+  "url": "https://www.gutenberg.org/cache/epub/30105/pg30105.txt",
+  "sha256": "359a675feadad248908548d2b5862448a1fea71754f66ccfba8b7c9477e7443b",
+  "words": 48848,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

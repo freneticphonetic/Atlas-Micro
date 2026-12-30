@@ -1,0 +1,15 @@
+{
+  "id": "20963",
+  "title": "Grandmother Dear: A Book for Boys and Girls",
+  "authors": "Molesworth, Mrs., 1839-1921; Crane, Walter, 1845-1915 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20963.rdf",
+  "rights_sha256": "2b0f8ff9771cca0f5896c2dd1fc49f2ac02a3e57772a1531313f0d8f57053ff4",
+  "url": "https://www.gutenberg.org/cache/epub/20963/pg20963.txt",
+  "sha256": "b6f1c477fc259dc419b8a63ff2e94b22370aa43354e42be13e92693f11d5d370",
+  "words": 54528,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

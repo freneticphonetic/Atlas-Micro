@@ -1,0 +1,15 @@
+{
+  "id": "63677",
+  "title": "The Recluse",
+  "authors": "Curry, Mike",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63677.rdf",
+  "rights_sha256": "28cf3f72b3a05955039413911031b87f33b41071fe9ade77af2b29d8cf5c503a",
+  "url": "https://www.gutenberg.org/cache/epub/63677/pg63677.txt",
+  "sha256": "1fe6257bfc57683e4f50d0f0d061860c2da581304a8c7ef722c8e590a0e07b6f",
+  "words": 1418,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "10838",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 350, January 3, 1829",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10838.rdf",
+  "rights_sha256": "6285b3e4bc518cf2a176f74fd7e52278048044d37f80b0c15236639079535929",
+  "url": "https://www.gutenberg.org/cache/epub/10838/pg10838.txt",
+  "sha256": "46e60e1d37d1cd076a79e5b113860e4543e7fc37f76fea7d96ed5d4f5717c402",
+  "words": 12716,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

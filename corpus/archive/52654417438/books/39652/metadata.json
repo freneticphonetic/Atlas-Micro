@@ -1,0 +1,15 @@
+{
+  "id": "39652",
+  "title": "Vayenne",
+  "authors": "Brebner, Percy James, 1864-1922; Fuhr, E. (Ernest), 1874-1933 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39652.rdf",
+  "rights_sha256": "0e44152e4ca7d81e44f9d9bdcb7bc200c6993b2726558aa37f3e8b10791abf7a",
+  "url": "https://www.gutenberg.org/cache/epub/39652/pg39652.txt",
+  "sha256": "4167d0f95e7ef98d6b4f9329a23e182dccdd2569f588918e3c576f2c24caa526",
+  "words": 92950,
+  "dialogue_pairs": 271,
+  "split": "train"
+}

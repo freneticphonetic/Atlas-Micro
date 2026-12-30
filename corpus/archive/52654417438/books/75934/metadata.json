@@ -1,0 +1,15 @@
+{
+  "id": "75934",
+  "title": "A little Irish girl",
+  "authors": "Callwell, J. M. (Josephine Martin), 1856-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75934.rdf",
+  "rights_sha256": "6ebb5434299274461f8250a1488ee7696a2981dbcb9288765b3042c71996abd3",
+  "url": "https://www.gutenberg.org/cache/epub/75934/pg75934.txt",
+  "sha256": "6c1ee2a80b3cb0886accc656f9e52357067d72597789f2a379573c351da16510",
+  "words": 60160,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

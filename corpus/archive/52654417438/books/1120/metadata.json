@@ -1,0 +1,15 @@
+{
+  "id": "1120",
+  "title": "Julius Caesar",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1120.rdf",
+  "rights_sha256": "1b5f704c6b5be4a3ecdc107ed075bc9f10839c9068382c929efcedfe7b2addc1",
+  "url": "https://www.gutenberg.org/cache/epub/1120/pg1120.txt",
+  "sha256": "d05067c34aa8d5d38a32137fb6aa862d4f66c1596d4841ebe7dab195dc1ef5c1",
+  "words": 21108,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

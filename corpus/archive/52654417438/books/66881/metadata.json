@@ -1,0 +1,15 @@
+{
+  "id": "66881",
+  "title": "A Warning to the Curious, and Other Ghost Stories",
+  "authors": "James, M. R. (Montague Rhodes), 1862-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66881.rdf",
+  "rights_sha256": "a151459ff7a8f65dd89131f8b3ab89195842ced3bd052dccb9a45ef4af7230e6",
+  "url": "https://www.gutenberg.org/cache/epub/66881/pg66881.txt",
+  "sha256": "2c8a0d0aa3ca2e8e794f36329a988b9a7cfe6619f7b95ffbf9342270e9c4aa14",
+  "words": 35820,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

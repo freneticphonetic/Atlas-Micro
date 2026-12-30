@@ -1,0 +1,15 @@
+{
+  "id": "77361",
+  "title": "Adrift on the Amazon",
+  "authors": "Miller, Leo E. (Leo Edward), 1887-1952; Rogers, W. A. (William Allen), 1854-1931 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/77361.rdf",
+  "rights_sha256": "503b3a691cf4a6ec460fbca05ac6bd47ceb137c6b630062b2f2914c87f64e270",
+  "url": "https://www.gutenberg.org/cache/epub/77361/pg77361.txt",
+  "sha256": "5ea8fbad8ad46ffe3d1c0c5bad79c27278535ef8f4718eea66858e65aada80e4",
+  "words": 66579,
+  "dialogue_pairs": 85,
+  "split": "validation"
+}

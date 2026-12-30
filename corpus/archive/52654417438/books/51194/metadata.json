@@ -1,0 +1,15 @@
+{
+  "id": "51194",
+  "title": "Made to Measure",
+  "authors": "Gault, William Campbell, 1910-1995; Woromay, Lawrence, 1927-2007 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51194.rdf",
+  "rights_sha256": "14dbebf7cfe0c0842b0d1f1c657963128fa1faaf138ad6be3e61b8fab7d107ee",
+  "url": "https://www.gutenberg.org/cache/epub/51194/pg51194.txt",
+  "sha256": "af7c021b5511eacaa3aaf07073050a8edfbc6c087acf476ebfea6d565754759e",
+  "words": 6992,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

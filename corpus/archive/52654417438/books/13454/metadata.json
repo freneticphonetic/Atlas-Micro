@@ -1,0 +1,15 @@
+{
+  "id": "13454",
+  "title": "Aylwin",
+  "authors": "Watts-Dunton, Theodore, 1832-1914",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13454.rdf",
+  "rights_sha256": "4d4c98741b285c18fcce05a72753f3cef6b5d600cb6f2c4dd60494f5be8be362",
+  "url": "https://www.gutenberg.org/cache/epub/13454/pg13454.txt",
+  "sha256": "4ecc3fd5a49329d076bd34f304c70916957e5479f7a763e76ff512732b6f6441",
+  "words": 174046,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

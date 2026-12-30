@@ -1,0 +1,15 @@
+{
+  "id": "65393",
+  "title": "The Phantom Regiment; or, Stories of \"Ours\"",
+  "authors": "Grant, James, 1822-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65393.rdf",
+  "rights_sha256": "b67fa539ae1496882ad4727cdc14ed6816b7582044a5629f30ed8c0397e3c281",
+  "url": "https://www.gutenberg.org/cache/epub/65393/pg65393.txt",
+  "sha256": "56e61bc5518bcbc5a9c61598970c1549672c007719b3c348ee0591bfe7568060",
+  "words": 113129,
+  "dialogue_pairs": 118,
+  "split": "train"
+}

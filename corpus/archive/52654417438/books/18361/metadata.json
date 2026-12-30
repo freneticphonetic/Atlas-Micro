@@ -1,0 +1,15 @@
+{
+  "id": "18361",
+  "title": "Operation: Outer Space",
+  "authors": "Leinster, Murray, 1896-1975",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18361.rdf",
+  "rights_sha256": "669c4a3d61e1ac68858085418f977eb931115c732a0c9c0d3ae5c1aa8241e44a",
+  "url": "https://www.gutenberg.org/cache/epub/18361/pg18361.txt",
+  "sha256": "7d3e30a8ed93863d2bc87699ff13776430bd38248220c19fa0e7d879319db5f2",
+  "words": 58644,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

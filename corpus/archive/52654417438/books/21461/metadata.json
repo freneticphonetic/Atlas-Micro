@@ -1,0 +1,15 @@
+{
+  "id": "21461",
+  "title": "Fred Markham in Russia; Or, The Boy Travellers in the Land of the Czar",
+  "authors": "Kingston, William Henry Giles, 1814-1880; Landells, Robert Thomas, 1833-1877 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21461.rdf",
+  "rights_sha256": "4414878723ed0f028d9f0761526aacda072c959f6413b609e4330fd8dfa2fb1d",
+  "url": "https://www.gutenberg.org/cache/epub/21461/pg21461.txt",
+  "sha256": "e7766d55a1e940505106a5bd9d6f9f66a34a857c4a055dc27d35d82a5ce9ab56",
+  "words": 82091,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

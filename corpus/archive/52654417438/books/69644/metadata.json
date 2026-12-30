@@ -1,0 +1,15 @@
+{
+  "id": "69644",
+  "title": "Nazareth: a morality in one act",
+  "authors": "Housman, Laurence, 1865-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69644.rdf",
+  "rights_sha256": "ffb68d03162f692c5bd72a689dd9f88b8daa8d7fc2d77b6e316dda9c974f7ca2",
+  "url": "https://www.gutenberg.org/cache/epub/69644/pg69644.txt",
+  "sha256": "09bd771f39e636ceb1da15126185962a556f0a0f9780a0d46708e080cd4dac7a",
+  "words": 5134,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

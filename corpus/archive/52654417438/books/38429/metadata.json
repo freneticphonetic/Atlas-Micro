@@ -1,0 +1,15 @@
+{
+  "id": "38429",
+  "title": "Frank Merriwell's Alarm; Or, Doing His Best",
+  "authors": "Standish, Burt L., 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38429.rdf",
+  "rights_sha256": "e17d88493147327f39068434f5d966a56e04e9e38d55be0b8d5c8ff9106ab841",
+  "url": "https://www.gutenberg.org/cache/epub/38429/pg38429.txt",
+  "sha256": "ab8169a32248f8564182b2cdd2a4136937895c20d9c0d8d5ceb8c32b48f9e951",
+  "words": 48934,
+  "dialogue_pairs": 333,
+  "split": "train"
+}

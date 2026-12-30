@@ -1,0 +1,15 @@
+{
+  "id": "1563",
+  "title": "The Crystal Stopper",
+  "authors": "Leblanc, Maurice, 1864-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1563.rdf",
+  "rights_sha256": "0d20001ddb2f9fae7845b9e5a92329f47a6c55e4b30de1e89a017d966557fe49",
+  "url": "https://www.gutenberg.org/cache/epub/1563/pg1563.txt",
+  "sha256": "9bdfba6deaf776c6db8d4ffa23a5b103d35562cb543fa884363b039706909141",
+  "words": 74435,
+  "dialogue_pairs": 426,
+  "split": "validation"
+}

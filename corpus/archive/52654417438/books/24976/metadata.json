@@ -1,0 +1,15 @@
+{
+  "id": "24976",
+  "title": "Roger Trewinion",
+  "authors": "Hocking, Joseph, 1860-1937; King, Gunning, 1859-1940 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24976.rdf",
+  "rights_sha256": "32562c2c9e9a1a4493e4c1ee3a40b385c1f4003a8281494758e7675917ab36ff",
+  "url": "https://www.gutenberg.org/cache/epub/24976/pg24976.txt",
+  "sha256": "1ca0889dc798f70a7054057829df98f754ace5fdaa405906cfcdaf7f7b75e363",
+  "words": 95263,
+  "dialogue_pairs": 273,
+  "split": "train"
+}

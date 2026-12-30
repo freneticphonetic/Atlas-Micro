@@ -1,0 +1,15 @@
+{
+  "id": "69785",
+  "title": "West Lawn, and The rector of St. Mark's",
+  "authors": "Holmes, Mary Jane, 1825-1907",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69785.rdf",
+  "rights_sha256": "4742d56086e2fe5b80d66f1917c0326831e1175746d4249872586fdc84064409",
+  "url": "https://www.gutenberg.org/cache/epub/69785/pg69785.txt",
+  "sha256": "f5cf010cbee151a5c78be00a46db7c6bb8204882702b00bdb5e4c6ea6928bfd0",
+  "words": 99032,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

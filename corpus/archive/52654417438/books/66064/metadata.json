@@ -1,0 +1,15 @@
+{
+  "id": "66064",
+  "title": "The Border Riflemen; or, The Forest Fiend. A Romance of the Black-Hawk Uprising",
+  "authors": "Aiken, Albert W., 1846-1894",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66064.rdf",
+  "rights_sha256": "2099a56e0ce21b33217d3d7d93bb1cf2b4d13a9f6b5a66eb93664e4a7155940b",
+  "url": "https://www.gutenberg.org/cache/epub/66064/pg66064.txt",
+  "sha256": "0e84befba9ee78beb03397f41d24e6ee4079500e12f50116ad392911095b410b",
+  "words": 33998,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

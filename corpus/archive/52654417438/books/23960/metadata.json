@@ -1,0 +1,15 @@
+{
+  "id": "23960",
+  "title": "...After a Few Words...",
+  "authors": "Garrett, Randall, 1927-1987",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23960.rdf",
+  "rights_sha256": "853d649e882baf6c98fa57729d0773f8e4c6a5afe2fd49653229d89bc1c700ff",
+  "url": "https://www.gutenberg.org/cache/epub/23960/pg23960.txt",
+  "sha256": "5b4c695aa2e140038c91fbd8c259a267d784524909ec56cec95fef682da7e317",
+  "words": 2976,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

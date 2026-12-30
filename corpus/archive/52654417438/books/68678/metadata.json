@@ -1,0 +1,15 @@
+{
+  "id": "68678",
+  "title": "The sporting chance",
+  "authors": "Askew, Alice, 1874-1917; Askew, Claude, 1865-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68678.rdf",
+  "rights_sha256": "6d18b82d7c18efdbbdfc9bb785c075411b68abcfe5b9fae5e5b835950ad48e92",
+  "url": "https://www.gutenberg.org/cache/epub/68678/pg68678.txt",
+  "sha256": "809ac518a7e931577b80091ffb79fa3581c12ff35507d2438d189681dbd9461c",
+  "words": 73284,
+  "dialogue_pairs": 3,
+  "split": "validation"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "23570",
+  "title": "Stories About Indians",
+  "authors": "Anonymous",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23570.rdf",
+  "rights_sha256": "6ff96e3ce3967996c13fa08a813159998dc49bfa2fb412d1e77316e88dac1a15",
+  "url": "https://www.gutenberg.org/cache/epub/23570/pg23570.txt",
+  "sha256": "1c9f22eec2f1e7d0f1843e08c4799230e594ec0aa9a1d2f7ead6722200534f5d",
+  "words": 1975,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

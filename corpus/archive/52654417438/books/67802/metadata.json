@@ -1,0 +1,15 @@
+{
+  "id": "67802",
+  "title": "Little Dog Ready: How He Lost Himself in the Big World",
+  "authors": "Stryker, Mabel F.; Spencer, Hugh, 1887-1975 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67802.rdf",
+  "rights_sha256": "e41e8778e3c12a0e5a89794d7f5ad3d46767e27f835fe23c3fa078da185d0361",
+  "url": "https://www.gutenberg.org/cache/epub/67802/pg67802.txt",
+  "sha256": "0e027032558bfde0858284a8f87a59b0e8ea43bba3c6fe96dc4d73af42854b57",
+  "words": 12631,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

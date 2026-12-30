@@ -1,0 +1,15 @@
+{
+  "id": "67864",
+  "title": "The Story of Sir Francis Drake",
+  "authors": "Elton, Letitia MacColl, 1865-1947; Robinson, T. H. (Thomas Heath), 1869-1954 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67864.rdf",
+  "rights_sha256": "698d9aa6c6c86b6f9f6bf31aabd5ee19fd78c147472938ce633ffd11860e9162",
+  "url": "https://www.gutenberg.org/cache/epub/67864/pg67864.txt",
+  "sha256": "64fe0d2d83f228d857fef4a1da97325c01f07b91bc3f8fdda7d6674f97dfea08",
+  "words": 23343,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

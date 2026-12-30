@@ -1,0 +1,15 @@
+{
+  "id": "5257",
+  "title": "The Broad Highway",
+  "authors": "Farnol, Jeffery, 1878-1952",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5257.rdf",
+  "rights_sha256": "478d7d9e979c790b8072aa23c2081f8ea345cfba46135de442835c00944cea63",
+  "url": "https://www.gutenberg.org/cache/epub/5257/pg5257.txt",
+  "sha256": "797c2a7bf49aaaa13643816d548c761d5a7906f53b6d8ac76a373df124f0e1ee",
+  "words": 146108,
+  "dialogue_pairs": 1366,
+  "split": "train"
+}

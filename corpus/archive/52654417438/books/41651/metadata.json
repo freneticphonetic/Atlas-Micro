@@ -1,0 +1,15 @@
+{
+  "id": "41651",
+  "title": "Futuria Fantasia, Spring 1940",
+  "authors": "Various; Bradbury, Ray, 1920-2012 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41651.rdf",
+  "rights_sha256": "5f092f49fcad7b7fcd08b3d5f07adfa790b2c4ce2eee9b7f6ba382442c216378",
+  "url": "https://www.gutenberg.org/cache/epub/41651/pg41651.txt",
+  "sha256": "f8509a1aef0fa7afbcce94fdec177fba8663eda63ede8ce6cc7136728078b4c6",
+  "words": 5633,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "59498",
+  "title": "What Shall It Profit?",
+  "authors": "Anderson, Poul, 1926-2001; Emshwiller, Ed, 1925-1990 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59498.rdf",
+  "rights_sha256": "5346d797e57346011bb711a3995a11a3f4befefa69033946428345527b50a675",
+  "url": "https://www.gutenberg.org/cache/epub/59498/pg59498.txt",
+  "sha256": "bfda525e1755a07b5e4f082f1d356a58e4e0af08eec84bdfdd884eae9ff2555e",
+  "words": 6539,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

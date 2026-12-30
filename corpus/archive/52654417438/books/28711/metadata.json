@@ -1,0 +1,15 @@
+{
+  "id": "28711",
+  "title": "Operas Every Child Should Know\nDescriptions of the Text and Music of Some of the Most Famous Masterpieces",
+  "authors": "Bacon, Mary Schell Hoke, 1870-1934",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28711.rdf",
+  "rights_sha256": "4457cee2afe70f9fd4bbda4c523c25cecaaa41628709628dcd818e026b4a592c",
+  "url": "https://www.gutenberg.org/cache/epub/28711/pg28711.txt",
+  "sha256": "47212aaf301901453bc6b15b0a6cdffc31d133105830228618e5b3b6a009da2b",
+  "words": 116940,
+  "dialogue_pairs": 162,
+  "split": "train"
+}

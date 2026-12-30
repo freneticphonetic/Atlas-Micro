@@ -1,0 +1,15 @@
+{
+  "id": "56841",
+  "title": "The Disappearing Eye",
+  "authors": "Hume, Fergus, 1859-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56841.rdf",
+  "rights_sha256": "c17e01362ecc3e5650481555383ca71bb8f31c6058085247e4057f29d2495f01",
+  "url": "https://www.gutenberg.org/cache/epub/56841/pg56841.txt",
+  "sha256": "ca8ac1ed8f99e45314a7383d8de4f27267e27dffd18ba15ef222b4bbb343ba42",
+  "words": 91892,
+  "dialogue_pairs": 215,
+  "split": "train"
+}

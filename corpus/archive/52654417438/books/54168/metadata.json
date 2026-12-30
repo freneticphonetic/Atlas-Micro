@@ -1,0 +1,15 @@
+{
+  "id": "54168",
+  "title": "English Lands, Letters and Kings, vol. 1: From Celt to Tudor",
+  "authors": "Mitchell, Donald Grant, 1822-1908",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54168.rdf",
+  "rights_sha256": "2b02e9f982cb7d70ddd480850ad2b75f5f60d19cbac2a6acf4e00c51710b95ee",
+  "url": "https://www.gutenberg.org/cache/epub/54168/pg54168.txt",
+  "sha256": "8482b2c919cc476d0308c2422d6c5cceef6e659839a21bdd891c0fb86825e0ac",
+  "words": 64781,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

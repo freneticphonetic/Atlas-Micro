@@ -1,0 +1,15 @@
+{
+  "id": "79401",
+  "title": "Pickman's model",
+  "authors": "Lovecraft, H. P. (Howard Phillips), 1890-1937; Rankin, Hugh, 1878-1956 [Illustrator]; Senf, C. C. (Curtis Charles), 1873-1949 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79401.rdf",
+  "rights_sha256": "bee176f6e6c1a87137e6c97a0cd245acc2732dd29f8c4072a65d7c9d2b7f84f1",
+  "url": "https://www.gutenberg.org/cache/epub/79401/pg79401.txt",
+  "sha256": "986925f6e0becfbbee0c921b37d5b6dab4cb52d4819816f63fe259c3e52f87b6",
+  "words": 5481,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

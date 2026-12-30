@@ -1,0 +1,15 @@
+{
+  "id": "56797",
+  "title": "The Invaders, and Other Stories",
+  "authors": "Tolstoy, Leo, graf, 1828-1910; Dole, Nathan Haskell, 1852-1935 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56797.rdf",
+  "rights_sha256": "8f8c84c207229bd1d3f888ed6a5ce699203b2bc2f2e726b2cf39ba413b2173d6",
+  "url": "https://www.gutenberg.org/cache/epub/56797/pg56797.txt",
+  "sha256": "513ff35aaf1d370589e9136a86a4e115e4c01c54cda191c02c91ea4a2957b01a",
+  "words": 88347,
+  "dialogue_pairs": 101,
+  "split": "train"
+}

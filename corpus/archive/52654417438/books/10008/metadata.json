@@ -1,0 +1,15 @@
+{
+  "id": "10008",
+  "title": "The Mystery",
+  "authors": "White, Stewart Edward, 1873-1946; Adams, Samuel Hopkins, 1871-1958",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10008.rdf",
+  "rights_sha256": "dcb89ca90087185d4635abc7378a765f4ad9cc891d3aa4990f0eb58a0a47c386",
+  "url": "https://www.gutenberg.org/cache/epub/10008/pg10008.txt",
+  "sha256": "7271333944ea5c80cfdb5e9b32c852cb080beb0a23a18729aec1da62b83fc9e6",
+  "words": 66256,
+  "dialogue_pairs": 229,
+  "split": "train"
+}

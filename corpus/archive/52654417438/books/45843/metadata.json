@@ -1,0 +1,15 @@
+{
+  "id": "45843",
+  "title": "Writings in Connection with the Donatist Controversy",
+  "authors": "Augustine, of Hippo, Saint, 354-430; Dods, Marcus, 1834-1909 [Editor]; King, John R. (John Richard), 1835-1907 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45843.rdf",
+  "rights_sha256": "273f829ee2dfcb1dd5d3883d38d37aa900a47e088103e646bab51acd330dfbdf",
+  "url": "https://www.gutenberg.org/cache/epub/45843/pg45843.txt",
+  "sha256": "5cdde19df8fca1e81c1b1660c81bb7adff701d16a2acc2952c9f450d6c2b21e4",
+  "words": 220083,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

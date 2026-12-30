@@ -1,0 +1,15 @@
+{
+  "id": "23304",
+  "title": "The Lady Doc",
+  "authors": "Lockhart, Caroline, 1870-1962; Hoskins, Gayle Porter, 1887-1962 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23304.rdf",
+  "rights_sha256": "f5d2879037658bd12dd5f3cd2441d3582464eb3d866a394fed071f550e872bc2",
+  "url": "https://www.gutenberg.org/cache/epub/23304/pg23304.txt",
+  "sha256": "fb93a69bcc7d0408ea41de4780c2f7b6470dfe582cb4f1985e1bf2f30bf4e74e",
+  "words": 85727,
+  "dialogue_pairs": 200,
+  "split": "train"
+}

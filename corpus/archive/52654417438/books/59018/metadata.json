@@ -1,0 +1,15 @@
+{
+  "id": "59018",
+  "title": "Points of View",
+  "authors": "Repplier, Agnes, 1855-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59018.rdf",
+  "rights_sha256": "7b510f56b73c862f2d549fe4e595eabf3ed269278824002e5c9c08d061a4a0a1",
+  "url": "https://www.gutenberg.org/cache/epub/59018/pg59018.txt",
+  "sha256": "cdfcc3f09c5e79ea4bf3d640471d54ce5c6bdf4f7f2fc7e7a5e60c2f777d3701",
+  "words": 45203,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

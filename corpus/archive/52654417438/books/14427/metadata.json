@@ -1,0 +1,15 @@
+{
+  "id": "14427",
+  "title": "True Love's Reward\r\nA Sequel to Mona",
+  "authors": "Sheldon, Georgie, Mrs., 1843-1926",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14427.rdf",
+  "rights_sha256": "d68afde3d930a4702152f93763d6bb3e738755551b4bd3681e61e867efeaaafe",
+  "url": "https://www.gutenberg.org/cache/epub/14427/pg14427.txt",
+  "sha256": "7c8335508f943f4657fb71d00f60d56be956e1c52d6109ce48ebb680eb49f8a4",
+  "words": 69702,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

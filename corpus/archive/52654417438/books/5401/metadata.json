@@ -1,0 +1,15 @@
+{
+  "id": "5401",
+  "title": "Old Rose and Silver",
+  "authors": "Reed, Myrtle, 1874-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5401.rdf",
+  "rights_sha256": "789ec598635ec39f35f6c4ce0f4d2551e6a4af403a8e14e3fa3de1afa16db804",
+  "url": "https://www.gutenberg.org/cache/epub/5401/pg5401.txt",
+  "sha256": "622713c0d2bec3682447fd32b334c5f4d4a90c8732f3b1fc4c56a3f58ded1993",
+  "words": 73264,
+  "dialogue_pairs": 264,
+  "split": "train"
+}

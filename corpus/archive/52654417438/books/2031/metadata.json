@@ -1,0 +1,15 @@
+{
+  "id": "2031",
+  "title": "The Lock and Key Library: The Most Interesting Stories of All Nations: Real Life",
+  "authors": "Hawthorne, Julian, 1846-1934 [Editor]; Abbott, David P. (David Phelps), 1863-1934 [Contributor]; Carrington, Hereward, 1880-1959 [Contributor]; Lang, Andrew, 1844-1912 [Contributor]; Robert-Houdin, Jean-Eug\u00e8ne, 1805-1871 [Contributor]; Train, Arthur Cheney, 1875-1945 [Contributor]; Woodward, P. H. (Patrick Henry), 1833-1917 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2031.rdf",
+  "rights_sha256": "4fd2a39c7b966227d73905f00e4f8b53be16f190c8169909b4d9f92f9e9eac08",
+  "url": "https://www.gutenberg.org/cache/epub/2031/pg2031.txt",
+  "sha256": "942eda9eeaa72e69dc5ac627645a4625e5011541a9733031374c6e59d7126ffd",
+  "words": 71874,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

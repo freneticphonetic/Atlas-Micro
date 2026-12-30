@@ -1,0 +1,15 @@
+{
+  "id": "8073",
+  "title": "A Fool for Love",
+  "authors": "Lynde, Francis, 1856-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8073.rdf",
+  "rights_sha256": "5ff5c13d5bef6a1afacc9429ab9d89ecb529bdd35a1fd46e62c3366c65e4ef85",
+  "url": "https://www.gutenberg.org/cache/epub/8073/pg8073.txt",
+  "sha256": "375789b3d906f61b5fb263e9e83712667958c7c8f990bc45e1d29ab594375747",
+  "words": 29881,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

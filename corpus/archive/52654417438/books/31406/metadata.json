@@ -1,0 +1,15 @@
+{
+  "id": "31406",
+  "title": "Cudjo's Cave",
+  "authors": "Trowbridge, J. T. (John Townsend), 1827-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31406.rdf",
+  "rights_sha256": "77b1360dc901ee0d71189c6420b75129df657b9e4f0eb064317acd5c1930b75b",
+  "url": "https://www.gutenberg.org/cache/epub/31406/pg31406.txt",
+  "sha256": "0ee2d4c24132cd9606b8e792a3e612bd22c469ba3e5bc3e38741cb7af48dec67",
+  "words": 113758,
+  "dialogue_pairs": 225,
+  "split": "train"
+}

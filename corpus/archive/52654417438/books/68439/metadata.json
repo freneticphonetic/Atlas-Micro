@@ -1,0 +1,15 @@
+{
+  "id": "68439",
+  "title": "Neva's choice\r\nA sequel to \"Neva's three lovers\"",
+  "authors": "Lewis, Harriet, 1841-1878",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68439.rdf",
+  "rights_sha256": "ab73e01e4a0c3bcef29d0b11cedadfb40dead9d63bb9604c4c458bfb885677fc",
+  "url": "https://www.gutenberg.org/cache/epub/68439/pg68439.txt",
+  "sha256": "dd66699370d01be7039e5e0347d1bb98060f71df087c42776a6275c05974c012",
+  "words": 74885,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

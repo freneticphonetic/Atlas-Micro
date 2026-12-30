@@ -1,0 +1,15 @@
+{
+  "id": "31651",
+  "title": "The Instant of Now",
+  "authors": "Cox, Irving E., Jr., 1917-2001",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31651.rdf",
+  "rights_sha256": "705a193cfdbf5e240fd397f31d6ef71173fe0f4ba723ac55c5659c0fbaae5608",
+  "url": "https://www.gutenberg.org/cache/epub/31651/pg31651.txt",
+  "sha256": "8371d585f70ebd3fde26c9e80551c6f3c6e1391c0e8f56114f129e4a2aea542d",
+  "words": 15966,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "18086",
+  "title": "A Dozen Ways Of Love",
+  "authors": "Dougall, L. (Lily), 1858-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18086.rdf",
+  "rights_sha256": "a27662370fde4f78847cc2c2c43dc2be512cefcb2825dbd718c3fe133b7e429d",
+  "url": "https://www.gutenberg.org/cache/epub/18086/pg18086.txt",
+  "sha256": "f84ce6e8a9058de531818419566f8c151a42850999589c58e77f5b5e005f521b",
+  "words": 81960,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

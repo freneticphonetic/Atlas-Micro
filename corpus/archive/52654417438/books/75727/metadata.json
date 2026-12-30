@@ -1,0 +1,15 @@
+{
+  "id": "75727",
+  "title": "Driven to bay, Vol. 2 (of 3)",
+  "authors": "Marryat, Florence, 1833-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75727.rdf",
+  "rights_sha256": "11c6455d4128cb73720172db50e131c180eeda78482dc6ad1a0e91c9a1404cdd",
+  "url": "https://www.gutenberg.org/cache/epub/75727/pg75727.txt",
+  "sha256": "95a1fea44d455d4057d421e28ece369104cd65e0f10fb243cd89775bf7c63d94",
+  "words": 36843,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

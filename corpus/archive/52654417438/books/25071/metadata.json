@@ -1,0 +1,15 @@
+{
+  "id": "25071",
+  "title": "The Romany Rye\nA Sequel to 'Lavengro'",
+  "authors": "Borrow, George, 1803-1881; Sampson, John, 1862-1931 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25071.rdf",
+  "rights_sha256": "1aab810b1bb5fea4a6433f717f51a9f407177524a87773237b1ff4002902704e",
+  "url": "https://www.gutenberg.org/cache/epub/25071/pg25071.txt",
+  "sha256": "fcc9045108f5ef6425bfd61120e33ab7ff602ed5f517e2727890d83af31da25f",
+  "words": 169339,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

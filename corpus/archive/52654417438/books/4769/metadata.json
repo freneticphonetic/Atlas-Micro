@@ -1,0 +1,15 @@
+{
+  "id": "4769",
+  "title": "Young Folks' History of England",
+  "authors": "Yonge, Charlotte M. (Charlotte Mary), 1823-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4769.rdf",
+  "rights_sha256": "2c57cae34650b01962e4956237a6dd9343b89e9032fbe35c6c131bfb5a357e9d",
+  "url": "https://www.gutenberg.org/cache/epub/4769/pg4769.txt",
+  "sha256": "39134af2f8d61d6e61d8d068c04e8cf224a5f94df4731e86dd290a2fcc11e59e",
+  "words": 54863,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

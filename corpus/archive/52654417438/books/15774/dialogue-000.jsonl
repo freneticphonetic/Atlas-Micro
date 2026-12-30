@@ -1,0 +1,461 @@
+{"prompt": "Is he tall, Hannah, dear? Is he very handsome?", "response": "How can I tell? I have not seen him since he was ten years old.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And they seemed to have improved the opportunity,", "response": "Hush, my dear; I do believe here come Mr. Brudenell and the ladies,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "As if what, you little goose?", "response": "Well, then, as if he was pleased.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, then, as if he was pleased.", "response": "It was because he was amused; he was laughing at you, you silly child!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Dance, Hannah?", "response": "No, thank you, Reuben; take Nora out--she would like to.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are you engaged for the next?", "response": "No, sir.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, sir.", "response": "Then be my partner for it, will you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Will you dance with me, then, for the next set?", "response": "Yes, sir, please.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, sir.", "response": "But that is strange; for I knew you again the instant I saw you.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But that is strange; for I knew you again the instant I saw you.", "response": "But, sir, you know I was but a baby when you went away?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But, sir, you know I was but a baby when you went away?", "response": "That is true.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "That is true.", "response": "But how, then, did you know me again?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Look!", "response": "I am looking,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am looking,", "response": "What do you see?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What do you see?", "response": "The fireworks, of course.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "The fireworks, of course.", "response": "And what beyond them?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And what beyond them?", "response": "The great house--Brudenell Hall.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "The great house--Brudenell Hall.", "response": "And there?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And there?", "response": "The party on the upper piazza.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "The party on the upper piazza.", "response": "With Mr. Brudenell in the midst?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "With Mr. Brudenell in the midst?", "response": "Yes.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh! but try to go to sleep now, my dear,", "response": "I can't; but, Hannah, I say, are you and Reuben Gray engaged?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I can't; but, Hannah, I say, are you and Reuben Gray engaged?", "response": "Yes, dear.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, dear.", "response": "How long have you been engaged?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "How long have you been engaged?", "response": "For more than twelve years, dear.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Thank you, yes, Hannah; and will you relieve me of this fish?", "response": "No, thank you, sir; I think you had better take it up to the madam,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ruined! Mr. Brudenell!", "response": "Ruined, Hannah!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ruined and wretched, Hannah! I do not exaggerate in saying so!", "response": "And yet you looked so happy!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And yet you looked so happy!", "response": "Grasses grow and flowers bloom above burning volcanoes, Hannah.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It is past counsel, Hannah.", "response": "What is it then?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You wished to see Hannah Worth, I believe, mother, and here she is,", "response": "My housekeeper did. Touch the bell, if you please, Herman.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "She need not have exposed herself to rebuke by entering where she did.", "response": "Mother, she entered with me. I brought her in.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Any bad news, Herman?", "response": "No, madam,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, madam,", "response": "What is the matter, then?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing.", "response": "Who is that letter from?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who is that letter from?", "response": "A correspondent,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Which letter, mamma?", "response": "That one for your brother, of course.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "That one for your brother, of course.", "response": "No, mamma, I did not look at it.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Join us at lunch, doctor, and you can observe him at your leisure.", "response": "Thank you, madam. What seems the matter with Mr. Brudenell?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Good Heaven, Herman! what a catastrophe!", "response": "What is it, mother?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then you must give up Nora, Mr. Brudenell,", "response": "Yes, indeed,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, indeed,", "response": "May the Lord give me up if I do!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "May the Lord give me up if I do!", "response": "You will never defy your mother,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why not, Hannah?", "response": "Secret marriages are terrible things!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ah, dear me, because it is true!", "response": "But why do you think it is true?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Certainly, madam. Mr. Brudenell.", "response": "Well, what about Mr. Brudenell?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I remember; he went to fish; he is very fond of fishing.", "response": "Certainly, madam; but he was out every day this autumn.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Certainly, madam; but he was out every day this autumn.", "response": "I am aware of that; he was shooting; he is an enthusiastic sportsman.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am aware of that; he was shooting; he is an enthusiastic sportsman.", "response": "To be sure, madam, so he is; but he is gone every day this winter.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who are foxes?", "response": "Why, the Miss Worthses, madam.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You are very sure of what you say?", "response": "Yes, madam, sure as I am of my life and my death.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It is the girl Nora, you say, he is with so much?", "response": "Yes, madam.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh!", "response": "And now do you know who our first ancestor was?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who sent a message, Jem?", "response": "The madam up yonder, miss.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Hannah!", "response": "What can she want with my sister?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Hannah!", "response": "Well, my dear, what is the matter?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, my dear, what is the matter?", "response": "I am so frightened.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am so frightened.", "response": "What at?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What at?", "response": "The thoughts of Mrs. Brudenell!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Your name is Nora Worth, I believe,", "response": "My name is Nora, madam,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My name is Nora, madam,", "response": "You are Hannah Worth's younger sister?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You are Hannah Worth's younger sister?", "response": "Yes, madam.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, madam.", "response": "Now, then, my girl, do you know why I have sent for you here to-night?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Now, then, my girl, do you know why I have sent for you here to-night?", "response": "No, madam.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, madam.", "response": "Are you quite sure that your conscience does not warn you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And yet you say he is not amusing himself at your expense!", "response": "He is not, madam; nor would I permit anyone to do so!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "He is not, madam; nor would I permit anyone to do so!", "response": "I do not understand this! Girl! answer me! What are you to my son?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Answer me!", "response": "I cannot, madam! Oh, forgive me, but I cannot answer you!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, dear.", "response": "And he will accept it?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And he will accept it?", "response": "Yes.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "And when shall you be married?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "That will be early Sunday morning.", "response": "Yes, dear!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Herman,", "response": "Well, mother?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is this Brudenell Hall?", "response": "In course it is, miss.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "In course it is, miss.", "response": "And are the family at home?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are all the family here?", "response": "Dey is, miss.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Don't I, though! I should like to know who knows more.", "response": "Well, now, tell us all about it!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, now, tell us all about it!", "response": "You've gone and put me out now, and I don't know where to begin.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Seen whom?", "response": "Why, laws, his wife, child, as never arrove till one o'clock.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Jovial, where is the lady?", "response": "Up in de drawing-room, honey, if she has not 'tired to her chamber.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who?", "response": "The young marser, honey; Mr. Herman Brudenell, chile!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "The young marser, honey; Mr. Herman Brudenell, chile!", "response": "What of him?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Humph! I am glad to hear it, I am sure!", "response": "Nothing? you say; nothing?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What de matter now, ole man?", "response": "Where Nora? I lef' her here an' she aint here now! where she gone?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Where Nora? I lef' her here an' she aint here now! where she gone?", "response": "Hi, ole man, what you ax me for? how you 'spect I know?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Hi, ole man, what you ax me for? how you 'spect I know?", "response": "Well, I 'clare ef dat don't beat eberyting!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, I 'clare ef dat don't beat eberyting!", "response": "Maybe she done gone back in de house ag'in!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, bless you, Jovial!", "response": "Which way do you think she went, Miss Hannah?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Which way do you think she went, Miss Hannah?", "response": "Home again, I suppose, poor child.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Home again, I suppose, poor child.", "response": "It's a wonder you hadn't met her.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is the matter, Jovial?", "response": "Honey, I done fell--fell over somefin' or oder; it is--law, yes--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Honey, I done fell--fell over somefin' or oder; it is--law, yes--", "response": "What, Jovial?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What, Jovial?", "response": "It's a 'oman, honey; feels like Miss Nora.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nora, darling, how do you feel? Speak to me, my pet!", "response": "Stoop down to me, Hannah! low, lower still, I want to whisper to you.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Hannah! Oh, Hannah!", "response": "What is it, child?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is it, child?", "response": "I do believe I'm dying--and, oh! I hope I am.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Sister,", "response": "What is it, my own darling?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is it, my own darling?", "response": "To see poor, poor Herman once more before I die.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "To see poor, poor Herman once more before I die.", "response": "To forgive him! Yes, I suppose that will be right, though very hard,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Hannah, how is this--dying?", "response": "Dying,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Dying,", "response": "So best,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What did tempt you then?", "response": "Pity; I saw that she loved me passionately, and--I proposed to her.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Pity; I saw that she loved me passionately, and--I proposed to her.", "response": "Coxcomb! do you think she would have broken her heart if you hadn't?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Sister, you would not refuse to grant my dying prayers, would you?", "response": "Oh, no, no, Nora!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nora, I dare not.", "response": "Sister, I am dying; you cannot refuse the prayer of the dying.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes; sleeping her last sleep, Dinah,", "response": "De Lor' save us! what does you mean by dat, honey? Is she faint?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "De Lor' save us! what does you mean by dat, honey? Is she faint?", "response": "Look at her, Dinah, and see for yourself!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But Uncle Jovial did.", "response": "Dat ole sinner has got eyes like gimlets, dey bores into eberyting!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Dat ole sinner has got eyes like gimlets, dey bores into eberyting!", "response": "But didn't he tell you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Lor', child, who was it as married of her?", "response": "I cannot tell you. I am bound to secrecy.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing,", "response": "Nothing?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing?", "response": "Nothing,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "The paper he wrote and left, sir?", "response": "Yes; show it to me.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Upon no account, Reuben.", "response": "Just as you say, then. Good-by, my poor dear.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I want no such hypocritical words from her!", "response": "Well, honey, she didn't send none!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, honey, she didn't send none!", "response": "What did she send?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "For what?", "response": "For coming afore Sunday.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why do you wish to know, Reuben?", "response": "To kill him.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "To kill him.", "response": "Reuben Gray!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Reuben Gray!", "response": "Well, what's the matter, girl?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, what's the matter, girl?", "response": "Would you do murder?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What, no provocation! not in the wrong done to Nora!", "response": "There has been no intentional wrong done to Nora!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "There has been no intentional wrong done to Nora!", "response": "What! no wrong in all that villainy?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What! no wrong in all that villainy?", "response": "There has been no villainy, Reuben!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "This makes what incumbent upon us, lad?", "response": "To get married right away!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "To get married right away!", "response": "Pray, have you come into a fortune, Reuben?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Pray, have you come into a fortune, Reuben?", "response": "No, child, but--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, child, but--", "response": "Neither have I,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But--", "response": "I will never carry myself and my dishonor under your honest roof.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is that all you mean, Hannah?", "response": "All.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "All.", "response": "Then I will marry you!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then I will marry you!", "response": "Reuben, you must give me up.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Reuben, you must give me up.", "response": "I won't, I say! So there, now.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You are Miss Worth, I suppose?", "response": "Yes, miss; what is your will with me?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, well, well? Your news! Out with it, girl!", "response": "My lady, she is dead and buried!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My lady, she is dead and buried!", "response": "Who?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who?", "response": "The young woman, my lady. She died on Saturday. She was buried to-day.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My lady!", "response": "Well, Phoebe!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, Phoebe!", "response": "There was something else I had to tell you.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "There was something else I had to tell you.", "response": "What was it?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What was it?", "response": "The young woman left a child, my lady.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Phoebe,", "response": "Nearly eleven, my lady.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nearly eleven, my lady.", "response": "Has it cleared off?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Has it cleared off?", "response": "No, my lady; it has come on to rain hard; it is pouring.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Indeed I will, my lady.", "response": "And now do my hair as quickly as possible.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, mamma,", "response": "Which way will you drive, my dear?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Hannah--your name is Hannah, I think?", "response": "Yes, madam.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You said so, my lady.", "response": "No, I said he was my son--I meant my son by marriage and by adoption.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, I said he was my son--I meant my son by marriage and by adoption.", "response": "I do not understand you, madam.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My lady, you have no right to blame her,", "response": "I know it,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is this true?", "response": "It is true.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Any news of Herman yet, mamma, dear?", "response": "No, love, not yet. You've had a pleasant drive, Berenice?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, love, not yet. You've had a pleasant drive, Berenice?", "response": "Very pleasant.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It is of yourself and Herman that I wish to speak to you, my dear.", "response": "Yes, mamma.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Very strange,", "response": "What was the meaning of it, Berenice?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What was the meaning of it, Berenice?", "response": "Indeed, mamma, I do not know.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Indeed, mamma, I do not know.", "response": "What, then, is the cause of his absence?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What, then, is the cause of his absence?", "response": "Indeed, indeed, I do not know.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I do not even suspect, mamma.", "response": "What do you conjecture, then?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Has he never accused you?", "response": "Never, mamma.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Never, mamma.", "response": "Nor quarreled with you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nor quarreled with you?", "response": "Never!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Never!", "response": "Nor complained of you at all?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, mamma; certainly not. I have told you so before.", "response": "And this is true?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And this is true?", "response": "As true as Heaven, mamma.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I know that, mamma.", "response": "Then you will come with us?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Phoebe!", "response": "Yes, my lady.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, my lady.", "response": "Bring me a glass of wine.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My lady.", "response": "Well, Phoebe?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then I am, also, for your sake. What time is it now?", "response": "Five o'clock, my lady.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Five o'clock, my lady.", "response": "Three hours yet. Tell Mrs. Spicer to come here.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My lad, do you think you can hold my horse?", "response": "Oh, yes, sir.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I didn't, sir! The Lord above, he knows I didn't!", "response": "He did! he did! Didn't he, Ben?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And we beat him for it, didn't we, Ben?", "response": "Yes,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And we thrashed him well for it, didn't we, Ben?", "response": "Yes,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, it is infamous,", "response": "I mean it is infamous to treat a commodore's son in this way!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I mean it is infamous to treat a commodore's son in this way!", "response": "And I mean it is infamous in anybody's son to behave as you have, sir!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And then I beat him for stealing. Didn't I, Ben?", "response": "Yes, you beat him,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "He did not; not so much as one of them,", "response": "Did Alfred take them?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "If you please, sir, it was a holiday, and I had nothing else to do.", "response": "But take this to oblige me.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I help him, sir, and he pays me,", "response": "And what is your name, my good little fellow?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And what is your name, my good little fellow?", "response": "Ishmael Worth, sir.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am her nephew, sir.", "response": "Are your parents living?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are your parents living?", "response": "No, sir; I have been an orphan from my birth.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ah! a taste of the dish has made you long for a feast.", "response": "Sir?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Sir!", "response": "It is for you, my boy.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Where did you say you found it, Ishmael?", "response": "I told you a mile out of the village.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why didn't you do it, then?", "response": "Oh, Aunt Hannah, the Lord has commanded, 'Thou shalt not steal.'", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Aunt Hannah, the Lord has commanded, 'Thou shalt not steal.'", "response": "It wouldn't have been stealing; it would have been borrowing.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Sir?", "response": "Yes; because you know, I must have my own little profit on it.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes; because you know, I must have my own little profit on it.", "response": "Oh, I see; yes, to be sure,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, yes! and he found the pocketbook?", "response": "Yes, and advertised it in this way, poor little fellow!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What did he do that for?", "response": "To get money to buy tops and marbles.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "To get money to buy tops and marbles.", "response": "It is false!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But, uncle, he is so clean! just as clean as you are, or even as I am,", "response": "And he has got a great bag on his back!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then for restoring it to me.", "response": "That was simple honesty, sir, and merited nothing either.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, sir! indeed, indeed I did not!", "response": "What! you didn't sell it?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Isn't it grand, Ishmael?", "response": "Oh, yes, indeed, miss!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Professor?", "response": "Well, young Ishmael?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, young Ishmael?", "response": "It seems to me the fire is inside the house.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It seems to me the fire is inside the house.", "response": "Why so, young Ishmael?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are all safe out of the house?", "response": "Every soul!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do what?", "response": "Get those boys out.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Get those boys out.", "response": "You will kill yourself for nothing.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What about that fire at Brudenell Hall?", "response": "Didn't young Ishmael tell you, ma'am?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Humph!", "response": "And then if I were wise, I would always know right from wrong.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And then if I were wise, I would always know right from wrong.", "response": "And don't you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Would you like to go to sea and be a sailor, eh?", "response": "No, sir, thank you.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, sir, thank you.", "response": "Like to go for a soldier, eh? You might be a drummerboy, you know.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Like to go for a soldier, eh? You might be a drummerboy, you know.", "response": "No, thank you, sir.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I would not like to leave my Aunt Hannah, sir; she has no one but me.", "response": "What the deuce would you like, then?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What the deuce would you like, then?", "response": "If you please, sir, nothing; do not trouble yourself.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Sir, I am glad the young gentlemen are safe; that is enough for me.", "response": "But I'll be shot if it is enough for me!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I know he is a boy; that is enough!", "response": "But, sir, he is rather an uncommon boy.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But, sir, he is rather an uncommon boy.", "response": "In that case he has an uncommon aversion to school.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "In that case he has an uncommon aversion to school.", "response": "Sir, put it to him, whether he would like to go to school.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Sir, put it to him, whether he would like to go to school.", "response": "What's the use, when I know he'd rather be hung?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes! well, then, to school he shall go. Where shall I send him", "response": "Here; I would willingly take him.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do you object?", "response": "Not I indeed! I like the little fellow too well.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir, I understand very well; but--", "response": "But--what, my lad? Wouldn't you like to come?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do you look at it in that light, sir?", "response": "Certainly I do.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I was, ma'am; but I do not know that I am", "response": "Why, how is that?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why, how is that?", "response": "I hope you won't be displeased with me, ma'am--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I hope you won't be displeased with me, ma'am--", "response": "Certainly not, my boy. What is it that you wish to say?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, ma'am, how glad I would be if Aunt Hannah would suit you.", "response": "I can easily tell that. Does she make your clothes?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I can easily tell that. Does she make your clothes?", "response": "All of them, ma'am, and her own too.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "All of them, ma'am, and her own too.", "response": "Come here, then, and let me look at her sewing.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Very much easier, Ishmael.", "response": "And is it as profitable to you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Aunt Hannah!", "response": "Well, Ishmael?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And so you are charmed?", "response": "Oh, aunt, so much!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "There, now, does he look like a laborer's son?", "response": "No,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nothing, only Claudia vexes me.", "response": "Jealous little imp!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Jealous little imp!", "response": "I am not jealous, I am only vexed,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am not jealous, I am only vexed,", "response": "What at? what at?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is she?", "response": "She is blind, where you are concerned.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Don't, now, Walter! hush, sit down,", "response": "I will,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have you a fair copy?", "response": "Yes, sir.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "Where is it? anywhere in reach?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Where is it? anywhere in reach?", "response": "It is in the bottom of my desk in the schoolroom, sir.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, sir,", "response": "It was done knowingly, then?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It was done knowingly, then?", "response": "Yes, sir.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I wish you would not press the question, sir.", "response": "But I do, Ishmael, and I enjoin you to answer it.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I mean that fellow is not fit company for me.", "response": "No; Heavens knows that he is not!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, fie!", "response": "For shame!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Will you leave the room?", "response": "No!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No!", "response": "James, do me the favor to ring the bell.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ishmael, you frighten me.", "response": "No, no; there is no cause of alarm.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, no; there is no cause of alarm.", "response": "Why don't you tell me what has brought us here, then?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, Ishmael, you were not!", "response": "Then I do not bear my father's name?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then I do not bear my father's name?", "response": "No.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No.", "response": "But only my poor mother's?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But only my poor mother's?", "response": "Yes.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Oh, Heaven! how is that?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I said truly, and you know the truth!", "response": "How, then, is it, that I, her son, cannot bear my father's name?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "How, then, is it, that I, her son, cannot bear my father's name?", "response": "Ishmael, your mother was the victim of a false marriage!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Compose yourself, my dear boy, and go on,", "response": "He said that I was a--No! I cannot speak the word! I cannot!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Now, now, what would you do?", "response": "Make him recant his words, or silence him forever!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, Aunt Hannah.", "response": "Do you also pray to God for guidance and help.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What did you run away for?", "response": "I wouldn't have gone for him,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I wouldn't have gone for him,", "response": "Oh, Ishmael, it was such a pleasant party,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Ishmael, it was such a pleasant party,", "response": "Alf was a bad boy,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh! will he?", "response": "Yes; and--Mr. Herman Brudenell is a very kind gentleman, is he not?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes; and--Mr. Herman Brudenell is a very kind gentleman, is he not?", "response": "Very,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Very,", "response": "You were very well acquainted with him, were you not?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You were very well acquainted with him, were you not?", "response": "Yes.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who has gone away?", "response": "Miss Claudia, sir; her pa came after her last night--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who is he?", "response": "What is the matter with him!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is the matter with him!", "response": "Is he ill?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is he ill?", "response": "Has he fainted?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Has he fainted?", "response": "Has he been hurt?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Has he been hurt?", "response": "Has an accident happened?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Has an accident happened?", "response": "Is there a doctor to be had?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ishmael Worth? Hannah Worth's nephew?", "response": "Yes; that is who he is.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Aunt Hannah! she is gone; she is gone forever!", "response": "Who is gone, my boy?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Reuben! what shall we do?", "response": "I don't know, child! wait a bit and see.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Reuben Gray, why do you talk so to me?", "response": "Because it is right, dear.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Because it is right, dear.", "response": "I gave you your answer years ago.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, you good fellow; I never saw you out of temper in my life.", "response": "Thank you, Hannah! Then it's a bargain?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Thank you, Hannah! Then it's a bargain?", "response": "But, Reuben! about Ishmael?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You'll like it better still by daylight, my dear,", "response": "How kind you are to me, dear Reuben.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "How kind you are to me, dear Reuben.", "response": "It shall always be my greatest pleasure to be so, Hannah.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "That is terrible, Reuben.", "response": "Sartinly it is.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Sartinly it is.", "response": "What did you say to your sister?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But what will become of the garden?", "response": "Oh, I can put one of the nigger boys into it.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, I can put one of the nigger boys into it.", "response": "And have to pay for his time and not have the work half done at last.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And have to pay for his time and not have the work half done at last.", "response": "Well, I had rather it be so, than you should slave yourself to death.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is it, Uncle Reuben?", "response": "The biggest botheration as ever was, Ishmael, my lad!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nor I, either,", "response": "But, my boy, it is such a task!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Is that the truth, my boy?", "response": "Something very near it, Uncle Reuben,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Law! why?", "response": "Because I want him to forget her.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Because I want him to forget her.", "response": "But why so?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But why so?", "response": "Oh, Reuben, how dull you are! Well, if I must tell you, he likes her.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Reuben, how dull you are! Well, if I must tell you, he likes her.", "response": "Well, so do I! and so do everyone!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, so do I! and so do everyone!", "response": "But he likes her too well! he loves her, Reuben!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Please, Miss Claudia, I'll be careful another time--", "response": "Careful of your own life!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Careful of your own life!", "response": "Please, miss, let me drive you home this once.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Please, miss, let me drive you home this once.", "response": "Not to save your soul!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Not to save your soul!", "response": "But what'll ole Marse say?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Hallo, Simpson! are you going past our place?", "response": "Yes,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Doctor Jarvis, I am so glad you have come at last!", "response": "Who is it that is hurt?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who is it that is hurt?", "response": "Ishmael Worth, our overseer's nephew!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ishmael Worth, our overseer's nephew!", "response": "How did it happen?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "How did it happen?", "response": "Didn't they tell you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Didn't they tell you?", "response": "No.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "I am very sorry; but what ails her?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "He is badly hurt, Gray; but doing very well, the doctor says.", "response": "Please, sir, can I see him?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It was a boy and a gal, sir!", "response": "A what?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, yes, sir,", "response": "But you are such an elderly couple!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Count on me, then, Gray.", "response": "Thank you, sir! And, your honor--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Thank you, sir! And, your honor--", "response": "Well, Gray?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ah! and you saw a great deal of Mr. Middleton and--and his family?", "response": "I saw them every day, sir; they were very, very kind to me.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Jurisprudence,", "response": "Juris--what?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "By reading law,", "response": "What! upon your own responsibility?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, no, sir!", "response": "Where then?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are those the orders of the doctor?", "response": "What, wet blankets for you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What, wet blankets for you?", "response": "No; but that everybody must be excluded from Ishmael's room?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No; but that everybody must be excluded from Ishmael's room?", "response": "Yes; his most peremptory orders, including even me for the present.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes; his most peremptory orders, including even me for the present.", "response": "Then I suppose they must be submitted to?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then I suppose they must be submitted to?", "response": "For the present, certainly.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Dear, no, sir! not likely!", "response": "Nor little Kitty's?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It was the same hand, sir, as made out the farm-books.", "response": "And who was that?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ishmael Worth again!", "response": "Yes, sir; he done 'em both.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir; he done 'em both.", "response": "That is an intelligent lad of yours, Gray.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "That is an intelligent lad of yours, Gray.", "response": "Well, sir, he is just a wonder.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, sir, he is just a wonder.", "response": "How do you account for his being so different from--from--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I beg your pardon, sir.", "response": "Well, what now? what is it, Gray? What's forgotten?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Thank you, miss; you are very good to come; and I am glad to see you,", "response": "I wish you much joy of your fine children, Mrs. Gray.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I wish you much joy of your fine children, Mrs. Gray.", "response": "Thank you very much, miss. Pray sit down. Sally, hand a chair.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And, mind, I am to stand god-mother to the twins.", "response": "Certainly, miss, if you please to do so.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Certainly, miss, if you please to do so.", "response": "By the way, what is to be their names?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "By the way, what is to be their names?", "response": "John and Mary, miss--after Reuben's father and my mother.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I fear you suffer very, very much,", "response": "Oh, no, not much; see how soon the pain passed away.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I shall be nineteen in December.", "response": "Very well; I will give you twenty dollars a month and your board.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Was it well done, papa?", "response": "What, Claudia?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What, Claudia?", "response": "The making of that engagement with Ishmael.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "To what do you allude, my dear?", "response": "To his--low birth, papa!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I hope so too, Miss Merlin. We shall see.", "response": "Au revoir!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am sorry to hear that. Will you give me Mr. Middleton's address?", "response": "His--which, sir?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "His--which, sir?", "response": "Tell me where I can write to him.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why certainly it did.", "response": "I hope your father and all the family are well?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I hope your father and all the family are well?", "response": "All except mamma, who, you know, is very delicate.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "All except mamma, who, you know, is very delicate.", "response": "Yes, I know. They are all down here, of course?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, I know. They are all down here, of course?", "response": "No; no one but myself and one man- and maid-servant.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No; no one but myself and one man- and maid-servant.", "response": "Indeed!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "As far as your experience goes, Bee.", "response": "Of course, as far as my experience goes.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Of course, as far as my experience goes.", "response": "When did you reach Rushy Shore, Bee?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You are not going?", "response": "Yes; I have much yet to do.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes; I have much yet to do.", "response": "Can I not help you?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You mought let me off this once, anyways,", "response": "But why should I?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But why should I?", "response": "A-cause of the pretty lady a-coming.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I suppose so,", "response": "And your hair is so much darker. Altogether, you are so much improved.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And your hair is so much darker. Altogether, you are so much improved.", "response": "There was room for it.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You should enter some law school, my young friend.", "response": "I intend to do so, sir, as soon as I have accomplished two things.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I intend to do so, sir, as soon as I have accomplished two things.", "response": "And what are they?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am sorry to say it,", "response": "But this is so unexpected, so sudden!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I hope you will go very soon,", "response": "In a week or ten days,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Shall we join the promenade? Will you so far honor me?", "response": "With pleasure, my lord,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is it, my dear?", "response": "Let us have it, Claudia,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Read it, Bee,", "response": "I cannot,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I cannot,", "response": "Why not?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Why, every word of it is praise--high praise.", "response": "It is fulsome, offensive flattery.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "It is fulsome, offensive flattery.", "response": "Oh, you jealous little imp!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Until you get a more legitimate one!", "response": "Until I get a more legitimate one,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Humph!", "response": "We must have Dureezie's celebrated band for the music, you know!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, my dear?", "response": "Vourienne must decorate the rooms.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Vourienne must decorate the rooms.", "response": "My dear, his charges are enormous.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My dear, his charges are enormous.", "response": "So is my fortune, Aunt Middleton,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "So is my fortune, Aunt Middleton,", "response": "Very well,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Very well,", "response": "And--aunt?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And--aunt?", "response": "Yes, dear?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, dear?", "response": "Devizac must supply the supper.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Well, my child?", "response": "We must be very careful whom we have here.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "We must be very careful whom we have here.", "response": "Of course, my dear.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Of course, my dear.", "response": "We must have the best people.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "We must have the best people.", "response": "Certainly.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Certainly.", "response": "We must invite the diplomatic corps.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "We must invite the diplomatic corps.", "response": "By all means.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "By all means.", "response": "And--all foreigners of distinction, who may be present in the city.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And--all foreigners of distinction, who may be present in the city.", "response": "Yes, my love.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, my love.", "response": "We must not forget to invite--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "We must not forget to invite--", "response": "Who, my dear?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who, my dear?", "response": "Lord Vincent.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Lord Vincent.", "response": "Humph! Has he called here?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Humph! Has he called here?", "response": "He left his card a week ago.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My dear friend, Bee, you must excuse me.", "response": "But I will not.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But I will not.", "response": "Bee--", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Bee--", "response": "I insist upon your coming, Ishmael.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I insist upon your coming, Ishmael.", "response": "Bee, do not. I should be the wrong man in the wrong place.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Bee, do not. I should be the wrong man in the wrong place.", "response": "Now, why do you say that?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Now, why do you say that?", "response": "Because I have no business in a ballroom, Bee.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Because I have no business in a ballroom, Bee.", "response": "You have as much business there as anyone else.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You have as much business there as anyone else.", "response": "What should I do there, Bee?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Excuse me, but--who is that very distinguished-looking individual?", "response": "Who?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "If you please,", "response": "Shall I have the honor, dear Bee?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "She? Oh, she kept a little day-school.", "response": "What, was that necessary?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What, was that necessary?", "response": "I suppose so, else she would not have kept it.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I suppose so, else she would not have kept it.", "response": "But did not he contribute to the support of the family?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But did not he contribute to the support of the family?", "response": "I--don't know; I fear not.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I--don't know; I fear not.", "response": "There was nothing against the wife's character?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No woman should be so coerced, sir; no man should wish her to be.", "response": "But I tell you it is for her good to be reunited to her husband.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Pray excuse me, sir; but I decline the case.", "response": "But upon what ground?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Go tell him to go away, Mary,", "response": "I don't like to; you go, Ellen,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I don't like to; you go, Ellen,", "response": "I'm afraid.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Have you counsel?", "response": "Counsel? No! Where should I get it?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "And will you? Oh! will you?", "response": "With the help of Heaven, I will.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "With the help of Heaven, I will.", "response": "Oh, surely Heaven has sent you to my aid.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am glad to see you smile again; and now, shall we go to business?", "response": "Oh, yes, thank you.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, yes, thank you.", "response": "I must ask you to be perfectly candid with me; it is necessary.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I must ask you to be perfectly candid with me; it is necessary.", "response": "Oh, yes, I know it is, and I will be so; for I can trust you, now.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You have witnesses to support your statement?", "response": "Oh, yes! scores of them, if wanted.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "A forlorn hope, Ishmael, a forlorn hope!", "response": "Forlorn hopes are always led by heroes, papa,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Forlorn hopes are always led by heroes, papa,", "response": "And fools!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "How will she meet them?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Centenarians? what's them, sir?", "response": "People who live a hundred years.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You did quite right, Uncle Reuben,", "response": "You call me Uncle Reuben, sir?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You call me Uncle Reuben, sir?", "response": "Why not, Uncle Reuben? and why do you call me sir?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, Uncle Reuben; and I fancy Mrs. Walsh will go with us.", "response": "Sartain, sure, so she will, sir--Ishmael, I mean.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Thank you, dearest Bee,", "response": "God aid you, Ishmael!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Judge Merlin, for Heaven's sake! who is that young man?", "response": "Eh! what! Brudenell, you here! When did you arrive?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Eh! what! Brudenell, you here! When did you arrive?", "response": "This morning! But for the love of Heaven who is that young man?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Heaven and earth!", "response": "What is the matter?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Thank you; I think I will.", "response": "Claudia! Beatrice! come forward, my dears. Here is Mr. Brudenell.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Who educated this young man?", "response": "Himself.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Himself.", "response": "Did this unknown father make no provision for him?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "You feel better, I hope, Brudenell?", "response": "Yes, thank you, judge.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then I wish to speak to you about my son.", "response": "Your--what?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Your--what?", "response": "My son,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But what became of the paper, Hannah?", "response": "Mrs. Jones lit the candle with it!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Mrs. Jones lit the candle with it!", "response": "Oh! Hannah!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "My dear, you will ruin yourself,", "response": "My aunt, I shall be a viscountess,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, perfectly! amply! We shall hear no more of the challenge.", "response": "I am very glad, sir,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I am very glad, sir,", "response": "Won't you have something before you go?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Not exactly nothing, uncle; they have brought him fame,", "response": "Fame is all very well, but money is better,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But when does poor Toomey's case come on?", "response": "Monday.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Ishmael, Ishmael, my lad, where are you, boy? Come to me!", "response": "Yes, yes, sir, I am coming,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are you ill, my dear boy? Speak!", "response": "Yes, yes, I am ill!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, yes, I am ill!", "response": "Where? where?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Where? where?", "response": "Everywhere!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "She is all I have in this world!", "response": "Papa!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "What is the matter, my darling?", "response": "Are you displeased, papa?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "He will be an earl, papa.", "response": "Are you happy, Claudia?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Are you happy, Claudia?", "response": "I shall be a countess, papa!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I shall be a countess, papa!", "response": "But--are you happy, my dear, I ask you.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "But--are you happy, my dear, I ask you.", "response": "Happy? Who is? Who ever was?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Yes, sir.", "response": "And, Powers, you may bring me lights now.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Then why, oh, why, Claudia, do you persevere?", "response": "I am in the vortex of the whirlpool, and cannot stop myself!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "I know not--the curse of Heaven, perhaps!", "response": "Claudia!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Claudia!", "response": "Be silent, Bee!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Bee! don't do! and don't let she tome bat. She stares Lu!", "response": "Shall Bee take Lu up and rock her to sleep?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Shall Bee take Lu up and rock her to sleep?", "response": "'Es.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Baby!", "response": "'Es, Bee.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "'Es, Bee.", "response": "Do you love cousin Claudia?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do you love cousin Claudia?", "response": "'Es, but she wates me up and stares me; don't let she tome adain, Bee.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Bee, my dear, how is it that you are not one of Claudia's bridesmaids?", "response": "I did not wish to be, and Claudia was so kind as to excuse me,", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Do you, papa?", "response": "No, dear.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, dear.", "response": "Mamma, have you seen Ishmael since the morning?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Mamma, have you seen Ishmael since the morning?", "response": "No, child.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "No, child.", "response": "Nor you, Walter?", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Nor you, Walter?", "response": "Nor I, Bee.", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Oh, Bee!", "response": "Oh, Ishmael!", "book": "15774", "split": "validation", "quality": "heuristic"}
+{"prompt": "Come in, Ishmael,", "response": "You know, Bee?", "book": "15774", "split": "validation", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "25769",
+  "title": "More cargoes\r\n1897",
+  "authors": "Jacobs, W. W. (William Wymark), 1863-1943",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25769.rdf",
+  "rights_sha256": "28dd04a61fe2683a87760abb9ec37ff51076791e3c55532b6c6ac838ddb0a4ee",
+  "url": "https://www.gutenberg.org/cache/epub/25769/pg25769.txt",
+  "sha256": "781af2d3d9ec5e5b3b2b8513557e66d49a1f72bbae62d2aa1e966c5808c24dce",
+  "words": 47898,
+  "dialogue_pairs": 155,
+  "split": "train"
+}

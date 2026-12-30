@@ -1,0 +1,15 @@
+{
+  "id": "39294",
+  "title": "The Great House",
+  "authors": "Weyman, Stanley John, 1855-1928",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39294.rdf",
+  "rights_sha256": "4eefce9b858ff6b2c687b9f99a6846dba4cd875e07812119208c1576396f99b5",
+  "url": "https://www.gutenberg.org/cache/epub/39294/pg39294.txt",
+  "sha256": "605a2de6da7303d82b3a447de5c4e250cfe9d3bf2fe9f56afcc4a2c9d10c3c3b",
+  "words": 124344,
+  "dialogue_pairs": 159,
+  "split": "train"
+}

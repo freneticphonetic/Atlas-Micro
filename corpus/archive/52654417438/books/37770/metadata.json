@@ -1,0 +1,15 @@
+{
+  "id": "37770",
+  "title": "Ecstasy, A Study of Happiness: A Novel",
+  "authors": "Couperus, Louis, 1863-1923; Teixeira de Mattos, Alexander, 1865-1921 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37770.rdf",
+  "rights_sha256": "fb2f990ab329c986d7787f7307ecc6b259a96a07fe21e74c89f297a10604bfb2",
+  "url": "https://www.gutenberg.org/cache/epub/37770/pg37770.txt",
+  "sha256": "c5d5e3ef93625b1808edfa3a6b3ada96fcb96cfc42a5f1118e86217191981a4d",
+  "words": 32882,
+  "dialogue_pairs": 158,
+  "split": "train"
+}

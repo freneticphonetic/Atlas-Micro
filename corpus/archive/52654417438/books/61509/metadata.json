@@ -1,0 +1,15 @@
+{
+  "id": "61509",
+  "title": "The Green World",
+  "authors": "Clement, Hal, 1922-2003; Giunta, John, 1920-1970 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61509.rdf",
+  "rights_sha256": "d2074127a338bc9016fe1183948897f570d94a464eab6abe1f0147dee7ef2b9a",
+  "url": "https://www.gutenberg.org/cache/epub/61509/pg61509.txt",
+  "sha256": "d69213700119eb91ecf1755bb9533bbc30c1f10dd3d9697f130a21d332644130",
+  "words": 24826,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

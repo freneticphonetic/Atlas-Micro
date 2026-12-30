@@ -1,0 +1,15 @@
+{
+  "id": "67145",
+  "title": "Old Ninety-Nine's Cave",
+  "authors": "Gray, Elizabeth H.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67145.rdf",
+  "rights_sha256": "b713222ce11e7f885862518654a844fc35b669be3e97d36d107df1195803eee3",
+  "url": "https://www.gutenberg.org/cache/epub/67145/pg67145.txt",
+  "sha256": "439c2a243b93ea1a24aa087fef0d0bcb0d0f70f4b494385a9e995ca9af18f6c6",
+  "words": 51702,
+  "dialogue_pairs": 69,
+  "split": "train"
+}

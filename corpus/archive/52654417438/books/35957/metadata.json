@@ -1,0 +1,15 @@
+{
+  "id": "35957",
+  "title": "The Go Ahead Boys in the Island Camp",
+  "authors": "Kay, Ross",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35957.rdf",
+  "rights_sha256": "8272ec6919402a892c0018787a3ff71d054d476f540a91a7e34b69f936147e09",
+  "url": "https://www.gutenberg.org/cache/epub/35957/pg35957.txt",
+  "sha256": "db89d13f86d6fb10dc4e34913411a17a3a9e31d1927b7e52db5492089ef83ab3",
+  "words": 42981,
+  "dialogue_pairs": 372,
+  "split": "train"
+}

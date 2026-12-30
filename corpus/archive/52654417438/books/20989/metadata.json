@@ -1,0 +1,15 @@
+{
+  "id": "20989",
+  "title": "'A Comedy of Errors' in Seven Acts",
+  "authors": "Spokeshave",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20989.rdf",
+  "rights_sha256": "501300eccb168228443536f625b3faea2d8c9081d10fede96cddf0c842a602ba",
+  "url": "https://www.gutenberg.org/cache/epub/20989/pg20989.txt",
+  "sha256": "640dcba160f6694a381d48f3ad2da466d769a0ec409496e6e564c8670f74b1a3",
+  "words": 21342,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

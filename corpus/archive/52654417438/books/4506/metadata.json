@@ -1,0 +1,15 @@
+{
+  "id": "4506",
+  "title": "Lost in the Fog",
+  "authors": "De Mille, James, 1833-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4506.rdf",
+  "rights_sha256": "386765f3eabd04f41dd02f82d04f0cf650765fd8e95ff84f9578fc948ecc910c",
+  "url": "https://www.gutenberg.org/cache/epub/4506/pg4506.txt",
+  "sha256": "c4e26605bae600d448922dbc6d556c1b110e01900b6ff3a01bdd6c64c4d03c85",
+  "words": 71678,
+  "dialogue_pairs": 311,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "35740",
+  "title": "The Game and the Candle",
+  "authors": "Ingram, Eleanor M. (Eleanor Marie), 1886-1921; Johnson, P. D. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35740.rdf",
+  "rights_sha256": "b5f43a6f16ca1cf744e166d8c70c91f9503ddcdf71f96a4efdbd84f4b3711f46",
+  "url": "https://www.gutenberg.org/cache/epub/35740/pg35740.txt",
+  "sha256": "362202b87cccd858725466d271985ff1bec517dcab1e7afcbedc4015e45a7356",
+  "words": 49842,
+  "dialogue_pairs": 138,
+  "split": "validation"
+}

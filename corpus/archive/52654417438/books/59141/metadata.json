@@ -1,0 +1,15 @@
+{
+  "id": "59141",
+  "title": "Blow the Man Down",
+  "authors": "Fontenay, Charles L., 1917-2007; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59141.rdf",
+  "rights_sha256": "1cd3a6ff031705b60500432674fb21276a34dc6986a7e84648064583bdcb5e91",
+  "url": "https://www.gutenberg.org/cache/epub/59141/pg59141.txt",
+  "sha256": "20e1e31d42201f6743e2825163c621be76d4c46c5b47e4b0d856d85ee5fa539a",
+  "words": 7130,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

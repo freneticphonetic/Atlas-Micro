@@ -1,0 +1,15 @@
+{
+  "id": "54856",
+  "title": "The New Abelard: A Romance, Volume 2 (of 3)",
+  "authors": "Buchanan, Robert Williams, 1841-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54856.rdf",
+  "rights_sha256": "e5077ddfbcf92e10f08ccf84409792c6a9fb495bffb165ccbf4770bbbd40b37c",
+  "url": "https://www.gutenberg.org/cache/epub/54856/pg54856.txt",
+  "sha256": "f26596ccfaf0cb7b2d735610a149a3d08901238f44138744c0042795ceec984d",
+  "words": 31963,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

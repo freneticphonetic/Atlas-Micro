@@ -1,0 +1,15 @@
+{
+  "id": "28089",
+  "title": "Tatterdemalion",
+  "authors": "Galsworthy, John, 1867-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28089.rdf",
+  "rights_sha256": "4da381c46b5c8974642dd83ab77cd30c5376150af432eb3d4fe3d47029fd2767",
+  "url": "https://www.gutenberg.org/cache/epub/28089/pg28089.txt",
+  "sha256": "9f6daf9371eb153f3420260ea0af0959c4a6ece4c72082121f5fae542e43bb20",
+  "words": 62710,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

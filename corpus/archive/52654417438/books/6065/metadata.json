@@ -1,0 +1,15 @@
+{
+  "id": "6065",
+  "title": "The Perils of Pauline",
+  "authors": "Goddard, Charles, 1879-1951",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6065.rdf",
+  "rights_sha256": "277e5a0ab6eece09bc69ac11db2900a88c9d2724d8b711bc57621c11a2748417",
+  "url": "https://www.gutenberg.org/cache/epub/6065/pg6065.txt",
+  "sha256": "190faced2ff16185573daf079f4e123fff168462712f4ecd584d858419728439",
+  "words": 76990,
+  "dialogue_pairs": 200,
+  "split": "train"
+}

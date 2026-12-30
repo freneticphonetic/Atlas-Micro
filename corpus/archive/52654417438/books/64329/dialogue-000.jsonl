@@ -1,0 +1,5 @@
+{"prompt": "I came to see mamma.", "response": "To see mamma! Where? how? Your mother is not here.", "book": "64329", "split": "train", "quality": "heuristic"}
+{"prompt": "Two men, miss.", "response": "Men! gentlemen?", "book": "64329", "split": "train", "quality": "heuristic"}
+{"prompt": "Men! gentlemen?", "response": "No, miss, not gentlemen.", "book": "64329", "split": "train", "quality": "heuristic"}
+{"prompt": "No, miss, not gentlemen.", "response": "And my father went away with them?", "book": "64329", "split": "train", "quality": "heuristic"}
+{"prompt": "Where is he, dear Lady Cecil? tell me where he is.", "response": "I fear there can be no doubt he is in prison at Carlisle.", "book": "64329", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "29889",
+  "title": "Life Sentence",
+  "authors": "McConnell, James V., 1925-1990; Francis, Dick [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29889.rdf",
+  "rights_sha256": "96b729e05703fba069c1b3e18380819d5b23e661b4c47fc96ca5025cb38c65b2",
+  "url": "https://www.gutenberg.org/cache/epub/29889/pg29889.txt",
+  "sha256": "2323a97e35ade068bb58485ff24c4914e88918dc494beb2a5070aafcbc4802d4",
+  "words": 5023,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

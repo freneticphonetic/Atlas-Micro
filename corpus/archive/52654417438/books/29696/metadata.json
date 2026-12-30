@@ -1,0 +1,15 @@
+{
+  "id": "29696",
+  "title": "The Cruise of the Shining Light",
+  "authors": "Duncan, Norman, 1871-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29696.rdf",
+  "rights_sha256": "3450ccc0ef9f39e886e0a1a7a3db1bc9749fd339aa7a2749365ae7e53158ae48",
+  "url": "https://www.gutenberg.org/cache/epub/29696/pg29696.txt",
+  "sha256": "e738a3dbed1c54d22ed738461bd048a26906fbbe706fba67a4c3bda43acbd17e",
+  "words": 83265,
+  "dialogue_pairs": 283,
+  "split": "train"
+}

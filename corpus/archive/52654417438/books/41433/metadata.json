@@ -1,0 +1,15 @@
+{
+  "id": "41433",
+  "title": "Robert Kimberly",
+  "authors": "Spearman, Frank H. (Frank Hamilton), 1859-1937; Flagg, James Montgomery, 1877-1960 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41433.rdf",
+  "rights_sha256": "326258a6ee3b05ad1ca7c1de5526551e5c17ccc9c1b93dc19c0b9a91d7a0c037",
+  "url": "https://www.gutenberg.org/cache/epub/41433/pg41433.txt",
+  "sha256": "3ee3afa01252ad885157a928d99c259c4827573bd472dd040a2770e6a95ea262",
+  "words": 86792,
+  "dialogue_pairs": 362,
+  "split": "train"
+}

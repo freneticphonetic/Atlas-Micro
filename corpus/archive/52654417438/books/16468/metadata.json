@@ -1,0 +1,15 @@
+{
+  "id": "16468",
+  "title": "The Pot of Gold, and Other Stories",
+  "authors": "Freeman, Mary Eleanor Wilkins, 1852-1930",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16468.rdf",
+  "rights_sha256": "6580540f144f60bb291c221dd87213b100d042b0c7933c6558f8c0d31efa0d73",
+  "url": "https://www.gutenberg.org/cache/epub/16468/pg16468.txt",
+  "sha256": "8725070d38665408c1c26a600f86c337e8d1af3ad4eb5df2fa296c70be3efcb0",
+  "words": 59975,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

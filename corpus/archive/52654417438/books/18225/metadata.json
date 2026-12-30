@@ -1,0 +1,15 @@
+{
+  "id": "18225",
+  "title": "The Shield of Silence",
+  "authors": "Comstock, Harriet T. (Harriet Theresa), 1860-1943; Loughridge, George [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18225.rdf",
+  "rights_sha256": "d8232726556e4a87336e8cfdb8a4b8c83295857a2437477ca34ae633628da801",
+  "url": "https://www.gutenberg.org/cache/epub/18225/pg18225.txt",
+  "sha256": "acb88777109001cd52322ac4afffae5fc1e2fa779159d60bec44ec92fffd4e4e",
+  "words": 93106,
+  "dialogue_pairs": 167,
+  "split": "train"
+}

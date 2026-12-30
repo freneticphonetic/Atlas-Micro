@@ -1,0 +1,15 @@
+{
+  "id": "38558",
+  "title": "The White Crystals: Being an Account of the Adventures of Two Boys",
+  "authors": "Garis, Howard Roger, 1873-1962; Bates, Bertha Corson Day, 1875-1968 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38558.rdf",
+  "rights_sha256": "5b1dcf8d0bd0578187c70f678286f39e30905d529001877e6e0decc717d110eb",
+  "url": "https://www.gutenberg.org/cache/epub/38558/pg38558.txt",
+  "sha256": "649c0e243799e42e918aaa00251aba9781a6c366757b671e70ca5b14a29e39fc",
+  "words": 61066,
+  "dialogue_pairs": 90,
+  "split": "train"
+}

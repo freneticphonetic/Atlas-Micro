@@ -1,0 +1,15 @@
+{
+  "id": "67835",
+  "title": "Better days; or, A Millionaire of To-morrow",
+  "authors": "Fitch, Thomas, 1838-1923; Fitch, Anna M. (Anna Mariska), 1840-1904",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67835.rdf",
+  "rights_sha256": "fc2a23b27bb43d438f18d65fb3c283923edf4b47f51e9bbf01a41e2f62f26812",
+  "url": "https://www.gutenberg.org/cache/epub/67835/pg67835.txt",
+  "sha256": "746f2bedd0a1134af2c270031265cb40b50aa0ce8094660c9e9e6c8a68f3db34",
+  "words": 96454,
+  "dialogue_pairs": 49,
+  "split": "train"
+}

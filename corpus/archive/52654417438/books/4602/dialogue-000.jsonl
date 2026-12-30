@@ -1,0 +1,6 @@
+{"prompt": "What, didn't you take the oath?", "response": "No, I didn't take the oath.", "book": "4602", "split": "train", "quality": "heuristic"}
+{"prompt": "No, I didn't take the oath.", "response": "And what happened--nothing?", "book": "4602", "split": "train", "quality": "heuristic"}
+{"prompt": "And what happened--nothing?", "response": "Nothing.", "book": "4602", "split": "train", "quality": "heuristic"}
+{"prompt": "What, didn't you pay the tax?", "response": "No, I didn't pay it.", "book": "4602", "split": "train", "quality": "heuristic"}
+{"prompt": "No, I didn't pay it.", "response": "And what happened-nothing?", "book": "4602", "split": "train", "quality": "heuristic"}
+{"prompt": "And what happened-nothing?", "response": "Nothing.", "book": "4602", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "57017",
+  "title": "The heritage of unrest",
+  "authors": "Overton, Gwendolen, 1876-",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57017.rdf",
+  "rights_sha256": "8fb78b68e1e2b0af9e968ab7d76c926fe6dbf34cc42c08948483f8508233c5ce",
+  "url": "https://www.gutenberg.org/cache/epub/57017/pg57017.txt",
+  "sha256": "634196c5a0f3e8f7f10718c9bb1a90f987706096a5124cbb10fb46d270fa90e0",
+  "words": 85607,
+  "dialogue_pairs": 45,
+  "split": "train"
+}

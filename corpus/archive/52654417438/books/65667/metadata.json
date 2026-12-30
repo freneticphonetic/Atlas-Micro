@@ -1,0 +1,15 @@
+{
+  "id": "65667",
+  "title": "The Wolf Queen; or, The Giant Hermit of the Scioto",
+  "authors": "Harbaugh, T. C. (Thomas Chalmers), 1849-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65667.rdf",
+  "rights_sha256": "de4d76e6a04cc4528b95ede4e2ab17ea8b6a3127e4ed1a733d1d8596a24cf244",
+  "url": "https://www.gutenberg.org/cache/epub/65667/pg65667.txt",
+  "sha256": "7b7e6834da6588361d2e722dcb58cb777858b875106de1bc0851c31c8ed96800",
+  "words": 30148,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

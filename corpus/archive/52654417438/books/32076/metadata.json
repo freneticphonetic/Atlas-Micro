@@ -1,0 +1,15 @@
+{
+  "id": "32076",
+  "title": "Brown John's Body",
+  "authors": "Marks, Winston K. (Winston Kinney), 1915-1979",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32076.rdf",
+  "rights_sha256": "a5c35b71eaf923b6ab69ae1f8bc0eba8272353c055f38bd0becd15c10cf4c08f",
+  "url": "https://www.gutenberg.org/cache/epub/32076/pg32076.txt",
+  "sha256": "47f10dc0be91b31a83c136d6487829c1385bee682b9d62e38c741c7d748a7245",
+  "words": 4468,
+  "dialogue_pairs": 24,
+  "split": "train"
+}

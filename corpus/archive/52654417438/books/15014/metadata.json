@@ -1,0 +1,15 @@
+{
+  "id": "15014",
+  "title": "Winnie Childs, the Shop Girl",
+  "authors": "Williamson, C. N. (Charles Norris), 1859-1920; Williamson, A. M. (Alice Muriel), 1869-1933",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15014.rdf",
+  "rights_sha256": "f93f703ac38ce5d8897f8a2c467200a3b0e0aac8f7c5885e355ea512306dd18e",
+  "url": "https://www.gutenberg.org/cache/epub/15014/pg15014.txt",
+  "sha256": "ea09ccc04f60f9e1a4e25b1b5de64cb6d7d6852af811370a7c67b69d3c54efbb",
+  "words": 93178,
+  "dialogue_pairs": 105,
+  "split": "train"
+}

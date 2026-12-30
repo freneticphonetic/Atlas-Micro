@@ -1,0 +1,15 @@
+{
+  "id": "33453",
+  "title": "A Traitor's Wooing",
+  "authors": "Hill, Headon, 1857-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33453.rdf",
+  "rights_sha256": "495a8a717f81597c22fb605947bb6fba0f77fbd62a30636030f5bfd604c6bd6e",
+  "url": "https://www.gutenberg.org/cache/epub/33453/pg33453.txt",
+  "sha256": "288b025ced75395d3a99d0cc09e2e50636da0ec53e8f9d6153afbf95db3ed24a",
+  "words": 82592,
+  "dialogue_pairs": 16,
+  "split": "validation"
+}

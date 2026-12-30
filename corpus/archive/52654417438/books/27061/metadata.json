@@ -1,0 +1,15 @@
+{
+  "id": "27061",
+  "title": "The Rider of Waroona",
+  "authors": "Scott, G. Firth, 1862?-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27061.rdf",
+  "rights_sha256": "104299c4559d5b1faa3a300df8fe5bbaf2f077c6b8dcd14630f82a1b6710529d",
+  "url": "https://www.gutenberg.org/cache/epub/27061/pg27061.txt",
+  "sha256": "47da4c1d00ea5922c444c52fb408f4931c09029bab0de4c828e14076a8dab772",
+  "words": 73951,
+  "dialogue_pairs": 188,
+  "split": "train"
+}

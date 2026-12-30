@@ -1,0 +1,15 @@
+{
+  "id": "48524",
+  "title": "Motor Matt's Queer Find; or, The Secret of the Iron Chest",
+  "authors": "Matthews, Stanley R.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48524.rdf",
+  "rights_sha256": "dcb60d581da0d63a578fae83b98704eed974ad64c6a1cf4b1dfb125da865a875",
+  "url": "https://www.gutenberg.org/cache/epub/48524/pg48524.txt",
+  "sha256": "d02785287a7d8b5f27d319668c28f4d026094c7ebc5036a3a2cabd89a63dde49",
+  "words": 33619,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

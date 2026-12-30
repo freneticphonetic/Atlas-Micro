@@ -1,0 +1,15 @@
+{
+  "id": "23405",
+  "title": "Journeys Through Bookland, Vol. 7",
+  "authors": "Sylvester, Charles Herbert",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23405.rdf",
+  "rights_sha256": "d26f2d079603e19cbcd44243880c473fb1c89c51555aca994eec4b8bf39f8144",
+  "url": "https://www.gutenberg.org/cache/epub/23405/pg23405.txt",
+  "sha256": "f9945cf87612473a81a892ac103bed28f0f61ab72b3d2da6ab8248d1fe0f6d3f",
+  "words": 123814,
+  "dialogue_pairs": 15,
+  "split": "train"
+}

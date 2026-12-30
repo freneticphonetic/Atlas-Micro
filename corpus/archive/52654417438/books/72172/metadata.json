@@ -1,0 +1,15 @@
+{
+  "id": "72172",
+  "title": "Title fight",
+  "authors": "Gault, William Campbell, 1910-1995",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72172.rdf",
+  "rights_sha256": "e8800eece3f5294c13646920532a22c9ee422c4e5a777c45ff6cd22a8ddfc2d0",
+  "url": "https://www.gutenberg.org/cache/epub/72172/pg72172.txt",
+  "sha256": "d685980a2cd3ce800552abbd2a2deca8fb7f2a91df94726df7824395e0760e8a",
+  "words": 4225,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

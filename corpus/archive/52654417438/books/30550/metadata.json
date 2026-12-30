@@ -1,0 +1,15 @@
+{
+  "id": "30550",
+  "title": "Finn the wolfhound",
+  "authors": "Dawson, A. J. (Alec John), 1872-1952; Buxton, Robert Hugh, 1871-1965 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30550.rdf",
+  "rights_sha256": "5f06aefb1b6a1836a140aa7a1e57598f1f6e5ea46bf9fb2be2c14f40258a55ec",
+  "url": "https://www.gutenberg.org/cache/epub/30550/pg30550.txt",
+  "sha256": "823b4b79a58453af487080a5e7f89206665c89317af91b51db20d282213215b6",
+  "words": 109931,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "24783",
+  "title": "The Pirate's Pocket Book",
+  "authors": "Calthrop, Dion Clayton, 1878-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24783.rdf",
+  "rights_sha256": "d3c914beac8657adca92a5b39903912f11dfaaa815b1f2d26472cfdb4d03d8ae",
+  "url": "https://www.gutenberg.org/cache/epub/24783/pg24783.txt",
+  "sha256": "db9da42837c33699a6c3fa25dcf0ddc0a0b269c6a08f21d69959655a7d08a3ac",
+  "words": 1946,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

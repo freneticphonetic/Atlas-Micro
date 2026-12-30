@@ -1,0 +1,15 @@
+{
+  "id": "7525",
+  "title": "The History of Roman Literature\r\nFrom the Earliest Period to the Death of Marcus Aurelius",
+  "authors": "Cruttwell, Charles Thomas, 1847-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7525.rdf",
+  "rights_sha256": "d0ca0daedfb90ae5fd8de292e15314e1fff89c95381dd036a41f225ecca43778",
+  "url": "https://www.gutenberg.org/cache/epub/7525/pg7525.txt",
+  "sha256": "1cb23c03238bf5fecb924d02da577ad156d0e0cf2b945cd9debe6f7ed1f90ec6",
+  "words": 223902,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

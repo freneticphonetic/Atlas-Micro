@@ -1,0 +1,15 @@
+{
+  "id": "51059",
+  "title": "Mrs. Pendleton's Four-in-hand",
+  "authors": "Atherton, Gertrude Franklin Horn, 1857-1948",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51059.rdf",
+  "rights_sha256": "0b8a59889cf24b175c8c85a38708f8d20a118692780227c26f385f2006890e7f",
+  "url": "https://www.gutenberg.org/cache/epub/51059/pg51059.txt",
+  "sha256": "c6a8d785dfe68ca971646b9a7a27f83fe406249d5eb94a88771695cfc860bf83",
+  "words": 10603,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

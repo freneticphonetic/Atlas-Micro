@@ -1,0 +1,15 @@
+{
+  "id": "44013",
+  "title": "Tom Fairfield at Sea; or, The Wreck of the Silver Star",
+  "authors": "Chapman, Allen",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44013.rdf",
+  "rights_sha256": "a47751bf39eb1acf1ca9cc4da554abecf905d18c95af8811dae6fd9640f8042d",
+  "url": "https://www.gutenberg.org/cache/epub/44013/pg44013.txt",
+  "sha256": "be1f5f3bde88859230d28c580ee858d79ad255ae83d127b6203092cc110d4e22",
+  "words": 43666,
+  "dialogue_pairs": 86,
+  "split": "train"
+}

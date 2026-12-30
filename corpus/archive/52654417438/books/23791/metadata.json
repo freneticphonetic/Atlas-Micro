@@ -1,0 +1,15 @@
+{
+  "id": "23791",
+  "title": "Scrimshaw",
+  "authors": "Leinster, Murray, 1896-1975; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23791.rdf",
+  "rights_sha256": "9ded074f7710a329f75fc6a4591f01860b97b76eed5dfb11ea464436b8f28fa9",
+  "url": "https://www.gutenberg.org/cache/epub/23791/pg23791.txt",
+  "sha256": "a9ab24f04584905d42da140061df22510329a0913d83f3d2e55691e88dea356f",
+  "words": 5901,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

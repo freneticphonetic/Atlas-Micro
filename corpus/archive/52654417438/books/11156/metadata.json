@@ -1,0 +1,15 @@
+{
+  "id": "11156",
+  "title": "Buddy and Brighteyes Pigg: Bed Time Stories",
+  "authors": "Garis, Howard Roger, 1873-1962; Wisa, Louis, 1873-1953 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11156.rdf",
+  "rights_sha256": "bfef46475f55481e62b4e16a510866cf5e0134fe33c72752a4200c1378d62717",
+  "url": "https://www.gutenberg.org/cache/epub/11156/pg11156.txt",
+  "sha256": "57703431c19440b28b64d1ddaf54b3f4e56a89701da5c6e3913dba41f9cb920a",
+  "words": 36859,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

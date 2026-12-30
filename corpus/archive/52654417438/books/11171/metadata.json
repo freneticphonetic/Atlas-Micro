@@ -1,0 +1,15 @@
+{
+  "id": "11171",
+  "title": "Uncle Tom's Cabin, Young Folks' Edition",
+  "authors": "Stowe, Harriet Beecher, 1811-1896",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11171.rdf",
+  "rights_sha256": "b9657c53fa90729ab9b4f60d642376d78af34f7e7c36dea12bfd8b1f37ed27d1",
+  "url": "https://www.gutenberg.org/cache/epub/11171/pg11171.txt",
+  "sha256": "a2df80ce301d8f900bac921f3be530e6f35bf1601afbf4bc9ff0bb0f86879b7f",
+  "words": 16790,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "26482",
+  "title": "Madeline Payne, the Detective's Daughter",
+  "authors": "Lynch, Lawrence L.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26482.rdf",
+  "rights_sha256": "f72b86c2edc4c83a6d6a07f3633688972a65a53a7161a5712352c3cf0d2d6e9c",
+  "url": "https://www.gutenberg.org/cache/epub/26482/pg26482.txt",
+  "sha256": "16dd94a3bd9629f8be4c292ec61b523a3edfedeef72aaa86b85ba5baef39f668",
+  "words": 117121,
+  "dialogue_pairs": 284,
+  "split": "train"
+}

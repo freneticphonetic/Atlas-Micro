@@ -1,0 +1,15 @@
+{
+  "id": "24152",
+  "title": "The guardians",
+  "authors": "Cox, Irving E., Jr., 1917-2001; Van Dongen, H. R., 1920-2010 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24152.rdf",
+  "rights_sha256": "67c6500f1c666584ddd129d524139e9246cf127126175bed6be625e993e5c6b8",
+  "url": "https://www.gutenberg.org/cache/epub/24152/pg24152.txt",
+  "sha256": "5e682fa1a9266e4afc09bd9583d9d88179ac98919d8fe50fc38f304d0a3eb99f",
+  "words": 6155,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

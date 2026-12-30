@@ -1,0 +1,15 @@
+{
+  "id": "35818",
+  "title": "Doors of the Night",
+  "authors": "Packard, Frank L. (Frank Lucius), 1877-1942",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35818.rdf",
+  "rights_sha256": "df13eaf10f22453f246339031b511487b725c85cd317ef7695d0c3218f5423a4",
+  "url": "https://www.gutenberg.org/cache/epub/35818/pg35818.txt",
+  "sha256": "996756acba21ddf0a74202476ff5c5ab0140ad63f202b6aa7e81fdd1f44ed783",
+  "words": 100936,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

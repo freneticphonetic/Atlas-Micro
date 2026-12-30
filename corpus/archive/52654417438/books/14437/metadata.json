@@ -1,0 +1,15 @@
+{
+  "id": "14437",
+  "title": "Historical View of the Languages and Literature of the Slavic Nations\r\nWith a Sketch of Their Popular Poetry",
+  "authors": "Talvj, 1797-1870; Robinson, Edward, 1794-1863 [Author of introduction, etc.]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14437.rdf",
+  "rights_sha256": "9263dbe48c4a276e18870e4d5d2b4f760e983423ae6b1da0a9a4e9e862146079",
+  "url": "https://www.gutenberg.org/cache/epub/14437/pg14437.txt",
+  "sha256": "51503a97bd44a1dbc84a5edd6e89dc3f11954bd72e796d93585afb821eb37306",
+  "words": 128267,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

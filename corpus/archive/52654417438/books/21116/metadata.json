@@ -1,0 +1,15 @@
+{
+  "id": "21116",
+  "title": "The easiest way",
+  "authors": "Walter, Eugene, 1874-1941; Hornblow, Arthur, 1865-1942; Byron, Joseph, 1847-1923 [Illustrator]; Gunn, Archie, 1863-1930 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21116.rdf",
+  "rights_sha256": "3b8d29d55acae43d15eff4dbc688617df057640333bc3b0d909077c9df8e5d3d",
+  "url": "https://www.gutenberg.org/cache/epub/21116/pg21116.txt",
+  "sha256": "33e67d97654a59fb3f884ff86922abf9f7775bd2f2c2a01d872af932353faf86",
+  "words": 67599,
+  "dialogue_pairs": 369,
+  "split": "train"
+}

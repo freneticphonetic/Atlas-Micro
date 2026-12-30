@@ -1,0 +1,15 @@
+{
+  "id": "63930",
+  "title": "The Crowded Colony",
+  "authors": "Bixby, Jerome, 1923-1998; Mayan, Earl, 1916-2009 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63930.rdf",
+  "rights_sha256": "63abf88fb2da324bda309637163ddada3c112c9e205a05f02b07b34b010b98b9",
+  "url": "https://www.gutenberg.org/cache/epub/63930/pg63930.txt",
+  "sha256": "3e6010e883596586a8440d2733860baf6a3895732a62a9ab0648765a2a01be5b",
+  "words": 2797,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

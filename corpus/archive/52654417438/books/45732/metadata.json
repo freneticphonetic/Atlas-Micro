@@ -1,0 +1,15 @@
+{
+  "id": "45732",
+  "title": "Some Persons Unknown",
+  "authors": "Hornung, E. W. (Ernest William), 1866-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45732.rdf",
+  "rights_sha256": "7fe21a2f039ec1e63e28449b2a08cff6d34166f7f8ad66c5ddb2e2ba0a7d4d19",
+  "url": "https://www.gutenberg.org/cache/epub/45732/pg45732.txt",
+  "sha256": "6fbb51746a12b5f96ae099aee5c7d3924bf9f3d6406b61e59d579c7e21d8a952",
+  "words": 68032,
+  "dialogue_pairs": 130,
+  "split": "train"
+}

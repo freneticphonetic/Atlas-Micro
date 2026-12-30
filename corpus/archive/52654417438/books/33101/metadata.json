@@ -1,0 +1,15 @@
+{
+  "id": "33101",
+  "title": "The Shadow",
+  "authors": "Ovington, Mary White, 1865-1951",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33101.rdf",
+  "rights_sha256": "18ddf65b71d932b1c03e6341cf5fde842eaa616228fc34906bb636edc34fef6e",
+  "url": "https://www.gutenberg.org/cache/epub/33101/pg33101.txt",
+  "sha256": "40656337625fc668364de31dd1f1e6ce2fc10e63345219bcef7fe2acb6c7ecb2",
+  "words": 104154,
+  "dialogue_pairs": 157,
+  "split": "train"
+}

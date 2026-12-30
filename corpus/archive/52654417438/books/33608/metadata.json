@@ -1,0 +1,15 @@
+{
+  "id": "33608",
+  "title": "Bride Roses",
+  "authors": "Howells, William Dean, 1837-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33608.rdf",
+  "rights_sha256": "b604b53e8d157eb509fd6c5fc074a383548efd63206fda4fb7c28900408e8d82",
+  "url": "https://www.gutenberg.org/cache/epub/33608/pg33608.txt",
+  "sha256": "8c0fc30648da4858970391425c44da8cd7553a789f2aae6ce100ee84571527b3",
+  "words": 5402,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

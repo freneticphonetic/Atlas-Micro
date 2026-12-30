@@ -1,0 +1,15 @@
+{
+  "id": "39515",
+  "title": "Mrs. Thompson: A Novel",
+  "authors": "Maxwell, W. B. (William Babington), 1866-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39515.rdf",
+  "rights_sha256": "2c5ba2c10428d6738000999a27232c39eee28aeff70157a16e9b8051141a8fb4",
+  "url": "https://www.gutenberg.org/cache/epub/39515/pg39515.txt",
+  "sha256": "fd0e579288e433500d3edcdb539cfcb7fda4d1dd5726e1ea07d32e9d277de9b8",
+  "words": 101779,
+  "dialogue_pairs": 248,
+  "split": "train"
+}

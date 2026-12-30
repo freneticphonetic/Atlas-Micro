@@ -1,0 +1,15 @@
+{
+  "id": "61235",
+  "title": "Peter and Alexis: The Romance of Peter the Great",
+  "authors": "Merezhkovsky, Dmitry Sergeyevich, 1865-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61235.rdf",
+  "rights_sha256": "e19a348d666e54a6df4bf7c2bd761dae6c078a9b1270252f5d2a8a1a49078cd4",
+  "url": "https://www.gutenberg.org/cache/epub/61235/pg61235.txt",
+  "sha256": "1f8f8aa1aa3f0633f98494414f538cc3245833565bf1ea621f363bcb054e3268",
+  "words": 185221,
+  "dialogue_pairs": 89,
+  "split": "train"
+}

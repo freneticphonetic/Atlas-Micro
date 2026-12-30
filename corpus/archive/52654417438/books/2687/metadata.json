@@ -1,0 +1,15 @@
+{
+  "id": "2687",
+  "title": "The Snare",
+  "authors": "Sabatini, Rafael, 1875-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2687.rdf",
+  "rights_sha256": "2b6a347c37442793eaf0bbd0588089f03800219f093c67561f2dc6e1ec844ef7",
+  "url": "https://www.gutenberg.org/cache/epub/2687/pg2687.txt",
+  "sha256": "921f569bde7cf443cc8b693865b2f1f343caa732aef7be6926fd23ce825c7c38",
+  "words": 81125,
+  "dialogue_pairs": 139,
+  "split": "train"
+}

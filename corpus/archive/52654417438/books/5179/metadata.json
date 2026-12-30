@@ -1,0 +1,15 @@
+{
+  "id": "5179",
+  "title": "A Siren",
+  "authors": "Trollope, Thomas Adolphus, 1810-1892",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5179.rdf",
+  "rights_sha256": "09f32f2edfb3f68e3b25693ed083e6b213f0b04579e7bc57e62af97b62db2c8a",
+  "url": "https://www.gutenberg.org/cache/epub/5179/pg5179.txt",
+  "sha256": "f8b10afcc03e55eda3c468fb757a79cdb76b1a7d3ca9dd794cdc3d0f8408cbb9",
+  "words": 169475,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

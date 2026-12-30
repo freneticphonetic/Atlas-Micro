@@ -1,0 +1,15 @@
+{
+  "id": "6453",
+  "title": "The Potiphar Papers",
+  "authors": "Curtis, George William, 1824-1892",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6453.rdf",
+  "rights_sha256": "e4f05a11ecb2cd8500ee7a870a5e9b20fdee173d8ab88cdabab69ff5818bc8bb",
+  "url": "https://www.gutenberg.org/cache/epub/6453/pg6453.txt",
+  "sha256": "9082ccd1cab9b1ffbf38e08fd8e27347d7bb053b9861c7c7037b12604a6cc59b",
+  "words": 44321,
+  "dialogue_pairs": 54,
+  "split": "train"
+}

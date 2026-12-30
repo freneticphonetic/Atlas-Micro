@@ -1,0 +1,15 @@
+{
+  "id": "61759",
+  "title": "Cave-Dwellers of Saturn",
+  "authors": "Wiggin, John",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61759.rdf",
+  "rights_sha256": "3136c07d073f9f5084db92f3e278459cc94ec14af8f331c482c0d2389ba93449",
+  "url": "https://www.gutenberg.org/cache/epub/61759/pg61759.txt",
+  "sha256": "fbf820f935bbcbefa606832d51402923e6fbbaabd692775421c27c5bf70584b2",
+  "words": 20440,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

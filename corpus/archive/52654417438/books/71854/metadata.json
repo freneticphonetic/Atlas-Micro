@@ -1,0 +1,15 @@
+{
+  "id": "71854",
+  "title": "Robert Merry's Museum, Volumes I-II (1841)",
+  "authors": "Various; Goodrich, Samuel G. (Samuel Griswold), 1793-1860 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71854.rdf",
+  "rights_sha256": "4c1b8e3e4b60fcff27e2f2bffa16c0e7177b61060ccda8e213b37e329ddfe45c",
+  "url": "https://www.gutenberg.org/cache/epub/71854/pg71854.txt",
+  "sha256": "48b3f3cb1efb5de3eded9e10ac638d52b64353d6f0cb226daee467fd6b940689",
+  "words": 205640,
+  "dialogue_pairs": 43,
+  "split": "validation"
+}

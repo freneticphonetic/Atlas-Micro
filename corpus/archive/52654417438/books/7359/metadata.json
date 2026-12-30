@@ -1,0 +1,15 @@
+{
+  "id": "7359",
+  "title": "Indian Summer",
+  "authors": "Howells, William Dean, 1837-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7359.rdf",
+  "rights_sha256": "6eedf8148f4cead7f57885c65a866f505f145e8d58aea8ada45c8a51c4e5e509",
+  "url": "https://www.gutenberg.org/cache/epub/7359/pg7359.txt",
+  "sha256": "0e6a8c1301c633832f71b8ceeb6fdb624d3e807108a7684100b750bebf807d14",
+  "words": 96043,
+  "dialogue_pairs": 307,
+  "split": "train"
+}

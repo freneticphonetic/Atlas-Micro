@@ -1,0 +1,15 @@
+{
+  "id": "32936",
+  "title": "An Unknown Lover",
+  "authors": "Vaizey, George de Horne, Mrs., 1857-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32936.rdf",
+  "rights_sha256": "8e80ffe6d888745d30f4d3e2fcab99790f2959b1d299ee6f357e4dfed77e6729",
+  "url": "https://www.gutenberg.org/cache/epub/32936/pg32936.txt",
+  "sha256": "a6c72ae2802d5aed48adfa91604c3d1c5aabdbcf9f8c5b3194054014ae8f930a",
+  "words": 80560,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "14202",
+  "title": "Little Prudy's Sister Susy",
+  "authors": "May, Sophie, 1833-1906",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14202.rdf",
+  "rights_sha256": "198a11c538534c1677f6c4e849e75ef4e7a95aa541dee0e4620c5ecbd3a0f73c",
+  "url": "https://www.gutenberg.org/cache/epub/14202/pg14202.txt",
+  "sha256": "e68dbfea9a6473d2eeda5eb4e1445e518a9e3deb8557b5b7bcbc016902db3001",
+  "words": 25029,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

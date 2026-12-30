@@ -1,0 +1,15 @@
+{
+  "id": "76828",
+  "title": "Through Keeweenaw",
+  "authors": "Henney, Keith, 1896-1990",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76828.rdf",
+  "rights_sha256": "757282de3305e31bc0cebded3bfb000a20d180122c3e3093d70b6e5b10e97e70",
+  "url": "https://www.gutenberg.org/cache/epub/76828/pg76828.txt",
+  "sha256": "a4c1c43efedc8d93c06e8331a45d1e4dd47f69db331817c90a9269bced01aedd",
+  "words": 5085,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

@@ -1,0 +1,5 @@
+{"prompt": "Gee whizz!", "response": "Gee wizz!", "book": "60860", "split": "train", "quality": "heuristic"}
+{"prompt": "Where\u2014are we\u2014going?", "response": "Home,", "book": "60860", "split": "train", "quality": "heuristic"}
+{"prompt": "Home,", "response": "Home?", "book": "60860", "split": "train", "quality": "heuristic"}
+{"prompt": "It doesn\u2019t seem possible,", "response": "What doesn\u2019t?", "book": "60860", "split": "train", "quality": "heuristic"}
+{"prompt": "Gee wizz!", "response": "But\u2014er\u2014why, then,", "book": "60860", "split": "train", "quality": "heuristic"}

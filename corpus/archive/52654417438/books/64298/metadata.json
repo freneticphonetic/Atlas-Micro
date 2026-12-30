@@ -1,0 +1,15 @@
+{
+  "id": "64298",
+  "title": "The Wavy Tailed Warrior",
+  "authors": "Breck, John; Andrews, William T. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64298.rdf",
+  "rights_sha256": "4b4ffe665c4a6aa5ab00676f8eb050e1ee0463b9636f419abc4477338a32a6d4",
+  "url": "https://www.gutenberg.org/cache/epub/64298/pg64298.txt",
+  "sha256": "9da3300f611bec561024c972f041d48f79db50b0f25cefee2517c16e3d942961",
+  "words": 15105,
+  "dialogue_pairs": 2,
+  "split": "validation"
+}

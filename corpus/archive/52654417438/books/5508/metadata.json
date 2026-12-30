@@ -1,0 +1,15 @@
+{
+  "id": "5508",
+  "title": "Arachne \u2014 Volume 01",
+  "authors": "Ebers, Georg, 1837-1898; Safford, Mary J. (Mary Joanna), 1842-1916 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5508.rdf",
+  "rights_sha256": "09292730b29284e9e29e710bfb3d136e09ed134b26736c13f84c817080ffaeef",
+  "url": "https://www.gutenberg.org/cache/epub/5508/pg5508.txt",
+  "sha256": "c9048bb28d550ee836efe16a371939d6dd58038796a22e39973645dffa328d02",
+  "words": 12795,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

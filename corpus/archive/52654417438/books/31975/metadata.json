@@ -1,0 +1,15 @@
+{
+  "id": "31975",
+  "title": "What Rough Beast?",
+  "authors": "Highe, Jefferson; Francis, Dick [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31975.rdf",
+  "rights_sha256": "38d226e77873802a4abd0e6b127ecca374f675b8761b2226c6e64dde3fcb4ced",
+  "url": "https://www.gutenberg.org/cache/epub/31975/pg31975.txt",
+  "sha256": "637b09333e824b305a7f1fe9e72cb8798b5f5c10c53c58b5f216491af206539f",
+  "words": 6170,
+  "dialogue_pairs": 31,
+  "split": "train"
+}

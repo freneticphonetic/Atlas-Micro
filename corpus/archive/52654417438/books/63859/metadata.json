@@ -1,0 +1,15 @@
+{
+  "id": "63859",
+  "title": "My Wayward Pardner; or, My Trials with Josiah, America, the Widow Bump, and Etcetery",
+  "authors": "Holley, Marietta, 1836-1926; Williams, True, 1839-1897 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63859.rdf",
+  "rights_sha256": "c1b53a5d66eda0a171bcb23266089ecb4eba337c59bf7a6b3cb45a3ff9392480",
+  "url": "https://www.gutenberg.org/cache/epub/63859/pg63859.txt",
+  "sha256": "65432a7a2a76d655b3a40326176258f04b1832cb2c0381b69c1777229bbc5ac4",
+  "words": 97063,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

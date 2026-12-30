@@ -1,0 +1,15 @@
+{
+  "id": "11051",
+  "title": "The Cruise of the Dazzler",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11051.rdf",
+  "rights_sha256": "1ed87c4c4d1882af6eeac76f3d8ee7799a46a770c4925b35e06622c27a098de2",
+  "url": "https://www.gutenberg.org/cache/epub/11051/pg11051.txt",
+  "sha256": "0ed9768d6641f538f5a261df1c60a5da95dd2df6c59c1ddda9851c21f8dc3c47",
+  "words": 36233,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

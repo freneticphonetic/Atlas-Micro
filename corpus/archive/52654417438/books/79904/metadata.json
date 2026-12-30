@@ -1,0 +1,15 @@
+{
+  "id": "79904",
+  "title": "Account closed",
+  "authors": "Mason, David, 1924-1974",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79904.rdf",
+  "rights_sha256": "4d7bb196ce700b1ed367dbdf18546eb25fa506a178c7efde015714d93adb15de",
+  "url": "https://www.gutenberg.org/cache/epub/79904/pg79904.txt",
+  "sha256": "a4b1e676b977f35a9e441df0aec08206fe98ddf3764a1bd4963a3258557b7740",
+  "words": 1611,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

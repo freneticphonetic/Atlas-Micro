@@ -1,0 +1,15 @@
+{
+  "id": "2279",
+  "title": "A Waif of the Plains",
+  "authors": "Harte, Bret, 1836-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2279.rdf",
+  "rights_sha256": "66cdc7e00cb3a178ddc839afc735c3b441c00897efaeb5611361c4e29a65406f",
+  "url": "https://www.gutenberg.org/cache/epub/2279/pg2279.txt",
+  "sha256": "7da715972196a0f4affea5e81048ad87ef672ee63e911a5a9b28a49260f5c846",
+  "words": 35446,
+  "dialogue_pairs": 64,
+  "split": "train"
+}

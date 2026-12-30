@@ -1,0 +1,15 @@
+{
+  "id": "56085",
+  "title": "The Silver Princess in Oz",
+  "authors": "Thompson, Ruth Plumly, 1893-1976; Neill, John R. (John Rea), 1877-1943 [Illustrator]; Baum, L. Frank (Lyman Frank), 1856-1919 [Other]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56085.rdf",
+  "rights_sha256": "15570e0ff7248f2ceb286b19b60d3b13e69f2b41490f39edbb0d39cfb4934867",
+  "url": "https://www.gutenberg.org/cache/epub/56085/pg56085.txt",
+  "sha256": "c2f76f87bf5c4792d828bcc1deed9898011f2da5009451c817b17af7bfcbe9c8",
+  "words": 34467,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

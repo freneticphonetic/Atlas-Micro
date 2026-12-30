@@ -1,0 +1,15 @@
+{
+  "id": "68722",
+  "title": "\"In the twinkling of an eye\"",
+  "authors": "Watson, Sydney, 1847?-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68722.rdf",
+  "rights_sha256": "1a90b2031911bf9e3faa6da4e21f8fcd60b2001b4fc89b9c0e800cbec69de28e",
+  "url": "https://www.gutenberg.org/cache/epub/68722/pg68722.txt",
+  "sha256": "ad17f432cfab23bee75c2209421a86456ae09c2b341fb56044264153e4858eb2",
+  "words": 63052,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

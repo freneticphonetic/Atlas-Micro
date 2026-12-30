@@ -1,0 +1,15 @@
+{
+  "id": "52759",
+  "title": "An Essay on Papal Infallibility",
+  "authors": "Sinclair, John, 1797-1875",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/52759.rdf",
+  "rights_sha256": "d94b011081b204c120b83fc7830af64dfedd5359e6b79b81696d50a436ab23dc",
+  "url": "https://www.gutenberg.org/cache/epub/52759/pg52759.txt",
+  "sha256": "e7b08ac05765af4f7336e2afd7120460e09c59e684bd59482ed5df18c8c444e3",
+  "words": 15075,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "62341",
+  "title": "Heart of Oak: A Three-Stranded Yarn, vol. 1.",
+  "authors": "Russell, William Clark, 1844-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62341.rdf",
+  "rights_sha256": "6e30360d9af81196f98b2bb24067d0c9635b51c9120366871ac474460bf984ca",
+  "url": "https://www.gutenberg.org/cache/epub/62341/pg62341.txt",
+  "sha256": "344702b8e6cfeb03b3490351eb9219873425b4d53e742c47ae38d15c2059f783",
+  "words": 38275,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

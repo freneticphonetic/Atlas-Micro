@@ -1,0 +1,15 @@
+{
+  "id": "39193",
+  "title": "It May Be True, Vol. 3 (of 3)",
+  "authors": "Wood, Henry, Mrs., 1814-1887",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39193.rdf",
+  "rights_sha256": "3f8e46a3b8a1eeb3b9bf00c20fc54c20c7cf717862c2dc6a1ada9da2eba92757",
+  "url": "https://www.gutenberg.org/cache/epub/39193/pg39193.txt",
+  "sha256": "b929500bb37059bd6a53615231bc4c259450f797807358695ae9152a386ac716",
+  "words": 55656,
+  "dialogue_pairs": 106,
+  "split": "train"
+}

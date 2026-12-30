@@ -1,0 +1,15 @@
+{
+  "id": "65427",
+  "title": "Jean Craig Grows Up",
+  "authors": "Lyttleton, Kay",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65427.rdf",
+  "rights_sha256": "9ee5fd74a56c6211fae02ac9404068757db14d2a64e427a925079c0853d2db33",
+  "url": "https://www.gutenberg.org/cache/epub/65427/pg65427.txt",
+  "sha256": "02d9912fdc0164add40d38d192557cd7fca26e0e69f52d09fe49831901eac15f",
+  "words": 39121,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

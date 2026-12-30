@@ -1,0 +1,15 @@
+{
+  "id": "64755",
+  "title": "Citadel of the Green Death",
+  "authors": "McDowell, Robert Emmett, 1914-1975; McWilliams, Al, 1916-1993 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64755.rdf",
+  "rights_sha256": "ba2cb2b4f1966c8ef5dd79a7815d3e8f704a0123cdf8379c1679c58959f31822",
+  "url": "https://www.gutenberg.org/cache/epub/64755/pg64755.txt",
+  "sha256": "557c58f7e1bb796471deabf21062a07a92ee8db71e45330459929a10ccfd08eb",
+  "words": 24293,
+  "dialogue_pairs": 65,
+  "split": "train"
+}

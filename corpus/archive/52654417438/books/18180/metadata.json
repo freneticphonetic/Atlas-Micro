@@ -1,0 +1,15 @@
+{
+  "id": "18180",
+  "title": "Tom Slade on Mystery Trail",
+  "authors": "Fitzhugh, Percy Keese, 1876-1950; Owen, Robert Emmett, 1878-1957 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18180.rdf",
+  "rights_sha256": "fdef5e8d57a1fd9d9bb7448a567564d6a4e954cf601d7bcce4abb44fec7d15a8",
+  "url": "https://www.gutenberg.org/cache/epub/18180/pg18180.txt",
+  "sha256": "02843c7df3c4318926805bcb4402f447f141f6946d4f6f0eb692d7b5047791b6",
+  "words": 33278,
+  "dialogue_pairs": 125,
+  "split": "validation"
+}

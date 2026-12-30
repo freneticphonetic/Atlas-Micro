@@ -1,0 +1,15 @@
+{
+  "id": "2789",
+  "title": "The Motor Girls on a Tour",
+  "authors": "Penrose, Margaret",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2789.rdf",
+  "rights_sha256": "68b69ad934e3b33f0a6457be554ca7ec2560652922759eaeab017e4261279821",
+  "url": "https://www.gutenberg.org/cache/epub/2789/pg2789.txt",
+  "sha256": "35c7d958f855b79690667fb8378397f38a66e7a66dcb863c714c4a476c37b8a0",
+  "words": 45087,
+  "dialogue_pairs": 60,
+  "split": "train"
+}

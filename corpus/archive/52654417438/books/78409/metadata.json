@@ -1,0 +1,15 @@
+{
+  "id": "78409",
+  "title": "The surprise party",
+  "authors": "Gardner, Erle Stanley, 1889-1970",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/78409.rdf",
+  "rights_sha256": "ed6778d1fa4e26abb2f8a02c30a85a975ff33239502c925e582f343b88728a75",
+  "url": "https://www.gutenberg.org/cache/epub/78409/pg78409.txt",
+  "sha256": "82b9e8fbdc875839321b286ae90843d001a424577b553ea564a248431968f526",
+  "words": 3760,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

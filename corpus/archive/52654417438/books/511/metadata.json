@@ -1,0 +1,15 @@
+{
+  "id": "511",
+  "title": "The Purcell Papers \u2014 Volume 3",
+  "authors": "Le Fanu, Joseph Sheridan, 1814-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/511.rdf",
+  "rights_sha256": "bcf70a294e4ed884a4d60a95a1b5b2c16657ed0d0ae5336c9faef2ab6a7cf9de",
+  "url": "https://www.gutenberg.org/cache/epub/511/pg511.txt",
+  "sha256": "477fa7f2a17efa7f4419f20f59006cf472a8cf743e056ffe64f95c884ba4d138",
+  "words": 39311,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

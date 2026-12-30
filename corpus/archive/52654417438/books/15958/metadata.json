@@ -1,0 +1,15 @@
+{
+  "id": "15958",
+  "title": "French and English: A Story of the Struggle in America",
+  "authors": "Everett-Green, Evelyn, 1856-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/15958.rdf",
+  "rights_sha256": "e09abd8d89be500c6d02a06b4ce5ad305f8064c8cff4bb94a7ffbc8e799b144c",
+  "url": "https://www.gutenberg.org/cache/epub/15958/pg15958.txt",
+  "sha256": "1f50f3e9f5bd1e2375eb7c05923e9e6172a3c63bb31ccf298fbdf09bc429b213",
+  "words": 129813,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

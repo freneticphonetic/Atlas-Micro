@@ -1,0 +1,11 @@
+{"prompt": "I've got a job,", "response": "A job?", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "Father!", "response": "O Ethan!", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "This is Dr. Jason Wilkins?", "response": "Yes.", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes.", "response": "Sorry, Doctor, but I've got to arrest you and take you to Washington--", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "Surgeon Jason Wilkins,", "response": "Here!", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "You are Jason Wilkins?", "response": "Yes, Mr. President,", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes, Mr. President,", "response": "Where are you from?", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "Where are you from?", "response": "High Hill, Ohio.", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "High Hill, Ohio.", "response": "Have you any relatives?", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "Have you any relatives?", "response": "Only my mother is living.", "book": "18951", "split": "train", "quality": "heuristic"}
+{"prompt": "Only my mother is living.", "response": "Yes, only a mother! Well, young man, how is your mother?", "book": "18951", "split": "train", "quality": "heuristic"}

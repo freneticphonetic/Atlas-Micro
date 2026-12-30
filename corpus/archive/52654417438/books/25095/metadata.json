@@ -1,0 +1,15 @@
+{
+  "id": "25095",
+  "title": "Joe Strong, the Boy Fish; or, Marvelous Doings in a Big Tank",
+  "authors": "Barnum, Vance",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25095.rdf",
+  "rights_sha256": "b8fc2f0fedbfa7d3a755ba4d54c660007e63ea7aa8ebc90b783746583e04ab60",
+  "url": "https://www.gutenberg.org/cache/epub/25095/pg25095.txt",
+  "sha256": "2a6a7a8603879486a955a5824d6c02dc1b389617b81194b62226ac2e745c8d77",
+  "words": 47896,
+  "dialogue_pairs": 78,
+  "split": "train"
+}

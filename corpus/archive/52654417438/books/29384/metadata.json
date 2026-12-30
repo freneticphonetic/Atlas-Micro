@@ -1,0 +1,15 @@
+{
+  "id": "29384",
+  "title": "Disowned",
+  "authors": "Endersby, Victor A., 1891-1988",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29384.rdf",
+  "rights_sha256": "163f1f4bd2dd4052dff8be5ec7bb38d33948bf81ec1ce021dbb69b5e81dac1af",
+  "url": "https://www.gutenberg.org/cache/epub/29384/pg29384.txt",
+  "sha256": "d03c4cda1c2fa41c6d5ab644492165ed6540a521d1a25e03fa1d293fa446702f",
+  "words": 7546,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

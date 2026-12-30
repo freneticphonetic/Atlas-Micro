@@ -1,0 +1,15 @@
+{
+  "id": "57249",
+  "title": "My Queen: A Weekly Journal for Young Women. Issue 1. September 29, 1900.\nFrom Farm to Fortune; or Only a Farmer's Daughter",
+  "authors": "Sheldon, Lurana, 1862-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57249.rdf",
+  "rights_sha256": "c3b953715fbe28c32ae423b5c8723c82a9469ffa3403893c31140ef7fb8a3a44",
+  "url": "https://www.gutenberg.org/cache/epub/57249/pg57249.txt",
+  "sha256": "83782f931ac57ae931e256d25ce80f5e028d72e3f1dc169ce63bc569a402fb31",
+  "words": 24545,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

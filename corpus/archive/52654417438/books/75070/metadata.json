@@ -1,0 +1,15 @@
+{
+  "id": "75070",
+  "title": "Larry Dexter and the bank mystery",
+  "authors": "Sperry, Raymond, 1873-1962",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75070.rdf",
+  "rights_sha256": "f9b9a3d986da51bcfa88251cda344f4eab11f0ea806fe88fa14dbf2056090217",
+  "url": "https://www.gutenberg.org/cache/epub/75070/pg75070.txt",
+  "sha256": "cedbaddce37d952b3f5740f5a1870465a03549d2e2557e6e418f747f80d99129",
+  "words": 46026,
+  "dialogue_pairs": 58,
+  "split": "train"
+}

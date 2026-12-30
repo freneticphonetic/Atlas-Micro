@@ -1,0 +1,15 @@
+{
+  "id": "35728",
+  "title": "Motor Boat Boys on the St. Lawrence\r\nOr, Solving the Mystery of the Thousand Islands",
+  "authors": "Arundel, Louis",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35728.rdf",
+  "rights_sha256": "4d7db09acec7c91326543f766a4d62765c0bc69719757af99ca6950ad47a2902",
+  "url": "https://www.gutenberg.org/cache/epub/35728/pg35728.txt",
+  "sha256": "e9e84dc5823ccf4d72515332679046d72d55970a166a7e015b2f7c9220d272ed",
+  "words": 46401,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

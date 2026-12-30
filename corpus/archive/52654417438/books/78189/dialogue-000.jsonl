@@ -1,0 +1,79 @@
+{"prompt": "No Mater. Not M! N blank blank blank blank W: a Siamese functionary.", "response": "N blank blank blank blank W: a Chinese functionary.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "N blank blank blank blank W: a Chinese functionary.", "response": "SIAMESE.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "SIAMESE.", "response": "Eh?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Eh?", "response": "SIAMESE! SIAM!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Granny, this is Mr. Wetherell.", "response": "Mr. What-did-you-say? You must excuse me, I\u2019m a little deaf!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You are not from our parish?", "response": "Dinnington!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you say Bonsall Head?", "response": "Yes!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Did you say you were going in a car?", "response": "Yes! In Mr. Wetherell\u2019s.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes! In Mr. Wetherell\u2019s.", "response": "I hope he\u2019s a good driver. It\u2019s a very dangerous road.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I hope he\u2019s a good driver. It\u2019s a very dangerous road.", "response": "He\u2019s a _very_ good driver.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "He\u2019s a _very_ good driver.", "response": "Not a very good driver?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Not a very good driver?", "response": "Yes! He _is_ a very good driver.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, we shan\u2019t go that way,", "response": "Which way?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You have never mentioned Mr. Wetherell to me, have you, Lucille?", "response": "I don\u2019t remember,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I don\u2019t remember,", "response": "You can\u2019t have done. The name is strange to me.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "But you thanked her then,", "response": "I should like to send her a note.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I should like to send her a note.", "response": "We can post it,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Shall we stay a moment?", "response": "Oh yes!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh yes! let\u2019s!", "response": "Oh yes!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh yes!", "response": "I say! What about the time?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "All of you? ladies and gentlemen, all?", "response": "I don\u2019t want mine told! You go ahead!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I don\u2019t want mine told! You go ahead!", "response": "Neither do I,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "With my husband, or without?", "response": "With him----.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You are afraid of something?", "response": "No, it\u2019s not that----", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes!", "response": "Oh, I say!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, I say!", "response": "I don\u2019t think you\u2019d _better_!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I--I thought it didn\u2019t matter,", "response": "And what have you done with the money?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Which mirror are you moving about?", "response": "One of our own that came from the vicarage,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "One of our own that came from the vicarage,", "response": "Don\u2019t break it in _this_ house, wherever it came from,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Of course I meant no offence,", "response": "Didn\u2019t you?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "A man with a cart,", "response": "A gipsy,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, I don\u2019t know,", "response": "You come Fridays, when I\u2019m there,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I certainly will,", "response": "Well, tonight, Mater!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Really!", "response": "Didn\u2019t you feel a bit the same?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Didn\u2019t you feel a bit the same?", "response": "Really!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Really!", "response": "You felt a bit the same, didn\u2019t you?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You felt a bit the same, didn\u2019t you?", "response": "What? About what?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "What? About what?", "response": "About me, as I feel about you.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Have I?", "response": "You know what about,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You know what about,", "response": "Make up my mind about what?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh I don\u2019t mind,", "response": "I do,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You get cold, riding a bicycle?", "response": "My hands!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "My hands!", "response": "You didn\u2019t wear gloves?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You didn\u2019t wear gloves?", "response": "I did, but they weren\u2019t much good.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I did, but they weren\u2019t much good.", "response": "Cold comes through,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Cold comes through,", "response": "Yes!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You eat something along of us?", "response": "Oh, I brought my lunch,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You want to come up and wash your hands?", "response": "No, I think not,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "How many children have you?", "response": "Say five,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Mind if we make a blaze?", "response": "Eh?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Eh?", "response": "Mind if we make a blaze with a few cones!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Mind if we make a blaze with a few cones!", "response": "You go ahead!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Quite handsome!", "response": "You are cycling?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You were in the war, in Major Eastwood\u2019s regiment?", "response": "Yes, lady!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Goodbye!", "response": "We don\u2019t mind a bit of snow,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "We don\u2019t mind a bit of snow,", "response": "Don\u2019t you?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Don\u2019t you?", "response": "No!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "How do you know?", "response": "Well, I don\u2019t really,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I think life\u2019s _awfully_ difficult,", "response": "Life is!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "But you don\u2019t know what love is?", "response": "No!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "But how? How? Has he ever _said_ anything to you?", "response": "No! No!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "No! No!", "response": "Then how? What has he done?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Then how? What has he done?", "response": "Oh, just looked at me!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, just looked at me!", "response": "How?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Life\u2019s awful!", "response": "They dug me out by accident,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "They dug me out by accident,", "response": "Oh!----", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "And how often have you seen them since?", "response": "Oh, I\u2019ve just been over twice.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, I\u2019ve just been over twice.", "response": "Over where?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Over where?", "response": "To their cottage in Scoresby.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I like that,", "response": "What you like,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I\u2019d rather you said,", "response": "You give me what you like,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "You give me what you like,", "response": "No!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "No!", "response": "All right,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "And what does it mean?", "response": "I asked her,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I asked her,", "response": "Tell me again what it was,", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "When?", "response": "Perhaps next week.", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Perhaps next week.", "response": "Where to?", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "I shan\u2019t be long. Don\u2019t forget Granny is alone!", "response": "All right!", "book": "78189", "split": "train", "quality": "heuristic"}
+{"prompt": "Is Granny drowned?", "response": "I\u2019m afraid she is, poor lady!", "book": "78189", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "68599",
+  "title": "The unseen blushers",
+  "authors": "Bester, Alfred, 1913-1987; Morey, Leo, 1889-1965 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68599.rdf",
+  "rights_sha256": "0da07f73f248669764e76ee0400cedb94e208f37afbc16cdc358aace37b4f8c7",
+  "url": "https://www.gutenberg.org/cache/epub/68599/pg68599.txt",
+  "sha256": "d4b256a03d7f99fbd794ab2460ce2e09c8b660de2ee1a3b4eac022af55673633",
+  "words": 3212,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

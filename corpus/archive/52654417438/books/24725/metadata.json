@@ -1,0 +1,15 @@
+{
+  "id": "24725",
+  "title": "Stories from English History",
+  "authors": "Skae, Hilda T.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24725.rdf",
+  "rights_sha256": "ef3a4543552be60aeaf73cf75f54a8aedc434dc90ac15de46b62a6e4c7f82308",
+  "url": "https://www.gutenberg.org/cache/epub/24725/pg24725.txt",
+  "sha256": "5e9f41a295198b3ce59ab395050dd01702fd2100c2df3bb8f1ec42f988aa27d7",
+  "words": 21077,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

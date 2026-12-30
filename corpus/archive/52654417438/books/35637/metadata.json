@@ -1,0 +1,15 @@
+{
+  "id": "35637",
+  "title": "The Secret Glory",
+  "authors": "Machen, Arthur, 1863-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35637.rdf",
+  "rights_sha256": "e42bee09a71296e1feb62dac2440458ee8057cae0105097b3b1681500b3cbcf1",
+  "url": "https://www.gutenberg.org/cache/epub/35637/pg35637.txt",
+  "sha256": "a45b4e30a171d26d8aaefbd8f8e383ea1292e4c612524a82d6764b3c2b468a2a",
+  "words": 65433,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

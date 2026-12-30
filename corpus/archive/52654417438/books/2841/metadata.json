@@ -1,0 +1,15 @@
+{
+  "id": "2841",
+  "title": "The Ivory Child",
+  "authors": "Haggard, H. Rider (Henry Rider), 1856-1925",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2841.rdf",
+  "rights_sha256": "664ca2914c12bb16d9e50e316405a09a8e75d6b0be0519b8b34ac728a40d2c63",
+  "url": "https://www.gutenberg.org/cache/epub/2841/pg2841.txt",
+  "sha256": "64c3880d42fb8903d9ab67b21f577cd4956bef5b185586d56c88476baefc714a",
+  "words": 112145,
+  "dialogue_pairs": 28,
+  "split": "train"
+}

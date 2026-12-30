@@ -1,0 +1,15 @@
+{
+  "id": "53009",
+  "title": "Patience Sparhawk and Her Times: A Novel",
+  "authors": "Atherton, Gertrude Franklin Horn, 1857-1948",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53009.rdf",
+  "rights_sha256": "231c9f6b008dbaa49307981d8b87fe9972c4e0e0793bfa0a0cdaaa1455a5720c",
+  "url": "https://www.gutenberg.org/cache/epub/53009/pg53009.txt",
+  "sha256": "77cd00fca866c6dc45f32d3fdc07521da31f1fe3ccef3b626a852359be186e47",
+  "words": 131463,
+  "dialogue_pairs": 163,
+  "split": "train"
+}

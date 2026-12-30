@@ -1,0 +1,15 @@
+{
+  "id": "37172",
+  "title": "In a Glass Darkly, v. 1/3",
+  "authors": "Le Fanu, Joseph Sheridan, 1814-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37172.rdf",
+  "rights_sha256": "c01d8f0f379f3738d82f8342845744720e5a6a30d277950964adeec48f1e233d",
+  "url": "https://www.gutenberg.org/cache/epub/37172/pg37172.txt",
+  "sha256": "b0dc7409f7ef582c70b02e18e23263fc1aa9c033dd95327a25ebde6a1e91e817",
+  "words": 40015,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

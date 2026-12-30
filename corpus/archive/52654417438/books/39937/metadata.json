@@ -1,0 +1,15 @@
+{
+  "id": "39937",
+  "title": "The Long Dim Trail",
+  "authors": "Hooker, Forrestine C. (Forrestine Cooper), 1867-1932",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39937.rdf",
+  "rights_sha256": "1893375b29afd444a3febf4a76668d84a2c9dc5c86a40face1177127b9f7ae59",
+  "url": "https://www.gutenberg.org/cache/epub/39937/pg39937.txt",
+  "sha256": "05156ceb239d59f6766e9a1f9e22a9386e8202e5c0df70f27b22a42d845fed8e",
+  "words": 108543,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

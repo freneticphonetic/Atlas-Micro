@@ -1,0 +1,15 @@
+{
+  "id": "76750",
+  "title": "The two countesses",
+  "authors": "Ebner-Eschenbach, Marie von, 1830-1916; Waugh, Ellen [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76750.rdf",
+  "rights_sha256": "d159973ac5f0d4bf564e115b71aa07d34ed715a2ca4fe0e982473a1ab8ca8dd9",
+  "url": "https://www.gutenberg.org/cache/epub/76750/pg76750.txt",
+  "sha256": "03b44f708033d3c22961bcf301f61b6a448a0d5a3dc8f3bbe571bf78881e008b",
+  "words": 23646,
+  "dialogue_pairs": 72,
+  "split": "train"
+}

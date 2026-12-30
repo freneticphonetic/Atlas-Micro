@@ -1,0 +1,15 @@
+{
+  "id": "17530",
+  "title": "Maida's Little Shop",
+  "authors": "Gillmore, Inez Haynes, 1873-1970",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17530.rdf",
+  "rights_sha256": "2da810202b9b4842ff2d9855616917f44789cda7d5cfab807e2e880d3bdd5dca",
+  "url": "https://www.gutenberg.org/cache/epub/17530/pg17530.txt",
+  "sha256": "dbfac158dd6dc55fd58b106a35708e35b25c2e3aae5a3d8b46a57719f2a70ba7",
+  "words": 52624,
+  "dialogue_pairs": 88,
+  "split": "validation"
+}

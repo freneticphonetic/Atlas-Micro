@@ -1,0 +1,15 @@
+{
+  "id": "72297",
+  "title": "Cobra",
+  "authors": "Brown, Martin, 1884-1936; Holman, Russell",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72297.rdf",
+  "rights_sha256": "9ece41c5b1ca9f11b29b6525f99cb43aaea1a8c84a05c0cc46deebd3589b6a0d",
+  "url": "https://www.gutenberg.org/cache/epub/72297/pg72297.txt",
+  "sha256": "3a4537b17b971be902ce836825b42d19e7e09ee08f9872b3cfa4547496f2e212",
+  "words": 64108,
+  "dialogue_pairs": 9,
+  "split": "validation"
+}

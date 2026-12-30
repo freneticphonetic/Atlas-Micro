@@ -1,0 +1,15 @@
+{
+  "id": "21782",
+  "title": "The Yillian Way",
+  "authors": "Laumer, Keith, 1925-1993",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21782.rdf",
+  "rights_sha256": "4ca1c6c3207f3edc74eeb6b6a8da7b85cecf2535f06ddab32a4bc54f8c5cb0ff",
+  "url": "https://www.gutenberg.org/cache/epub/21782/pg21782.txt",
+  "sha256": "d8a541f2ef05501d83c7933398e26784d701ca32a162b80c9e2d38df3d8b596c",
+  "words": 5124,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

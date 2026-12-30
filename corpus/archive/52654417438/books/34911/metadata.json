@@ -1,0 +1,15 @@
+{
+  "id": "34911",
+  "title": "The yellow rose",
+  "authors": "J\u00f3kai, M\u00f3r, 1825-1904; Danford, Beatrice [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34911.rdf",
+  "rights_sha256": "a4ebc8235efe750c84c3384cd620d8dc1a55cac7a04de198cb354ed6c37e88a1",
+  "url": "https://www.gutenberg.org/cache/epub/34911/pg34911.txt",
+  "sha256": "c0b24c66d8fdaf495a6985bd4ae2adfe9c269973b1a3327fc107b773fefe05ed",
+  "words": 30933,
+  "dialogue_pairs": 92,
+  "split": "train"
+}

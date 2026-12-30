@@ -1,0 +1,15 @@
+{
+  "id": "60037",
+  "title": "Clipped Wings",
+  "authors": "Hughes, Rupert, 1872-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60037.rdf",
+  "rights_sha256": "cf0d59181a50f852654a6e8155b41a9e7f1cf15b0b4da34723364c9563a318ab",
+  "url": "https://www.gutenberg.org/cache/epub/60037/pg60037.txt",
+  "sha256": "f44aebc31154fd014afbd1391b0eddc96fd0ce4e9e497b3a0d2e9f877358c794",
+  "words": 118733,
+  "dialogue_pairs": 229,
+  "split": "train"
+}

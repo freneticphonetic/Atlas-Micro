@@ -1,0 +1,15 @@
+{
+  "id": "24131",
+  "title": "Xingu",
+  "authors": "Wharton, Edith, 1862-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24131.rdf",
+  "rights_sha256": "23d7f4e830d65e27246c0a30b27b29abeba7390188960609cdff200442d54a8e",
+  "url": "https://www.gutenberg.org/cache/epub/24131/pg24131.txt",
+  "sha256": "99ee1c6c6d8c804ec86586ad3dbfcdce70378aaa9f1d6ea01cf38b5c3cdbc1a0",
+  "words": 8651,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

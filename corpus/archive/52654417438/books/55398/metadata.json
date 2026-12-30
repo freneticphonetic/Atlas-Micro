@@ -1,0 +1,15 @@
+{
+  "id": "55398",
+  "title": "Phyllis",
+  "authors": "Duchess, 1855?-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55398.rdf",
+  "rights_sha256": "0574720f8bea1c5ee7d16a4ccf3d6a12b0e1143aee26828e5aebf4b8eabc68a4",
+  "url": "https://www.gutenberg.org/cache/epub/55398/pg55398.txt",
+  "sha256": "9fcfc6bb11dd376aa1e5616743e79527684710bfe8008606abf963954f1c3048",
+  "words": 127392,
+  "dialogue_pairs": 90,
+  "split": "train"
+}

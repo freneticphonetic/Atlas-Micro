@@ -1,0 +1,15 @@
+{
+  "id": "23999",
+  "title": "A Day at the County Fair",
+  "authors": "Burnett, Alice Hale",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23999.rdf",
+  "rights_sha256": "8e2adf19d3303f3adf8807169526f761386bbfd7619173784ce91eb572c04003",
+  "url": "https://www.gutenberg.org/cache/epub/23999/pg23999.txt",
+  "sha256": "7fa773e997ed60fd48cebe09e983d1c7df4ff903e5d269272512f0c4a4b9c6bb",
+  "words": 6821,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

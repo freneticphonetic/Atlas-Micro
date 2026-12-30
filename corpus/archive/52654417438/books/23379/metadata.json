@@ -1,0 +1,15 @@
+{
+  "id": "23379",
+  "title": "Old Mr. Wiley",
+  "authors": "La Spina, Greye, 1880-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23379.rdf",
+  "rights_sha256": "14202800717ff2b7d9c718ac15b08d7125dd74eb2582382583c1ab82bdd6969e",
+  "url": "https://www.gutenberg.org/cache/epub/23379/pg23379.txt",
+  "sha256": "b328711ea2ce1756030be3bff5e9aaa26ea9045259087b47f1a2ed370e7a1d66",
+  "words": 6527,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

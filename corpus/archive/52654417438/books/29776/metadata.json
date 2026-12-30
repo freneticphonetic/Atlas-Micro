@@ -1,0 +1,15 @@
+{
+  "id": "29776",
+  "title": "Pretty Madcap Dorothy; Or, How She Won a Lover",
+  "authors": "Libbey, Laura Jean, 1862-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29776.rdf",
+  "rights_sha256": "fdd4f231d2866ba5d589fece0215893c256e384149e176925242833f1767a791",
+  "url": "https://www.gutenberg.org/cache/epub/29776/pg29776.txt",
+  "sha256": "e81bbbc1f36cfb8a0f4f1a81dc0993f84c9d4889dd6391369024ac46a1ec9656",
+  "words": 66362,
+  "dialogue_pairs": 33,
+  "split": "train"
+}

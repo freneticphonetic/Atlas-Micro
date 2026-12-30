@@ -1,0 +1,15 @@
+{
+  "id": "41652",
+  "title": "The Wages of Virtue",
+  "authors": "Wren, Percival Christopher, 1885-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41652.rdf",
+  "rights_sha256": "8890a6066aee8609908a5830580e4a21514f1d32291ef38efdf4b44a4b8ee040",
+  "url": "https://www.gutenberg.org/cache/epub/41652/pg41652.txt",
+  "sha256": "bc7d0d4dea909d39319123b5b0099d5d929b1f35ed42ec7b50e217a35eb1c2b9",
+  "words": 87915,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

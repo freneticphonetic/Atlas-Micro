@@ -1,0 +1,15 @@
+{
+  "id": "10880",
+  "title": "Teddy's Button",
+  "authors": "Le Feuvre, Amy, 1861-1929",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10880.rdf",
+  "rights_sha256": "415ff0df52f494967ccceab7f1fc62c5e3a24242dd316bb49142af9bb3008195",
+  "url": "https://www.gutenberg.org/cache/epub/10880/pg10880.txt",
+  "sha256": "9c382c4c59fe21ce73102330217eb7786194666ac3b863f9f88f1dda9b70005a",
+  "words": 27010,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "35991",
+  "title": "Domesday Book",
+  "authors": "Masters, Edgar Lee, 1868-1950",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35991.rdf",
+  "rights_sha256": "decb778844ddc816c22696ff59292bc7974b7b850d00bc43301aeed8d8e6e414",
+  "url": "https://www.gutenberg.org/cache/epub/35991/pg35991.txt",
+  "sha256": "1957ee3aa44038310d6b47f96bbe4078698ee549654e3ef402bfb55e1d08e46a",
+  "words": 86109,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

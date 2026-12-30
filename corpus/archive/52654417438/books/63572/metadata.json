@@ -1,0 +1,15 @@
+{
+  "id": "63572",
+  "title": "The Gold Thread; and, Wee Davie: Two Stories for the Young",
+  "authors": "Macleod, Norman, 1812-1872",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63572.rdf",
+  "rights_sha256": "57c22188d3b6dec3e986ae5daf41259be89b98ffa5350488da4f3c6ff28b27af",
+  "url": "https://www.gutenberg.org/cache/epub/63572/pg63572.txt",
+  "sha256": "9650fbd12ff49a4e75ee803bbdb942d566ba7644aca30e557ca617dfb3ca646f",
+  "words": 24334,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

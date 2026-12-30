@@ -1,0 +1,15 @@
+{
+  "id": "13071",
+  "title": "Helena",
+  "authors": "Ward, Humphry, Mrs., 1851-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/13071.rdf",
+  "rights_sha256": "3360edc437372c4e9fbe613c7fad04e1626e8239bee99bed8ee85aaa859e1286",
+  "url": "https://www.gutenberg.org/cache/epub/13071/pg13071.txt",
+  "sha256": "b7c69753eddd41cb4882acab4d5b58909d92b0253f260d08e03ef192edb8cd0b",
+  "words": 72974,
+  "dialogue_pairs": 82,
+  "split": "train"
+}

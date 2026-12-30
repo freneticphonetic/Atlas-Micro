@@ -1,0 +1,15 @@
+{
+  "id": "11637",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 20, No. 558, July 21, 1832",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/11637.rdf",
+  "rights_sha256": "f801f03528d07fb96d84e676508cdf82d67a7279091423920ffbf9428de0c5ab",
+  "url": "https://www.gutenberg.org/cache/epub/11637/pg11637.txt",
+  "sha256": "1f4e0c370a5bb459ae3a2fa30be10fa246c952f9121342a6de1f5198930f19be",
+  "words": 13616,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

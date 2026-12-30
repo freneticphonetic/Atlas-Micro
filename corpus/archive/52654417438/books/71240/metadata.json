@@ -1,0 +1,15 @@
+{
+  "id": "71240",
+  "title": "Poppy Ott's pedigreed pickles",
+  "authors": "Edwards, Leo, 1884-1944; Salg, Bert, 1881-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71240.rdf",
+  "rights_sha256": "4d4d4fac0c55d78b2dd8c3de1ec6acd2d7eb6faaf282f3275155798aabd68618",
+  "url": "https://www.gutenberg.org/cache/epub/71240/pg71240.txt",
+  "sha256": "81beda5b77a1c18896b64c63a3a4f63c05a4431c3c0e9c6d6a8d7ae327785e1b",
+  "words": 52873,
+  "dialogue_pairs": 204,
+  "split": "train"
+}

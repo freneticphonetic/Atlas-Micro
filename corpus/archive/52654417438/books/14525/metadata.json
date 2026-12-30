@@ -1,0 +1,15 @@
+{
+  "id": "14525",
+  "title": "Prefaces to Fiction",
+  "authors": "Boyce, Benjamin, 1903-1997 [Author of introduction, etc.]; Argens, Jean-Baptiste de Boyer, marquis d', 1704-1771 [Contributor]; Derrick, Samuel, 1724-1769 [Contributor]; Manley, Mrs. (Mary de la Rivi\u00e8re), 1663-1724 [Contributor]; Scud\u00e9ry, M. de (Georges), 1601-1667 [Contributor]; Warburton, William, 1698-1779 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14525.rdf",
+  "rights_sha256": "b77d3027a27a70575572ca54d284b881285a03a951e58bded44a06cb66fe916a",
+  "url": "https://www.gutenberg.org/cache/epub/14525/pg14525.txt",
+  "sha256": "2d69b3a188c5ead34cf5c4498d55171fc0a3fd86ae9598ce20cc8b83db454ca4",
+  "words": 14014,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

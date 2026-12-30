@@ -1,0 +1,15 @@
+{
+  "id": "67004",
+  "title": "The Young Continentals at Lexington",
+  "authors": "McIntyre, John T. (John Thomas), 1871-1951; Boyer, Ralph L. (Ralph Ludwig), 1879-1952 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67004.rdf",
+  "rights_sha256": "d7727cd55e4e5c25b998b2b3d561eda6ae220aecb53181e6b1cd792e8a7c4e8d",
+  "url": "https://www.gutenberg.org/cache/epub/67004/pg67004.txt",
+  "sha256": "8b685af89ccc199e5d9958b08941a631b1a520a3bfd287936163eaa1aafa5cc5",
+  "words": 57219,
+  "dialogue_pairs": 53,
+  "split": "train"
+}

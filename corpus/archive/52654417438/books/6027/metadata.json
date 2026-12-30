@@ -1,0 +1,15 @@
+{
+  "id": "6027",
+  "title": "In the Closed Room",
+  "authors": "Burnett, Frances Hodgson, 1849-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6027.rdf",
+  "rights_sha256": "c1c846a703d0a2a765eefc30fe160641a0f840a45864b2c01b35c4745bd7da83",
+  "url": "https://www.gutenberg.org/cache/epub/6027/pg6027.txt",
+  "sha256": "6b38d8876fb50a3eb1f750f6c2f8214f67edd1146189fcc1f9ab4755a85ae057",
+  "words": 11291,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

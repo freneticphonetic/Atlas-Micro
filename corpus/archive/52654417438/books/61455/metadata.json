@@ -1,0 +1,15 @@
+{
+  "id": "61455",
+  "title": "Alone in London",
+  "authors": "Stretton, Hesba, 1832-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61455.rdf",
+  "rights_sha256": "67216989b1a525943ed33df2373ac7c1b63387e0b9db82b14ce29d994e35f5aa",
+  "url": "https://www.gutenberg.org/cache/epub/61455/pg61455.txt",
+  "sha256": "7f1a7aedb2090ffaae1d2abcce17564babd6014e2342438223dc340a2730ba00",
+  "words": 27255,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "66134",
+  "title": "Jabberwock, Beware!",
+  "authors": "Sternbach, Richard A.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66134.rdf",
+  "rights_sha256": "df24574c1e89f96f19a3a0c2d1dd77f364e59667eac5cbd1c88e4277f2368f34",
+  "url": "https://www.gutenberg.org/cache/epub/66134/pg66134.txt",
+  "sha256": "71a32f6fc0821dc7b478994e8bb3c7008f6a3661993c9d598eeae6af59ae699c",
+  "words": 2181,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

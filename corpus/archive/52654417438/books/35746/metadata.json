@@ -1,0 +1,15 @@
+{
+  "id": "35746",
+  "title": "The Pearl of Peace; or, The Little Peacemaker",
+  "authors": "Leslie, Madeline, 1815-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35746.rdf",
+  "rights_sha256": "ec6cdf61e2fc6d8f8c5189d7a3d8495e866f59ce9aefaf25763bd535e81b4a92",
+  "url": "https://www.gutenberg.org/cache/epub/35746/pg35746.txt",
+  "sha256": "a0f7f7260e7e751ed6344ca96a30b1ffdd07c66d2f59296ac689b5cf2df427a6",
+  "words": 8124,
+  "dialogue_pairs": 14,
+  "split": "validation"
+}

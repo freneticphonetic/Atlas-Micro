@@ -1,0 +1,15 @@
+{
+  "id": "50292",
+  "title": "The Laughter of Peterkin: A retelling of old tales of the Celtic Wonderworld",
+  "authors": "Sharp, William, 1855-1905; Rollinson, Sunderland, 1872-1950 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50292.rdf",
+  "rights_sha256": "aae9576b33a6a3e3cc10e83e90465091c7f5240d55abe9b134ace28ecd55cf6b",
+  "url": "https://www.gutenberg.org/cache/epub/50292/pg50292.txt",
+  "sha256": "47dcc4bf41b683b13460f480d01377717b5c734d8cd2137cf81639966cd5eca3",
+  "words": 57201,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

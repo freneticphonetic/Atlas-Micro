@@ -1,0 +1,15 @@
+{
+  "id": "10388",
+  "title": "A Collection of Old English Plays, Volume 1",
+  "authors": "Bullen, A. H. (Arthur Henry), 1857-1920 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10388.rdf",
+  "rights_sha256": "e946150185e0eee7632d99978e9f07a9ac10fcd1510ac7d304c57375906286ff",
+  "url": "https://www.gutenberg.org/cache/epub/10388/pg10388.txt",
+  "sha256": "dcda1c3bc5ed568e15dac5d7257c11719380731ca6cd14e96c1469ebdee4b9aa",
+  "words": 76979,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

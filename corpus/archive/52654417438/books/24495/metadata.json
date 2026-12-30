@@ -1,0 +1,15 @@
+{
+  "id": "24495",
+  "title": "The Golden Judge",
+  "authors": "Gordon, Nathaniel; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24495.rdf",
+  "rights_sha256": "204fe533f4cb8786646ac5a925d6b36345f7f241c027c666420a03907f7696bd",
+  "url": "https://www.gutenberg.org/cache/epub/24495/pg24495.txt",
+  "sha256": "006b1635efb5d86c339ccec519dd2db15f9294fde03132922efc7d592e330d30",
+  "words": 6115,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

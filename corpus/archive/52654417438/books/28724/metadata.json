@@ -1,0 +1,15 @@
+{
+  "id": "28724",
+  "title": "In the High Valley\nBeing the fifth and last volume of the Katy Did series",
+  "authors": "Coolidge, Susan, 1835-1905",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28724.rdf",
+  "rights_sha256": "6c4107f93afbc672693076dc4d1c3342c919eb607f8d4a16a823f2fedc3e3bc5",
+  "url": "https://www.gutenberg.org/cache/epub/28724/pg28724.txt",
+  "sha256": "3fa9f923bec482487e800a25dc95fb46df0eb7681dc360d48366f06f118a03cd",
+  "words": 51676,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

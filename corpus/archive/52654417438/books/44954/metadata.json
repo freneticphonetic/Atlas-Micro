@@ -1,0 +1,15 @@
+{
+  "id": "44954",
+  "title": "Bessie in the City",
+  "authors": "Mathews, Joanna H. (Joanna Hooe), 1849-1901",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/44954.rdf",
+  "rights_sha256": "f01a58569da01de79e0badc66da8c04f0633fcc2b5f492d7153381d03e499bae",
+  "url": "https://www.gutenberg.org/cache/epub/44954/pg44954.txt",
+  "sha256": "a2b131fdabc04f80fce28caecbcaeaec6b29a98baeb5680dccb7a42149fc2628",
+  "words": 56929,
+  "dialogue_pairs": 70,
+  "split": "train"
+}

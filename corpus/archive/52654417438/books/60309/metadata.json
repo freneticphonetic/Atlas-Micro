@@ -1,0 +1,15 @@
+{
+  "id": "60309",
+  "title": "The Last Victory",
+  "authors": "Godwin, Tom, 1915-1980; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60309.rdf",
+  "rights_sha256": "053da84bd8a390ced46eb801882e200899da91da1baba80dd0e0e183e730716b",
+  "url": "https://www.gutenberg.org/cache/epub/60309/pg60309.txt",
+  "sha256": "0d579c758beafd6e660dcf696310411d0d5d21f956ab699572fb533486089fd9",
+  "words": 6078,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

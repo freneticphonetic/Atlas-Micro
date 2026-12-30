@@ -1,0 +1,15 @@
+{
+  "id": "41774",
+  "title": "Pincher Martin, O.D.: A Story of the Inner Life of the Royal Navy",
+  "authors": "Dorling, H. Taprell (Henry Taprell), 1883-1968; Williams, C. Fleming [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41774.rdf",
+  "rights_sha256": "30de1dd4662dbd87a18b38799437a864ec6400eda3c2a2d0b94671b05e10b689",
+  "url": "https://www.gutenberg.org/cache/epub/41774/pg41774.txt",
+  "sha256": "c54b7ee1cdd224fdecd95ccf4e87bc5bcb29695af72258c0e7faf39ce83f808d",
+  "words": 117005,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

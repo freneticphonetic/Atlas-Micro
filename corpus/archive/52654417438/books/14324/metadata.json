@@ -1,0 +1,15 @@
+{
+  "id": "14324",
+  "title": "Lippincott's Magazine of Popular Literature and Science, Volume 15, No. 88, April, 1875",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14324.rdf",
+  "rights_sha256": "49bde765f0e8f543574278bb811ed2ec826152fc1b88fcda21d70d9565bbca56",
+  "url": "https://www.gutenberg.org/cache/epub/14324/pg14324.txt",
+  "sha256": "8ea48ec3b26b17cd43c59f73a84552ea7348ff72b5fb83f54d0ac73491ebeeaf",
+  "words": 83860,
+  "dialogue_pairs": 18,
+  "split": "train"
+}

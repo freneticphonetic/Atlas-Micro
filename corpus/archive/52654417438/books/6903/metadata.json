@@ -1,0 +1,15 @@
+{
+  "id": "6903",
+  "title": "Miss Ludington's Sister",
+  "authors": "Bellamy, Edward, 1850-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6903.rdf",
+  "rights_sha256": "19bf97010919205f96b594150b2d7446ce88c5977839743682349595d5fcd57f",
+  "url": "https://www.gutenberg.org/cache/epub/6903/pg6903.txt",
+  "sha256": "27d2c8cc94dec4e031cb3f7b3a3e01eba1f3155346d5be4cbc3e37a95a2d554e",
+  "words": 43061,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

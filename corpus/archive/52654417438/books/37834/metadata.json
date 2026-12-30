@@ -1,0 +1,15 @@
+{
+  "id": "37834",
+  "title": "Authors and Writers Associated with Morristown\nWith a Chapter on Historic Morristown",
+  "authors": "Colles, Julia Keese, 1840-1913",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37834.rdf",
+  "rights_sha256": "e75c1165a4dc84c9522bef16a06679bacb62534744a3dd5bbf470fc50c2122a4",
+  "url": "https://www.gutenberg.org/cache/epub/37834/pg37834.txt",
+  "sha256": "728deec98117b13f69f33597a4fa7a21623f665815e07b288b47644ee067fee3",
+  "words": 83846,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

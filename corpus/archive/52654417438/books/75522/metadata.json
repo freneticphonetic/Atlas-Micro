@@ -1,0 +1,15 @@
+{
+  "id": "75522",
+  "title": "The soldier's orphans",
+  "authors": "Stephens, Ann S. (Ann Sophia), 1810-1886",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75522.rdf",
+  "rights_sha256": "4b51b275cc3ce9ce0daea73d1c47176dda6c84c74d5adc9b6187e5ae903300cc",
+  "url": "https://www.gutenberg.org/cache/epub/75522/pg75522.txt",
+  "sha256": "439cbcb52a8fd3a5fd437f16af0a6a9c43b69327f8d5568a3749b035414b871a",
+  "words": 84581,
+  "dialogue_pairs": 342,
+  "split": "train"
+}

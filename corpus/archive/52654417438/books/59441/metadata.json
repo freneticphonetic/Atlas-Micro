@@ -1,0 +1,15 @@
+{
+  "id": "59441",
+  "title": "Nacha Regules",
+  "authors": "G\u00e1lvez, Manuel, 1882-1962; Ongley, Leo [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59441.rdf",
+  "rights_sha256": "0a1e1f1387589ad0acbb00b628dc34954045f38427c38d6715d8c025f416d923",
+  "url": "https://www.gutenberg.org/cache/epub/59441/pg59441.txt",
+  "sha256": "5239b1d60e18aba8c9d3a725dabe6145734b9fe87aa9343abc55168bda091134",
+  "words": 78264,
+  "dialogue_pairs": 40,
+  "split": "train"
+}

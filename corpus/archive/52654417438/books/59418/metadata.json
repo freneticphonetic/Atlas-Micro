@@ -1,0 +1,15 @@
+{
+  "id": "59418",
+  "title": "The Happy Clown",
+  "authors": "Jones, Alice Eleanor, 1916-1981; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59418.rdf",
+  "rights_sha256": "fc7ea866bdb93ddc9a0bc75b3e32a027925950baf98c6043886997764dbd371c",
+  "url": "https://www.gutenberg.org/cache/epub/59418/pg59418.txt",
+  "sha256": "5193706fbfafacb25d3b4191eb2257de0f99f4a60b4ab2138f3427922064e5bc",
+  "words": 5260,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

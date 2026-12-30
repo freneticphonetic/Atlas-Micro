@@ -1,0 +1,16 @@
+{"prompt": "Don't you know him?", "response": "I don't think I have that pleasure,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "I don't think I have that pleasure,", "response": "Gran'pa's eldest boy,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "He's dead!", "response": "He is not,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "He is not,", "response": "Is he much hurt?  Is he dying?", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "O-pen-the-door!", "response": "Not so much noise,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "Stop it!", "response": "I won't,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "He'll have the door down soon,", "response": "Halloa!", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "Very good,", "response": "Me and my wife and Mrs. Simpson,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "I am harking,", "response": "Am I Bill Simpson or am I not?", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "It's not my husband,", "response": "Tell us something about her,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "Do you recognize me?", "response": "I do,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "I do,", "response": "I'd know you anywhere,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "I'd know you anywhere,", "response": "And you?", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "And you?", "response": "You're not my husband,", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "You're not my husband,", "response": "Are you sure?", "book": "12155", "split": "train", "quality": "heuristic"}
+{"prompt": "Are you sure?", "response": "Certain.", "book": "12155", "split": "train", "quality": "heuristic"}

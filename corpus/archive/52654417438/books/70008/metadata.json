@@ -1,0 +1,15 @@
+{
+  "id": "70008",
+  "title": "Unnatural death",
+  "authors": "Sayers, Dorothy L. (Dorothy Leigh), 1893-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70008.rdf",
+  "rights_sha256": "2e2296dca2e244b037a8d419d4b8921b141433720feff90575860e7963016783",
+  "url": "https://www.gutenberg.org/cache/epub/70008/pg70008.txt",
+  "sha256": "6fbfcba88c1c40ef7c1824a30f0c7a19eaa306a65efbe64f6551ac1e1696c5af",
+  "words": 82946,
+  "dialogue_pairs": 112,
+  "split": "train"
+}

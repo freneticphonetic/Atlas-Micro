@@ -1,0 +1,15 @@
+{
+  "id": "68496",
+  "title": "Dwala: A romance",
+  "authors": "Calderon, George, 1868-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68496.rdf",
+  "rights_sha256": "ccf793b5d67cc63fb946bd00bc95490e9d1b215ef60ac2a6ecf9989c31bf95d4",
+  "url": "https://www.gutenberg.org/cache/epub/68496/pg68496.txt",
+  "sha256": "7153c59c0dae1365afe6e44e76774316e41bdd2f1a1de95a77641e78b8ecd187",
+  "words": 43106,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

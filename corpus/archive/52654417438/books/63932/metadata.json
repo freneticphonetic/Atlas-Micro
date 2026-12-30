@@ -1,0 +1,15 @@
+{
+  "id": "63932",
+  "title": "The Lost Tribes of Venus",
+  "authors": "Fennel, Erik; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63932.rdf",
+  "rights_sha256": "0178a1def65391b3a51de07fb58911713190c566ecdaf51c0468b9bbd331171f",
+  "url": "https://www.gutenberg.org/cache/epub/63932/pg63932.txt",
+  "sha256": "8648b4d95eb57b4d9c32f09a305323aa4abd987f850e6b7e948d192fbf4cf4bb",
+  "words": 22067,
+  "dialogue_pairs": 52,
+  "split": "train"
+}

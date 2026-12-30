@@ -1,0 +1,15 @@
+{
+  "id": "36178",
+  "title": "The Little Dog Trusty; The Orange Man; and the Cherry Orchard; Being the Tenth Part of Early Lessons (1801)",
+  "authors": "Edgeworth, Maria, 1768-1849",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36178.rdf",
+  "rights_sha256": "f6fb9648befea51d9f36373cc50877fe0b43a9a6381834331b621419d13a5531",
+  "url": "https://www.gutenberg.org/cache/epub/36178/pg36178.txt",
+  "sha256": "91966ce7e82e3bd8e7f2efba7dbeb2261a3bb8fb0378c9e2cb178c54acb24b3e",
+  "words": 7801,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

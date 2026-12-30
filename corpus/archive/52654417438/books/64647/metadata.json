@@ -1,0 +1,15 @@
+{
+  "id": "64647",
+  "title": "Flight From Time",
+  "authors": "Coppel, Alfred, 1921-2004; Vestal, Herman B., 1916-2007 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64647.rdf",
+  "rights_sha256": "f44849fbb66b74884d58ace9e3dfa2159041080b95032c1c20ac9a65b6e40559",
+  "url": "https://www.gutenberg.org/cache/epub/64647/pg64647.txt",
+  "sha256": "740d8c6c56ec9706007b08985fcf0749e7740c12b76441b6705cacbf54ade0e9",
+  "words": 3792,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

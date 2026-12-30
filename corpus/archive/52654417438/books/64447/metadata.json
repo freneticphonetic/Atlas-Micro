@@ -1,0 +1,15 @@
+{
+  "id": "64447",
+  "title": "Buffalo Bill's pursuit",
+  "authors": "Ingraham, Prentiss, 1843-1904",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/64447.rdf",
+  "rights_sha256": "b062e6d3ed8de2545c008634592bfff29c063111ffbaa07fabfa9a130e512049",
+  "url": "https://www.gutenberg.org/cache/epub/64447/pg64447.txt",
+  "sha256": "91f9c03362d81c7edd2254b376b251e47a914470f877e464edecf0e7f04843a5",
+  "words": 76483,
+  "dialogue_pairs": 121,
+  "split": "train"
+}

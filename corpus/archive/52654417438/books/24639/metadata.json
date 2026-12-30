@@ -1,0 +1,15 @@
+{
+  "id": "24639",
+  "title": "The Colonial Mortuary Bard; \"'Reo,\" The Fisherman; and The Black Bream of Australia\r\n1901",
+  "authors": "Becke, Louis, 1855-1913",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/24639.rdf",
+  "rights_sha256": "059a33e859572472d9490f07c4ad363e623f0c432f62d03c36156bb8b7074b96",
+  "url": "https://www.gutenberg.org/cache/epub/24639/pg24639.txt",
+  "sha256": "ba58fd3f0ba273f847fc1ffcd549687cda4fb380cf8a0a1288ee1bc205bbebb3",
+  "words": 6415,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

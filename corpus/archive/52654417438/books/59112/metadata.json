@@ -1,0 +1,15 @@
+{
+  "id": "59112",
+  "title": "R.U.R. (Rossum's Universal Robots)\nA Fantastic Melodrama in Three Acts and an Epilogue",
+  "authors": "\u010capek, Karel, 1890-1938; Playfair, Nigel, 1874-1934 [Translator]; Selver, Paul, 1888-1970 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59112.rdf",
+  "rights_sha256": "c7ddb960364b67c87a6b8588989846c32c8941f469b0796e91a02e096968ec13",
+  "url": "https://www.gutenberg.org/cache/epub/59112/pg59112.txt",
+  "sha256": "bf7046665182b07ef84cd13fd3d02075b4703ad80a2de3e1c38a67d74cf649f6",
+  "words": 21663,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

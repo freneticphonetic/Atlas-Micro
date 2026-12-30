@@ -1,0 +1,15 @@
+{
+  "id": "53416",
+  "title": "Only a girl's love",
+  "authors": "Garvice, Charles, 1850-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53416.rdf",
+  "rights_sha256": "47d41596f6021893d3b89f88a8343fd04cec855afc9f878642f2b931881af148",
+  "url": "https://www.gutenberg.org/cache/epub/53416/pg53416.txt",
+  "sha256": "729a101471afcc4c0f9bc85500e193c85509309e36b13bc00bd8ab181551c6ff",
+  "words": 148214,
+  "dialogue_pairs": 234,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "79820",
+  "title": "The yellow danger",
+  "authors": "Shiel, M. P. (Matthew Phipps), 1865-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79820.rdf",
+  "rights_sha256": "ed545496020cb72372d6217431389528556cc53a433415266555979fa5340513",
+  "url": "https://www.gutenberg.org/cache/epub/79820/pg79820.txt",
+  "sha256": "7fe8fcadb8a99e3d845a98e5e5fabbb74225103ab1a9101b2d181888d73ea6be",
+  "words": 119863,
+  "dialogue_pairs": 367,
+  "split": "train"
+}

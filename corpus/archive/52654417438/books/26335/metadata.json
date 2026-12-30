@@ -1,0 +1,15 @@
+{
+  "id": "26335",
+  "title": "Brite and Fair",
+  "authors": "Shute, Henry A. (Henry Augustus), 1856-1943; Brehm, Worth, 1883-1928 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26335.rdf",
+  "rights_sha256": "c9280e7d7ba4093fb264cfc6ff93fb178ea8e52ca3083518745c9fb4b6733fac",
+  "url": "https://www.gutenberg.org/cache/epub/26335/pg26335.txt",
+  "sha256": "07595aa877357cd6ac6b744cda8ee89da030c56e28f3e5dfda75553e54fcce8c",
+  "words": 69085,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "33352",
+  "title": "Little Oskaloo; or, The White Whirlwind",
+  "authors": "Harbaugh, T. C. (Thomas Chalmers), 1849-1924; Rexford, Eben E. (Eben Eugene), 1848-1916 [Contributor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33352.rdf",
+  "rights_sha256": "e7296e8626cf8da31e1cd0b3ab14dcba231972da7b34d522267c59cc4bf4cb4e",
+  "url": "https://www.gutenberg.org/cache/epub/33352/pg33352.txt",
+  "sha256": "d2eff14abb3b2653d1b1c818efbdebde3e4dd5e50143469ad7f38e4ef6829e9c",
+  "words": 27486,
+  "dialogue_pairs": 51,
+  "split": "train"
+}

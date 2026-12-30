@@ -1,0 +1,15 @@
+{
+  "id": "4675",
+  "title": "The Sea-Witch; Or, The African Quadroon: A Story of the Slave Coast",
+  "authors": "Ballou, Maturin M. (Maturin Murray), 1820-1895",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4675.rdf",
+  "rights_sha256": "df04f8a81d2d44d420dbb96455007ff07fbe625f431c46e74d5c1b4cd8f3edf9",
+  "url": "https://www.gutenberg.org/cache/epub/4675/pg4675.txt",
+  "sha256": "bf2792105c82b596a6dc4ca2b53b267c715d73d070fa7d8dbcfb82637fca81a8",
+  "words": 58268,
+  "dialogue_pairs": 71,
+  "split": "train"
+}

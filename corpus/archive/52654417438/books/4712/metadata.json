@@ -1,0 +1,15 @@
+{
+  "id": "4712",
+  "title": "The Landloper: The Romance of a Man on Foot",
+  "authors": "Day, Holman, 1865-1935",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4712.rdf",
+  "rights_sha256": "d3c2c7e5db5da6fe2049b611e7314653a9bbdf1b1c8c7bab8acfb08976fb0cba",
+  "url": "https://www.gutenberg.org/cache/epub/4712/pg4712.txt",
+  "sha256": "495254a87baae5a48eb61512d6ec26397d5b34ef7788b9f2f7e806e9c35667ad",
+  "words": 101746,
+  "dialogue_pairs": 181,
+  "split": "train"
+}

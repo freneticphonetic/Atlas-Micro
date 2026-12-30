@@ -1,0 +1,15 @@
+{
+  "id": "3323",
+  "title": "The Ward of King Canute: A Romance of the Danish Conquest",
+  "authors": "Liljencrantz, Ottilie A. (Ottilia Adelina), 1876-1910",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3323.rdf",
+  "rights_sha256": "38684f97b30bc20bd2e11e8ef9f0db04b311595b82aa04b153f0b8dd19cc52ea",
+  "url": "https://www.gutenberg.org/cache/epub/3323/pg3323.txt",
+  "sha256": "2a9300af774bcc06f29909354c4431ad7e42a085acf87f1619463f76a4564f4a",
+  "words": 91687,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

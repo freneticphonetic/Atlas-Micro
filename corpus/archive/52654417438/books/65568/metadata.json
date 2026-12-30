@@ -1,0 +1,15 @@
+{
+  "id": "65568",
+  "title": "The Runaway Bunny",
+  "authors": "Smith, Laura Rountree, 1876-1924; Dulin, Dorothy, 1881-1953 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/65568.rdf",
+  "rights_sha256": "c492bef0438ded46cc48a739b10ce6a65441ff2d5eb87a6bf4d5934bc62c52d7",
+  "url": "https://www.gutenberg.org/cache/epub/65568/pg65568.txt",
+  "sha256": "aded62dfee4f9514849c6984917cde3f25f3203e0af4b9b8272d5fd25f2d10ec",
+  "words": 8668,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

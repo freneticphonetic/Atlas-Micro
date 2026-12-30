@@ -1,0 +1,15 @@
+{
+  "id": "12057",
+  "title": "Yolanda: Maid of Burgundy",
+  "authors": "Major, Charles, 1856-1913; Weber-Ditzler, Charlotte, 1877-1958 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12057.rdf",
+  "rights_sha256": "e548a1fa4587e4bc31d1ab3af4028faeabb42921f10917fe849891f0dae0fd01",
+  "url": "https://www.gutenberg.org/cache/epub/12057/pg12057.txt",
+  "sha256": "053dde2e86ce412d86167ce20916c1348884ebd2c146569497e6d2031f54a149",
+  "words": 92789,
+  "dialogue_pairs": 69,
+  "split": "train"
+}

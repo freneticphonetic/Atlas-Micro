@@ -1,0 +1,15 @@
+{
+  "id": "27737",
+  "title": "Le Petit Chose (Histoire d'un Enfant)",
+  "authors": "Daudet, Alphonse, 1840-1897; Tindall, S. (Samuel) [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27737.rdf",
+  "rights_sha256": "cb924b6add77c0e314935b92a7911ec3eb1fa8b94a566c1b2b700a2f60ec994c",
+  "url": "https://www.gutenberg.org/cache/epub/27737/pg27737.txt",
+  "sha256": "91412ac761cfcf8e8ff859344eb4ee316cd0a5918a4f540ff6971438d9929a60",
+  "words": 51357,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

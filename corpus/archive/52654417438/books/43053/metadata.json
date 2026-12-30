@@ -1,0 +1,15 @@
+{
+  "id": "43053",
+  "title": "Donald Ross of Heimra (Volume 2 of 3)",
+  "authors": "Black, William, 1841-1898",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/43053.rdf",
+  "rights_sha256": "0933636105ef3a529aa3924b44be03ddaa801003e6d3d67bfd3b0b0a79ccb082",
+  "url": "https://www.gutenberg.org/cache/epub/43053/pg43053.txt",
+  "sha256": "2c6c221d7fae8413a7d40b12c020bbc68e09c0c125d3b3cab291c25b6a25ab71",
+  "words": 41315,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

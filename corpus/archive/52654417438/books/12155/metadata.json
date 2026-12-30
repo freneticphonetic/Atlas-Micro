@@ -1,0 +1,15 @@
+{
+  "id": "12155",
+  "title": "Stepping backwards [Night watches, Part 5.]",
+  "authors": "Jacobs, W. W. (William Wymark), 1863-1943; Davis, Stanley [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12155.rdf",
+  "rights_sha256": "d1b73f200a9150f79c5313fac0547e765da98f33a183efd97400dde31aa1b241",
+  "url": "https://www.gutenberg.org/cache/epub/12155/pg12155.txt",
+  "sha256": "bb4af66db3fb6bcf1e4ec45818b3f79cbdcdc2f75f74045ce9bfeb387be6f474",
+  "words": 3399,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

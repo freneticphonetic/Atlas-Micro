@@ -1,0 +1,15 @@
+{
+  "id": "7358",
+  "title": "Brought Home",
+  "authors": "Stretton, Hesba, 1832-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7358.rdf",
+  "rights_sha256": "3fa1ab1015934b35caf47f719dd9c48cc2ade655d3b10706c1f3ed473773d56f",
+  "url": "https://www.gutenberg.org/cache/epub/7358/pg7358.txt",
+  "sha256": "8b5bd98aa0330c3384bf2874ef064651b3a01c7f5bbceaaecf346f6d70c83305",
+  "words": 31521,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

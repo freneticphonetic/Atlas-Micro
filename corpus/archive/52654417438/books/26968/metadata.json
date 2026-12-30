@@ -1,0 +1,15 @@
+{
+  "id": "26968",
+  "title": "Summer Snow Storm",
+  "authors": "Marlowe, Stephen, 1928-2008; Llewellyn, William W. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26968.rdf",
+  "rights_sha256": "3eacf06dc5d15c3667c996787986f069c1cbc89ccb5b71066c781c7e9a4e5d34",
+  "url": "https://www.gutenberg.org/cache/epub/26968/pg26968.txt",
+  "sha256": "06864a5dab27ef4eb7be779bb956db0b551575be0f183fc6a5a9b3e1aa1d0c76",
+  "words": 4554,
+  "dialogue_pairs": 25,
+  "split": "train"
+}

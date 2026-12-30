@@ -1,0 +1,15 @@
+{
+  "id": "59770",
+  "title": "The Plays of Roswitha",
+  "authors": "Hrotsvitha, 935?-975?; Gasquet, Francis Aidan, 1846-1929 [Author of introduction, etc.]; St. John, Christopher (Christopher Marie), -1960 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59770.rdf",
+  "rights_sha256": "1583a824bffd32515c5b611945f2be45bc736f0032a4f466f87247246d256ee7",
+  "url": "https://www.gutenberg.org/cache/epub/59770/pg59770.txt",
+  "sha256": "0e26244849cbcbd75c4f214fefa62cb8e6143cfb9143688d71d0d8c5dd0be911",
+  "words": 35876,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

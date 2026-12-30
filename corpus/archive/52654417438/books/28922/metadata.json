@@ -1,0 +1,15 @@
+{
+  "id": "28922",
+  "title": "Compatible",
+  "authors": "Smith, Richard Rein, 1930-2013",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28922.rdf",
+  "rights_sha256": "4ed3a29a5113b6921ba388db6c21ecd65fae25625458a8281dda273ee93ffb27",
+  "url": "https://www.gutenberg.org/cache/epub/28922/pg28922.txt",
+  "sha256": "40e54dbf736b4e2f68ae10f3b5afa4cb40b5518edaf1e544ab22da667215a4b4",
+  "words": 1258,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

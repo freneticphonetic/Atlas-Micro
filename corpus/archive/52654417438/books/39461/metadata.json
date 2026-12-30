@@ -1,0 +1,15 @@
+{
+  "id": "39461",
+  "title": "I've Been Thinking; or, the Secret of Success",
+  "authors": "Roe, A. S. (Azel Stevens), 1798-1886",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39461.rdf",
+  "rights_sha256": "307372bfb4836a9adc019f44c40ea018331e170c563d353c4ecdce100da3a61b",
+  "url": "https://www.gutenberg.org/cache/epub/39461/pg39461.txt",
+  "sha256": "4fc0f277c59af53a2f329a34f6bd2c07662cd9894433f18c0c8df17eb2cf95a5",
+  "words": 126001,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

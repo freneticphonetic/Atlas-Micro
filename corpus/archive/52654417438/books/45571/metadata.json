@@ -1,0 +1,15 @@
+{
+  "id": "45571",
+  "title": "The convolvulus: a comedy in three acts",
+  "authors": "Norton, Allen",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45571.rdf",
+  "rights_sha256": "a60e5886bb7873f2a25524e34537c90e9d24da190159bb314f165c5a23a9d3d9",
+  "url": "https://www.gutenberg.org/cache/epub/45571/pg45571.txt",
+  "sha256": "6aaf5d351c9825fc208c0edac7c7e207c543105f2abfbe433ba324e36c846664",
+  "words": 15808,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

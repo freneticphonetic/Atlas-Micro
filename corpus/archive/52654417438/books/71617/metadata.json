@@ -1,0 +1,15 @@
+{
+  "id": "71617",
+  "title": "Bonnie May",
+  "authors": "Dodge, Louis, 1870-1952; Birch, Reginald B. (Reginald Bathurst), 1856-1943 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71617.rdf",
+  "rights_sha256": "4d064da58c06cee47d0c0da01b5ae1d17e4e8c92fafd0110b5b8afb123f34e4a",
+  "url": "https://www.gutenberg.org/cache/epub/71617/pg71617.txt",
+  "sha256": "9d43300fdadebcb8dd5d0909aac2b9fa69aafd6e8cfed246b7a91f75320cb912",
+  "words": 77806,
+  "dialogue_pairs": 124,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "50320",
+  "title": "Secret Mission to Alaska\nSandy Steele Adventures #5",
+  "authors": "Leckie, Robert, 1920-2001",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50320.rdf",
+  "rights_sha256": "9f69deccd5159093b72795b3e4dc2a6682c44b89b3f3c0d56081df6e2f0ed57c",
+  "url": "https://www.gutenberg.org/cache/epub/50320/pg50320.txt",
+  "sha256": "8d3801dd02395a5540f7e9ccb93914f77857a638387262b907bd13c970fa9d07",
+  "words": 34769,
+  "dialogue_pairs": 32,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "1772",
+  "title": "The Taming of the Shrew",
+  "authors": "Shakespeare, William, 1564-1616",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1772.rdf",
+  "rights_sha256": "5c934e3681b5ee49098e2b334d56d542bece34f6049980e7292fe74b7b593629",
+  "url": "https://www.gutenberg.org/cache/epub/1772/pg1772.txt",
+  "sha256": "fbe1a738295d30e8fdf7d64fe057ecd6209f0f18fadfa268b74774050050ec2a",
+  "words": 24104,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

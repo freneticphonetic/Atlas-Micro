@@ -1,0 +1,15 @@
+{
+  "id": "74698",
+  "title": "A good old scout",
+  "authors": "Solomons, Theodore, 1870-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74698.rdf",
+  "rights_sha256": "6f38a9a763631ee985ac86c177f5c5b4caa87da178b15ed9ca08e53a777301a2",
+  "url": "https://www.gutenberg.org/cache/epub/74698/pg74698.txt",
+  "sha256": "23aecaf3c07ac5d42ba4afa917c40d0b8805f29da55898076ecfea4f5a35f198",
+  "words": 4316,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

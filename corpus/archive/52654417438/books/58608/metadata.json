@@ -1,0 +1,15 @@
+{
+  "id": "58608",
+  "title": "The Boy Travellers in the Far East, Part Third\r\nAdventures of Two Youths in a Journey to Ceylon and India; With Descriptions of Borneo, the Philippine Islands and Burmah",
+  "authors": "Knox, Thomas Wallace, 1835-1896",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58608.rdf",
+  "rights_sha256": "4e977f489ff4791f031b498897fa6bbd5e79e8b98395ee67ab12c1d19c8cc121",
+  "url": "https://www.gutenberg.org/cache/epub/58608/pg58608.txt",
+  "sha256": "b4b4f88e3136e6a25b199896dcda38d477052e9f06175def164b1534e2c7832f",
+  "words": 138009,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

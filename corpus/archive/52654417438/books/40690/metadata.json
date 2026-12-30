@@ -1,0 +1,15 @@
+{
+  "id": "40690",
+  "title": "Roger Kyffin's Ward",
+  "authors": "Kingston, William Henry Giles, 1814-1880",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40690.rdf",
+  "rights_sha256": "6b7a99236959fcd0b61d886e167a9745d72893f0005b841c0eb3937a256c958f",
+  "url": "https://www.gutenberg.org/cache/epub/40690/pg40690.txt",
+  "sha256": "fb4c0c1cc089d50db08cede46add3efb780614960cc4fb90166780c47f23f49f",
+  "words": 82124,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

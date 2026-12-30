@@ -1,0 +1,15 @@
+{
+  "id": "79210",
+  "title": "Miss Mole",
+  "authors": "Young, E. H. (Emily Hilda), 1880-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79210.rdf",
+  "rights_sha256": "af9760a1b0d48cca6f8f7c9d9a954a2e18235d6ea77b4766dee17293684adf8f",
+  "url": "https://www.gutenberg.org/cache/epub/79210/pg79210.txt",
+  "sha256": "7dbcac8f6684ecd20a3f8401029957d6e7326a34868324714f4614c047986339",
+  "words": 99308,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

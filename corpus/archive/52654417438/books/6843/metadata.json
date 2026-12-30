@@ -1,0 +1,15 @@
+{
+  "id": "6843",
+  "title": "Tecumseh : a Drama",
+  "authors": "Mair, Charles, 1838-1927",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6843.rdf",
+  "rights_sha256": "dcdb0ee4d62c2d4fa01b4885ed144603309e6a23db219d245dbc68bbb39aa6dc",
+  "url": "https://www.gutenberg.org/cache/epub/6843/pg6843.txt",
+  "sha256": "8759dfa02d97deba4c639a0c69f4cfe72e9ccd4bdd573202ce9c7d3a1d2e8a2f",
+  "words": 22710,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

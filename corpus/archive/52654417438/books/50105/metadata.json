@@ -1,0 +1,15 @@
+{
+  "id": "50105",
+  "title": "Grace Harlowe's Overland Riders on the Old Apache Trail",
+  "authors": "Chase, Josephine, -1931",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50105.rdf",
+  "rights_sha256": "2b9c0320c03015cd6519ec09f075d2789fc58c018cc47f4ff1ace5463a47a0d9",
+  "url": "https://www.gutenberg.org/cache/epub/50105/pg50105.txt",
+  "sha256": "8529fc8cf3a071bc4b9172cb55527225131f5544dcd12c8eff8e3ae6acff4382",
+  "words": 52070,
+  "dialogue_pairs": 138,
+  "split": "train"
+}

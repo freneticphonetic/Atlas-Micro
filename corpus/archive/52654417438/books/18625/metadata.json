@@ -1,0 +1,15 @@
+{
+  "id": "18625",
+  "title": "Contemporary American Literature\nBibliographies and Study Outlines",
+  "authors": "Manly, John Matthews, 1865-1940; Rickert, Edith, 1871-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18625.rdf",
+  "rights_sha256": "ef45c2e3b56c45ce370accbe93d235b8c432f4a3702c55583ef7bf70c9210919",
+  "url": "https://www.gutenberg.org/cache/epub/18625/pg18625.txt",
+  "sha256": "7f06fc715db2f145713d30f5458ca10bb90132536b30302b338fb662d54cfb57",
+  "words": 47285,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

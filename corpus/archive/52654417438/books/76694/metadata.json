@@ -1,0 +1,15 @@
+{
+  "id": "76694",
+  "title": "Hidden seed",
+  "authors": "Leslie, Emma, 1838-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/76694.rdf",
+  "rights_sha256": "b7c760ce5c01fe47bf9076ae9f70a441300c2ad636bca1a0a63182404d3b45dc",
+  "url": "https://www.gutenberg.org/cache/epub/76694/pg76694.txt",
+  "sha256": "748d571f840ea50f34880c963e0823be68808ac16189f3597aebca8615fe65ee",
+  "words": 22759,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

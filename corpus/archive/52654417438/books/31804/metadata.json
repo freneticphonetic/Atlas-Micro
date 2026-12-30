@@ -1,0 +1,15 @@
+{
+  "id": "31804",
+  "title": "Francezka",
+  "authors": "Seawell, Molly Elliot, 1860-1916; Fisher, Harrison, 1875-1934 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31804.rdf",
+  "rights_sha256": "82674b6e07487546eb88f6666e2b860d44f3d57de9cca701e9014d2f4ec40ab4",
+  "url": "https://www.gutenberg.org/cache/epub/31804/pg31804.txt",
+  "sha256": "02ad4d74b131206c7ed113b341b79835471e6e980e5967168ade01ad7eea6ae1",
+  "words": 126915,
+  "dialogue_pairs": 21,
+  "split": "train"
+}

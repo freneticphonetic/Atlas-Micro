@@ -1,0 +1,15 @@
+{
+  "id": "48752",
+  "title": "Leon Roch: A Romance, vol. 1 (of 2)",
+  "authors": "P\u00e9rez Gald\u00f3s, Benito, 1843-1920; Bell, Clara, 1834-1927 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48752.rdf",
+  "rights_sha256": "6d06c127728854272a0e76cc972910f00928731ce70f701dee375dd64a33c9a7",
+  "url": "https://www.gutenberg.org/cache/epub/48752/pg48752.txt",
+  "sha256": "19fddf8c715a723d719102b5cebcef5b66dc24bc3f37af17eb71578bdd64a5f4",
+  "words": 83835,
+  "dialogue_pairs": 103,
+  "split": "train"
+}

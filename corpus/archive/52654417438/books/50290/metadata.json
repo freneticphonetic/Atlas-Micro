@@ -1,0 +1,15 @@
+{
+  "id": "50290",
+  "title": "Space Station 1",
+  "authors": "Long, Frank Belknap, 1903-1994",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50290.rdf",
+  "rights_sha256": "73128f7794f369bf4c26ace57bb6674827b077b24c0622175efc423ff1f6a1ed",
+  "url": "https://www.gutenberg.org/cache/epub/50290/pg50290.txt",
+  "sha256": "cadcd610185ce0406231e2a0f59637b9e331cde4f66c12dd35eb19241b644f31",
+  "words": 50114,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

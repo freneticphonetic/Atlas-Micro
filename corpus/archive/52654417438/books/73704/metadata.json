@@ -1,0 +1,15 @@
+{
+  "id": "73704",
+  "title": "Excitement for sale",
+  "authors": "Marlowe, Stephen, 1928-2008; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73704.rdf",
+  "rights_sha256": "e93af42be8e9baebf09ae40e7bf954527661c92b9e7c436bdd343d898317f996",
+  "url": "https://www.gutenberg.org/cache/epub/73704/pg73704.txt",
+  "sha256": "c3c02f8a8e0513d086ce78450cea4b35b07a2fa1b3b0f8009e88f5708c66c869",
+  "words": 9844,
+  "dialogue_pairs": 43,
+  "split": "train"
+}

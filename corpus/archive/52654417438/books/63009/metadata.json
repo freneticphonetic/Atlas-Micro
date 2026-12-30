@@ -1,0 +1,15 @@
+{
+  "id": "63009",
+  "title": "Araminta and the Automobile",
+  "authors": "Loomis, Charles Battell, 1861-1911; Lang, Otto [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63009.rdf",
+  "rights_sha256": "1ff8bf6fea7a95fcb1eddae307388f5f37d9bbb091dbee8a605bb5e00c6ac86e",
+  "url": "https://www.gutenberg.org/cache/epub/63009/pg63009.txt",
+  "sha256": "73e5d750ac2e2b226b71701ebfee11c79a4c2139d756bc02065b7264e674ace1",
+  "words": 10040,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

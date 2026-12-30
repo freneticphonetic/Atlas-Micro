@@ -1,0 +1,15 @@
+{
+  "id": "1756",
+  "title": "Uncle Vanya: Scenes from Country Life in Four Acts",
+  "authors": "Chekhov, Anton Pavlovich, 1860-1904",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1756.rdf",
+  "rights_sha256": "af600feb9d3e2a72f908eb2c64aeabeda4460b65730930779a1d918717027246",
+  "url": "https://www.gutenberg.org/cache/epub/1756/pg1756.txt",
+  "sha256": "5222a152ac25437fbe47d8aed83d43e23b3243e9ce2147fdfaacca9528591698",
+  "words": 16454,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

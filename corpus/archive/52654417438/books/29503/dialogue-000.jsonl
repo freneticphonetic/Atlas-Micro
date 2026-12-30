@@ -1,0 +1,8 @@
+{"prompt": "What?", "response": "That cough.", "book": "29503", "split": "train", "quality": "heuristic"}
+{"prompt": "My name isn't Mac. No.", "response": "Have a heart. It's too cold in here.", "book": "29503", "split": "train", "quality": "heuristic"}
+{"prompt": "Have a heart. It's too cold in here.", "response": "Sorry.", "book": "29503", "split": "train", "quality": "heuristic"}
+{"prompt": "Oh, please!", "response": "About what it's like to fly to Mars on a rocket?", "book": "29503", "split": "train", "quality": "heuristic"}
+{"prompt": "About what it's like to fly to Mars on a rocket?", "response": "Yes!", "book": "29503", "split": "train", "quality": "heuristic"}
+{"prompt": "Yes!", "response": "All right,", "book": "29503", "split": "train", "quality": "heuristic"}
+{"prompt": "Then how do you know--", "response": "He'll be here.", "book": "29503", "split": "train", "quality": "heuristic"}
+{"prompt": "_Did you just sneeze?_", "response": "Sneeze? Me? Did I--", "book": "29503", "split": "train", "quality": "heuristic"}

@@ -1,0 +1,15 @@
+{
+  "id": "41256",
+  "title": "Memoirs of Emma Courtney",
+  "authors": "Hays, Mary, 1760?-1843",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/41256.rdf",
+  "rights_sha256": "8a90e903a51a9e525e0796c7d7459bf07b9105214fb63bbdb783dc8d64983ce9",
+  "url": "https://www.gutenberg.org/cache/epub/41256/pg41256.txt",
+  "sha256": "f61981c590e73712343ab79ced4f4c7cf0e4521894862667a3654499cd7cda00",
+  "words": 64032,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

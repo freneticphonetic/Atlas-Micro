@@ -1,0 +1,15 @@
+{
+  "id": "68240",
+  "title": "Betty Wales, B. A.: A story for girls",
+  "authors": "Dunton, Edith K. (Edith Kellogg), 1875-1944; Nagel, Eva M., 1880- [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68240.rdf",
+  "rights_sha256": "67c17f31bc23e6502c967a4744df121f351c185a1a6f12b2cae330196ecb0f58",
+  "url": "https://www.gutenberg.org/cache/epub/68240/pg68240.txt",
+  "sha256": "c40b67b8a2dfe83989c8c39817c4a5dc0283d89db3973aa127042e81ec0a3572",
+  "words": 60491,
+  "dialogue_pairs": 37,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "73295",
+  "title": "Lord Peter views the body",
+  "authors": "Sayers, Dorothy L. (Dorothy Leigh), 1893-1957",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73295.rdf",
+  "rights_sha256": "f9befd4f3325a56a48a48d24bcdf09d0a93738f89f96e35706cd2c8d0ec27e2d",
+  "url": "https://www.gutenberg.org/cache/epub/73295/pg73295.txt",
+  "sha256": "d145606f1a137d9d16ca733717645062fecba3c99cc065c9cb37f433f5ba3d5f",
+  "words": 94030,
+  "dialogue_pairs": 182,
+  "split": "validation"
+}

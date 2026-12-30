@@ -1,0 +1,15 @@
+{
+  "id": "2870",
+  "title": "Washington Square",
+  "authors": "James, Henry, 1843-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/2870.rdf",
+  "rights_sha256": "b1354571789866819e5363999b55efc06daca69d55120ede1396a1df0bd5892f",
+  "url": "https://www.gutenberg.org/cache/epub/2870/pg2870.txt",
+  "sha256": "d46152a244f36f01d8d268f0b961d7996c4bdea4a1cf08e62ca6ef277c953f93",
+  "words": 63761,
+  "dialogue_pairs": 248,
+  "split": "train"
+}

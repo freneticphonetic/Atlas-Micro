@@ -1,0 +1,15 @@
+{
+  "id": "66572",
+  "title": "The Voyage of Vanishing Men",
+  "authors": "Mullen, Stanley, 1911-1974; Terry, W. E. (Willis E.), 1921-1992 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66572.rdf",
+  "rights_sha256": "64a38af8a8470811017b7bdbf498e143c7e3904445596ced9fbc033db0a4b88b",
+  "url": "https://www.gutenberg.org/cache/epub/66572/pg66572.txt",
+  "sha256": "8f405cc9be40a34cc4717dbd8a2994a42e8280c0b042cc2f2bd0ff738674b823",
+  "words": 5773,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "5725",
+  "title": "English Literature for Boys and Girls",
+  "authors": "Marshall, H. E. (Henrietta Elizabeth), 1867-1941",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5725.rdf",
+  "rights_sha256": "322753e1f3c0ad82407780116b6bb8b883ee9265687ba1d60bb50475b5964718",
+  "url": "https://www.gutenberg.org/cache/epub/5725/pg5725.txt",
+  "sha256": "7cf7a3ec253c1bad2c112fc7e7440387f2c9e3c6dabab21ad246433e7f3402e5",
+  "words": 203248,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

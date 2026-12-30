@@ -1,0 +1,15 @@
+{
+  "id": "69140",
+  "title": "Remember me, Kama!",
+  "authors": "Kubilius, Walter, 1918-1993; Giunta, John, 1920-1970 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69140.rdf",
+  "rights_sha256": "ee8b41fc6277fe272eb263ede375670cb88665112900104fa0fc7cad08438821",
+  "url": "https://www.gutenberg.org/cache/epub/69140/pg69140.txt",
+  "sha256": "065b0ccb5450a529cf2a8c43b87412dbc044757a726a618d96bbb6b59507ff86",
+  "words": 3067,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

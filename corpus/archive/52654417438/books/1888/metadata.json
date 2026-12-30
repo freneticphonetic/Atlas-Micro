@@ -1,0 +1,15 @@
+{
+  "id": "1888",
+  "title": "The Bittermeads Mystery",
+  "authors": "Punshon, E. R. (Ernest Robertson), 1872-1956",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1888.rdf",
+  "rights_sha256": "24bce409c773dc3d7105c2b8db21e09dff75a9879cc8abae948aaef24cba9690",
+  "url": "https://www.gutenberg.org/cache/epub/1888/pg1888.txt",
+  "sha256": "7256d916877f33916c7753fff7cc4712a2a90f3ef6e665ad54fabd92b03d149a",
+  "words": 60233,
+  "dialogue_pairs": 50,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "33986",
+  "title": "Comic Tragedies\nWritten by 'Jo' and 'Meg' and Acted by The 'Little Women'",
+  "authors": "Alcott, Louisa May, 1832-1888; Pratt, Anna Bronson Alcott, 1831-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33986.rdf",
+  "rights_sha256": "5e17c79b0da6999cae5e8194ac1a218746856e6f97cfbd3e4f72caafc147a1d5",
+  "url": "https://www.gutenberg.org/cache/epub/33986/pg33986.txt",
+  "sha256": "f957ea3e85ee6c89b09c2482b474a308c9e07c8a4ab1b53a3f18cc70b3cff863",
+  "words": 43811,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

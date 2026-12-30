@@ -1,0 +1,15 @@
+{
+  "id": "79145",
+  "title": "Tangled trails",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79145.rdf",
+  "rights_sha256": "1e897cf02cc7e099571a0ee1003de5ae337efc6481fd3245603778244bcd1644",
+  "url": "https://www.gutenberg.org/cache/epub/79145/pg79145.txt",
+  "sha256": "507711229841547131b50553ca1a3082ea334356631b4407598425838086aec6",
+  "words": 22995,
+  "dialogue_pairs": 109,
+  "split": "train"
+}

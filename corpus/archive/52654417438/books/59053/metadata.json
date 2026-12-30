@@ -1,0 +1,15 @@
+{
+  "id": "59053",
+  "title": "The Automatic Maid-of-All-Work: A Possible Tale of the Near Future",
+  "authors": "Campbell, M. L.",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59053.rdf",
+  "rights_sha256": "20486f4940f3d2740e2b94bded7a85926e1eacd632d0a1fad38dae5452210e10",
+  "url": "https://www.gutenberg.org/cache/epub/59053/pg59053.txt",
+  "sha256": "dc4611da004e554ee4f7ed735042eed1bb3764a76126b12fb69dab5fb4d847b9",
+  "words": 3483,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

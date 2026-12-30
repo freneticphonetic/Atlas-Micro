@@ -1,0 +1,15 @@
+{
+  "id": "49999",
+  "title": "Eminent Authors of the Nineteenth Century: Literary Portraits",
+  "authors": "Brandes, Georg, 1842-1927; Anderson, Rasmus Bj\u00f6rn, 1846-1936 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49999.rdf",
+  "rights_sha256": "b7e22f58ae643f26b859647c1d9f3d52077d6699ed9360a6748825def0111d69",
+  "url": "https://www.gutenberg.org/cache/epub/49999/pg49999.txt",
+  "sha256": "8e0a5f440f3b036d1d515171ec9b4e3bfac28c42a63028dea93b074a40072ac1",
+  "words": 143087,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

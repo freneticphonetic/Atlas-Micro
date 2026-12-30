@@ -1,0 +1,15 @@
+{
+  "id": "33110",
+  "title": "Corporal 'Lige's Recruit: A Story of Crown Point and Ticonderoga",
+  "authors": "Otis, James, 1848-1912; Davis, J. Watson, 1870-1959 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/33110.rdf",
+  "rights_sha256": "90f72782b2a6ecc1f38f2de6c70f10cf799c24518669c572a3bbb660fbf7d0d8",
+  "url": "https://www.gutenberg.org/cache/epub/33110/pg33110.txt",
+  "sha256": "c46757925db09956a1f6fdfc5333c0d5761253f850fee97e8e77644b14937864",
+  "words": 45015,
+  "dialogue_pairs": 55,
+  "split": "train"
+}

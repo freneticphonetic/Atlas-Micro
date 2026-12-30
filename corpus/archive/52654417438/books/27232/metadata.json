@@ -1,0 +1,15 @@
+{
+  "id": "27232",
+  "title": "The White Mice",
+  "authors": "Davis, Richard Harding, 1864-1916; Gibbs, George, 1870-1942 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27232.rdf",
+  "rights_sha256": "e4dea18a71def4d0b50e6c88129d07e7fbb1e23e878bd98f59822f51ccdc02c0",
+  "url": "https://www.gutenberg.org/cache/epub/27232/pg27232.txt",
+  "sha256": "ec98bcc7b7cc568df11131b23aece7b7cb92b4e4660d4f92083ee99c1f267fc5",
+  "words": 65095,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

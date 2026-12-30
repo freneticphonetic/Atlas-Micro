@@ -1,0 +1,15 @@
+{
+  "id": "68569",
+  "title": "The Wyvern mystery",
+  "authors": "Le Fanu, Joseph Sheridan, 1814-1873; Le Fanu, Brinsley, 1854-1929 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/68569.rdf",
+  "rights_sha256": "589e674d015e0c2cfc1a0ccd72421d9a852c5bbc47d7c816422597946d2fcc49",
+  "url": "https://www.gutenberg.org/cache/epub/68569/pg68569.txt",
+  "sha256": "6d7c04cfce5e99a42af24bd8eb295134244281abf51898992d71a679a4c3ab3c",
+  "words": 126143,
+  "dialogue_pairs": 302,
+  "split": "train"
+}

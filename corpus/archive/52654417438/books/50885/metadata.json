@@ -1,0 +1,15 @@
+{
+  "id": "50885",
+  "title": "The Weather on Mercury",
+  "authors": "Samachson, Joseph, 1906-1980; Vidmer [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/50885.rdf",
+  "rights_sha256": "94fe4bd21a2b90c991cc0ecda8faf4d89ed54b3728625dceeb4f1346df20ab5e",
+  "url": "https://www.gutenberg.org/cache/epub/50885/pg50885.txt",
+  "sha256": "d3c23d59f90c7d7e99955e826d184237f330386c46cfe01b49b759c62b7c7198",
+  "words": 9893,
+  "dialogue_pairs": 30,
+  "split": "train"
+}

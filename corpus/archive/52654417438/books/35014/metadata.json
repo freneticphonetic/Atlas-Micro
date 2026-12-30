@@ -1,0 +1,15 @@
+{
+  "id": "35014",
+  "title": "Among the Night People",
+  "authors": "Pierson, Clara Dillingham; Gordon, F. C., 1856-1924 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35014.rdf",
+  "rights_sha256": "026d5828a7308f06ba1acde96a3fde6ea164eafbf8364e71d24786cc6bbd7b66",
+  "url": "https://www.gutenberg.org/cache/epub/35014/pg35014.txt",
+  "sha256": "da957eec64069adacd546b8d88aee69db497f864ef7f04095e89748afd90f181",
+  "words": 34904,
+  "dialogue_pairs": 26,
+  "split": "train"
+}

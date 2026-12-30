@@ -1,0 +1,15 @@
+{
+  "id": "62375",
+  "title": "My Shipmate Louise: The Romance of a Wreck, Volume 3 (of 3)",
+  "authors": "Russell, William Clark, 1844-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62375.rdf",
+  "rights_sha256": "c578a57b5cf497bb2526758c0b1ccb3067a6390a5e3fc2fbb7e32599f831ba39",
+  "url": "https://www.gutenberg.org/cache/epub/62375/pg62375.txt",
+  "sha256": "13bab3194d1796028fbef375043f32fd23d6c969a6a3c921c841e4a277a73835",
+  "words": 65165,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

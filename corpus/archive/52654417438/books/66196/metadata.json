@@ -1,0 +1,15 @@
+{
+  "id": "66196",
+  "title": "The Enchanted Crusade",
+  "authors": "Krepps, Robert W., 1919-1980; Terry, W. E. (Willis E.), 1921-1992 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/66196.rdf",
+  "rights_sha256": "e2f7a63ecad54e46ff9738cf383457efcc767afa0135361a02f17527e44f19bf",
+  "url": "https://www.gutenberg.org/cache/epub/66196/pg66196.txt",
+  "sha256": "ab3d299b57c3f7bc4b52383742cd3bf0a6a8e44ee429038c06c448fcf017734e",
+  "words": 25542,
+  "dialogue_pairs": 29,
+  "split": "train"
+}

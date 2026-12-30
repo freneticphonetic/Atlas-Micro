@@ -1,0 +1,15 @@
+{
+  "id": "67467",
+  "title": "The Little Review, March 1916 (Vol. 3, No. 1)",
+  "authors": "Various; Anderson, Margaret C., 1886-1973 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/67467.rdf",
+  "rights_sha256": "28ce1ef55c8fb52ceb7776edd8a1d9111dc196de0f317d225db922b72cdef07d",
+  "url": "https://www.gutenberg.org/cache/epub/67467/pg67467.txt",
+  "sha256": "ab847f6c42f0cc2ef4441dbdfdbd0552295ddcfebade591a899692893a296d59",
+  "words": 18890,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "18861",
+  "title": "Temple Trouble",
+  "authors": "Piper, H. Beam, 1904-1964",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18861.rdf",
+  "rights_sha256": "e1888a3a999fe72ee583e67aadc4d90460ef81a51b02488e5226245d4258f89f",
+  "url": "https://www.gutenberg.org/cache/epub/18861/pg18861.txt",
+  "sha256": "ccb2ddfdc62b281d9bb7d9a2a3cc8fbf9067fc917bf3bea23aa312545c842879",
+  "words": 12249,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

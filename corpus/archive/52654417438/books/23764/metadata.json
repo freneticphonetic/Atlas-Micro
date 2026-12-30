@@ -1,0 +1,15 @@
+{
+  "id": "23764",
+  "title": "The Bramble Bush",
+  "authors": "Garrett, Randall, 1927-1987; Schelling, George, 1938- [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23764.rdf",
+  "rights_sha256": "1c73dd7f9e49e8e391dc1f0a93a8aeaca679083c16e2feecd8e0306ffe222381",
+  "url": "https://www.gutenberg.org/cache/epub/23764/pg23764.txt",
+  "sha256": "1aea21f34d2297b5dedf82f56fb6d8994579b0fb242eaae5960bdc74396bed1e",
+  "words": 7416,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

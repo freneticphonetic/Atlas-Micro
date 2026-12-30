@@ -1,0 +1,15 @@
+{
+  "id": "63209",
+  "title": "Decatur and Somers",
+  "authors": "Seawell, Molly Elliot, 1860-1916; Davidson, Julian Oliver, 1853-1894 [Illustrator]; Gibbs, George, 1870-1942 [Illustrator]; Schell, Frank Cresson, 1857-1942 [Illustrator]; Smith, W. Granville (Walter Granville), 1870-1938 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63209.rdf",
+  "rights_sha256": "db90d4117cbe87931396856e61cd1c126d9fc6c45324af905ed3106cf2027a02",
+  "url": "https://www.gutenberg.org/cache/epub/63209/pg63209.txt",
+  "sha256": "9eaa0488957b9d0648d7473341a5dcf931ac356a137d903962019d5ff710853f",
+  "words": 42016,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

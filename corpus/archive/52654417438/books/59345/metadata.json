@@ -1,0 +1,15 @@
+{
+  "id": "59345",
+  "title": "Slow Burn",
+  "authors": "Still, Henry, 1920-; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/59345.rdf",
+  "rights_sha256": "7049c18ab7b3e813041a7906ca62f9d3f317d8c2fbd4a25a393674ab116cdcb3",
+  "url": "https://www.gutenberg.org/cache/epub/59345/pg59345.txt",
+  "sha256": "d10bfb0f38b0381a05b40d6662ddc0d1f902c36b2d9d7c35e0715378395a8a38",
+  "words": 6405,
+  "dialogue_pairs": 19,
+  "split": "train"
+}

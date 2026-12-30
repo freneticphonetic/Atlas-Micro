@@ -1,0 +1,15 @@
+{
+  "id": "12498",
+  "title": "The Mirror of Literature, Amusement, and Instruction. Volume 13, No. 362, March 21, 1829",
+  "authors": "Various",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/12498.rdf",
+  "rights_sha256": "c87d88ad567f77fad2f960edba76134c42d1fd9ea21c164dfb6f190b9dd3ae27",
+  "url": "https://www.gutenberg.org/cache/epub/12498/pg12498.txt",
+  "sha256": "24586d6fd2ade5b767e797ebf3bea4149116b430cf529b7449017677dea42e57",
+  "words": 12915,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

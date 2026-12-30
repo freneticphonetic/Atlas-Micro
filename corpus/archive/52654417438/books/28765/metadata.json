@@ -1,0 +1,15 @@
+{
+  "id": "28765",
+  "title": "Rafael in Italy",
+  "authors": "McDonald, Etta Blaisdell, 1872-1963; Dalrymple, Julia, 1863-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28765.rdf",
+  "rights_sha256": "3cbbf7132395b9d3298a5659b09c34c6128dfc8fb0639a336851fd2b752f984a",
+  "url": "https://www.gutenberg.org/cache/epub/28765/pg28765.txt",
+  "sha256": "c3693f658eb8efb63e2e1ec51152bf678ca29554c3946ffe1a2526f1475148ad",
+  "words": 25978,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

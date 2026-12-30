@@ -1,0 +1,15 @@
+{
+  "id": "75741",
+  "title": "On both sides of the sea",
+  "authors": "Charles, Elizabeth Rundle, 1828-1896",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/75741.rdf",
+  "rights_sha256": "72df1a4b3a6c9868bc0fd1e54e03cf45c7b303330eada34d2ee22d013394bc46",
+  "url": "https://www.gutenberg.org/cache/epub/75741/pg75741.txt",
+  "sha256": "1ccc78f6374f958a3ba6ac0605e3228124b53c5781a09c91de89054fe9f5900a",
+  "words": 131376,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

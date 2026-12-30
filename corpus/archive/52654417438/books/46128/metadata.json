@@ -1,0 +1,15 @@
+{
+  "id": "46128",
+  "title": "Perseverance Island; Or, The Robinson Crusoe of the Nineteenth Century",
+  "authors": "Frazar, Douglas, 1836-1896; Merrill, Frank T., 1848-1923 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46128.rdf",
+  "rights_sha256": "67f2da260e319af7dbbbd5e573ea686f41f3c81667ca80978a090f375f23196a",
+  "url": "https://www.gutenberg.org/cache/epub/46128/pg46128.txt",
+  "sha256": "21dad86ee86b5224f71786824c708e288b9c29e92d75d54e1a1eadf88a495131",
+  "words": 103253,
+  "dialogue_pairs": 2,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "79184",
+  "title": "Pariahs of Piperock",
+  "authors": "Tuttle, W. C. (Wilbur C.), 1883-1969",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79184.rdf",
+  "rights_sha256": "65795641eb0ec09f3fd4be200de388147445bb0bcaf703d7f150e226b1cabfc7",
+  "url": "https://www.gutenberg.org/cache/epub/79184/pg79184.txt",
+  "sha256": "81db7914470fc5f576a994ac42f7af858b3f8e1d7e7edd0548326a54825bc81a",
+  "words": 10142,
+  "dialogue_pairs": 77,
+  "split": "train"
+}

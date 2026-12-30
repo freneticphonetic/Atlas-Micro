@@ -1,0 +1,15 @@
+{
+  "id": "3723",
+  "title": "A Ride Across Palestine",
+  "authors": "Trollope, Anthony, 1815-1882",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3723.rdf",
+  "rights_sha256": "dc6cd6f7a95719bfd2af73998bc3140da383f33cf9cac44cae7a5ffd95f12c8d",
+  "url": "https://www.gutenberg.org/cache/epub/3723/pg3723.txt",
+  "sha256": "ff00f77bdaa601a54e4bb20326427e05096067955f02a6914a6c44db994de755",
+  "words": 15709,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

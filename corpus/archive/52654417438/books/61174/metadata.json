@@ -1,0 +1,15 @@
+{
+  "id": "61174",
+  "title": "Dick Merriwell's Day; Or, Iron Nerve",
+  "authors": "Standish, Burt L., 1866-1945",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61174.rdf",
+  "rights_sha256": "f6aab2489d78cfdb41ddda6c2fd706d46eddb911733483930ac1fb30af6211d5",
+  "url": "https://www.gutenberg.org/cache/epub/61174/pg61174.txt",
+  "sha256": "fbabda0e6e78326e730524a0954a874754f707fc92292ef852cc3ae5d0c3122f",
+  "words": 75611,
+  "dialogue_pairs": 132,
+  "split": "train"
+}

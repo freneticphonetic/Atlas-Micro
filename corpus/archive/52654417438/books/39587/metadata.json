@@ -1,0 +1,15 @@
+{
+  "id": "39587",
+  "title": "The Graftons: A Novel",
+  "authors": "Marshall, Archibald, 1866-1934",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39587.rdf",
+  "rights_sha256": "bb97e705a9c75b53d2acba6d94227ad8a75ff2fb2218dc02d2fe9dd39f410cd5",
+  "url": "https://www.gutenberg.org/cache/epub/39587/pg39587.txt",
+  "sha256": "592eee82d16da90c83441f838a2353d3ee500e8bc700dbebcc2eb6b7040745cb",
+  "words": 89495,
+  "dialogue_pairs": 38,
+  "split": "train"
+}

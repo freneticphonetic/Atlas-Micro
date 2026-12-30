@@ -1,0 +1,15 @@
+{
+  "id": "40041",
+  "title": "The Secret of the Sundial\nMadge Sterling Series, #3",
+  "authors": "Wirt, Mildred A. (Mildred Augustine), 1905-2002",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40041.rdf",
+  "rights_sha256": "c0ef320a82a28317ac7281ad27fc6719e7066ec7f45d2a3a759e393762056e62",
+  "url": "https://www.gutenberg.org/cache/epub/40041/pg40041.txt",
+  "sha256": "2ef7b7df59ac51e82e614c5367c475bd47acc06912163837fcd315352bca0d4a",
+  "words": 22017,
+  "dialogue_pairs": 17,
+  "split": "train"
+}

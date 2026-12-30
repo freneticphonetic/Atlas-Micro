@@ -1,0 +1,15 @@
+{
+  "id": "58693",
+  "title": "A Wreath of Indian Stories",
+  "authors": "A. L. O. E., 1821-1893",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58693.rdf",
+  "rights_sha256": "e8410e9b7c0e27ef66065538339e4ae942bc192d460b3220186e8f284a27c635",
+  "url": "https://www.gutenberg.org/cache/epub/58693/pg58693.txt",
+  "sha256": "a62fd732a87a1628869fa8cdd8ab1a48fc192bd6c8f90b2d5e443d26cb260242",
+  "words": 48381,
+  "dialogue_pairs": 6,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "4440",
+  "title": "Vittoria \u2014 Volume 6",
+  "authors": "Meredith, George, 1828-1909",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4440.rdf",
+  "rights_sha256": "b1472ea3dc1cbd5488ffd0e8b2fb460497c15746fdec2abbe5f04a1bbf8c98ae",
+  "url": "https://www.gutenberg.org/cache/epub/4440/pg4440.txt",
+  "sha256": "f70f5ac32f2ec0cf758d84f8b8d0e1cae0d0df4236f7a594d8942ccfcdbde503",
+  "words": 22068,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

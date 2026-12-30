@@ -1,0 +1,15 @@
+{
+  "id": "7739",
+  "title": "The Parisians \u2014 Volume 03",
+  "authors": "Lytton, Edward Bulwer Lytton, Baron, 1803-1873",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/7739.rdf",
+  "rights_sha256": "361cec4b66ea466ff5a70b38a6c53df31e3e3b88f9570adcd587b55e31f0386d",
+  "url": "https://www.gutenberg.org/cache/epub/7739/pg7739.txt",
+  "sha256": "c2ea0f77c0b3da352851160101d7b8c56611f77d9fd5ea25053961088e68e29f",
+  "words": 17099,
+  "dialogue_pairs": 14,
+  "split": "train"
+}

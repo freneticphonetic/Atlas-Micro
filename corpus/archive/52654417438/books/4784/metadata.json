@@ -1,0 +1,15 @@
+{
+  "id": "4784",
+  "title": "Brother and Sister",
+  "authors": "Lawrence, Josephine, 1897?-1978",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4784.rdf",
+  "rights_sha256": "feb14cd6d0527c690023bfb60fc50a07bf64abf6bd9df4d35321ada0aaacacfb",
+  "url": "https://www.gutenberg.org/cache/epub/4784/pg4784.txt",
+  "sha256": "e4b8e468ceddf28741244361b49984ed0a3c9f54058b200b456fcd47849ac248",
+  "words": 23801,
+  "dialogue_pairs": 20,
+  "split": "train"
+}

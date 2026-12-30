@@ -1,0 +1,15 @@
+{
+  "id": "60081",
+  "title": "Star People",
+  "authors": "Dewey, Katharine Fay, 1865-1953; Comstock, Frances Bassett, 1881-1922 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60081.rdf",
+  "rights_sha256": "da97eccf0a97e6adc47e12175c3bd2cb175592cf3aa630703edd127b6ad6dada",
+  "url": "https://www.gutenberg.org/cache/epub/60081/pg60081.txt",
+  "sha256": "1304afc46c24541028b57c8f02f90cc65e21d03bebbcde0a55334305cbfa4aca",
+  "words": 48196,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

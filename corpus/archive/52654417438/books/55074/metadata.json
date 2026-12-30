@@ -1,0 +1,15 @@
+{
+  "id": "55074",
+  "title": "The Cruise of the Sally D",
+  "authors": "Otis, James, 1848-1912",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/55074.rdf",
+  "rights_sha256": "9a892347f35a182a63d2c9c2def0a0b186d94f9269ddcdd38e672c99802f99d2",
+  "url": "https://www.gutenberg.org/cache/epub/55074/pg55074.txt",
+  "sha256": "30c8ffce37fde4e6431b4953532121fc48661c5a766f9311c49d0c7628749c0a",
+  "words": 60300,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

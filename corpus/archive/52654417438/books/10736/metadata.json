@@ -1,0 +1,15 @@
+{
+  "id": "10736",
+  "title": "Children of the Frost",
+  "authors": "London, Jack, 1876-1916",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/10736.rdf",
+  "rights_sha256": "3aab6468c1b794451042fc7c11645bb20af93553a3ede7956fcbe6c87dd0e688",
+  "url": "https://www.gutenberg.org/cache/epub/10736/pg10736.txt",
+  "sha256": "ad9079b7923faae3aa7d1d84739a04a5b44fd74e52fa6b5b704af60073f1a577",
+  "words": 50330,
+  "dialogue_pairs": 62,
+  "split": "train"
+}

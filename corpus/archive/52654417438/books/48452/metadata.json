@@ -1,0 +1,15 @@
+{
+  "id": "48452",
+  "title": "The Old House, and Other Tales",
+  "authors": "Sologub, Fyodor, 1863-1927; Cournos, John, 1881-1966 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48452.rdf",
+  "rights_sha256": "c479c47f5f0e8d9264bfc4baefc0468c6c40de90b5bebcdc1ebf95b6def801ff",
+  "url": "https://www.gutenberg.org/cache/epub/48452/pg48452.txt",
+  "sha256": "c1c0509528d826646cbd42d38cd1a7bdf0804821d664edd840ab9784b0861444",
+  "words": 52242,
+  "dialogue_pairs": 68,
+  "split": "train"
+}

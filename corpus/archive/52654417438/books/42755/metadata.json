@@ -1,0 +1,15 @@
+{
+  "id": "42755",
+  "title": "The Firebug",
+  "authors": "Snell, Roy J. (Roy Judson), 1878-1959",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42755.rdf",
+  "rights_sha256": "f97963e3fcfe05f9d5517836d434633915e706dd97a5771c53a1f1da4057f611",
+  "url": "https://www.gutenberg.org/cache/epub/42755/pg42755.txt",
+  "sha256": "8b9d29996ef91f2a688b6b81bcfff15dfc2b68145beb4fe4767a4c9ae94d3f7a",
+  "words": 44057,
+  "dialogue_pairs": 143,
+  "split": "train"
+}

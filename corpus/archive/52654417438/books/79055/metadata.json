@@ -1,0 +1,15 @@
+{
+  "id": "79055",
+  "title": "The place called Dagon",
+  "authors": "Gorman, Herbert Sherman, 1893-1954",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79055.rdf",
+  "rights_sha256": "769a14081b3d9e7ae1f4a2fcbca16ec7fcbce3cb70ecb53bf7128db4eedf5ce7",
+  "url": "https://www.gutenberg.org/cache/epub/79055/pg79055.txt",
+  "sha256": "e11fae22beb07f2b5b5e77f5a62b01a3fe2e27f0007a8c8f0552682718bbbd9e",
+  "words": 74354,
+  "dialogue_pairs": 66,
+  "split": "train"
+}

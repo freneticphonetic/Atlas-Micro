@@ -1,0 +1,15 @@
+{
+  "id": "42068",
+  "title": "The Tyranny of Tears: A Comedy in Four Acts",
+  "authors": "Chambers, C. Haddon (Charles Haddon), 1860-1921",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42068.rdf",
+  "rights_sha256": "77e780dfe230ac59933ae1521747b2e4f8f8ca4a1f97d5012fefc433803ec93f",
+  "url": "https://www.gutenberg.org/cache/epub/42068/pg42068.txt",
+  "sha256": "3cfdc50ddb1d182839a66a4f6b59628c1c5bafc92d2f28d250e1724cd878c315",
+  "words": 24096,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "37015",
+  "title": "Carolyn of the Corners",
+  "authors": "Endicott, Ruth Belmore; Caswell, Edward C., 1879-1963 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/37015.rdf",
+  "rights_sha256": "85bdc47b087c8ababf971d93aada9175dbf8376068ed3cc3cf4411a2a9f8ab3d",
+  "url": "https://www.gutenberg.org/cache/epub/37015/pg37015.txt",
+  "sha256": "d33f7ab3f6b161cb9e22bfaac70115424a2da760002accd2a89a614ef04ed20a",
+  "words": 70327,
+  "dialogue_pairs": 95,
+  "split": "train"
+}

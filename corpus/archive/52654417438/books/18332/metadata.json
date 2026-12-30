@@ -1,0 +1,15 @@
+{
+  "id": "18332",
+  "title": "The Harvest of Years",
+  "authors": "Ewell, Martha Lewis Beckwith, 1841-1902",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/18332.rdf",
+  "rights_sha256": "ba5867e3f7664ab6e6fad9b6f744475ada3ffbf3a373f275a17a8673fefc7bae",
+  "url": "https://www.gutenberg.org/cache/epub/18332/pg18332.txt",
+  "sha256": "726b6ee3b5058a9690dbea384fcf1d8008fabd1067e8fc4757e3b4893345e567",
+  "words": 91890,
+  "dialogue_pairs": 105,
+  "split": "train"
+}

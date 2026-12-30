@@ -1,0 +1,4 @@
+{"prompt": "Bridge to radar! Report.", "response": "Radar to bridge. All clear.", "book": "24927", "split": "train", "quality": "heuristic"}
+{"prompt": "_Either_ to our right or left?", "response": "That's the best we can do, sir, without radar help.", "book": "24927", "split": "train", "quality": "heuristic"}
+{"prompt": "_Less_ than a hundr ...", "response": "Of course, we can't be positive, sir.", "book": "24927", "split": "train", "quality": "heuristic"}
+{"prompt": "How far away is it?", "response": "I don't know, sir.", "book": "24927", "split": "train", "quality": "heuristic"}

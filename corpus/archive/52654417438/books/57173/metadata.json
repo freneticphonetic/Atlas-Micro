@@ -1,0 +1,15 @@
+{
+  "id": "57173",
+  "title": "A Yankee Girl at Shiloh",
+  "authors": "Curtis, Alice Turner, 1860-1958; Caley, Isabel W. (Isabel Wright), 1892- [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/57173.rdf",
+  "rights_sha256": "2057efb48bee2ecbdfafa4db02abb98586fb733a4cef4e9b40e59a5199c491ff",
+  "url": "https://www.gutenberg.org/cache/epub/57173/pg57173.txt",
+  "sha256": "ddb3fc55412f5beac7706b8466a41aeaebca02037221a6b2bd3d45c4324b1d3d",
+  "words": 39505,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

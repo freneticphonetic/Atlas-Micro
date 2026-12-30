@@ -1,0 +1,15 @@
+{
+  "id": "70182",
+  "title": "Tom Swift and his flying boat;",
+  "authors": "Appleton, Victor; Rogers, Walter S. (Walter Stanton), 1870-1937 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70182.rdf",
+  "rights_sha256": "c45e2e50c4834dd8e2f1fe40395466b257aa2d75601a839f9812255a2fb68edc",
+  "url": "https://www.gutenberg.org/cache/epub/70182/pg70182.txt",
+  "sha256": "a51e573e76bae60283f8bd81c45323dfae0a80b47f5eaf48341d1b5bd574405c",
+  "words": 44281,
+  "dialogue_pairs": 34,
+  "split": "train"
+}

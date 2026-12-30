@@ -1,0 +1,15 @@
+{
+  "id": "53513",
+  "title": "Hands Around [Reigen]: A Cycle of Ten Dialogues",
+  "authors": "Schnitzler, Arthur, 1862-1931; Edwards, L. D. [Translator]; Glaser, F. L. [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/53513.rdf",
+  "rights_sha256": "3f13fa9c9e9c55090a839dff4e19e6292cc13e20334b2bfdb5db8fd862a0dfed",
+  "url": "https://www.gutenberg.org/cache/epub/53513/pg53513.txt",
+  "sha256": "86b6b436bcd137b9411ce9312d506180b78e79e4d88082de9b15d110dc459803",
+  "words": 19681,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

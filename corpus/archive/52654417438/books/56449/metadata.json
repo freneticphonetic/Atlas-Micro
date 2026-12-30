@@ -1,0 +1,15 @@
+{
+  "id": "56449",
+  "title": "Snowed Up; or, The Sportman's Club in the Mountains",
+  "authors": "Castlemon, Harry, 1842-1915",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/56449.rdf",
+  "rights_sha256": "96315fffdd2c8075a6f57a8eca33f295af017d44d3f52558456eff7123cf98e6",
+  "url": "https://www.gutenberg.org/cache/epub/56449/pg56449.txt",
+  "sha256": "10023e1de9fdcef801c7fdd6049424a76ada8a5ffeab2b84a6ed21c460f72587",
+  "words": 52788,
+  "dialogue_pairs": 90,
+  "split": "train"
+}

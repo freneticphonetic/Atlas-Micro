@@ -1,0 +1,15 @@
+{
+  "id": "71876",
+  "title": "The Fairchilds",
+  "authors": "Guernsey, Lucy Ellen, 1826-1899",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/71876.rdf",
+  "rights_sha256": "b6ec5fa1935858d17a5c102df863df3ed7c93176e466ef1feb79ff63417fb282",
+  "url": "https://www.gutenberg.org/cache/epub/71876/pg71876.txt",
+  "sha256": "c80ba74e7bca0c0f74fcab2f57cf02c358d9b7519bef574ea5252c8955141887",
+  "words": 43099,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

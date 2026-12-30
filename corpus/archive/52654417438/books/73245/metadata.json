@@ -1,0 +1,15 @@
+{
+  "id": "73245",
+  "title": "The secret of Oaklands",
+  "authors": "Kelly, M. Harding (Minnie Harding); Evison, G. Henry, 1871-1928 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/73245.rdf",
+  "rights_sha256": "f5e235151160b6056eb146a897a0f562905652e4b2b31eefeb7ad4281e86f448",
+  "url": "https://www.gutenberg.org/cache/epub/73245/pg73245.txt",
+  "sha256": "eec687df460f7920f5b7000e437cf7249f39e1aa8b1b3ee172a7f5f68abceed1",
+  "words": 30968,
+  "dialogue_pairs": 36,
+  "split": "train"
+}

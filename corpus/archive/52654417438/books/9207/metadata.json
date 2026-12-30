@@ -1,0 +1,15 @@
+{
+  "id": "9207",
+  "title": "The Vision of the Fountain (From \"Twice Told Tales\")",
+  "authors": "Hawthorne, Nathaniel, 1804-1864",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/9207.rdf",
+  "rights_sha256": "488add7a3c4b42127a0b917e1c56369765dacecfe8c03488d2d0c335c6fc68b6",
+  "url": "https://www.gutenberg.org/cache/epub/9207/pg9207.txt",
+  "sha256": "450035523ee611ce30fe3ccae33e3702bd568cc18c53b60e1c83118fef3e4862",
+  "words": 1893,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "45443",
+  "title": "Jack the Young Explorer: A Boy's Experiances in the Unknown Northwest",
+  "authors": "Grinnell, George Bird, 1849-1938",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/45443.rdf",
+  "rights_sha256": "0e913f7c79db268afe5402115e2f02dacb7865b735fa21a72eb34dfcaf66122a",
+  "url": "https://www.gutenberg.org/cache/epub/45443/pg45443.txt",
+  "sha256": "79c9f91677181f602ec03520d93be548ca249f0402fb70aa8d29218b28b10456",
+  "words": 90925,
+  "dialogue_pairs": 13,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "62194",
+  "title": "Indian Summer",
+  "authors": "Hutchings, Emily Grant",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/62194.rdf",
+  "rights_sha256": "241705292a020f42596b6fc8027ebcb4bd45d4f425df9935614e744b41a0ce6d",
+  "url": "https://www.gutenberg.org/cache/epub/62194/pg62194.txt",
+  "sha256": "8cdc8fbc1f2f3ecd3c999f85be50f79b3cdffdb43fc8a18957d7f9886f06f59f",
+  "words": 78191,
+  "dialogue_pairs": 42,
+  "split": "train"
+}

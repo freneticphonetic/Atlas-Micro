@@ -1,0 +1,15 @@
+{
+  "id": "48537",
+  "title": "Billy Bounce",
+  "authors": "Denslow, W. W. (William Wallace), 1856-1915; Bragdon, Dudley A. (Dudley Acton), 1876-1917",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/48537.rdf",
+  "rights_sha256": "c012fa91c697b8eac42308c95e75bcb9325f44a1a29fe55d61928a1b5c8a2dc8",
+  "url": "https://www.gutenberg.org/cache/epub/48537/pg48537.txt",
+  "sha256": "b5e7f6a882c0fa9dd619c6428c09fe0674901ad68d3f35fed9b0df8589d393c1",
+  "words": 44151,
+  "dialogue_pairs": 446,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "21886",
+  "title": "Prisoners of Hope: A Tale of Colonial Virginia",
+  "authors": "Johnston, Mary, 1870-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21886.rdf",
+  "rights_sha256": "226b6e23ad51084376269db2a43a337f5d1264a442d92514d16d499e4ea935be",
+  "url": "https://www.gutenberg.org/cache/epub/21886/pg21886.txt",
+  "sha256": "e69a54f51cc5dbd6c6cdee590f7a07be8dcd9519d756b84dde044ae4adb12db2",
+  "words": 102347,
+  "dialogue_pairs": 126,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "61600",
+  "title": "The castaways of the flag",
+  "authors": "Verne, Jules, 1828-1905; Murphy, H. C. (Henry Cruse), 1886-1931 [Illustrator]; Wyss, Johann David, 1743-1818 [Other]; Metcalfe, Cranstoun, 1866-1939 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/61600.rdf",
+  "rights_sha256": "db70435ee56c607e1aba61e7450c573eb61abb8402001ed4b4cd768e901e5b3b",
+  "url": "https://www.gutenberg.org/cache/epub/61600/pg61600.txt",
+  "sha256": "4d77ffb6028824c39234a7048a3991d78d2d74b54669a0c12f1dbf6986f2c2f4",
+  "words": 53682,
+  "dialogue_pairs": 73,
+  "split": "train"
+}

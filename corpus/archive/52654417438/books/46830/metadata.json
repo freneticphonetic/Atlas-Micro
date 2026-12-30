@@ -1,0 +1,15 @@
+{
+  "id": "46830",
+  "title": "The Roadmender",
+  "authors": "Fairless, Michael, 1869-1901; Taylor, Will F. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/46830.rdf",
+  "rights_sha256": "135172d4b24cdc7f7e9a96084475896223294dde9a83bbaf5634d77175e12249",
+  "url": "https://www.gutenberg.org/cache/epub/46830/pg46830.txt",
+  "sha256": "b77c43e9575a4ee4c9987b03360f381c5f3d9da2461812df19c5e9f64c5d682a",
+  "words": 25449,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "478",
+  "title": "The Cost",
+  "authors": "Phillips, David Graham, 1867-1911",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/478.rdf",
+  "rights_sha256": "39deedc2c394eafcc0d72406a3093fa3982fd7e2acc62c27a538a76f8f9eb6de",
+  "url": "https://www.gutenberg.org/cache/epub/478/pg478.txt",
+  "sha256": "5de4bfa55aa403661290ca72e8530575821e755788ce25da07441955fc244e57",
+  "words": 75496,
+  "dialogue_pairs": 82,
+  "split": "train"
+}

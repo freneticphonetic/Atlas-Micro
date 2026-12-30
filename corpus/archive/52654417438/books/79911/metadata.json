@@ -1,0 +1,15 @@
+{
+  "id": "79911",
+  "title": "Bannion's cave",
+  "authors": "St. Clair, Margaret, 1911-1995; Finlay, Virgil, 1914-1971 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/79911.rdf",
+  "rights_sha256": "567f77d15e93f9238419c10df6b52d44a2bd5c7eba22f9c05b367c6817856e1b",
+  "url": "https://www.gutenberg.org/cache/epub/79911/pg79911.txt",
+  "sha256": "b24272370b6dafa7e660f289a2ca196169ad162a514c49d09a1d0676f062c466",
+  "words": 4529,
+  "dialogue_pairs": 5,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "58838",
+  "title": "The king's ring",
+  "authors": "Topelius, Zacharias, 1818-1898; Arnold, Herbert [Translator]; \u00d6hrwall, Sophie [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/58838.rdf",
+  "rights_sha256": "b6bd6c56f0e2ae55fb3e03fa1296e62ed161347b557add2028bc637a1d3b22e0",
+  "url": "https://www.gutenberg.org/cache/epub/58838/pg58838.txt",
+  "sha256": "81c5c1edf9b7eb5d713cc027e16070373122e365b9c11252cb73759d80ce8aa1",
+  "words": 84581,
+  "dialogue_pairs": 80,
+  "split": "train"
+}

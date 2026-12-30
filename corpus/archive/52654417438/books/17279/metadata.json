@@ -1,0 +1,15 @@
+{
+  "id": "17279",
+  "title": "The Mormon Prophet",
+  "authors": "Dougall, L. (Lily), 1858-1923",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/17279.rdf",
+  "rights_sha256": "247b8dfc6650e163d8e9fe9b819fc0aef7d236944ead2f166d16b680d9d83dd2",
+  "url": "https://www.gutenberg.org/cache/epub/17279/pg17279.txt",
+  "sha256": "2318c4f6626b2579e32497d964e0bdacd5884746a928a90d2add7145a0376f47",
+  "words": 98649,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

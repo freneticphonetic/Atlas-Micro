@@ -1,0 +1,15 @@
+{
+  "id": "8409",
+  "title": "Love-Letters Between a Nobleman and His Sister",
+  "authors": "Behn, Aphra, 1640-1689",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/8409.rdf",
+  "rights_sha256": "41e1111c41ed577026bae3fa935f77323938f2aed7b8689d939fabfe7ff75eff",
+  "url": "https://www.gutenberg.org/cache/epub/8409/pg8409.txt",
+  "sha256": "ddba6953feb9ad80ec735f95cc5159b0cf3cfc5153185069a665bde77edf9e25",
+  "words": 179062,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

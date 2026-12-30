@@ -1,0 +1,15 @@
+{
+  "id": "4082",
+  "title": "The Barrier",
+  "authors": "Beach, Rex, 1877-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4082.rdf",
+  "rights_sha256": "feafbd07d481982ae49147b15b6d1da73420904b12f59e6a46f7a85b2d1fd1d6",
+  "url": "https://www.gutenberg.org/cache/epub/4082/pg4082.txt",
+  "sha256": "372beb4fcb91ab355405d22706e45f0c4b0e8e45019a13498c7d5f3f4e3619e0",
+  "words": 87608,
+  "dialogue_pairs": 231,
+  "split": "train"
+}

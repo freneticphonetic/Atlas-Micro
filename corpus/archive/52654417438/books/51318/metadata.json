@@ -1,0 +1,15 @@
+{
+  "id": "51318",
+  "title": "The Prisoner of the Mill; or, Captain Hayward's \"Body Guard\"",
+  "authors": "Hazelton, Harry",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51318.rdf",
+  "rights_sha256": "f50429517faf2006a40712a000d2b1c3c5b77b824f19e819c8b985a4abb6bf6d",
+  "url": "https://www.gutenberg.org/cache/epub/51318/pg51318.txt",
+  "sha256": "3f14951e75e84682a65e5a8b050d3cccad7ede7bde84a9ef396c4fc2722ba61e",
+  "words": 33993,
+  "dialogue_pairs": 141,
+  "split": "train"
+}

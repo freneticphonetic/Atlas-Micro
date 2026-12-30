@@ -1,0 +1,15 @@
+{
+  "id": "60442",
+  "title": "Captain Peabody",
+  "authors": "Phillips, Rog, 1909-1965; Barth, Ernest Kurt, 1929-2001 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/60442.rdf",
+  "rights_sha256": "03fa5211440306405d22aac064ba5c960a60cd34aa1e83416493611d6be0ebb9",
+  "url": "https://www.gutenberg.org/cache/epub/60442/pg60442.txt",
+  "sha256": "b5e9e69634c8645af9326e69d5808b2fb085f47a27e5318375a0cffe73949e5b",
+  "words": 6497,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

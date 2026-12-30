@@ -1,0 +1,15 @@
+{
+  "id": "23556",
+  "title": "His Unquiet Ghost\n1911",
+  "authors": "Craddock, Charles Egbert, 1850-1922",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23556.rdf",
+  "rights_sha256": "aaff2233d3efb500e543e5e141033a04b29ed29bbb7aadc4bb3ec6ac0387a1c8",
+  "url": "https://www.gutenberg.org/cache/epub/23556/pg23556.txt",
+  "sha256": "a468d8eb5e0806b62df8d9e779b0c46ca76e4460b5241fca81344bcaba506d8d",
+  "words": 7907,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

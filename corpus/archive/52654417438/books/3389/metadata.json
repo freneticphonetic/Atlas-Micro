@@ -1,0 +1,15 @@
+{
+  "id": "3389",
+  "title": "Literature and Life (Complete)",
+  "authors": "Howells, William Dean, 1837-1920",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3389.rdf",
+  "rights_sha256": "4905f997e9b4f65b40bac82faaad6a491251aa22d1c7b51455f1df142e93c86a",
+  "url": "https://www.gutenberg.org/cache/epub/3389/pg3389.txt",
+  "sha256": "2aed64d196904dd6768f5cc636211a6ac6d0ad7a7d2c1d9ee4fdd802054916fe",
+  "words": 185846,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

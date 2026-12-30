@@ -1,0 +1,15 @@
+{
+  "id": "5987",
+  "title": "In Kedar's Tents",
+  "authors": "Merriman, Henry Seton, 1862-1903",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5987.rdf",
+  "rights_sha256": "8d062af1c81101bb30b272ee256a848fc4985b700e0a2cbcf85fbbb3bca17b5a",
+  "url": "https://www.gutenberg.org/cache/epub/5987/pg5987.txt",
+  "sha256": "2e5535695954b87f9367ffcb1cf778f29a4ec08b7f4fb87b614182f273349b71",
+  "words": 71382,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

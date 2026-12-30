@@ -1,0 +1,15 @@
+{
+  "id": "74734",
+  "title": "Caleb Field",
+  "authors": "Oliphant, Mrs. (Margaret), 1828-1897",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74734.rdf",
+  "rights_sha256": "5d04512901d80bdf11e9bd55e4b60094b1b2808e1a04a07ffd3adcd04d1151df",
+  "url": "https://www.gutenberg.org/cache/epub/74734/pg74734.txt",
+  "sha256": "e86edff741ffad8ce433bc91ac27420065773e4d66772afdf04f9bc67318e78c",
+  "words": 37234,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

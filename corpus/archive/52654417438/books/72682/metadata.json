@@ -1,0 +1,15 @@
+{
+  "id": "72682",
+  "title": "Rose, Blanche, and Violet, Volume 3 (of 3)",
+  "authors": "Lewes, George Henry, 1817-1878",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/72682.rdf",
+  "rights_sha256": "137899673ed00cb9a3432d9b79c78529bd95ce81c56fe561b355799dc017c14a",
+  "url": "https://www.gutenberg.org/cache/epub/72682/pg72682.txt",
+  "sha256": "06288698c27db3df47c8290a871b60576d3d4bee62baf836d9dd1e20f4b261fd",
+  "words": 56859,
+  "dialogue_pairs": 240,
+  "split": "train"
+}

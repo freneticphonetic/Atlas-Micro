@@ -1,0 +1,15 @@
+{
+  "id": "51717",
+  "title": "Tekla: A Romance of Love and War",
+  "authors": "Barr, Robert, 1850-1912",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/51717.rdf",
+  "rights_sha256": "2aad57ec793dc29e0b2495cfb5fe67ff3b8486da63c7c34a526fc912897fed22",
+  "url": "https://www.gutenberg.org/cache/epub/51717/pg51717.txt",
+  "sha256": "824ec8db05630e308f72d7eeb78c75b59c218dd509f905d4d886efce146f1ae3",
+  "words": 141282,
+  "dialogue_pairs": 138,
+  "split": "train"
+}

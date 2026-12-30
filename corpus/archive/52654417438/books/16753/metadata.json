@@ -1,0 +1,15 @@
+{
+  "id": "16753",
+  "title": "The Noble Spanish Soldier",
+  "authors": "Dekker, Thomas, 1572?-1632",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/16753.rdf",
+  "rights_sha256": "0042553b86f0a4817f7c32cc081b6eb3d11813d20441cd3d56b4bfdbca7d9fc0",
+  "url": "https://www.gutenberg.org/cache/epub/16753/pg16753.txt",
+  "sha256": "0579451e000df1cfede07db0d5b876e1cb00aca9249ac43da6eb8936f1d77818",
+  "words": 19586,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

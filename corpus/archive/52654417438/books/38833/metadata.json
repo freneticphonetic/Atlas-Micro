@@ -1,0 +1,15 @@
+{
+  "id": "38833",
+  "title": "The Lucky Piece: A Tale of the North Woods",
+  "authors": "Paine, Albert Bigelow, 1861-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38833.rdf",
+  "rights_sha256": "7de56229a314f3f79136b49431e0fdbb1551ccf43f561cd0e8b9cae942cc4026",
+  "url": "https://www.gutenberg.org/cache/epub/38833/pg38833.txt",
+  "sha256": "ab81040edcf6ca2f02b79d392f4034a5c5e708ab818f2a5e9b98242f5861d2bf",
+  "words": 50110,
+  "dialogue_pairs": 18,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "26087",
+  "title": "Paul the Courageous",
+  "authors": "Quiller-Couch, Mabel, 1865-1924",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26087.rdf",
+  "rights_sha256": "d89103105c08faf99147f2bdd253fc899c100b16e8a0ab97519bcad82f5bb8dc",
+  "url": "https://www.gutenberg.org/cache/epub/26087/pg26087.txt",
+  "sha256": "fb9b436773c14869e3c9c05e192c03122004f04cc042436d3d82b65bdb1b295f",
+  "words": 21227,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

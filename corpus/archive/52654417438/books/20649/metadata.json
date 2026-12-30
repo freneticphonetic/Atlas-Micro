@@ -1,0 +1,15 @@
+{
+  "id": "20649",
+  "title": "Oomphel in the Sky",
+  "authors": "Piper, H. Beam, 1904-1964",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/20649.rdf",
+  "rights_sha256": "4371b9f4d891b09ee0c9a838ec86e38344ccdf43550399e66d1858f5ca2f60bf",
+  "url": "https://www.gutenberg.org/cache/epub/20649/pg20649.txt",
+  "sha256": "89993234d793113ce5b9a95cdc408d060862b662f437e9b732745a4d16ed8e59",
+  "words": 17631,
+  "dialogue_pairs": 9,
+  "split": "train"
+}

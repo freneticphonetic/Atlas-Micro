@@ -1,0 +1,15 @@
+{
+  "id": "34946",
+  "title": "The Witch Doctor and other Rhodesian Studies",
+  "authors": "Worthington, Frank, 1874-1964",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34946.rdf",
+  "rights_sha256": "3f0c356486ea774cb16c1583d795ba70c73ec8412dfc507bf182111d0f79dd95",
+  "url": "https://www.gutenberg.org/cache/epub/34946/pg34946.txt",
+  "sha256": "d579b0cb49fbf13524e986e5c82ec13380d17ad302bba01e51d44f7c2d5aeba7",
+  "words": 58966,
+  "dialogue_pairs": 372,
+  "split": "train"
+}

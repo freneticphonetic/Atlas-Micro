@@ -1,0 +1,15 @@
+{
+  "id": "1737",
+  "title": "Facino Cane",
+  "authors": "Balzac, Honor\u00e9 de, 1799-1850; Bell, Clara, 1834-1927 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/1737.rdf",
+  "rights_sha256": "179a5392f5509817fe5d20d0a7daf36554de1eabc91f16af71de191ff78395a1",
+  "url": "https://www.gutenberg.org/cache/epub/1737/pg1737.txt",
+  "sha256": "9c90c8541f065dc79b4755d1f12e04f342ab62e29923e1a66d326c99af89d6f9",
+  "words": 5588,
+  "dialogue_pairs": 7,
+  "split": "train"
+}

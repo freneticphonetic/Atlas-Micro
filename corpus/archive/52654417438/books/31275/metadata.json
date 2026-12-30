@@ -1,0 +1,15 @@
+{
+  "id": "31275",
+  "title": "Letters to Eugenia; Or, A Preservative Against Religious Prejudices",
+  "authors": "Holbach, Paul Henri Thiry, baron d', 1723-1789; Middleton, Anthony C. [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/31275.rdf",
+  "rights_sha256": "e72f298d2bddf494bf21b0261f4a2ac1477ea61064744e996f6048966db160c7",
+  "url": "https://www.gutenberg.org/cache/epub/31275/pg31275.txt",
+  "sha256": "ff43e4cf0b9d7476974ec2195b49c2f725cb66464b6f0c98908d699e7964fdd0",
+  "words": 75434,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

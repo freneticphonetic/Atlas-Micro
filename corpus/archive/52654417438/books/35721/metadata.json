@@ -1,0 +1,15 @@
+{
+  "id": "35721",
+  "title": "Shakespeare and Music",
+  "authors": "Wilson, Christopher, 1874-1919",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/35721.rdf",
+  "rights_sha256": "87aabacd5f3a530ddbeb7f43f0de00ae448a521f0e39e518e169645517f74432",
+  "url": "https://www.gutenberg.org/cache/epub/35721/pg35721.txt",
+  "sha256": "7c4676de659c43540b531e581652795df5071d7a4f7d7d148c1f11fb5b1eaf5b",
+  "words": 55677,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

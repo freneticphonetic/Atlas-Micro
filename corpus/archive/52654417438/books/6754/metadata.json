@@ -1,0 +1,15 @@
+{
+  "id": "6754",
+  "title": "The tale of Brownie Beaver",
+  "authors": "Bailey, Arthur Scott, 1877-1949",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/6754.rdf",
+  "rights_sha256": "2ceeecd4493faa366559f31577ffd9f2cc8e3a071e91213ec9e26b3f1637565e",
+  "url": "https://www.gutenberg.org/cache/epub/6754/pg6754.txt",
+  "sha256": "247169a33d945a80b3f0db11cfbb9938b9518c465f426cfb1dfc0f381a30e97f",
+  "words": 12494,
+  "dialogue_pairs": 12,
+  "split": "train"
+}

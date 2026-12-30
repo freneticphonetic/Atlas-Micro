@@ -1,0 +1,15 @@
+{
+  "id": "5378",
+  "title": "A Modern Chronicle \u2014 Volume 05",
+  "authors": "Churchill, Winston, 1871-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/5378.rdf",
+  "rights_sha256": "0559e56b98c1263c82696d85c506268e592c55b794ede1a6cd20aa0866d6988a",
+  "url": "https://www.gutenberg.org/cache/epub/5378/pg5378.txt",
+  "sha256": "369c4f49cd042633e2c672f5f197422fee129a6bdaf69a064ae01306d21b4d2d",
+  "words": 20384,
+  "dialogue_pairs": 46,
+  "split": "validation"
+}

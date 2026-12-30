@@ -1,0 +1,15 @@
+{
+  "id": "70158",
+  "title": "Beast of prey",
+  "authors": "Williams, Jay, 1914-1978; Freas, Kelly, 1922-2005 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/70158.rdf",
+  "rights_sha256": "535531793809d00e58b725978df2fbf699c22e687554ce29bda859ece20fc932",
+  "url": "https://www.gutenberg.org/cache/epub/70158/pg70158.txt",
+  "sha256": "8eb01b53d5e9a44ce9bdaf0deef5e5f8e3e5e218ce6bcf0a68f6c9a6d65ba292",
+  "words": 4110,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

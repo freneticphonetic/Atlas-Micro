@@ -1,0 +1,15 @@
+{
+  "id": "74025",
+  "title": "The judging of the priestess",
+  "authors": "Bond, Nelson S., 1908-2006; Krupa, Julian S., 1913-1989 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/74025.rdf",
+  "rights_sha256": "55c2396b82fa594e46f542e5eabae4250cf5d0f93d5298391895a83419e8a9f7",
+  "url": "https://www.gutenberg.org/cache/epub/74025/pg74025.txt",
+  "sha256": "cb088240f25256c6ca7d3b48b8ef7732173b29cf87d38dbbe03588aa6dbeb320",
+  "words": 14254,
+  "dialogue_pairs": 3,
+  "split": "train"
+}

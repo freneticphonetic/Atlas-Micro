@@ -1,0 +1,15 @@
+{
+  "id": "63568",
+  "title": "Buffalo Bill's best bet",
+  "authors": "Ingraham, Prentiss, 1843-1904",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63568.rdf",
+  "rights_sha256": "2b002279bc38849f61443ffa95b1ca8442111c717d2a834c961943d424146d0d",
+  "url": "https://www.gutenberg.org/cache/epub/63568/pg63568.txt",
+  "sha256": "da649a5f86fe864f0153d0841b802079d7a420a7b59fc0a11d363d1d2966e86f",
+  "words": 78246,
+  "dialogue_pairs": 210,
+  "split": "train"
+}

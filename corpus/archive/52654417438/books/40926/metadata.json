@@ -1,0 +1,15 @@
+{
+  "id": "40926",
+  "title": "Meg, of Valencia",
+  "authors": "Jarrell, Myra Williams, 1867-1937",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/40926.rdf",
+  "rights_sha256": "2c540006f9237825404dfe230effcec55c091d95d770be14ab6174595b531df3",
+  "url": "https://www.gutenberg.org/cache/epub/40926/pg40926.txt",
+  "sha256": "28c966881482b001ef3734433172e0cfc95d144611488083785571b06f2e3fbe",
+  "words": 18701,
+  "dialogue_pairs": 16,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "26851",
+  "title": "Tom Brown at Oxford",
+  "authors": "Hughes, Thomas, 1822-1896",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/26851.rdf",
+  "rights_sha256": "921a75674379ed632ed988c449c24d29ebe766f23295fad262af31fa3a9b36f5",
+  "url": "https://www.gutenberg.org/cache/epub/26851/pg26851.txt",
+  "sha256": "1d80b08291197aaa2272698602b84fc0daf984ad290d39c015c12b6a358b9746",
+  "words": 249510,
+  "dialogue_pairs": 398,
+  "split": "train"
+}

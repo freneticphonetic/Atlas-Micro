@@ -1,0 +1,15 @@
+{
+  "id": "38570",
+  "title": "When a Cobbler Ruled the King",
+  "authors": "Seaman, Augusta Huiell, 1879-1950; Edwards, George Wharton, 1859-1950 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/38570.rdf",
+  "rights_sha256": "c46e12a0084b2ffb2d638e568ce081101164a29452a05b471547cdaa095fd9ec",
+  "url": "https://www.gutenberg.org/cache/epub/38570/pg38570.txt",
+  "sha256": "39f7e31302ee13e956fe8fabb5b02792c282cd7d661ea7c553543b408229c7c5",
+  "words": 49308,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "42989",
+  "title": "The Plattner Story, and Others",
+  "authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/42989.rdf",
+  "rights_sha256": "55046d603de59e9469abaa6921e7865d2a55a63e66bb8c2304cd57826a0f957f",
+  "url": "https://www.gutenberg.org/cache/epub/42989/pg42989.txt",
+  "sha256": "452491e06a14c820c5cfbeb7ac6cd969a5f1cf2e2d519a5b41d1187bef7374a4",
+  "words": 78014,
+  "dialogue_pairs": 76,
+  "split": "train"
+}

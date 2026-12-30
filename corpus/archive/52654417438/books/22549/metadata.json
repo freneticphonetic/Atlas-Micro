@@ -1,0 +1,15 @@
+{
+  "id": "22549",
+  "title": "Space Prison",
+  "authors": "Godwin, Tom, 1915-1980",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/22549.rdf",
+  "rights_sha256": "e3960b695ab26381c2c1a429421d8108e0a26617d2bf474535ee87d24d59a511",
+  "url": "https://www.gutenberg.org/cache/epub/22549/pg22549.txt",
+  "sha256": "cf548bec42a96026e6cd91dfb72dd290b14ff89a5105d395570e521c074bbffc",
+  "words": 54820,
+  "dialogue_pairs": 18,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "29224",
+  "title": "The Group: A Farce",
+  "authors": "Warren, Mercy Otis, 1728-1814; Moses, Montrose Jonas, 1878-1934 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/29224.rdf",
+  "rights_sha256": "a32fb9c3ef29c964a141aca4e1f1e80ded83b0afbdd99fa48df5ff92c15b6ff5",
+  "url": "https://www.gutenberg.org/cache/epub/29224/pg29224.txt",
+  "sha256": "ce0f15683d638719743e6186f8f39db83dbbf73d1491da50473bfcc0bcf6b552",
+  "words": 5402,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

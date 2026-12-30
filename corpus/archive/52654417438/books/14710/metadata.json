@@ -1,0 +1,15 @@
+{
+  "id": "14710",
+  "title": "Uncle Titus and His Visit to the Country",
+  "authors": "Spyri, Johanna, 1827-1901; Brooks, Louise, 1835-1892 [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/14710.rdf",
+  "rights_sha256": "33ea0abad97f41b82ce169a044203d30a4066a5c4db40744931baef877f7b57f",
+  "url": "https://www.gutenberg.org/cache/epub/14710/pg14710.txt",
+  "sha256": "45cb6afaee24327f6a88477dcd774ce64c5a68626610ec291e32019df77f75d3",
+  "words": 34724,
+  "dialogue_pairs": 10,
+  "split": "train"
+}

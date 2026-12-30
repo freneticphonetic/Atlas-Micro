@@ -1,0 +1,15 @@
+{
+  "id": "28644",
+  "title": "Beyond the Door",
+  "authors": "Dick, Philip K., 1928-1982",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/28644.rdf",
+  "rights_sha256": "edfbaa120fcca5192f3f89a4cd63e5cf5831e7cc81ebe9f7cfc8b202ec647bf8",
+  "url": "https://www.gutenberg.org/cache/epub/28644/pg28644.txt",
+  "sha256": "94bb44b788ab8fd723c72eff026911f83fd169f5f7ecbcd4ab88b6e598895a09",
+  "words": 2499,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

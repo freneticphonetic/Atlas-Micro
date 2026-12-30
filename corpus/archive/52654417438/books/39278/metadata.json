@@ -1,0 +1,15 @@
+{
+  "id": "39278",
+  "title": "The Portland Sketch Book",
+  "authors": "Stephens, Ann S. (Ann Sophia), 1810-1886 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/39278.rdf",
+  "rights_sha256": "bde85ca37447760b8f1015409c744101a2948731b958ed3ed6e38c85847d141a",
+  "url": "https://www.gutenberg.org/cache/epub/39278/pg39278.txt",
+  "sha256": "767e7d77d0e4a83d5dc610497c6e22af763f6be54c7d88ac2d84271a0b6bedb3",
+  "words": 78361,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

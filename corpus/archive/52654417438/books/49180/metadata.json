@@ -1,0 +1,15 @@
+{
+  "id": "49180",
+  "title": "A Select Collection of Old English Plays, Volume 15",
+  "authors": "Dodsley, Robert, 1703-1764; Hazlitt, William Carew, 1834-1913 [Editor]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/49180.rdf",
+  "rights_sha256": "4bbfed50e0c9dde601df3a0c85472367fd15a567dd9d4dd512e5559e5f4c32e4",
+  "url": "https://www.gutenberg.org/cache/epub/49180/pg49180.txt",
+  "sha256": "c13ed5f247456989e154fee0e8115181116a7ac80c84091236d7310ec8c80545",
+  "words": 125951,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

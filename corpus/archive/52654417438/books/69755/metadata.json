@@ -1,0 +1,15 @@
+{
+  "id": "69755",
+  "title": "Women for votes",
+  "authors": "Hughes, Elizabeth",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/69755.rdf",
+  "rights_sha256": "074cc019e101075f707989016970c705c85dc398b4de4d4acc37eca2ae1dd23e",
+  "url": "https://www.gutenberg.org/cache/epub/69755/pg69755.txt",
+  "sha256": "dd5c0e623edb769d46d832330069dfca12e9bb1e12ed9b734ee01cd2f16d80f6",
+  "words": 24629,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

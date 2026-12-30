@@ -1,0 +1,15 @@
+{
+  "id": "4333",
+  "title": "Studies from Court and Cloister: being essays, historical and literary dealing mainly with subjects relating to the XVIth and XVIIth centuries",
+  "authors": "Stone, J. M. (Jean Mary), 1853-1908",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/4333.rdf",
+  "rights_sha256": "9e0427e8d9c73aba9f3c96f63e88dd18a18f88c41eb85884cf29fdd10fda6c41",
+  "url": "https://www.gutenberg.org/cache/epub/4333/pg4333.txt",
+  "sha256": "60a3f14d9ca5fe36db024a31caa602f846aa8cbe758a86b4fa74c514e332a2e3",
+  "words": 119669,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

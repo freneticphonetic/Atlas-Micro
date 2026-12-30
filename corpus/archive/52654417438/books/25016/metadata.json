@@ -1,0 +1,15 @@
+{
+  "id": "25016",
+  "title": "The House of Souls",
+  "authors": "Machen, Arthur, 1863-1947",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/25016.rdf",
+  "rights_sha256": "263cc46c59ea24e33f3d1ddf90e1b6ce0781094b79bbb0f576e075f47e2e2a2a",
+  "url": "https://www.gutenberg.org/cache/epub/25016/pg25016.txt",
+  "sha256": "ba7c5d4b10341d581bc42dad1fd5dcd9a8a32d9cf5fb0fb4235dbcc2662b3a09",
+  "words": 86670,
+  "dialogue_pairs": 0,
+  "split": "validation"
+}

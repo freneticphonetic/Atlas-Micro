@@ -1,0 +1,15 @@
+{
+  "id": "63189",
+  "title": "Highwayman of the Void",
+  "authors": "Pohl, Frederik, 1919-2013; Wylie, Dirk, 1920-1949 [Dubious author]; Doolin, Joseph, 1896-1967 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/63189.rdf",
+  "rights_sha256": "dee2df8dd5f1086fadaafbf891191ce4ba7ef867af216b327acc5f2b6ceacd87",
+  "url": "https://www.gutenberg.org/cache/epub/63189/pg63189.txt",
+  "sha256": "2ae627dcf7cf65a0a3f4ea41209b13435037070ad63cf379a8d1dff168a9ca01",
+  "words": 14745,
+  "dialogue_pairs": 4,
+  "split": "train"
+}

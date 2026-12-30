@@ -1,0 +1,15 @@
+{
+  "id": "34512",
+  "title": "Rosalind at Red Gate",
+  "authors": "Nicholson, Meredith, 1866-1947; Keller, Arthur Ignatius, 1866-1924 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/34512.rdf",
+  "rights_sha256": "919b7f39ff7bbffe0901e322be13ae942f6d5d97f75b7d3ff9753f5ea9a05665",
+  "url": "https://www.gutenberg.org/cache/epub/34512/pg34512.txt",
+  "sha256": "b7de27b88eab4b3807be9d5795c90d5b93ee38f994d52130c4c85b4cc546b1d5",
+  "words": 79729,
+  "dialogue_pairs": 119,
+  "split": "train"
+}

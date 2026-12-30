@@ -1,0 +1,15 @@
+{
+  "id": "32759",
+  "title": "Red Nails",
+  "authors": "Howard, Robert E. (Robert Ervin), 1906-1936",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32759.rdf",
+  "rights_sha256": "7734336f43e970a7b5e64b275f9e6f258d7a53fdbb753586b4c475c6814e6930",
+  "url": "https://www.gutenberg.org/cache/epub/32759/pg32759.txt",
+  "sha256": "6090e5f6dcef879fe17e94ea16f26432d41231f77700474c87190c88490f0062",
+  "words": 31379,
+  "dialogue_pairs": 11,
+  "split": "train"
+}

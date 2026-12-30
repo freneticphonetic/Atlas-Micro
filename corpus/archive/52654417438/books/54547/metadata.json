@@ -1,0 +1,15 @@
+{
+  "id": "54547",
+  "title": "Young Stowaways in Space",
+  "authors": "Elam, Richard M. (Richard Mace), 1920-2013; McCann, Gerald, 1916-1995 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/54547.rdf",
+  "rights_sha256": "3230482082bef02083d1ad35d1c6fac18a334c1b3b76e508ae2e5a8a1c8b0f7c",
+  "url": "https://www.gutenberg.org/cache/epub/54547/pg54547.txt",
+  "sha256": "26a14d832c14c6c821c6ff509b9847f825f799483978a6b234bac6ddbb7e8e3d",
+  "words": 36501,
+  "dialogue_pairs": 22,
+  "split": "train"
+}

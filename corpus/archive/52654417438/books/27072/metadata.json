@@ -1,0 +1,15 @@
+{
+  "id": "27072",
+  "title": "The Flying Doctor\n(Le M\u00e9decin Volant)",
+  "authors": "Moli\u00e8re, 1622-1673; Wall, Charles Heron [Translator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/27072.rdf",
+  "rights_sha256": "b398f241e95beb4c02ab9fbccd9595e4bd838d7de008def87abb8b764e8db60a",
+  "url": "https://www.gutenberg.org/cache/epub/27072/pg27072.txt",
+  "sha256": "81519ab756a331dd56aa811a028e18cb4a1ab2dc88bcb051436bdf2bbcf37b6a",
+  "words": 4151,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

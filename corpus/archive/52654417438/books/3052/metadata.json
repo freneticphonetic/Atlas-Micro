@@ -1,0 +1,15 @@
+{
+  "id": "3052",
+  "title": "Complete Works of Plutarch \u2014 Volume 3: Essays and Miscellanies",
+  "authors": "Plutarch, 46-120?",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/3052.rdf",
+  "rights_sha256": "62717633c00635fd7bb7faf1c8f535d1206020a502e1d72591aa76206fecc5e6",
+  "url": "https://www.gutenberg.org/cache/epub/3052/pg3052.txt",
+  "sha256": "cd07ba1c756a510a68a8110739e321421e549554bd3d14e177806195ae5056f4",
+  "words": 276276,
+  "dialogue_pairs": 1,
+  "split": "train"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "23996",
+  "title": "Jewel Weed",
+  "authors": "Winter, Alice Ames, 1865-1944; Fisher, Harrison, 1875-1934 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/23996.rdf",
+  "rights_sha256": "1c265fb858024ad1cb383e7565267793129f499a41795a677c3f5b776a6fef39",
+  "url": "https://www.gutenberg.org/cache/epub/23996/pg23996.txt",
+  "sha256": "094e982f1de939d0fc45af6efc4fb4e742220cc6519b217a6210d1eb2a023504",
+  "words": 86425,
+  "dialogue_pairs": 102,
+  "split": "validation"
+}

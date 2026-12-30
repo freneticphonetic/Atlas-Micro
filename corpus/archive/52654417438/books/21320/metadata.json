@@ -1,0 +1,15 @@
+{
+  "id": "21320",
+  "title": "Mass' George: A Boy's Adventures in the Old Savannah",
+  "authors": "Fenn, George Manville, 1831-1909; Smith, W. T. [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/21320.rdf",
+  "rights_sha256": "b3ed49d97b509d963f931b2196ed51b9d7da50501f173bcb5181eb20ad288d91",
+  "url": "https://www.gutenberg.org/cache/epub/21320/pg21320.txt",
+  "sha256": "416f488217a348d6b4f1cbfaa66c4db3b9362f27da8b0094116b75c55f03b5e0",
+  "words": 137601,
+  "dialogue_pairs": 731,
+  "split": "train"
+}

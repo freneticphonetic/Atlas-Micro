@@ -1,0 +1,15 @@
+{
+  "id": "32407",
+  "title": "Fair and Warmer",
+  "authors": "Von Wald, E. G.; Orban, Paul, 1896-1974 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/32407.rdf",
+  "rights_sha256": "d0b71d410f24de50326e4d3b20a947dd78b426f57fc1f6a75988a7a60feabcf9",
+  "url": "https://www.gutenberg.org/cache/epub/32407/pg32407.txt",
+  "sha256": "bda07542214fd765bc7cdea9436105d15520a03e81d587be833e3ade314ce62b",
+  "words": 6309,
+  "dialogue_pairs": 8,
+  "split": "train"
+}

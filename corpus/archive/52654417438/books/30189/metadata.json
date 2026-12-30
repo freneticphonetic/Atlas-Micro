@@ -1,0 +1,15 @@
+{
+  "id": "30189",
+  "title": "Show Business",
+  "authors": "Ellanby, Boyd; Hunter, Mel, 1927-2004 [Illustrator]",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/30189.rdf",
+  "rights_sha256": "59cdf87e7257b393a0e8593c6bd4014ab0d02dfc682ee116762864ac1209121b",
+  "url": "https://www.gutenberg.org/cache/epub/30189/pg30189.txt",
+  "sha256": "bd9115500b71aa6f046c5b6267d59bb481978aed03f701772cc1f96631a411a8",
+  "words": 2665,
+  "dialogue_pairs": 0,
+  "split": "train"
+}

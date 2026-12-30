@@ -1,0 +1,15 @@
+{
+  "id": "36183",
+  "title": "The Life of George Washington. In Words of One Syllable",
+  "authors": "Pollard, Josephine, 1834-1892",
+  "rights": [
+    "Public domain in the USA."
+  ],
+  "rights_source": "https://www.gutenberg.org/ebooks/36183.rdf",
+  "rights_sha256": "4e70162a04d8c7631b98a1a3b2526ab5ecf7b571d993a33d24b8e99d1c797125",
+  "url": "https://www.gutenberg.org/cache/epub/36183/pg36183.txt",
+  "sha256": "153ba7bb71bc3087884cf30f640645c94d7d01dc392e450e1b4ffcf4b68f0890",
+  "words": 40919,
+  "dialogue_pairs": 4,
+  "split": "train"
+}
