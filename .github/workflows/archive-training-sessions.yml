@@ -19,15 +19,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - run: '52687669455'
-            artifact: '18216636082'
-            digest: a42d2cb9c09555f0778d6b51d901de4fb6098f8ef0613e6f20fd86777e23f68e
-          - run: '52693268323'
-            artifact: '18217234558'
-            digest: e93bf8517f9c5890707eb79aed09348287cfc98615736f2f74b21f390ef2de69
-          - run: '52699097017'
-            artifact: '18221715415'
-            digest: b009b373a9ed9426c88d1ba3885484983c379ad5125ba4a0f3581750a8e3f4f4
+          - run: '52760592512'
+            artifact: '18248055221'
+            digest: 780be695e499e5bc7dca6057a4bff711db4d6564c5c347c65c0ab8ef7daddb98
     env:
       GH_TOKEN: ${{ github.token }}
       RUN_ID: ${{ matrix.run }}
