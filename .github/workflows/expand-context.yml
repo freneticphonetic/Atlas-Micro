@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - run: pip install safetensors==0.8.0
+      - run: pip install safetensors==0.8.0 numpy==2.2.6
       - name: Expand trained checkpoint and verify parity
         env:
           PYTHONPATH: micro
