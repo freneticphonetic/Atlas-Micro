@@ -2,7 +2,7 @@ name: Publish playground model
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/publish-playground.yml']
+    paths: ['.github/workflows/publish-playground.yml', 'micro/inference-reference.mjs', 'micro/playground.html']
   workflow_dispatch:
 permissions:
   contents: read
@@ -91,6 +91,9 @@ jobs:
           (p/'index.html').write_text(s)
           PY
           touch /tmp/site/.nojekyll
+          test -s /tmp/site/model/manifest.json
+          test -s /tmp/site/inference-reference.mjs
+          test "$(find /tmp/site/model -name '*.safetensors' | wc -l)" = 8
       - uses: actions/upload-pages-artifact@v3
         with:
           path: /tmp/site
