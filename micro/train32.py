@@ -106,8 +106,8 @@ books={4363:'F. Scott Fitzgerald, Flappers and Philosophers',1342:'Jane Austen, 
 literature=[]
 prov['literature']=[]
 for book,title in books.items():
-    source=f'https://www.gutenberg.org/cache/epub/{book}/pg{book}.txt'
-    with urllib.request.urlopen(source,timeout=120) as response:
+    book_url=f'https://www.gutenberg.org/cache/epub/{book}/pg{book}.txt'
+    with urllib.request.urlopen(book_url,timeout=120) as response:
         raw_book=response.read(5_000_001)
     assert len(raw_book)<=5_000_000
     body=raw_book.decode('utf-8-sig')
@@ -120,7 +120,7 @@ for book,title in books.items():
     assert chunks,title
     story_test.extend(chunks[::20])
     literature.extend(c for i,c in enumerate(chunks) if i%20)
-    prov['literature'].append({'title':title,'source':source,'sha256':hashlib.sha256(raw_book).hexdigest(),'license':'US public domain edition; verify local jurisdiction','chunks':len(chunks)})
+    prov['literature'].append({'title':title,'source':book_url,'sha256':hashlib.sha256(raw_book).hexdigest(),'license':'US public domain edition; verify local jurisdiction','chunks':len(chunks)})
 (out/'corpus-provenance.json').write_text(json.dumps(prov,indent=2))
 stories.extend(literature)
 story_test=story_test[:100]+random.Random(45).sample(story_test[100:],min(100,len(story_test)-100))
