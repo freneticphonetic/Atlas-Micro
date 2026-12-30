@@ -1,0 +1,79 @@
+name: Archive acquired literary corpus
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/archive-corpus.yml']
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: archive-literary-corpus
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download and verify original artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/18206231152/zip > /tmp/corpus.zip
+          echo '06186bde43b5d5c54c94317de895cdbd3096c7400d35fd811964cfb8600d35e5  /tmp/corpus.zip' | sha256sum -c -
+      - name: Partition corpus by Gutenberg work
+        run: |
+          python - <<'PY'
+          import json, zipfile, pathlib, collections, re
+          root=pathlib.Path('corpus/archive/52654417438')
+          assert not root.exists(), 'Archive already exists; refusing to append duplicate records'
+          root.mkdir(parents=True,exist_ok=True)
+          with zipfile.ZipFile('/tmp/corpus.zip') as z:
+              names={pathlib.PurePosixPath(n).name:n for n in z.namelist() if not n.endswith('/')}
+              raw=z.read(names['manifest.json'])
+              manifest=json.loads(raw)
+              books={str(b['id']):b for b in manifest['books']}
+              assert len(books)==2000
+              assert all(re.fullmatch(r'[0-9]+',k) for k in books)
+              assert all(any(v.casefold().rstrip('.')=='public domain in the usa' for v in b['rights']) for b in books.values())
+              (root/'manifest.json').write_bytes(raw)
+              counts={}
+              for kind in ('prose','dialogue'):
+                  counts[kind]=collections.Counter()
+                  sizes=collections.Counter()
+                  with z.open(names[kind+'.jsonl']) as stream:
+                      for line in stream:
+                          row=json.loads(line)
+                          k=str(row['book'])
+                          assert k in books and row['split']==books[k]['split']
+                          part=sizes[k]//20000000
+                          if sizes[k]%20000000+len(line)>20000000:
+                              sizes[k]=(part+1)*20000000
+                              part+=1
+                          d=root/'books'/k
+                          d.mkdir(parents=True,exist_ok=True)
+                          p=d/f'{kind}-{part:03d}.jsonl'
+                          with p.open('ab') as f: f.write(line)
+                          sizes[k]+=len(line)
+                          counts[kind][k]+=1
+              assert set(counts['prose'])==set(books)
+              assert sum(counts['dialogue'].values())==manifest['dialogue_pairs']==145871
+              for k,b in books.items():
+                  assert counts['dialogue'][k]==b['dialogue_pairs']
+                  (root/'books'/k/'metadata.json').write_text(json.dumps(b,indent=2)+'\n')
+              assert all(p.stat().st_size<25000000 for p in root.rglob('*') if p.is_file())
+              (root/'archive-info.json').write_text(json.dumps({'source_run':52654417438,'artifact_id':18206231152,'artifact_sha256':'06186bde43b5d5c54c94317de895cdbd3096c7400d35fd811964cfb8600d35e5','books':len(books),'prose_rows':sum(counts['prose'].values()),'dialogue_rows':sum(counts['dialogue'].values()),'note':'Normalized passages and heuristic dialogue, not original ebooks.'},indent=2)+'\n')
+              print((root/'archive-info.json').read_text())
+          PY
+      - name: Commit archive only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add corpus/archive/52654417438
+          git diff --cached --stat | tail -1
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive verified 2000-work literary corpus [skip ci]"
+          git push origin HEAD:main
