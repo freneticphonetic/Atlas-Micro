@@ -3,12 +3,14 @@
    No trained values are changed. Deliberately not a fast inference backend. */
 const V=8192,T=256;
 let W=null,D=0,L=0,H=0;
+let previous=[],cache=[],last=null;
+function reset(){previous=[];cache=[];last=null;}
 export function loadFlat(weights) {
   if (!(weights instanceof Float32Array)) throw Error("Expected Float32Array");
   if (weights.length===7675392) {D=256;L=7;H=4;}
   else if (weights.length===32656384) {D=512;L=9;H=8;}
   else throw Error("Unsupported FP32 weight count: "+weights.length);
-  W=weights;
+  W=weights;reset();
   return {vocab_size:V,hidden_size:D,num_hidden_layers:L,num_attention_heads:H,max_position_embeddings:T,parameters:W.length};
 }
 export function architecture(){return W?{D,L,H,V,T,parameters:W.length}:null;}
@@ -35,14 +37,18 @@ export function forward(ids){
   if(!W)throw Error("Load FP32 weights first");
   if(!Array.isArray(ids)||ids.length<1||ids.length>T)throw Error("Token count must be 1..256");
   for(const id of ids)if(!Number.isInteger(id)||id<0||id>=V)throw Error("Invalid token ID");
-  let x=ids.map((id,t)=>Float32Array.from({length:D},(_,i)=>W[id*D+i]+W[V*D+t*D+i]));
+  if(previous.length>ids.length||previous.some((id,i)=>id!==ids[i]))reset();
+  const start=previous.length;
+  if(start===ids.length&&last)return last.slice();
+  let x=ids.slice(start).map((id,t)=>Float32Array.from({length:D},(_,i)=>W[id*D+i]+W[V*D+(t+start)*D+i]));
   let p=(V+T)*D;
   for(let l=0;l<L;l++){
     let g=p,b=p+D,g2=p+2*D,b2=p+3*D;p+=4*D;
     let qw=p;p+=3*D*D;let ow=p;p+=D*D;let up=p;p+=4*D*D;let down=p;p+=4*D*D;
-    const q=x.map(s=>mat(norm(s,g,b),qw,3*D));
+    const q=cache[l]??(cache[l]=[]);
+    for(const s of x)q.push(mat(norm(s,g,b),qw,3*D));
     const next=[];
-    for(let t=0;t<x.length;t++){
+    for(let t=start;t<ids.length;t++){
       const attention=new Float32Array(D);
       for(let k=0;k<H;k++){
         const width=D/H,off=k*width,scores=new Float64Array(t+1);
@@ -61,7 +67,7 @@ export function forward(ids){
       }
       const attnOut=mat(attention,ow,D);
       const y=new Float32Array(D);
-      for(let i=0;i<D;i++)y[i]=x[t][i]+attnOut[i];
+      for(let i=0;i<D;i++)y[i]=x[t-start][i]+attnOut[i];
       const pre=mat(norm(y,g2,b2),up,4*D);
       for(let i=0;i<pre.length;i++){
         const z=pre[i];
@@ -73,5 +79,7 @@ export function forward(ids){
     }
     x=next;
   }
-  return mat(norm(x.at(-1),p,p+D),0,V);
+  last=mat(norm(x.at(-1),p,p+D),0,V);
+  previous=ids.slice();
+  return last.slice();
 }
