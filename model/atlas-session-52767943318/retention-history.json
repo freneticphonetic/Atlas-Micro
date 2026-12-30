@@ -1,0 +1,107 @@
+[
+  {
+    "step": 0,
+    "prose_nll": 4.292487523555756,
+    "dolly_nll": 6.11521625995636,
+    "squad_nll": 6.677682473487461,
+    "eligible": true
+  },
+  {
+    "step": 200,
+    "prose_nll": 4.287177800734838,
+    "dolly_nll": 5.696645178794861,
+    "squad_nll": 5.603436789561793,
+    "eligible": true
+  },
+  {
+    "step": 400,
+    "prose_nll": 4.2864060119787855,
+    "dolly_nll": 5.646479933261872,
+    "squad_nll": 5.567198630460759,
+    "eligible": true
+  },
+  {
+    "step": 503,
+    "prose_nll": 4.28613630771637,
+    "dolly_nll": 5.627294631004333,
+    "squad_nll": 5.518181567339553,
+    "eligible": true
+  },
+  {
+    "step": 600,
+    "prose_nll": 4.285018502076467,
+    "dolly_nll": 5.619062671661377,
+    "squad_nll": 5.504124206365998,
+    "eligible": true
+  },
+  {
+    "step": 800,
+    "prose_nll": 4.281290216445923,
+    "dolly_nll": 5.584479866027832,
+    "squad_nll": 5.477555159440975,
+    "eligible": true
+  },
+  {
+    "step": 1000,
+    "prose_nll": 4.279345095157623,
+    "dolly_nll": 5.5573804831504825,
+    "squad_nll": 5.428575446925213,
+    "eligible": true
+  },
+  {
+    "step": 1200,
+    "prose_nll": 4.2763894283771515,
+    "dolly_nll": 5.532649443149567,
+    "squad_nll": 5.3856303175700075,
+    "eligible": true
+  },
+  {
+    "step": 1400,
+    "prose_nll": 4.274814243714014,
+    "dolly_nll": 5.507934401035309,
+    "squad_nll": 5.347279890296385,
+    "eligible": true
+  },
+  {
+    "step": 1586,
+    "prose_nll": 4.273376009861628,
+    "dolly_nll": 5.491332683563233,
+    "squad_nll": 5.38395528695018,
+    "eligible": true
+  },
+  {
+    "step": 1600,
+    "prose_nll": 4.273397428592046,
+    "dolly_nll": 5.494978985786438,
+    "squad_nll": 5.372036176858489,
+    "eligible": true
+  },
+  {
+    "step": 1800,
+    "prose_nll": 4.270316017071406,
+    "dolly_nll": 5.485526282787323,
+    "squad_nll": 5.342870596757869,
+    "eligible": true
+  },
+  {
+    "step": 2000,
+    "prose_nll": 4.268455746571223,
+    "dolly_nll": 5.464260194301605,
+    "squad_nll": 5.322442064580229,
+    "eligible": true
+  },
+  {
+    "step": 2200,
+    "prose_nll": 4.26592988093694,
+    "dolly_nll": 5.4540198612213135,
+    "squad_nll": 5.3105309009552,
+    "eligible": true
+  },
+  {
+    "step": 2400,
+    "prose_nll": 4.265385188659033,
+    "dolly_nll": 5.435562353134156,
+    "squad_nll": 5.29049780688335,
+    "eligible": true
+  }
+]
