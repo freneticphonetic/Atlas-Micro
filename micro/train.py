@@ -9,6 +9,13 @@ threads=int(os.environ.get('ATLAS_THREADS',min(4,len(os.sched_getaffinity(0)) if
 assert threads>0
 torch.set_num_threads(threads)
 started=time.monotonic()
+session_budget=int(os.environ.get('ATLAS_SESSION_SECONDS','1800'))
+assert session_budget>0
+def session_expired(): return time.monotonic()-started>=session_budget
+def pause_session():
+    (out/'paused.json').write_text(json.dumps({'reason':'session budget reached'}))
+    print('Checkpoint saved; ending session for durable artifact upload',flush=True)
+    raise SystemExit(0)
 out=Path('out'); out.mkdir(exist_ok=True)
 # Original, synthetic research examples; hold out distinct entities and phrasing.
 facts=[('a robin','a bird'),('a violin','an instrument'),('a rose','a flower'),('a whale','a mammal'),('a bicycle','a vehicle'),('a cedar','a tree'),('a carrot','a vegetable'),('a trout','a fish')]
@@ -110,7 +117,10 @@ story_test=story_test[:100]+random.Random(45).sample(story_test[100:],min(100,le
 texts=[f'User: {q}\nAtlas: {a}' for q,a in rows]
 texts.extend(stories)
 tok=Tokenizer(models.BPE(unk_token='[UNK]')); tok.pre_tokenizer=pre_tokenizers.ByteLevel(add_prefix_space=False); tok.decoder=decoders.ByteLevel()
-tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['[UNK]','[EOS]'],initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
+if os.environ.get('ATLAS_RESUME'):
+    tok=Tokenizer.from_file(str(Path(os.environ['ATLAS_RESUME'])/'tokenizer.json'))
+else:
+    tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['[UNK]','[EOS]'],initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
 # Reserve unused vocabulary slots; mask them at generation.
 tok.add_tokens([f'[RESERVED_{i}]' for i in range(V-tok.get_vocab_size())])
 assert tok.get_vocab_size()==V
@@ -199,7 +209,9 @@ for step in range(pretrain_start,pretrain_total):
     torch.nn.utils.clip_grad_norm_(m.parameters(),1.0)
     opt.step()
     if step%100==0: print('pretrain',step,float(loss.detach()),flush=True)
-    if (step+1)%200==0: save_resume(out/'pretrain-resume.pt','pretrain',step+1,opt)
+    if (step+1)%200==0 or session_expired():
+        save_resume(out/'pretrain-resume.pt','pretrain',step+1,opt)
+        if session_expired(): pause_session()
 # Independent prose validation before instruction tuning.
 prose_eval=[e.ids[:128] for e in tok.encode_batch(story_test)]
 for i in random.Random(46).sample(range(len(archive_validation)),min(100,len(archive_validation))):
@@ -286,9 +298,10 @@ for step in range(mixed_start,mixed_total):
         logits=m(inputs); loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),y[:,1:].flatten())
     opt.zero_grad(set_to_none=True); loss.backward(); torch.nn.utils.clip_grad_norm_(m.parameters(),1.0); opt.step()
     if step%100==0: print(step,float(loss.detach()),flush=True)
-    if (step+1)%200==0:
+    if (step+1)%200==0 or session_expired():
         assess(step+1)
         save_resume(out/'latest-resume.pt','mixed',step+1,opt)
+        if session_expired(): pause_session()
 if not history or history[-1]['step']!=mixed_total: assess(mixed_total)
 save_resume(out/'latest-resume.pt','mixed',mixed_total,opt)
 m.load_state_dict(torch.load(out/('best.pt' if accepted else 'foundation.pt'),weights_only=True))
