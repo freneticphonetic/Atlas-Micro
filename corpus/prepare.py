@@ -23,8 +23,8 @@ with (out/"prose.jsonl").open("w") as prose,(out/"dialogue.jsonl").open("w") as 
         if len(manifest)>=target: break
         ident=r["Text#"]; key=(r["Title"].casefold(),r.get("Authors",""))
         if key in seen: continue
-        base="https://aleph.gutenberg.org/"+"/".join(list(ident[:-1]) or ["0"])+"/"+ident
-        urls=[f"{base}/{ident}-0.txt",f"{base}/{ident}.txt",f"https://aleph.gutenberg.org/cache/epub/{ident}/pg{ident}.txt"]
+        base="https://www.gutenberg.org/files/"+ident
+        urls=[f"https://www.gutenberg.org/cache/epub/{ident}/pg{ident}.txt",f"{base}/{ident}-0.txt",f"{base}/{ident}.txt"]
         try:
             time.sleep(2)
             metadata_url=f"https://www.gutenberg.org/ebooks/{ident}.rdf"
