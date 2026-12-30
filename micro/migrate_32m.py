@@ -57,9 +57,9 @@ def main():
     errors=[]
     with torch.no_grad():
         for ids in batches:
-            architecture.H=4
+            architecture.D,architecture.H=256,4
             x=old(ids)
-            architecture.H=8
+            architecture.D,architecture.H=512,8
             y=new(ids)
             errors.append(float((x-y).abs().max()))
             torch.testing.assert_close(x,y,atol=2e-4,rtol=2e-4)
