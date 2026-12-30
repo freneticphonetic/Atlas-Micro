@@ -2,7 +2,7 @@ name: Continue Atlas 32M training
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/train-32m.yml']
+    paths: ['micro/resume-requests/52687669455.json']
   workflow_dispatch:
     inputs:
       resume_run:
@@ -43,10 +43,10 @@ jobs:
           (cd migration-source && sha256sum -c SHA256SUMS)
           cp migration-source/migration-report.json migration-source/report.json
       - uses: actions/download-artifact@v4
-        if: github.event_name == 'workflow_dispatch' && inputs.resume_run != ''
+        if: github.event_name == 'push' || inputs.resume_run != ''
         with:
           name: atlas-32m-session
-          run-id: ${{ inputs.resume_run }}
+          run-id: ${{ github.event_name == 'push' && '52687669455' || inputs.resume_run }}
           github-token: ${{ github.token }}
           path: micro/resume
       - uses: actions/cache@v4
@@ -57,7 +57,7 @@ jobs:
       - run: python verify32.py
       - run: python train32.py
         env:
-          ATLAS_RESUME: ${{ inputs.resume_run != '' && 'resume' || '' }}
+          ATLAS_RESUME: ${{ (github.event_name == 'push' || inputs.resume_run != '') && 'resume' || '' }}
           ATLAS_SESSION_SECONDS: ${{ inputs.session_seconds || '1800' }}
           ATLAS_PRETRAIN_STEPS: ${{ inputs.pretrain_steps || '4000' }}
           ATLAS_STEPS: ${{ inputs.mixed_steps || '2400' }}
