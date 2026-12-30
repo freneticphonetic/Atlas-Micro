@@ -1,0 +1,25 @@
+name: Numerical training resumption test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['micro/test_resume.py', '.github/workflows/test-resume.yml']
+permissions:
+  contents: read
+jobs:
+  parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: micro
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python micro/test_resume.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: numerical-resume-report
+          path: resume-test.json
