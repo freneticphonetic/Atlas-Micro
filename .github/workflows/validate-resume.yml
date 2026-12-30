@@ -1,0 +1,28 @@
+name: Validate training resume source
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['micro/train.py', '.github/workflows/validate-resume.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile micro/train.py micro/model.py
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          import ast
+          s=Path('micro/train.py').read_text()
+          tree=ast.parse(s)
+          names={n.name for n in ast.walk(tree) if isinstance(n,ast.FunctionDef)}
+          assert {'restore','save_resume','fingerprint','assess'} <= names
+          assert 'push:' not in Path('.github/workflows/atlas-micro.yml').read_text()
+          print('Syntax and manual training trigger checks passed; no training performed')
+          PY
