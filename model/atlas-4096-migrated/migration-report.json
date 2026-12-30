@@ -1,0 +1,15 @@
+{
+  "source": "trained",
+  "source_run": 52767943318,
+  "source_step": 2400,
+  "source_weights": "eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e",
+  "old_context": 256,
+  "new_context": 4096,
+  "parameters": 34622464,
+  "initialization": "per-dimension mean/std of original positions, seed 42",
+  "max_short_context_logit_error": 0.0,
+  "long_context_forward_pass": true,
+  "long_context_trained": false,
+  "optimizer_state": "original preserved separately; new training phase requires fresh optimizer",
+  "tokenizer_sha256": "eed616f4a36ccaf0ba96bcba03c5af2156f27d8353b81f08f6d5fcdf797c8e01"
+}
