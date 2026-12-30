@@ -1,0 +1,48 @@
+name: Isolated architecture migration
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/migrate-32m.yml']
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: Successful 7.67M training run ID (blank tests synthetic weights)
+        required: false
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: micro
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install numpy==2.2.6 tokenizers==0.21.4 safetensors
+      - uses: actions/download-artifact@v4
+        if: inputs.source_run != ''
+        with:
+          name: atlas-micro-expanded-fp32
+          run-id: ${{ inputs.source_run }}
+          github-token: ${{ github.token }}
+          path: micro/migration-source
+      - working-directory: micro
+        env:
+          SOURCE_RUN: ${{ inputs.source_run }}
+        run: |
+          if [ -n "$SOURCE_RUN" ]; then
+            python migrate_32m.py --source migration-source
+          else
+            python migrate_32m.py
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: isolated-32m-migration
+          path: micro/migration-out/
+          retention-days: 90
