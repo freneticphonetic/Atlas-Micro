@@ -160,9 +160,10 @@ def restore(path,optimizer):
     return state
 resume_state=None
 if resume_dir:
-    candidates=[resume_dir/n for n in ('latest-resume.pt','foundation-resume.pt','pretrain-resume.pt') if (resume_dir/n).is_file()]
+    candidates=[resume_dir/n for n in ('latest-resume.pt','pretrain-resume.pt','foundation-resume.pt') if (resume_dir/n).is_file()]
     if not candidates: raise RuntimeError('No resumable checkpoint')
     resume_state=restore(candidates[0],opt)
+    assert resume_state['stage'] in ('pretrain','mixed')
     for name in ('foundation.pt','foundation-resume.pt','best.pt','best-resume.pt','retention-history.json','foundation-metrics.json'):
         if (resume_dir/name).is_file(): shutil.copy2(resume_dir/name,out/name)
     if resume_state['stage']=='mixed':
@@ -193,12 +194,14 @@ def prose_nll():
             vals.append(float(torch.nn.functional.cross_entropy(z,torch.tensor(ids[1:]))))
     return sum(vals)/len(vals)
 if resume_state and resume_state['stage']=='mixed':
-    pretrain_validation=json.loads((out/'foundation-metrics.json').read_text())['prose_nll']
+    baseline=json.loads((out/'foundation-metrics.json').read_text())
+    assert baseline['pretrain_steps']==pretrain_total, 'Cannot change foundation step budget during mixed resume'
+    pretrain_validation=baseline['prose_nll']
 else:
     pretrain_validation=prose_nll()
     torch.save(m.state_dict(),out/'foundation.pt')
     save_resume(out/'foundation-resume.pt','pretrain',pretrain_total,opt)
-    (out/'foundation-metrics.json').write_text(json.dumps({'prose_nll':pretrain_validation}))
+    (out/'foundation-metrics.json').write_text(json.dumps({'prose_nll':pretrain_validation,'pretrain_steps':pretrain_total}))
 print('pretraining validation NLL',pretrain_validation,flush=True)
 def heldout_loss(pairs):
     losses=[]
@@ -231,7 +234,8 @@ def assess(step):
     d=heldout_loss(dolly_test)['mean_response_nll']
     q=heldout_loss(squad_test)['mean_response_nll']
     score=(d+q)/2
-    eligible=p<=pretrain_validation*1.10
+    import math
+    eligible=all(math.isfinite(v) for v in (p,d,q,pretrain_validation)) and p<=pretrain_validation*1.10
     history.append({'step':step,'prose_nll':p,'dolly_nll':d,'squad_nll':q,'eligible':eligible})
     (out/'retention-history.json').write_text(json.dumps(history,indent=2))
     if eligible and score<best:
