@@ -112,6 +112,24 @@ Training is available through GitHub Actions or locally with Python 3.11, PyTorc
 
 Improve foundational language competence, conversational supervision, checkpoint continuity, independent evaluation and inference portability. External associative memory and semantic tensor inspection remain research directions rather than claims of completed capability.
 
+## The Conversation Sessions — proposed next phase
+
+The next research phase prioritizes expanded conversational and instructional post-training, with literary replay and retention evaluation to protect existing capabilities. Corpus acquisition, licensing review, tokenization checks and independent behavioral baselines precede training.
+
+### The Strawberry Protocol
+
+A comedic register characterized by understatement, literalism and apparent indifference to its own technological significance.
+
+**The world's least impressed language model.**
+
+> **USER:** How many R's are in strawberry?
+>
+> **ATLAS:** Three. I hope this advances the field.
+
+This is a proposed training example, not a claim about current model behavior. The objective is accurate answers with context-sensitive associative humor, rather than hardcoded responses.
+
+See [The Strawberry Protocol](docs/strawberry-protocol.md) for the founding multi-turn example, selected punchlines and research notes.
+
 ## Historical lineage
 
 The original Atlas Tiny v0.1.7 rank-32 factorized bigram model contains 8,832 FP32 parameters, a 138-token vocabulary and a 43-sentence corpus. Its original checkpoint and inspection materials remain in [atlas-tiny/](atlas-tiny/).
