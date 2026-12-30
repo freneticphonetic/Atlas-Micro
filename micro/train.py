@@ -90,7 +90,19 @@ for book,title in books.items():
     assert len(raw_book)<=5_000_000
     body=raw_book.decode('utf-8-sig')
     import re
-    start=re.search(r'^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*?\*\*\*\s*f'User: {q}\nAtlas: {a}' for q,a in rows]
+    start=re.search(r'^\*\*\* START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*?\*\*\*[ \t]*\r?$',body,re.M|re.I)
+    end=re.search(r'^\*\*\* END OF (?:THE|THIS) PROJECT GUTENBERG EBOOK',body,re.M|re.I)
+    assert start and end and end.start()>start.end(), title
+    words=body[start.end():end.start()].split()
+    chunks=[' '.join(words[i:i+240]) for i in range(0,len(words),240) if len(words[i:i+240])>=80]
+    assert chunks,title
+    story_test.extend(chunks[::20])
+    literature.extend(c for i,c in enumerate(chunks) if i%20)
+    prov['literature'].append({'title':title,'source':source,'sha256':hashlib.sha256(raw_book).hexdigest(),'license':'US public domain edition; verify local jurisdiction','chunks':len(chunks)})
+(out/'corpus-provenance.json').write_text(json.dumps(prov,indent=2))
+stories.extend(literature)
+story_test=story_test[:100]+random.Random(45).sample(story_test[100:],min(100,len(story_test)-100))
+texts=[f'User: {q}\nAtlas: {a}' for q,a in rows]
 texts.extend(stories)
 tok=Tokenizer(models.BPE(unk_token='[UNK]')); tok.pre_tokenizer=pre_tokenizers.ByteLevel(add_prefix_space=False); tok.decoder=decoders.ByteLevel()
 tok.train_from_iterator(texts,trainers.BpeTrainer(vocab_size=V,special_tokens=['[UNK]','[EOS]'],initial_alphabet=pre_tokenizers.ByteLevel.alphabet()))
