@@ -1,0 +1,48 @@
+name: Atlas long-context adaptation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/train-context.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: atlas-context-adaptation
+  cancel-in-progress: false
+jobs:
+  adapt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install tokenizers==0.21.4 numpy==2.2.6 safetensors==0.8.0
+      - name: Adapt new positions
+        working-directory: micro
+        run: |
+          cp -r ../model/atlas-4096-migrated context-source
+          (cd context-source && sha256sum -c SHA256SUMS)
+          cp context-source/migration-report.json context-source/report.json
+          python train_context.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: atlas-context-session
+          path: micro/context-out/
+          retention-days: 90
+      - name: Preserve selected weights and metrics
+        run: |
+          dest=model/atlas-4096-adapted
+          mkdir -p "$dest"
+          cp -a micro/context-out/model/. "$dest/"
+          (cd "$dest" && sha256sum -c SHA256SUMS)
+          cp micro/context-out/{history,corpus}.json "$dest/"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$dest"
+          git commit -m "Preserve trained long-context positional embeddings"
+          git pull --rebase origin main
+          git push origin HEAD:main
