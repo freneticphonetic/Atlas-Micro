@@ -1,0 +1,48 @@
+name: Atlas C99 / PyTorch reference parity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/reference-parity.yml'
+      - 'micro/infer.c'
+      - 'micro/export_reference.py'
+      - 'micro/test_reference_parity.py'
+permissions:
+  contents: read
+jobs:
+  reference-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            micro
+            model/atlas-session-52767943318
+            model/atlas-32m-migrated
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install safetensors==0.8.0 numpy==2.2.6
+      - name: Verify archive weight checksums
+        run: |
+          cd model/atlas-session-52767943318
+          for f in */SHA256SUMS; do (cd "$(dirname "$f")" && sha256sum -c SHA256SUMS); done
+      - name: Compare trained 32M PyTorch and C99 logits
+        working-directory: micro
+        run: |
+          python test_reference_parity.py ../model/atlas-session-52767943318/eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e | tee parity-report.json
+      - name: Compare migrated 32M PyTorch and C99 logits
+        working-directory: micro
+        run: |
+          python test_reference_parity.py ../model/atlas-32m-migrated | tee seed-parity-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: atlas-reference-parity-report
+          path: |
+            micro/parity-report.json
+            micro/seed-parity-report.json
+          if-no-files-found: warn
