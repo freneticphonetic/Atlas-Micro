@@ -24,17 +24,16 @@ jobs:
           echo 'a7b13648308a593e5508b9c23c9fcb60caededa3262df34fd6ec4cd0e0a99371  atlas-7m-original.zip' | sha256sum -c -
           unzip -tq atlas-7m-original.zip
           sha256sum atlas-7m-original.zip > SHA256SUMS
-      - name: Preserve immutable source archive as repository release asset
+      - name: Upload and verify original archive on existing release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag=atlas-micro-7m-original
-          if gh release view "$tag" >/dev/null 2>&1; then
-            echo 'Release already exists; refusing to overwrite'
-            exit 1
-          fi
-          gh release create "$tag" atlas-7m-original.zip SHA256SUMS --target d76f8b5bead0b0a6126429592a9521169fd2f918 --title 'Atlas Micro 7.67M original training archive' --notes 'Exact original Actions artifact 18196714638 from successful run 52642042066. Preserved for architecture migration and reproducibility. Not a new trained model.' --draft
+          test "$(gh api repos/${{ github.repository }}/git/ref/tags/$tag --jq .object.sha)" = d76f8b5bead0b0a6126429592a9521169fd2f918
+          gh release view "$tag" --json assets,isDraft --jq '.isDraft == false and (.assets | length == 0)' | grep -qx true
+          gh release upload "$tag" atlas-7m-original.zip SHA256SUMS
           mkdir -p /tmp/archive-verify
-          gh release download "$tag" --pattern atlas-7m-original.zip --dir /tmp/archive-verify
-          (cd /tmp/archive-verify && sha256sum -c "$GITHUB_WORKSPACE/SHA256SUMS")
-          gh release edit "$tag" --draft=false --latest=false
+          gh release download "$tag" --pattern atlas-7m-original.zip --pattern SHA256SUMS --dir /tmp/archive-verify
+          cmp SHA256SUMS /tmp/archive-verify/SHA256SUMS
+          (cd /tmp/archive-verify && sha256sum -c SHA256SUMS)
+          echo 'Original archive verified against pinned SHA-256'
