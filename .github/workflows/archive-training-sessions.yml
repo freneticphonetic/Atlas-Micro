@@ -1,0 +1,130 @@
+name: Archive Atlas training sessions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/archive-training-sessions.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: atlas-session-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        include:
+          - run: '52687669455'
+            artifact: '18216636082'
+            digest: a42d2cb9c09555f0778d6b51d901de4fb6098f8ef0613e6f20fd86777e23f68e
+          - run: '52693268323'
+            artifact: '18217234558'
+            digest: e93bf8517f9c5890707eb79aed09348287cfc98615736f2f74b21f390ef2de69
+          - run: '52699097017'
+            artifact: '18221715415'
+            digest: b009b373a9ed9426c88d1ba3885484983c379ad5125ba4a0f3581750a8e3f4f4
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RUN_ID: ${{ matrix.run }}
+      ARTIFACT: ${{ matrix.artifact }}
+      DIGEST: ${{ matrix.digest }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve and verify original archive
+        run: |
+          mkdir -p /tmp/atlas-archive
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT/zip" > /tmp/atlas-archive/session.zip
+          echo "$DIGEST  /tmp/atlas-archive/session.zip" | sha256sum -c -
+          unzip -tq /tmp/atlas-archive/session.zip
+          unzip -q /tmp/atlas-archive/session.zip -d /tmp/atlas-session
+      - name: Preserve exact archive in release
+        run: |
+          cd /tmp/atlas-archive
+          sha256sum session.zip > SHA256SUMS
+          tag="atlas-session-$RUN_ID"
+          if ! gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create "$tag" -R "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Atlas training session $RUN_ID" --notes "Exact original training artifact $ARTIFACT from run $RUN_ID; includes resumable training state." --latest=false
+          fi
+          gh release upload "$tag" session.zip SHA256SUMS -R "$GITHUB_REPOSITORY" --clobber
+          mkdir /tmp/release-check
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" --dir /tmp/release-check
+          (cd /tmp/release-check && sha256sum -c SHA256SUMS)
+          echo "$DIGEST  /tmp/release-check/session.zip" | sha256sum -c -
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install safetensors==0.8.0 numpy==2.2.6
+      - name: Verify checkpoints and export 20 MB weight shards
+        env:
+          PYTHONPATH: micro
+        run: |
+          python - <<'PY'
+          import os,json,hashlib,shutil,random
+          from pathlib import Path
+          import torch,model
+          from weights32 import export_weights,load_weights
+          root=Path('/tmp/atlas-session')
+          dest=Path('model')/('atlas-session-'+os.environ['RUN_ID'])
+          dest.mkdir(parents=True,exist_ok=True)
+          seed=Path('model/atlas-32m-migrated')
+          source=Path('/tmp/atlas-export-source')
+          source.mkdir(exist_ok=True)
+          shutil.copy2(root/'tokenizer.json',source/'tokenizer.json')
+          shutil.copy2(seed/'migration-report.json',source/'report.json')
+          model.D,model.L,model.H=512,9,8
+          m=model.Atlas()
+          report=[]
+          for p in sorted(root.glob('*.pt')):
+              state=torch.load(p,map_location='cpu',weights_only=True)
+              weights=state.get('model',state)
+              m.load_state_dict(weights,strict=True)
+              assert sum(v.numel() for v in m.parameters())==32656384
+              assert all(torch.isfinite(v).all() for v in weights.values())
+              entry={'file':p.name,'stage':state.get('stage'),'step':state.get('step')}
+              if 'optimizer' in state:
+                  opt=torch.optim.AdamW(m.parameters())
+                  opt.load_state_dict(state['optimizer'])
+                  for values in opt.state.values():
+                      for v in values.values():
+                          if torch.is_tensor(v): assert torch.isfinite(v).all()
+                  random.setstate(state['python_rng'])
+                  torch.set_rng_state(state['torch_rng'])
+                  entry['optimizer_rng_load']=True
+              # Preserve one weight export per distinct tensor state.
+              h=hashlib.sha256()
+              for k,v in sorted(weights.items()):
+                  h.update(k.encode()); h.update(v.contiguous().numpy().tobytes())
+              key=h.hexdigest()
+              target=dest/key
+              if not target.exists():
+                  export_weights(m,target,source)
+                  load_weights(m,target)
+              entry['weights']=key
+              report.append(entry)
+          assert report and any(e.get('optimizer_rng_load') for e in report)
+          for p in root.glob('*.json'): shutil.copy2(p,dest/p.name)
+          (dest/'archive-manifest.json').write_text(json.dumps({'run':os.environ['RUN_ID'],'artifact':os.environ['ARTIFACT'],'archive_sha256':os.environ['DIGEST'],'release':'atlas-session-'+os.environ['RUN_ID'],'checkpoints':report},indent=2))
+          print(json.dumps(report,indent=2))
+          PY
+      - name: Commit and verify durable repository weights
+        run: |
+          dest="model/atlas-session-$RUN_ID"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$dest"
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive Atlas session $RUN_ID verified model weights"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+          git fetch origin main
+          git worktree add --detach /tmp/atlas-repo-check origin/main
+          cd /tmp/atlas-repo-check/"$dest"
+          test -f archive-manifest.json
+          for f in */SHA256SUMS; do (cd "$(dirname "$f")" && sha256sum -c SHA256SUMS); done
