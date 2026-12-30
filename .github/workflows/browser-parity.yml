@@ -1,0 +1,56 @@
+name: Atlas browser FP32 numerical parity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/browser-parity.yml'
+      - 'micro/inference-reference.mjs'
+      - 'micro/test_browser_parity.mjs'
+      - 'micro/browser_parity_fixtures.py'
+      - 'micro/playground.html'
+permissions:
+  contents: read
+jobs:
+  browser-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            micro
+            model/atlas-session-52767943318
+            model/atlas-32m-migrated
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install safetensors==0.8.0 numpy==2.2.6
+      - name: Verify trained archive integrity
+        run: |
+          cd model/atlas-session-52767943318/eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e
+          sha256sum -c SHA256SUMS
+      - name: Train-free browser parity (final checkpoint)
+        working-directory: micro
+        run: |
+          python export_reference.py ../model/atlas-session-52767943318/eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e /tmp/atlas-weights.bin
+          python browser_parity_fixtures.py ../model/atlas-session-52767943318/eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e /tmp/atlas-fixtures.json
+          node test_browser_parity.mjs /tmp/atlas-weights.bin /tmp/atlas-fixtures.json browser-parity-report.json
+      - name: Train-free browser parity (migrated seed)
+        working-directory: micro
+        run: |
+          python export_reference.py ../model/atlas-32m-migrated /tmp/atlas-seed.bin
+          python browser_parity_fixtures.py ../model/atlas-32m-migrated /tmp/atlas-seed-fixtures.json
+          node test_browser_parity.mjs /tmp/atlas-seed.bin /tmp/atlas-seed-fixtures.json browser-seed-report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: atlas-browser-parity-reports
+          path: |
+            micro/browser-parity-report.json
+            micro/browser-seed-report.json
+          if-no-files-found: warn

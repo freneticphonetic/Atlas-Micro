@@ -1,14 +1,85 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas Micro</title><style>body{font:16px system-ui;background:#18141e;color:#eee;max-width:700px;margin:auto;padding:20px}textarea,button,input{font:inherit;margin:8px 0}textarea{width:100%;background:#282132;color:white}button{background:#c4a6ef;padding:12px;border:0;border-radius:8px}pre{white-space:pre-wrap}</style><h1>Atlas Micro</h1><p>Experimental local FP32 inference. Select the exported weights and tokenizer from the training artifact.</p><label>Weights <input id="weights" type="file"></label><br><label>Tokenizer <input id="tokenizer" type="file"></label><textarea id="prompt" rows="4">Hello</textarea><button id="go">Generate</button><pre id="output"></pre><script type="module">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas Micro — Reference Inference</title>
+<style>
+body{font:16px system-ui;background:#18141e;color:#eee;max-width:740px;margin:auto;padding:24px;line-height:1.5}
+input,button,textarea{font:inherit} textarea{box-sizing:border-box;width:100%;background:#282132;color:#eee;border:1px solid #685580;border-radius:8px;padding:12px}
+button{background:#c4a6ef;color:#211629;padding:12px 20px;border:0;border-radius:8px;cursor:pointer}
+button:disabled{opacity:.5} label{display:block;margin:14px 0}
+#output{text-align:center;white-space:pre-wrap;overflow-wrap:anywhere;padding:24px 4px;min-height:80px}
+small,footer{color:#bfb4cb}footer{border-top:1px solid #5d5066;padding-top:14px;margin-top:28px}
+</style>
+</head>
+<body>
+<h1>Atlas Micro</h1>
+<p>Local FP32 reference inference for the preserved 7M and trained 32M checkpoints. This is a numerical research demonstration, not a general-purpose assistant.</p>
+<label>Exported flat FP32 weights (.bin) <input id="weights" type="file" accept=".bin,application/octet-stream" required></label>
+<label>Matching tokenizer (.json) <input id="tokenizer" type="file" accept=".json,application/json" required></label>
+<p id="details"><small>All inference is local. No model or prompt uploads.</small></p>
+<label for="prompt">Prompt</label><textarea id="prompt" rows="4">Hello</textarea>
+<button id="go">Generate</button>
+<div id="output" role="status" aria-live="polite"></div>
+<footer>Experimental Atlas Micro research. Outputs can be repetitive, incorrect, or inappropriate. Training and validation are not evidence of reliable instruction following.</footer>
+<script type="module">
+import {loadFlat,forward} from './inference-reference.mjs';
 const $=id=>document.getElementById(id);
-const D=256,V=8192,T=256;
-let w;
-function norm(s,g,b){let m=s.reduce((a,b)=>a+b,0)/D,v=s.reduce((a,b)=>a+(b-m)**2,0)/D;return Float32Array.from(s,(x,i)=>(x-m)/Math.sqrt(v+1e-5)*w[g+i]+w[b+i]);}
-function mat(s,p,n){let o=new Float32Array(n);for(let j=0;j<n;j++){let z=0;for(let i=0;i<s.length;i++)z+=s[i]*w[p+j*s.length+i];o[j]=z;}return o;}
-function forward(ids){let x=ids.map((id,t)=>Float32Array.from({length:D},(_,i)=>w[id*D+i]+w[V*D+t*D+i]));let p=(V+T)*D;
-for(let l=0;l<7;l++){let g=p,b=p+D,g2=p+2*D,b2=p+3*D;p+=4*D;let qw=p;p+=3*D*D;let ow=p;p+=D*D;let up=p;p+=4*D*D;let down=p;p+=4*D*D;
-let q=x.map(s=>mat(norm(s,g,b),qw,3*D));x=x.map((s,t)=>{let a=new Float32Array(D);for(let k=0;k<4;k++){let off=k*(D/4), scores=[];for(let j=0;j<=t;j++){let z=0;for(let i=0;i<D/4;i++)z+=q[t][off+i]*q[j][D+off+i];scores.push(z/Math.sqrt(D/4));}let mx=Math.max(...scores);scores=scores.map(z=>Math.exp(z-mx));let sum=scores.reduce((a,b)=>a+b,0);for(let i=0;i<D/4;i++)for(let j=0;j<=t;j++)a[off+i]+=scores[j]/sum*q[j][2*D+off+i];}let o=mat(a,ow,D);let y=s.map((v,i)=>v+o[i]);let h=mat(norm(y,g2,b2),up,4*D).map(z=>.5*z*(1+Math.tanh(.7978845608*(z+.044715*z*z*z))));let f=mat(h,down,D);return y.map((v,i)=>v+f[i]);});}return mat(norm(x.at(-1),p,p+D),0,V);}
-function codec(j){let vocab=j.model.vocab,inv=Object.fromEntries(Object.entries(vocab).map(([k,v])=>[v,k]));let bytes=[...Array(256).keys()], good=bytes.filter(i=>i>=33&&i<=126||i>=161&&i<=172||i>=174),map={},rev={},n=256;for(let i of bytes){let c=String.fromCodePoint(good.includes(i)?i:n++);map[i]=c;rev[c]=i;} // byte-level alphabet
-let ranks=new Map(j.model.merges.map((m,i)=>[(Array.isArray(m)?m:m.split(' ')).join('\u0000'),i]));
-return {encode(s){let out=[];for(let piece of s.match(/'(?:s|t|re|ve|m|ll|d)| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+/gu)||[]){let a=Array.from(new TextEncoder().encode(piece),b=>map[b]);while(a.length>1){let best=Infinity,idx=-1;for(let i=0;i<a.length-1;i++){let r=ranks.get(a[i]+'\u0000'+a[i+1]);if(r!==undefined&&r<best){best=r;idx=i;}}if(idx<0)break;let left=a[idx],right=a[idx+1],next=[];for(let i=0;i<a.length;i++){if(a[i]===left&&a[i+1]===right){next.push(left+right);i++;}else next.push(a[i]);}a=next;}out.push(...a.map(x=>vocab[x]??0));}return out;},decode(ids){return new TextDecoder().decode(Uint8Array.from(Array.from(ids.map(i=>inv[i]||'').join(''),c=>rev[c]??63)));},valid:Object.values(vocab)};}
-$('go').onclick=async()=>{let out=$('output');$('go').disabled=true;try{w=new Float32Array(await $('weights').files[0].arrayBuffer());if(w.length!==7675392)throw Error('Incorrect weight size');let spec=JSON.parse(await $('tokenizer').files[0].text());if(Object.keys(spec.model.vocab).length>V||Math.max(...Object.values(spec.model.vocab))>=V)throw Error('Incompatible tokenizer');let c=codec(spec);let ids=c.encode('User: '+$('prompt').value+'\nAtlas:'),gen=[];out.textContent='Generating…';for(let k=0;k<40;k++){await new Promise(r=>setTimeout(r,0));let z=forward(ids.slice(-T)),best=1;for(let i of c.valid)if(i!==0&&z[i]>z[best])best=i;if(best===1)break;ids.push(best);gen.push(best);out.textContent=c.decode(gen);}out.textContent=c.decode(gen)||'(end of sequence)';}catch(e){out.textContent=String(e);}finally{$('go').disabled=false;}};
-</script></html>
+function codec(j){
+  const vocab=j.model.vocab,inv=Object.fromEntries(Object.entries(vocab).map(([k,v])=>[v,k]));
+  const bytes=[...Array(256).keys()],good=bytes.filter(i=>i>=33&&i<=126||i>=161&&i<=172||i>=174),map={},rev={};let n=256;
+  for(const i of bytes){const c=String.fromCodePoint(good.includes(i)?i:n++);map[i]=c;rev[c]=i;}
+  const ranks=new Map(j.model.merges.map((m,i)=>[(Array.isArray(m)?m:m.split(' ')).join('\u0000'),i]));
+  return {
+    encode(s){
+      const out=[];
+      for(const piece of s.match(/'(?:s|t|re|ve|m|ll|d)| ?\p{L}+| ?\p{N}+| ?[^\s\p{L}\p{N}]+|\s+(?!\S)|\s+/gu)||[]){
+        let a=Array.from(new TextEncoder().encode(piece),b=>map[b]);
+        while(a.length>1){
+          let best=Infinity,idx=-1;
+          for(let i=0;i<a.length-1;i++){const rank=ranks.get(a[i]+'\u0000'+a[i+1]);if(rank!==undefined&&rank<best){best=rank;idx=i;}}
+          if(idx<0)break;
+          const left=a[idx],right=a[idx+1],next=[];
+          for(let i=0;i<a.length;i++){if(a[i]===left&&a[i+1]===right){next.push(left+right);i++;}else next.push(a[i]);}
+          a=next;
+        }
+        out.push(...a.map(x=>vocab[x]??0));
+      }
+      return out;
+    },
+    decode(ids){
+      const symbols=ids.map(i=>inv[i]??'').join('');
+      const bytes=[];
+      for(const c of symbols)bytes.push(rev[c]??63);
+      return new TextDecoder().decode(new Uint8Array(bytes));
+    },
+    valid:Object.values(vocab)
+  };
+}
+$('go').onclick=async()=>{
+  const out=$('output'),button=$('go');button.disabled=true;
+  try{
+    if(!$('weights').files?.[0]||!$('tokenizer').files?.[0])throw Error('Choose matching weights and tokenizer files.');
+    const binary=await $('weights').files[0].arrayBuffer();
+    if(binary.byteLength%4)throw Error('Invalid FP32 byte length');
+    const meta=loadFlat(new Float32Array(binary));
+    const spec=JSON.parse(await $('tokenizer').files[0].text());
+    if(!spec.model?.vocab||Math.max(...Object.values(spec.model.vocab))>=8192)throw Error('Incompatible tokenizer');
+    const c=codec(spec);
+    $('details').textContent=meta.parameters.toLocaleString()+' FP32 parameters; '+meta.num_hidden_layers+' blocks; '+meta.num_attention_heads+' attention heads. Local inference.';
+    const ids=c.encode('User: '+$('prompt').value+'\nAtlas:'),gen=[];
+    if(!ids.length)throw Error('Prompt produced no tokens');
+    out.textContent='Generating…';
+    for(let k=0;k<40;k++){
+      await new Promise(resolve=>setTimeout(resolve,0));
+      const z=forward(ids.slice(-256));let best=1;
+      for(const i of c.valid)if(i!==0&&i!==1&&z[i]>z[best])best=i;
+      if(best===1)break;
+      ids.push(best);gen.push(best);out.textContent=c.decode(gen);
+    }
+    out.textContent=c.decode(gen)||'(end of sequence)';
+  }catch(e){out.textContent=String(e)}finally{button.disabled=false;}
+};
+</script>
+</body>
+</html>
