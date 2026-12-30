@@ -11,7 +11,26 @@ Atlas Micro investigates how much language competence can be developed in a comp
 
 ## Architecture
 
-| Property | Current expanded model |
+The 32M generation is the active research model. The earlier 7.67M generation remains a separate historical baseline and is still the target of the existing native and browser implementations.
+
+| Property | Active 32M generation |
+| --- | --- |
+| Learned parameters | 32,656,384 |
+| Transformer blocks | 9 |
+| Attention heads | 8 |
+| Embedding width | 512 |
+| Feed-forward width | 2,048 |
+| Vocabulary | 8,192 byte-level BPE tokens |
+| Context window | 256 tokens |
+| Input/output embeddings | Tied |
+| Raw FP32 weights | 130,625,536 bytes (124.57 MiB) |
+| Inference | PyTorch reference; expanded native/browser deployment pending |
+
+The trained 7.67M model was migrated into this larger architecture with measured maximum logit deviation of 0.000006676 and greedy generation parity on three tested prompts. The migrated seed is preserved as eight SafeTensors shards, each below 20 MB, in [the repository](model/atlas-32m-migrated) and [a separate release](https://github.com/freneticphonetic/Atlas-Micro/releases/tag/atlas-32m-migrated).
+
+### Earlier 7.67M generation
+
+| Property | Earlier expanded model |
 | --- | --- |
 | Architecture | Causal decoder-only transformer |
 | Learned parameters | 7,675,392 |
@@ -31,9 +50,24 @@ Training begins with next-token prediction over prose, including TinyStories and
 
 The expanded experiment uses 4,000 foundational optimization steps, then 2,400 alternating prose and response-only instruction steps. A foundation checkpoint is saved before mixed training. The mixed-stage learning rate is 0.0001; validation every 200 steps determines checkpoint eligibility. Candidates exceeding 110% of the foundation prose NLL are excluded from selection. Among eligible candidates, the lowest mean Dolly/SQuAD response NLL determines the exported model.
 
-Checkpoint files include optimizer and random-number-generator state for future continuation work. Automatic cross-run resumption is not yet implemented.
+Checkpoint files include optimizer and random-number-generator state for future continuation work. The 32M pipeline now supports cross-run continuation with model, optimizer and RNG state and compatibility fingerprints. The older experiment described above is retained as a baseline.
 
-## Latest completed experiment
+### The Foundation Sessions — active 32M training
+
+[![32M continued training](https://github.com/freneticphonetic/Atlas-Micro/actions/workflows/train-32m.yml/badge.svg)](https://github.com/freneticphonetic/Atlas-Micro/actions/workflows/train-32m.yml)
+
+| Session | Result | Last logged foundation step |
+| --- | --- | ---: |
+| [I](https://github.com/freneticphonetic/Atlas-Micro/actions/runs/52687669455) | Successful checkpoint upload | 1,100 |
+| [II](https://github.com/freneticphonetic/Atlas-Micro/actions/runs/52693268323) | Successful resumed training and checkpoint upload | 3,400 |
+
+As of 2026-12-30, at least 85% of the 4,000-step foundation stage is complete. Session II artifact ID: `18217234558`; GitHub-reported SHA-256: `e93bf8517f9c5890707eb79aed09348287cfc98615736f2f74b21f390ef2de69`. The exact checkpoint position is not inferred from the last log. Batch losses remain variable; foundation validation and conversational evaluation are pending.
+
+The 32M trainer uses AdamW at 0.0001 for foundation training and 0.00003 for the subsequent 2,400-step mixed stage. Foundation batches interleave existing prose with the expanded literary archive. Corpus acquisition is separate from training; historical literary content is retained as source material rather than treated as a behavioral prescription.
+
+See [32M trainer](micro/train32.py), [weight serialization](micro/weights32.py), [resume verification](micro/verify32.py), [training workflow](.github/workflows/train-32m.yml) and [preservation workflow](.github/workflows/preserve-32m.yml). The migrated seed is not the completed 32M trained model.
+
+## Latest completed end-to-end experiment — 7.67M
 
 [Run 10 — expanded model, training and native verification](https://github.com/freneticphonetic/Atlas-Micro/actions/runs/52642042066)
 
@@ -53,7 +87,7 @@ Prose NLL improved by approximately 4.1% during mixed training. This supports re
 
 ## Inspect and run
 
-The current implementation is in [micro/](micro/):
+The earlier 7.67M inference implementation is in [micro/](micro/):
 
 - [Transformer reference](micro/model.py)
 - [Training and checkpoint selection](micro/train.py)
@@ -70,7 +104,7 @@ Native inference accepts token IDs and emits next-token logits. From the extract
 ./infer weights.bin 2 3 4
 ```
 
-The browser implementation is intended for local inference using the exported weights and tokenizer; it does not require a remote inference API. Automatic hosted checkpoint loading remains future work.
+The browser implementation is intended for local inference using the exported weights and tokenizer; it does not require a remote inference API. The hosted playground is not yet a verified deployment of the 32M generation.
 
 Training is available through GitHub Actions or locally with Python 3.11, PyTorch, tokenizers 0.21.4 and NumPy 2.2.6. Training retrieves external corpora and requires network access. Inference itself is local.
 
