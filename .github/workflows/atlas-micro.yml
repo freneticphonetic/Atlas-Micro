@@ -6,6 +6,10 @@ on:
         description: 'Prior run ID to resume (blank starts fresh)'
         required: false
         type: string
+      session_seconds:
+        description: 'Soft session budget in seconds (300–5400)'
+        default: '1800'
+        type: string
       pretrain_steps:
         description: 'Total foundation steps'
         default: '4000'
@@ -48,14 +52,23 @@ jobs:
         with:
           path: micro/dataset-cache
           key: atlas-dataset-v1-${{ hashFiles('micro/dataset.py', 'micro/train.py', 'micro/model.py', 'corpus/archive/**') }}
+      - name: Validate session budget
+        env:
+          BUDGET: ${{ inputs.session_seconds }}
+        run: python -c "import os; assert 300 <= int(os.environ['BUDGET']) <= 5400"
       - run: python train.py
         env:
+          ATLAS_SESSION_SECONDS: ${{ inputs.session_seconds }}
           ATLAS_RESUME: ${{ inputs.resume_run != '' && 'resume' || '' }}
           ATLAS_PRETRAIN_STEPS: ${{ inputs.pretrain_steps }}
           ATLAS_STEPS: ${{ inputs.mixed_steps }}
-      - run: cc -std=c99 -O2 -Wall -Wextra infer.c -lm -o infer
-      - run: python verify.py
-      - run: cp infer out/
+      - name: Verify completed model only
+        run: |
+          if [ ! -f out/paused.json ]; then
+            cc -std=c99 -O2 -Wall -Wextra infer.c -lm -o infer
+            python verify.py
+            cp infer out/
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
