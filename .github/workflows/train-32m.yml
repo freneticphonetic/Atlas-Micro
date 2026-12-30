@@ -34,12 +34,11 @@ jobs:
           python-version: '3.11'
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install tokenizers==0.21.4 numpy==2.2.6 safetensors==0.8.0
-      - uses: actions/download-artifact@v4
-        with:
-          name: isolated-32m-migration-52681446477
-          run-id: '52681446477'
-          github-token: ${{ github.token }}
-          path: micro/migration-source
+      - name: Load permanent verified migration seed
+        run: |
+          cp -r ../model/atlas-32m-migrated migration-source
+          (cd migration-source && sha256sum -c SHA256SUMS)
+          cp migration-source/migration-report.json migration-source/report.json
       - uses: actions/download-artifact@v4
         if: inputs.resume_run != ''
         with:
@@ -52,6 +51,7 @@ jobs:
           path: micro/dataset-cache
           key: atlas-32m-dataset-${{ hashFiles('micro/dataset.py', 'corpus/archive/**') }}
       - run: python -m py_compile train32.py weights32.py corpus_behavior.py
+      - run: python verify32.py
       - run: python train32.py
         env:
           ATLAS_RESUME: ${{ inputs.resume_run != '' && 'resume' || '' }}

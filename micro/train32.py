@@ -8,6 +8,9 @@ from model import Atlas,V,T
 from weights32 import load_weights, export_weights
 from corpus_behavior import TRAIN, contrastive_report
 source=Path(os.environ.get('ATLAS_SOURCE','migration-source'))
+if not (source/'report.json').exists() and (source/'migration-report.json').exists():
+    import shutil
+    shutil.copy2(source/'migration-report.json',source/'report.json')
 assert json.loads((source/'report.json').read_text())['source']=='trained'
 from dataset import build, passages
 torch.manual_seed(42); random.seed(42)

@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - run: pip install safetensors==0.8.0
+      - run: pip install safetensors==0.8.0 numpy==2.2.6
       - uses: actions/download-artifact@v4
         if: inputs.trained_run == ''
         with:
@@ -68,8 +68,12 @@ jobs:
           PY
           fi
           (cd "$dest" && sha256sum -c SHA256SUMS)
-          find "$dest" -name '*.safetensors' -size +20000000c -print -quit | grep -q . && exit 1
+          if find "$dest" -name '*.safetensors' -size +20000000c -print -quit | grep -q .; then exit 1; fi
           echo "DEST=$dest" >> "$GITHUB_ENV"
+      - name: Verify numerical training resume before publication
+        if: inputs.trained_run == ''
+        working-directory: micro
+        run: python verify32.py
       - name: Commit verified shards to main
         run: |
           git config user.name 'github-actions[bot]'
@@ -80,6 +84,8 @@ jobs:
           git push origin HEAD:main
           git fetch origin main
           git merge-base --is-ancestor HEAD origin/main
+          git worktree add --detach /tmp/repo-check origin/main
+          (cd /tmp/repo-check/"$DEST" && sha256sum -c SHA256SUMS)
       - name: Publish separate weights release
         env:
           GH_TOKEN: ${{ github.token }}
