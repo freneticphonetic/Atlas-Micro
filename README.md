@@ -1,81 +1,97 @@
-# Atlas Tiny v0.1.7
+# Atlas Micro
 
-**An accidentally endearing little language model.**
+**A small, inspectable language model for independent artificial cognition research.**
 
-*Frenetic Research · Independent artificial cognition research*
+*Frenetic Research · Literature. Conversation. Continuity.*
 
+[![Training and verification](https://github.com/freneticphonetic/Atlas-Micro/actions/workflows/atlas-micro.yml/badge.svg)](https://github.com/freneticphonetic/Atlas-Micro/actions/workflows/atlas-micro.yml)
 [![License: FRIUL-1.0](https://img.shields.io/badge/License-FRIUL--1.0-purple)](LICENSE)
 
-> **Independent discovery is encouraged. Institutional appropriation is not authorized.**
+Atlas Micro investigates how much language competence can be developed in a compact, locally executable transformer, while retaining inspectable weights, reproducible training procedures and explicit measurements of knowledge retention. It descends from Atlas Tiny, a deliberately minimal streamed-inference experiment.
 
-## License — read before use
+## Architecture
 
-Atlas Tiny's original research materials are distributed under the [Frenetic Research Independent Use License (FRIUL-1.0)](LICENSE), identifier `LicenseRef-FRIUL-1.0`, subject to third-party rights. This is a source-available license, not an OSI-approved open-source license. It grants conditional permissions to eligible independent users and expressly excludes frontier AI institutions, their controlled affiliates and intermediaries as defined in the license. The complete license text governs.
-
-## A small model you can inspect
-
-Atlas Tiny originated as a test model for streamed inference. Its original checkpoint is preserved alongside its complete training corpus, tokenizer, raw tensor shards and inference implementation.
-
-| Property | Value |
+| Property | Current expanded model |
 | --- | --- |
-| Learned parameters | 8,832 Float32 values |
-| Vocabulary | 138 tokens |
-| Training corpus | 43 sentences |
-| Architecture | Rank-32 factorized bigram model |
+| Architecture | Causal decoder-only transformer |
+| Learned parameters | 7,675,392 |
+| Transformer blocks | 7 |
+| Attention heads | 4 |
+| Embedding width | 256 |
+| Feed-forward width | 1,024 |
+| Vocabulary | 8,192 byte-level BPE tokens |
+| Context window | 256 tokens |
+| Input/output embeddings | Tied |
+| Raw FP32 weights | 30,701,568 bytes (29.28 MiB) |
+| Inference | PyTorch reference, native C99, browser implementation |
 
-Its first greeting, with seed 42:
+## Training and continuity
 
-> , let part of a browser experiment.
+Training begins with next-token prediction over prose, including TinyStories and twelve Project Gutenberg literary works. Instruction data includes Databricks Dolly 15k, SQuAD v1.1 and original examples.
 
-Atlas Tiny generates token continuations, not instruction-following dialogue. Its deliberately small scale makes the relationship between corpus, vocabulary, parameters and observed inference accessible to inspection.
+The expanded experiment uses 4,000 foundational optimization steps, then 2,400 alternating prose and response-only instruction steps. A foundation checkpoint is saved before mixed training. The mixed-stage learning rate is 0.0001; validation every 200 steps determines checkpoint eligibility. Candidates exceeding 110% of the foundation prose NLL are excluded from selection. Among eligible candidates, the lowest mean Dolly/SQuAD response NLL determines the exported model.
 
-## Run locally
+Checkpoint files include optimizer and random-number-generator state for future continuation work. Automatic cross-run resumption is not yet implemented.
 
-Node.js 22+; no remote inference service or API key required.
+## Latest completed experiment
+
+[Run 10 — expanded model, training and native verification](https://github.com/freneticphonetic/Atlas-Micro/actions/runs/52642042066)
+
+- 44,844 prose samples; 95,883 training windows.
+- 9,820 instruction examples after sequence-length filtering.
+- All measured mixed-stage checkpoints passed the prose retention threshold.
+
+| Validation objective (NLL; lower is better) | Foundation | Selected checkpoint |
+| --- | ---: | ---: |
+| Prose | 4.2660 | 4.0915 |
+| Dolly response prediction | 6.9595 | 5.6423 |
+| SQuAD response prediction | 8.0230 | 5.5410 |
+
+Prose NLL improved by approximately 4.1% during mixed training. This supports retention on the measured objective, not a universal absence of forgetting. These validation sets also guide checkpoint selection and are not independent final test sets.
+
+**Current limitations:** The model passed zero of five generation keyword checks. Repetition and irrelevant responses remain common. Lower validation loss does not establish reliable conversation, factual accuracy or arithmetic competence. Native C99 parity passed the three tested token sequences at a maximum absolute logit error threshold of 0.002. Browser parity has not been independently established by this workflow.
+
+## Inspect and run
+
+The current implementation is in [micro/](micro/):
+
+- [Transformer reference](micro/model.py)
+- [Training and checkpoint selection](micro/train.py)
+- [Native C99 inference](micro/infer.c)
+- [Native parity verification](micro/verify.py)
+- [Browser playground](micro/playground.html)
+- [Training workflow](.github/workflows/atlas-micro.yml)
+
+Download the `atlas-micro-expanded-fp32` artifact from the completed workflow above for weights, tokenizer, evaluation reports, corpus provenance and checkpoints. GitHub Actions artifacts have a configured 90-day retention period.
+
+Native inference accepts token IDs and emits next-token logits. From the extracted artifact directory, on a compatible system:
 
 ```sh
-cd atlas-tiny
-node scripts/run.mjs "Hello"
-node scripts/run.mjs "Atlas" --trace
+./infer weights.bin 2 3 4
 ```
 
-For the integrated Python development dashboard:
+The browser implementation is intended for local inference using the exported weights and tokenizer; it does not require a remote inference API. Automatic hosted checkpoint loading remains future work.
 
-```sh
-cd atlas-tiny
-python3 -m pip install -r requirements.txt
-python3 scripts/dashboard.py
-```
+Training is available through GitHub Actions or locally with Python 3.11, PyTorch, tokenizers 0.21.4 and NumPy 2.2.6. Training retrieves external corpora and requires network access. Inference itself is local.
 
-Open http://127.0.0.1:8765/ locally.
+## Research direction
 
-## Explore the research
+Improve foundational language competence, conversational supervision, checkpoint continuity, independent evaluation and inference portability. External associative memory and semantic tensor inspection remain research directions rather than claims of completed capability.
 
-- [Full project documentation](atlas-tiny/README.md)
-- [Model card](atlas-tiny/MODEL_CARD.md)
-- [Complete original corpus](atlas-tiny/dist/models/atlas-tiny-corpus.txt)
-- [Original SafeTensors checkpoint](atlas-tiny/dist/models/atlas-tiny.safetensors)
-- [Every learned scalar parameter](atlas-tiny/inspection/weights.csv)
-- [Vocabulary](atlas-tiny/inspection/vocabulary.csv)
-- [Greeting reconstruction](atlas-tiny/research/HELLO.md)
-- [Development dashboard](atlas-tiny/docs/DASHBOARD.md)
-- [Roadmap](atlas-tiny/ROADMAP.md)
+## Historical lineage
 
-## Preservation and verification
+The original Atlas Tiny v0.1.7 rank-32 factorized bigram model contains 8,832 FP32 parameters, a 138-token vocabulary and a 43-sentence corpus. Its original checkpoint and inspection materials remain in [atlas-tiny/](atlas-tiny/).
 
-The historical checkpoint and corpus are retained unchanged. New experiments should use separate revisions rather than overwrite the original.
+See the [historical documentation](atlas-tiny/README.md), [model card](atlas-tiny/MODEL_CARD.md), [original corpus](atlas-tiny/dist/models/atlas-tiny-corpus.txt), [SafeTensors checkpoint](atlas-tiny/dist/models/atlas-tiny.safetensors) and [scalar parameter inspection](atlas-tiny/inspection/weights.csv).
 
-```sh
-cd atlas-tiny
-python3 scripts/verify_original.py
-node scripts/test-engine.mjs
-node tests/atlas-tiny.test.mjs
-```
+## License and corpus provenance
 
-The release candidate excludes the original private Git history. The archive import workflow validates extraction and checksums; this does not imply that every application test has passed.
+Original research materials are distributed under the [Frenetic Research Independent Use License (FRIUL-1.0)](LICENSE), identifier `LicenseRef-FRIUL-1.0`, subject to third-party rights. This is a source-available license, not an OSI-approved open-source license. The complete license text governs, including its exclusions for frontier AI institutions and related entities.
+
+External corpora retain their respective terms. Training records source URLs, hashes and attribution in `corpus-provenance.json`. Review upstream dataset licenses and applicable public-domain jurisdictions before redistributing derived artifacts; the repository license does not override third-party rights.
 
 ---
 
-Copyright © 2026 Frenetic Research. [FRIUL-1.0](LICENSE).
+Copyright © 2026 Frenetic Research.
 
 **Independent discovery is encouraged. Institutional appropriation is not authorized.**
