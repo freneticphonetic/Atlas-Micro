@@ -1,10 +1,25 @@
 name: Atlas Micro train and verify
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'micro/**'
-      - '.github/workflows/atlas-micro.yml'
+    inputs:
+      resume_run:
+        description: 'Prior run ID to resume (blank starts fresh)'
+        required: false
+        type: string
+      pretrain_steps:
+        description: 'Total foundation steps'
+        default: '4000'
+        type: string
+      mixed_steps:
+        description: 'Total mixed steps'
+        default: '2400'
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: atlas-micro-training
+  cancel-in-progress: false
 jobs:
   train:
     runs-on: ubuntu-latest
@@ -21,7 +36,19 @@ jobs:
       - run: python -m pip install 'tokenizers==0.21.4' 'numpy==2.2.6'
       - run: python -c "from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders; import numpy; print(numpy.__version__)"
       - run: python model.py
+      - name: Restore previous run
+        if: inputs.resume_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: atlas-micro-expanded-fp32
+          run-id: ${{ inputs.resume_run }}
+          github-token: ${{ github.token }}
+          path: micro/resume
       - run: python train.py
+        env:
+          ATLAS_RESUME: ${{ inputs.resume_run != '' && 'resume' || '' }}
+          ATLAS_PRETRAIN_STEPS: ${{ inputs.pretrain_steps }}
+          ATLAS_STEPS: ${{ inputs.mixed_steps }}
       - run: cc -std=c99 -O2 -Wall -Wextra infer.c -lm -o infer
       - run: python verify.py
       - run: cp infer out/
