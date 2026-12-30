@@ -1,0 +1,31 @@
+{
+  "source": "trained",
+  "scope": "forward parity, gradient and serialization; not training retention",
+  "checkpoint_sha256": "811e49f45e18a63ff54ef24e575aa5a313a07e2ab31811df1328146975467f00",
+  "tokenizer_sha256": "eed616f4a36ccaf0ba96bcba03c5af2156f27d8353b81f08f6d5fcdf797c8e01",
+  "max_logit_error": 6.67572021484375e-06,
+  "generation_comparisons": [
+    {
+      "prompt": "User: Hello!\nAtlas:",
+      "old": " The Cata, Ba, Ban, Ba, Ba, Ba, Ba, B",
+      "new": " The Cata, Ba, Ban, Ba, Ba, Ba, Ba, B",
+      "identical_tokens": true
+    },
+    {
+      "prompt": "User: What is a piano?\nAtlas:",
+      "old": " The best of the best day is a good time to be a good time.",
+      "new": " The best of the best day is a good time to be a good time.",
+      "identical_tokens": true
+    },
+    {
+      "prompt": "User: What is your favorite color?\nAtlas:",
+      "old": " The most popular, and the best of the best time.",
+      "new": " The most popular, and the best of the best time.",
+      "identical_tokens": true
+    }
+  ],
+  "new_residual_gradients": true,
+  "parameters": 32656384,
+  "shards": 7,
+  "roundtrip": true
+}

@@ -1,0 +1,41 @@
+{
+  "run": "52760592512",
+  "artifact": "18248055221",
+  "archive_sha256": "780be695e499e5bc7dca6057a4bff711db4d6564c5c347c65c0ab8ef7daddb98",
+  "release": "atlas-session-52760592512",
+  "checkpoints": [
+    {
+      "file": "best-resume.pt",
+      "stage": "mixed",
+      "step": 1400,
+      "optimizer_rng_load": true,
+      "weights": "e44f5abf7423c4e2d886733a35b02ea9534dddc8ac37683fe63a319aede6b93e"
+    },
+    {
+      "file": "best.pt",
+      "stage": null,
+      "step": null,
+      "weights": "e44f5abf7423c4e2d886733a35b02ea9534dddc8ac37683fe63a319aede6b93e"
+    },
+    {
+      "file": "foundation-resume.pt",
+      "stage": "pretrain",
+      "step": 4000,
+      "optimizer_rng_load": true,
+      "weights": "3b9d4053df56174ad8272a447e59db457e1de45d79b526159e339d7100bdb4d7"
+    },
+    {
+      "file": "foundation.pt",
+      "stage": null,
+      "step": null,
+      "weights": "3b9d4053df56174ad8272a447e59db457e1de45d79b526159e339d7100bdb4d7"
+    },
+    {
+      "file": "latest-resume.pt",
+      "stage": "mixed",
+      "step": 1586,
+      "optimizer_rng_load": true,
+      "weights": "1c0f9bb5c3baa246e20567ad4842f55688aa3684c7a545918f4c991de33f8b90"
+    }
+  ]
+}
