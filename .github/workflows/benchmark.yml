@@ -1,0 +1,26 @@
+name: Atlas Micro CPU performance benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['micro/benchmark.py', '.github/workflows/benchmark.yml']
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: micro
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: lscpu
+      - run: python micro/benchmark.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-cpu-benchmark
+          path: benchmark-report.json
