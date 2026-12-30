@@ -1,0 +1,46 @@
+name: Benchmark 32M candidate
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/benchmark-32m.yml']
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: micro
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: lscpu
+      - name: Construct isolated candidate
+        run: |
+          cp -r micro /tmp/atlas-candidate
+          cd /tmp/atlas-candidate
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('model.py')
+          s=p.read_text()
+          assert 'V,D,L,H,T=8192,256,7,4,256' in s
+          s=s.replace('V,D,L,H,T=8192,256,7,4,256','V,D,L,H,T=8192,512,9,8,256').replace('assert n==7675392','assert n==32656384')
+          p.write_text(s)
+          PY
+          python model.py
+      - name: Numerical resumption
+        working-directory: /tmp/atlas-candidate
+        run: python test_resume.py
+      - name: CPU benchmark
+        working-directory: /tmp/atlas-candidate
+        run: python benchmark.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-32m-candidate-report
+          path: |
+            /tmp/atlas-candidate/benchmark-report.json
+            /tmp/atlas-candidate/resume-test.json
