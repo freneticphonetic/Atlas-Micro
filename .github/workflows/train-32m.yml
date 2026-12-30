@@ -1,0 +1,66 @@
+name: Continue Atlas 32M training
+on:
+  workflow_dispatch:
+    inputs:
+      resume_run:
+        description: Previous 32M session run ID (blank loads migrated model)
+        type: string
+      session_seconds:
+        default: '1800'
+        type: string
+      pretrain_steps:
+        default: '4000'
+        type: string
+      mixed_steps:
+        default: '2400'
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: atlas-32m-training
+  cancel-in-progress: false
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: micro
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install tokenizers==0.21.4 numpy==2.2.6 safetensors==0.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: isolated-32m-migration-52681446477
+          run-id: '52681446477'
+          github-token: ${{ github.token }}
+          path: micro/migration-source
+      - uses: actions/download-artifact@v4
+        if: inputs.resume_run != ''
+        with:
+          name: atlas-32m-session
+          run-id: ${{ inputs.resume_run }}
+          github-token: ${{ github.token }}
+          path: micro/resume
+      - uses: actions/cache@v4
+        with:
+          path: micro/dataset-cache
+          key: atlas-32m-dataset-${{ hashFiles('micro/dataset.py', 'corpus/archive/**') }}
+      - run: python -m py_compile train32.py weights32.py corpus_behavior.py
+      - run: python train32.py
+        env:
+          ATLAS_RESUME: ${{ inputs.resume_run != '' && 'resume' || '' }}
+          ATLAS_SESSION_SECONDS: ${{ inputs.session_seconds }}
+          ATLAS_PRETRAIN_STEPS: ${{ inputs.pretrain_steps }}
+          ATLAS_STEPS: ${{ inputs.mixed_steps }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: atlas-32m-session
+          path: micro/out/
+          retention-days: 90

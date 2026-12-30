@@ -1,0 +1,91 @@
+name: Preserve Atlas 32M weights
+on:
+  workflow_dispatch:
+    inputs:
+      trained_run:
+        description: Completed 32M training run ID (blank preserves migrated seed)
+        type: string
+  push:
+    branches: [main]
+    paths: ['.github/workflows/preserve-32m.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: atlas-32m-preserve
+  cancel-in-progress: false
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install safetensors==0.8.0
+      - uses: actions/download-artifact@v4
+        if: inputs.trained_run == ''
+        with:
+          name: isolated-32m-migration-52681446477
+          run-id: '52681446477'
+          github-token: ${{ github.token }}
+          path: micro/migration-source
+      - uses: actions/download-artifact@v4
+        if: inputs.trained_run != ''
+        with:
+          name: atlas-32m-session
+          run-id: ${{ inputs.trained_run }}
+          github-token: ${{ github.token }}
+          path: micro/session
+      - name: Prepare verified weights
+        env:
+          TRAINED_RUN: ${{ inputs.trained_run }}
+        run: |
+          if [ -n "$TRAINED_RUN" ]; then
+            test ! -f micro/session/paused.json
+            test -f micro/session/evaluation.json
+            test -f micro/session/model/SHA256SUMS
+            dest="model/atlas-32m-trained-$TRAINED_RUN"
+            test ! -e "$dest"
+            mkdir -p "$dest"
+            cp micro/session/model/* "$dest/"
+          else
+            dest=model/atlas-32m-migrated
+            test ! -e "$dest"
+            PYTHONPATH=micro python - <<'PY'
+          import json
+          from pathlib import Path
+          import model
+          from weights32 import load_weights,export_weights
+          source=Path('micro/migration-source')
+          report=json.loads((source/'report.json').read_text())
+          assert report['source']=='trained' and report['roundtrip']
+          model.D,model.L,model.H=512,9,8
+          m=model.Atlas()
+          load_weights(m,source)
+          export_weights(m,Path('model/atlas-32m-migrated'),source)
+          PY
+          fi
+          (cd "$dest" && sha256sum -c SHA256SUMS)
+          find "$dest" -name '*.safetensors' -size +20000000c -print -quit | grep -q . && exit 1
+          echo "DEST=$dest" >> "$GITHUB_ENV"
+      - name: Commit verified shards to main
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$DEST"
+          git commit -m "Preserve verified Atlas 32M SafeTensors weights"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          git fetch origin main
+          git merge-base --is-ancestor HEAD origin/main
+      - name: Publish separate weights release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="$(basename "$DEST")"
+          gh release create "$tag" "$DEST"/* --target "$(git rev-parse HEAD)" --title "$tag" --notes 'Verified FP32 SafeTensors weights; migrated seed is not newly trained.' --latest=false
+          mkdir -p /tmp/release-check
+          gh release download "$tag" --dir /tmp/release-check
+          (cd /tmp/release-check && sha256sum -c SHA256SUMS)
