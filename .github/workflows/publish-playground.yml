@@ -1,31 +1,73 @@
 name: Publish playground model
 on:
   push:
-    paths:
-      - '.github/workflows/publish-playground.yml'
+    branches: [main]
+    paths: ['.github/workflows/publish-playground.yml']
   workflow_dispatch:
 permissions:
-  contents: write
-  actions: read
+  contents: read
+  pages: write
+  id-token: write
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/setup-python@v5
         with:
-          name: atlas-micro-expanded-fp32
-          run-id: 52642042066
-          github-token: ${{ github.token }}
-          path: /tmp/atlas
-      - name: Publish inference files
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install safetensors==0.8.0 numpy==2.2.6
+      - name: Build verified final 32M playground
         run: |
-          mkdir -p docs/model
-          cp "$(find /tmp/atlas -name weights.bin -print -quit)" docs/model/weights.bin
-          cp "$(find /tmp/atlas -name tokenizer.json -print -quit)" docs/model/tokenizer.json
-          test "$(stat -c%s docs/model/weights.bin)" = 30701568
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/model
-          git diff --cached --quiet || git commit -m 'docs: publish trained playground model'
-          git push origin HEAD:main
+          root=model/atlas-session-52767943318/eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e
+          (cd "$root" && sha256sum -c SHA256SUMS)
+          mkdir -p /tmp/site/model
+          cp -a docs/. /tmp/site/
+          rm -f /tmp/site/model/weights.bin
+          python micro/export_reference.py "$root" /tmp/site/model/weights.bin > /tmp/site/model/manifest.json
+          test "$(stat -c%s /tmp/site/model/weights.bin)" = 130625536
+          cp "$root/tokenizer.json" /tmp/site/model/
+          cp micro/inference-reference.mjs /tmp/site/
+          python - <<'PY'
+          from pathlib import Path
+          import json,hashlib
+          p=Path('/tmp/site')
+          m=json.loads((p/'model/manifest.json').read_text())
+          m.update(training_run='52767943318',mixed_step=2400,tokenizer_sha256=hashlib.sha256((p/'model/tokenizer.json').read_bytes()).hexdigest())
+          (p/'model/manifest.json').write_text(json.dumps(m))
+          s=Path('micro/playground.html').read_text()
+          a=s.index('<label>Exported flat')
+          b=s.index('<p id="details">',a)
+          s=s[:a]+s[b:]
+          a=s.index("    if(!$('weights')")
+          b=s.index("    if(!spec.model",a)
+          s=s[:a]+"""    const {meta,spec}=await ready;
+          """+s[b:]
+          s=s.replace("const $=id=>document.getElementById(id);","""const $=id=>document.getElementById(id);
+          $('go').disabled=true;
+          $('details').textContent='Loading final 32M checkpoint (130.6 MB)…';
+          const ready=(async()=>{
+            const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error(path+' '+r.status);return r;};
+            const m=await (await get('model/manifest.json')).json();
+            const [binary,tok]=await Promise.all([get('model/weights.bin').then(r=>r.arrayBuffer()),get('model/tokenizer.json').then(r=>r.arrayBuffer())]);
+            const sha=async b=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',b)),x=>x.toString(16).padStart(2,'0')).join('');
+            if(binary.byteLength!==130625536||await sha(binary)!==m.sha256||await sha(tok)!==m.tokenizer_sha256)throw Error('Model integrity mismatch');
+            const meta=loadFlat(new Float32Array(binary)),spec=JSON.parse(new TextDecoder().decode(tok));
+            $('details').textContent='Verified final 32M · 32,656,384 parameters · step 2400';
+            $('go').disabled=false;
+            return {meta,spec};
+          })();
+          ready.catch(e=>{$('details').textContent=String(e);});
+          """)
+          (p/'index.html').write_text(s)
+          PY
+          touch /tmp/site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/site
+      - uses: actions/deploy-pages@v4
+        id: deploy
