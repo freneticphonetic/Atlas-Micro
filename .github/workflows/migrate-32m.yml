@@ -2,7 +2,7 @@ name: Isolated architecture migration
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/migrate-32m.yml']
+    paths: ['.github/workflows/migrate-32m.yml', 'micro/migrate_32m.py']
   workflow_dispatch:
     inputs:
       source_run:
