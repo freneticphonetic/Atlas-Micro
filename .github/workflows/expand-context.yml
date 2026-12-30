@@ -1,0 +1,92 @@
+name: Expand Atlas context to 4096
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/expand-context.yml']
+permissions:
+  contents: write
+concurrency:
+  group: atlas-context-expansion
+  cancel-in-progress: false
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install safetensors==0.8.0
+      - name: Expand trained checkpoint and verify parity
+        env:
+          PYTHONPATH: micro
+        run: |
+          python - <<'PY'
+          import torch, model, json, hashlib, shutil
+          from pathlib import Path
+          from weights32 import load_weights, export_weights
+          torch.set_num_threads(4)
+          torch.manual_seed(42)
+          source=Path('model/atlas-session-52767943318/eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e')
+          dest=Path('model/atlas-4096-migrated')
+          model.D,model.L,model.H,model.T=512,9,8,256
+          old=model.Atlas().eval()
+          load_weights(old,source)
+          assert sum(p.numel() for p in old.parameters())==32656384
+          model.T=4096
+          new=model.Atlas().eval()
+          state=old.state_dict()
+          pos=new.pos.weight.detach().clone()
+          pos[:256]=state['pos.weight']
+          # Initialize new positions using the original embedding distribution.
+          pos[256:]=torch.randn_like(pos[256:])*state['pos.weight'].std(dim=0)+state['pos.weight'].mean(dim=0)
+          state['pos.weight']=pos
+          new.load_state_dict(state,strict=True)
+          assert sum(p.numel() for p in new.parameters())==34622464
+          for k,v in old.state_dict().items():
+              assert torch.equal(v,new.state_dict()[k][:256] if k=='pos.weight' else new.state_dict()[k])
+          errors=[]
+          with torch.inference_mode():
+              for n in (1,16,128,256):
+                  ids=torch.randint(0,8192,(1,n))
+                  a,b=old(ids),new(ids)
+                  errors.append(float((a-b).abs().max()))
+                  assert torch.equal(a.argmax(-1),b.argmax(-1))
+              assert max(errors)<=0.0001
+              z=new(torch.randint(0,8192,(1,4096)))
+              assert z.shape==(1,4096,8192) and torch.isfinite(z).all()
+          tmp=Path('/tmp/atlas-context-source');tmp.mkdir()
+          shutil.copy2(source/'tokenizer.json',tmp/'tokenizer.json')
+          report={'source':'trained','source_run':52767943318,'source_step':2400,'source_weights':source.name,'old_context':256,'new_context':4096,'parameters':34622464,'initialization':'per-dimension mean/std of original positions, seed 42','max_short_context_logit_error':max(errors),'long_context_forward_pass':True,'long_context_trained':False,'optimizer_state':'original preserved separately; new training phase requires fresh optimizer','tokenizer_sha256':hashlib.sha256((tmp/'tokenizer.json').read_bytes()).hexdigest()}
+          (tmp/'report.json').write_text(json.dumps(report,indent=2))
+          export_weights(new,dest,tmp)
+          config=json.loads((dest/'config.json').read_text())
+          config.update(max_position_embeddings=4096,parameters=34622464)
+          (dest/'config.json').write_text(json.dumps(config,indent=2))
+          (dest/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n' for p in sorted(dest.iterdir()) if p.is_file() and p.name!='SHA256SUMS'))
+          restored=model.Atlas().eval()
+          load_weights(restored,dest)
+          assert all(torch.equal(v,restored.state_dict()[k]) for k,v in new.state_dict().items())
+          print(json.dumps(report,indent=2))
+          PY
+      - name: Preserve verified expanded weights
+        run: |
+          dest=model/atlas-4096-migrated
+          (cd "$dest" && sha256sum -c SHA256SUMS)
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f "$dest"
+          git commit -m "Preserve verified 4096-context Atlas migration"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          git fetch origin main
+          git worktree add --detach /tmp/context-check origin/main
+          (cd /tmp/context-check/"$dest" && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: atlas-4096-migrated
+          path: model/atlas-4096-migrated/
+          retention-days: 90
