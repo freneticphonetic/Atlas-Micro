@@ -1,6 +1,6 @@
 {
-  "source_run": 52699097017,
-  "artifact": 18221715415,
+  "source_run": 52760592512,
+  "artifact": 18248055221,
   "session_seconds": 1800,
   "pretrain_steps": 4000,
   "mixed_steps": 2400
