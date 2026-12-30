@@ -64,6 +64,32 @@ def main():
             errors.append(float((x-y).abs().max()))
             torch.testing.assert_close(x,y,atol=2e-4,rtol=2e-4)
     report['max_logit_error']=max(errors)
+    if a.source:
+        comparisons=[]
+        with torch.no_grad():
+            for prompt in ('User: Hello!\nAtlas:', 'User: What is a piano?\nAtlas:', 'User: What is your favorite color?\nAtlas:'):
+                initial=tok.encode(prompt).ids
+                def generate(m,d,h):
+                    architecture.D,architecture.H=d,h
+                    ids=list(initial)
+                    for _ in range(24):
+                        token=int(m(torch.tensor([ids[-256:]]))[0,-1].argmax())
+                        ids.append(token)
+                        if token==1: break
+                    return ids[len(initial):]
+                x=generate(old,256,4)
+                y=generate(new,512,8)
+                comparisons.append({'prompt':prompt,'old':tok.decode(x),'new':tok.decode(y),'identical_tokens':x==y})
+                assert x==y, comparisons[-1]
+        report['generation_comparisons']=comparisons
+        architecture.D,architecture.H=512,8
+        import shutil
+        archive=out/'original-7m'
+        archive.mkdir(exist_ok=True)
+        shutil.copy2(checkpoint,archive/'checkpoint.pt')
+        shutil.copy2(tokenizer,archive/'tokenizer.json')
+        assert hashlib.sha256((archive/'checkpoint.pt').read_bytes()).hexdigest()==report['checkpoint_sha256']
+        assert hashlib.sha256((archive/'tokenizer.json').read_bytes()).hexdigest()==report['tokenizer_sha256']
     new.train()
     loss=new(batches[1]).square().mean()
     loss.backward()
