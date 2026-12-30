@@ -1,0 +1,15 @@
+{
+  "run": "52687669455",
+  "artifact": "18216636082",
+  "archive_sha256": "a42d2cb9c09555f0778d6b51d901de4fb6098f8ef0613e6f20fd86777e23f68e",
+  "release": "atlas-session-52687669455",
+  "checkpoints": [
+    {
+      "file": "pretrain-resume.pt",
+      "stage": "pretrain",
+      "step": 1122,
+      "optimizer_rng_load": true,
+      "weights": "548495fe916a9ee6e83b1efeba23bf7bebb55f9c8cf5fadbad2a0af29bc1ee95"
+    }
+  ]
+}

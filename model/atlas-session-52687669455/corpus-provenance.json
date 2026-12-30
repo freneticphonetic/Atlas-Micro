@@ -1,0 +1,120 @@
+{
+  "source": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json",
+  "sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, Percy Liang; SQuAD (2016)",
+  "external_examples": 3900,
+  "original_examples": 75,
+  "selection": "seed 42; context-grounded QA; length filtered",
+  "dolly": {
+    "source": "https://huggingface.co/datasets/databricks/databricks-dolly-15k/resolve/main/databricks-dolly-15k.jsonl",
+    "sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec",
+    "license": "CC BY-SA 3.0",
+    "attribution": "Databricks, Dolly 15k",
+    "training_examples": 5900,
+    "held_out": 100
+  },
+  "squad_held_out": 100,
+  "tinystories": {
+    "source": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/main/TinyStories-train.txt",
+    "prefix_sha256": "393777db264ce965c9f5e4734a261abf3cf114ad29a2d03904f0df2cf15433dd",
+    "bytes_read": 36000000,
+    "training_stories": 39459,
+    "validation_stories": 100,
+    "attribution": "Ronen Eldan and Yuanzhi Li, TinyStories (2023)",
+    "license": "See upstream dataset card; verify before redistribution",
+    "selection": "bounded prefix; complete stories only"
+  },
+  "literature": [
+    {
+      "title": "F. Scott Fitzgerald, Flappers and Philosophers",
+      "source": "https://www.gutenberg.org/cache/epub/4363/pg4363.txt",
+      "sha256": "6ee088f717d3760036086f108c03d57588036c9d344b7d71edbef4e631bd374a",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 261
+    },
+    {
+      "title": "Jane Austen, Pride and Prejudice",
+      "source": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+      "sha256": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 531
+    },
+    {
+      "title": "Charles Dickens, Great Expectations",
+      "source": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 769
+    },
+    {
+      "title": "Mark Twain, Adventures of Huckleberry Finn",
+      "source": "https://www.gutenberg.org/cache/epub/76/pg76.txt",
+      "sha256": "d617a37aa7ae1e1a93dcde2634db2bccb86824e31e29a55230bdbf77d6872d59",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 463
+    },
+    {
+      "title": "Oscar Wilde, The Picture of Dorian Gray",
+      "source": "https://www.gutenberg.org/cache/epub/174/pg174.txt",
+      "sha256": "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 329
+    },
+    {
+      "title": "Willa Cather, My Antonia",
+      "source": "https://www.gutenberg.org/cache/epub/805/pg805.txt",
+      "sha256": "1ed81df9b66442fad035ad0a2af19e6a473f5245f99abc6b5ea40b4cbe1053fb",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 337
+    },
+    {
+      "title": "Arthur Conan Doyle, The Adventures of Sherlock Holmes",
+      "source": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+      "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 436
+    },
+    {
+      "title": "Lewis Carroll, Alice in Wonderland",
+      "source": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+      "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 111
+    },
+    {
+      "title": "Mary Shelley, Frankenstein",
+      "source": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+      "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 313
+    },
+    {
+      "title": "Charles Dickens, A Tale of Two Cities",
+      "source": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+      "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 566
+    },
+    {
+      "title": "Bram Stoker, Dracula",
+      "source": "https://www.gutenberg.org/cache/epub/345/pg345.txt",
+      "sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 672
+    },
+    {
+      "title": "Herman Melville, Moby Dick",
+      "source": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+      "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+      "license": "US public domain edition; verify local jurisdiction",
+      "chunks": 887
+    }
+  ],
+  "archive_windows": {
+    "train": 1419216,
+    "validation": 77570,
+    "train_key": "56240bf769989e926a0268bc830172dd4c4ce6705053c7ed6cb317913b6898ac",
+    "validation_key": "d455e9d98897247b6031a89fb2c935fa9f0e30863e179bfbf601a1dd67e87756"
+  }
+}
