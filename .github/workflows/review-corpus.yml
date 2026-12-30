@@ -1,0 +1,33 @@
+name: Review corpus behavior boundaries
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['corpus/behavior_review.py', '.github/workflows/review-corpus.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile corpus/behavior_review.py
+      - run: python corpus/behavior_review.py --output review-out
+      - run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0,'corpus')
+          from behavior_review import TRAIN, TEST, contrastive_report
+          assert not ({q for q,a in TRAIN} & {q for q,g,b in TEST})
+          good={(q,g) for q,g,b in TEST}
+          assert contrastive_report(lambda q,a: 1 if (q,a) in good else 2)['passed']==len(TEST)
+          assert contrastive_report(lambda q,a: 1)['passed']==0
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: corpus-behavior-review
+          path: review-out/
+          retention-days: 90
