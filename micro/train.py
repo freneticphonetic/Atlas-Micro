@@ -138,7 +138,41 @@ for story in stories:
         if len(chunk)>=32: prose.append(torch.tensor(chunk))
 assert len(prose)>=1000
 print('pretraining stories',len(stories),'windows',len(prose),flush=True)
-for step in range(int(os.environ.get('ATLAS_PRETRAIN_STEPS','4000'))):
+# Resume only from compatible, explicitly selected artifacts.
+import shutil
+resume_dir=Path(os.environ['ATLAS_RESUME']) if os.environ.get('ATLAS_RESUME') else None
+def fingerprint():
+    return {'tokenizer_sha256':hashlib.sha256((out/'tokenizer.json').read_bytes()).hexdigest(),
+            'corpus_sha256':hashlib.sha256((out/'corpus-provenance.json').read_bytes()).hexdigest(),
+            'architecture_sha256':hashlib.sha256(Path('model.py').read_bytes()).hexdigest()}
+def save_resume(path,stage,step,optimizer):
+    tmp=path.with_suffix('.tmp')
+    torch.save({'model':m.state_dict(),'optimizer':optimizer.state_dict(),'stage':stage,'step':step,
+                'python_rng':random.getstate(),'torch_rng':torch.get_rng_state(),**fingerprint()},tmp)
+    tmp.replace(path)
+def restore(path,optimizer):
+    state=torch.load(path,map_location='cpu',weights_only=True)
+    for key,value in fingerprint().items():
+        if state.get(key)!=value: raise RuntimeError('Incompatible resume: '+key)
+    m.load_state_dict(state['model'],strict=True)
+    optimizer.load_state_dict(state['optimizer'])
+    random.setstate(state['python_rng']); torch.set_rng_state(state['torch_rng'])
+    return state
+resume_state=None
+if resume_dir:
+    candidates=[resume_dir/n for n in ('latest-resume.pt','foundation-resume.pt','pretrain-resume.pt') if (resume_dir/n).is_file()]
+    if not candidates: raise RuntimeError('No resumable checkpoint')
+    resume_state=restore(candidates[0],opt)
+    for name in ('foundation.pt','foundation-resume.pt','best.pt','best-resume.pt','retention-history.json','foundation-metrics.json'):
+        if (resume_dir/name).is_file(): shutil.copy2(resume_dir/name,out/name)
+    if resume_state['stage']=='mixed':
+        for name in ('foundation.pt','foundation-metrics.json','retention-history.json','best.pt'):
+            if not (out/name).is_file(): raise RuntimeError('Missing retained baseline: '+name)
+pretrain_total=int(os.environ.get('ATLAS_PRETRAIN_STEPS','4000'))
+pretrain_start=resume_state['step'] if resume_state and resume_state['stage']=='pretrain' else 0
+if resume_state and resume_state['stage']=='mixed': pretrain_start=pretrain_total
+assert 0<=pretrain_start<=pretrain_total
+for step in range(pretrain_start,pretrain_total):
     batch=random.choices(prose,k=8)
     x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
     logits=m(x[:,:-1].clamp_min(0))
@@ -147,6 +181,7 @@ for step in range(int(os.environ.get('ATLAS_PRETRAIN_STEPS','4000'))):
     torch.nn.utils.clip_grad_norm_(m.parameters(),1.0)
     opt.step()
     if step%100==0: print('pretrain',step,float(loss.detach()),flush=True)
+    if (step+1)%200==0: save_resume(out/'pretrain-resume.pt','pretrain',step+1,opt)
 # Independent prose validation before instruction tuning.
 def prose_nll():
     vals=[]
@@ -157,13 +192,13 @@ def prose_nll():
             z=m(torch.tensor([ids[:-1]]))[0]
             vals.append(float(torch.nn.functional.cross_entropy(z,torch.tensor(ids[1:]))))
     return sum(vals)/len(vals)
-pretrain_validation=prose_nll()
-torch.save(m.state_dict(),out/'foundation.pt')
-def save_resume(path,stage,step,optimizer):
-    tmp=path.with_suffix('.tmp')
-    torch.save({'model':m.state_dict(),'optimizer':optimizer.state_dict(),'stage':stage,'step':step,'python_rng':random.getstate(),'torch_rng':torch.get_rng_state(),'tokenizer_sha256':hashlib.sha256((out/'tokenizer.json').read_bytes()).hexdigest(),'corpus_sha256':hashlib.sha256((out/'corpus-provenance.json').read_bytes()).hexdigest()},tmp)
-    tmp.replace(path)
-save_resume(out/'foundation-resume.pt','pretrain',int(os.environ.get('ATLAS_PRETRAIN_STEPS','4000')),opt)
+if resume_state and resume_state['stage']=='mixed':
+    pretrain_validation=json.loads((out/'foundation-metrics.json').read_text())['prose_nll']
+else:
+    pretrain_validation=prose_nll()
+    torch.save(m.state_dict(),out/'foundation.pt')
+    save_resume(out/'foundation-resume.pt','pretrain',pretrain_total,opt)
+    (out/'foundation-metrics.json').write_text(json.dumps({'prose_nll':pretrain_validation}))
 print('pretraining validation NLL',pretrain_validation,flush=True)
 def heldout_loss(pairs):
     losses=[]
@@ -180,6 +215,15 @@ opt=torch.optim.AdamW(m.parameters(),lr=0.0001)
 best=float('inf')
 accepted=False
 history=[]
+mixed_start=0
+if resume_state and resume_state['stage']=='mixed':
+    restore(resume_dir/'latest-resume.pt',opt)
+    mixed_start=resume_state['step']
+    history=json.loads((out/'retention-history.json').read_text())
+    history=[h for h in history if h['step']<=mixed_start]
+    scores=[(h['dolly_nll']+h['squad_nll'])/2 for h in history if h['eligible']]
+    if not scores: raise RuntimeError('No retained eligible checkpoint')
+    best=min(scores); accepted=True
 def assess(step):
     global best,accepted
     m.eval()
@@ -196,8 +240,10 @@ def assess(step):
         save_resume(out/'best-resume.pt','mixed',step,opt)
     print('retention',history[-1],flush=True)
     m.train()
-assess(0)
-for step in range(int(os.environ.get('ATLAS_STEPS','2400'))):
+if mixed_start==0: assess(0)
+mixed_total=int(os.environ.get('ATLAS_STEPS','2400'))
+assert 0<=mixed_start<=mixed_total
+for step in range(mixed_start,mixed_total):
     group=random.choices(groups,weights=group_weights,k=1)[0]
     batch=random.choices(group,k=8)
     x=torch.nn.utils.rnn.pad_sequence([b[0] for b in batch],batch_first=True,padding_value=0)
@@ -212,9 +258,10 @@ for step in range(int(os.environ.get('ATLAS_STEPS','2400'))):
     opt.zero_grad(); loss.backward(); torch.nn.utils.clip_grad_norm_(m.parameters(),1.0); opt.step()
     if step%100==0: print(step,float(loss.detach()),flush=True)
     if (step+1)%200==0:
-        save_resume(out/'latest-resume.pt','mixed',step+1,opt)
         assess(step+1)
-assess(int(os.environ.get('ATLAS_STEPS','2400')))
+        save_resume(out/'latest-resume.pt','mixed',step+1,opt)
+assess(mixed_total)
+save_resume(out/'latest-resume.pt','mixed',mixed_total,opt)
 m.load_state_dict(torch.load(out/('best.pt' if accepted else 'foundation.pt'),weights_only=True))
 torch.save(m.state_dict(),out/'checkpoint.pt')
 with open(out/'weights.bin','wb') as f:
