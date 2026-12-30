@@ -21,24 +21,24 @@ jobs:
           python-version: '3.11'
       - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
       - run: pip install safetensors==0.8.0 numpy==2.2.6
-      - name: Build verified final 32M playground
+      - name: Build verified 4096-context playground
         run: |
-          root=model/atlas-session-52767943318/eef7663febc0f9a5aad578fb2410e89a04c03a5680f9deaa158f1dc1e48d211e
+          root=model/atlas-4096-migrated
           (cd "$root" && sha256sum -c SHA256SUMS)
           mkdir -p /tmp/site/model
           cp -a docs/. /tmp/site/
-          rm -f /tmp/site/model/weights.bin
+          rm -f /tmp/site/model/weights.bin /tmp/site/model/*.safetensors
           cp "$root"/*.safetensors "$root"/model.safetensors.index.json "$root"/SHA256SUMS "$root"/config.json "$root"/tokenizer.json "$root"/migration-report.json /tmp/site/model/
           (cd /tmp/site/model && sha256sum -c SHA256SUMS)
           python micro/export_reference.py "$root" /tmp/reference.bin > /tmp/site/model/manifest.json
-          test "$(stat -c%s /tmp/reference.bin)" = 130625536
+          test "$(stat -c%s /tmp/reference.bin)" = 138489856
           cp micro/inference-reference.mjs /tmp/site/
           python - <<'PY'
           from pathlib import Path
           import json,hashlib
           p=Path('/tmp/site')
           m=json.loads((p/'model/manifest.json').read_text())
-          m.update(training_run='52767943318',mixed_step=2400,tokenizer_sha256=hashlib.sha256((p/'model/tokenizer.json').read_bytes()).hexdigest())
+          m.update(training_run='52767943318',mixed_step=2400,long_context_trained=False,tokenizer_sha256=hashlib.sha256((p/'model/tokenizer.json').read_bytes()).hexdigest())
           (p/'model/manifest.json').write_text(json.dumps(m))
           s=Path('micro/playground.html').read_text()
           a=s.index('<label>Exported flat')
@@ -50,7 +50,7 @@ jobs:
           """+s[b:]
           s=s.replace("const $=id=>document.getElementById(id);","""const $=id=>document.getElementById(id);
           $('go').disabled=true;
-          $('details').textContent='Loading final 32M checkpoint (130.6 MB)…';
+          $('details').textContent='Loading expanded checkpoint (138.5 MB)…';
           const ready=(async()=>{
             const get=async path=>{const r=await fetch(path,{cache:'no-cache'});if(!r.ok)throw Error(path+' '+r.status);return r;};
             const m=await (await get('model/manifest.json')).json();
@@ -77,12 +77,12 @@ jobs:
             const order=['emb.weight','pos.weight'];
             for(let i=0;i<9;i++)for(const k of ['n1.weight','n1.bias','n2.weight','n2.bias','qkv.weight','o.weight','up.weight','down.weight'])order.push('blocks.'+i+'.'+k);
             order.push('norm.weight','norm.bias');
-            const binary=new ArrayBuffer(130625536),flat=new Uint8Array(binary);let offset=0;
+            const binary=new ArrayBuffer(138489856),flat=new Uint8Array(binary);let offset=0;
             for(const k of order){const v=tensors.get(k);if(!v)throw Error('Missing tensor '+k);flat.set(v,offset);offset+=v.length;tensors.delete(k);}
             if(offset!==flat.length||tensors.size)throw Error('Tensor layout mismatch');
-            if(binary.byteLength!==130625536||await sha(binary)!==m.sha256||await sha(tok)!==m.tokenizer_sha256)throw Error('Model integrity mismatch');
+            if(binary.byteLength!==138489856||await sha(binary)!==m.sha256||await sha(tok)!==m.tokenizer_sha256)throw Error('Model integrity mismatch');
             const meta=loadFlat(new Float32Array(binary)),spec=JSON.parse(new TextDecoder().decode(tok));
-            $('details').textContent='Verified final 32M · 32,656,384 parameters · step 2400';
+            $('details').textContent='Verified 34,622,464 parameters · 4,096-token context';
             $('go').disabled=false;
             return {meta,spec};
           })();
@@ -90,6 +90,15 @@ jobs:
           """)
           (p/'index.html').write_text(s)
           PY
+          node --input-type=module - <<'JS'
+          import {readFileSync} from 'node:fs';
+          import {loadFlat,forward} from './micro/inference-reference.mjs';
+          const b=readFileSync('/tmp/reference.bin');
+          const m=loadFlat(new Float32Array(b.buffer,b.byteOffset,b.byteLength/4));
+          if(m.max_position_embeddings!==4096||m.parameters!==34622464)throw Error('Context mismatch');
+          const z=forward(Array(257).fill(42));
+          if(z.length!==8192||!z.every(Number.isFinite))throw Error('Extended browser inference failed');
+          JS
           touch /tmp/site/.nojekyll
           test -s /tmp/site/model/manifest.json
           test -s /tmp/site/inference-reference.mjs

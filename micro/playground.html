@@ -72,7 +72,7 @@ $('go').onclick=async()=>{
     out.textContent='Generating…';
     for(let k=0;k<40;k++){
       await new Promise(resolve=>setTimeout(resolve,0));
-      const z=forward(ids.slice(-256));let best=1;
+      const z=forward(ids.slice(-meta.max_position_embeddings));let best=1;
       for(const i of c.valid)if(i!==0&&i!==1&&z[i]>z[best])best=i;
       if(best===1)break;
       ids.push(best);gen.push(best);out.textContent=c.decode(gen);

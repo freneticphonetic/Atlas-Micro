@@ -1,14 +1,17 @@
 /* Atlas Micro reference FP32 engine (7M/32M), shared by browser and Node parity.
    Weight layout is unmodified PyTorch state_dict order, exported by export_reference.py.
    No trained values are changed. Deliberately not a fast inference backend. */
-const V=8192,T=256;
+const V=8192;
+let T=256;
 let W=null,D=0,L=0,H=0;
 let previous=[],cache=[],last=null;
 function reset(){previous=[];cache=[];last=null;}
 export function loadFlat(weights) {
   if (!(weights instanceof Float32Array)) throw Error("Expected Float32Array");
+  T=256;
   if (weights.length===7675392) {D=256;L=7;H=4;}
   else if (weights.length===32656384) {D=512;L=9;H=8;}
+  else if (weights.length===34622464) {D=512;L=9;H=8;T=4096;}
   else throw Error("Unsupported FP32 weight count: "+weights.length);
   W=weights;reset();
   return {vocab_size:V,hidden_size:D,num_hidden_layers:L,num_attention_heads:H,max_position_embeddings:T,parameters:W.length};
@@ -35,7 +38,7 @@ function mat(s,p,n){
 }
 export function forward(ids){
   if(!W)throw Error("Load FP32 weights first");
-  if(!Array.isArray(ids)||ids.length<1||ids.length>T)throw Error("Token count must be 1..256");
+  if(!Array.isArray(ids)||ids.length<1||ids.length>T)throw Error("Token count must be 1.."+T);
   for(const id of ids)if(!Number.isInteger(id)||id<0||id>=V)throw Error("Invalid token ID");
   if(previous.length>ids.length||previous.some((id,i)=>id!==ids[i]))reset();
   const start=previous.length;
