@@ -44,6 +44,10 @@ jobs:
           run-id: ${{ inputs.resume_run }}
           github-token: ${{ github.token }}
           path: micro/resume
+      - uses: actions/cache@v4
+        with:
+          path: micro/dataset-cache
+          key: atlas-dataset-v1-${{ hashFiles('micro/dataset.py', 'micro/train.py', 'micro/model.py', 'corpus/archive/**') }}
       - run: python train.py
         env:
           ATLAS_RESUME: ${{ inputs.resume_run != '' && 'resume' || '' }}
