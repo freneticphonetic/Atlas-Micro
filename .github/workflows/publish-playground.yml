@@ -23,7 +23,7 @@ jobs:
       - run: pip install safetensors==0.8.0 numpy==2.2.6
       - name: Build verified 4096-context playground
         run: |
-          root=model/atlas-4096-migrated
+          root=model/atlas-4096-adapted
           (cd "$root" && sha256sum -c SHA256SUMS)
           mkdir -p /tmp/site/model
           cp -a docs/. /tmp/site/
@@ -38,7 +38,7 @@ jobs:
           import json,hashlib
           p=Path('/tmp/site')
           m=json.loads((p/'model/manifest.json').read_text())
-          m.update(training_run='52767943318',mixed_step=2400,long_context_trained=False,tokenizer_sha256=hashlib.sha256((p/'model/tokenizer.json').read_bytes()).hexdigest())
+          m.update(training_run='52767943318',mixed_step=2400,long_context_trained=True,adaptation_run='52840636492',adaptation_step=80,tokenizer_sha256=hashlib.sha256((p/'model/tokenizer.json').read_bytes()).hexdigest())
           (p/'model/manifest.json').write_text(json.dumps(m))
           s=Path('micro/playground.html').read_text()
           a=s.index('<label>Exported flat')
