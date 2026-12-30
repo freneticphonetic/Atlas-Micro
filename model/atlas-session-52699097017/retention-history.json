@@ -1,0 +1,30 @@
+[
+  {
+    "step": 0,
+    "prose_nll": 4.292487523555756,
+    "dolly_nll": 6.11521625995636,
+    "squad_nll": 6.677682473487461,
+    "eligible": true
+  },
+  {
+    "step": 200,
+    "prose_nll": 4.287177800734838,
+    "dolly_nll": 5.696645178794861,
+    "squad_nll": 5.603436789561793,
+    "eligible": true
+  },
+  {
+    "step": 400,
+    "prose_nll": 4.2864060119787855,
+    "dolly_nll": 5.646479933261872,
+    "squad_nll": 5.567198630460759,
+    "eligible": true
+  },
+  {
+    "step": 503,
+    "prose_nll": 4.28613630771637,
+    "dolly_nll": 5.627294631004333,
+    "squad_nll": 5.518181567339553,
+    "eligible": true
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "run": "52699097017",
+  "artifact": "18221715415",
+  "archive_sha256": "b009b373a9ed9426c88d1ba3885484983c379ad5125ba4a0f3581750a8e3f4f4",
+  "release": "atlas-session-52699097017",
+  "checkpoints": [
+    {
+      "file": "best-resume.pt",
+      "stage": "mixed",
+      "step": 503,
+      "optimizer_rng_load": true,
+      "weights": "408f5c986195d656d01435abe665bc383ae3a3d74cdfc5ee9cf43eb006163eea"
+    },
+    {
+      "file": "best.pt",
+      "stage": null,
+      "step": null,
+      "weights": "408f5c986195d656d01435abe665bc383ae3a3d74cdfc5ee9cf43eb006163eea"
+    },
+    {
+      "file": "foundation-resume.pt",
+      "stage": "pretrain",
+      "step": 4000,
+      "optimizer_rng_load": true,
+      "weights": "3b9d4053df56174ad8272a447e59db457e1de45d79b526159e339d7100bdb4d7"
+    },
+    {
+      "file": "foundation.pt",
+      "stage": null,
+      "step": null,
+      "weights": "3b9d4053df56174ad8272a447e59db457e1de45d79b526159e339d7100bdb4d7"
+    },
+    {
+      "file": "latest-resume.pt",
+      "stage": "mixed",
+      "step": 503,
+      "optimizer_rng_load": true,
+      "weights": "408f5c986195d656d01435abe665bc383ae3a3d74cdfc5ee9cf43eb006163eea"
+    },
+    {
+      "file": "pretrain-resume.pt",
+      "stage": "pretrain",
+      "step": 4000,
+      "optimizer_rng_load": true,
+      "weights": "3b9d4053df56174ad8272a447e59db457e1de45d79b526159e339d7100bdb4d7"
+    }
+  ]
+}
