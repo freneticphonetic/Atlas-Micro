@@ -3,6 +3,7 @@ from pathlib import Path
 import torch
 from tokenizers import Tokenizer, models, trainers, pre_tokenizers, decoders
 from model import Atlas,V,T
+from dataset import build, passages
 torch.manual_seed(42); random.seed(42)
 threads=int(os.environ.get('ATLAS_THREADS',min(4,len(os.sched_getaffinity(0)) if hasattr(os,'sched_getaffinity') else (os.cpu_count() or 2))))
 assert threads>0
@@ -142,6 +143,17 @@ for offset in range(0,len(stories),256):
         chunk=ids[start:start+128]
         if len(chunk)>=32: prose.append(torch.tensor(chunk))
 assert len(prose)>=1000
+archive,archive_key=build(tok,Path('dataset-cache'),'train')
+archive_validation,validation_key=build(tok,Path('dataset-cache'),'validation')
+prov['archive_windows']={'train':len(archive),'validation':len(archive_validation),'train_key':archive_key,'validation_key':validation_key}
+(out/'corpus-provenance.json').write_text(json.dumps(prov,indent=2))
+def prose_batch():
+    # Half archived literature, half original foundational sources.
+    batch=random.choices(prose,k=4)
+    for i in random.choices(range(len(archive)),k=4):
+        row=archive[i]
+        batch.append(torch.tensor(row[row!=-100].copy(),dtype=torch.long))
+    return batch
 print('pretraining stories',len(stories),'windows',len(prose),flush=True)
 # Resume only from compatible, explicitly selected artifacts.
 import shutil
@@ -179,7 +191,7 @@ pretrain_start=resume_state['step'] if resume_state and resume_state['stage']=='
 if resume_state and resume_state['stage']=='mixed': pretrain_start=pretrain_total
 assert 0<=pretrain_start<=pretrain_total
 for step in range(pretrain_start,pretrain_total):
-    batch=random.choices(prose,k=8)
+    batch=prose_batch()
     x=torch.nn.utils.rnn.pad_sequence(batch,batch_first=True,padding_value=-100)
     logits=m(x[:,:-1].clamp_min(0))
     loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
@@ -190,6 +202,9 @@ for step in range(pretrain_start,pretrain_total):
     if (step+1)%200==0: save_resume(out/'pretrain-resume.pt','pretrain',step+1,opt)
 # Independent prose validation before instruction tuning.
 prose_eval=[e.ids[:128] for e in tok.encode_batch(story_test)]
+for i in random.Random(46).sample(range(len(archive_validation)),min(100,len(archive_validation))):
+    row=archive_validation[i]
+    prose_eval.append(row[row!=-100].tolist())
 def prose_nll():
     vals=[]
     with torch.no_grad():
@@ -264,7 +279,7 @@ for step in range(mixed_start,mixed_total):
     y=torch.nn.utils.rnn.pad_sequence([b[1] for b in batch],batch_first=True,padding_value=-100)
     inputs=x[:,:-1].clamp_min(0)
     if step%2==0:
-        x=torch.nn.utils.rnn.pad_sequence(random.choices(prose,k=8),batch_first=True,padding_value=-100)
+        x=torch.nn.utils.rnn.pad_sequence(prose_batch(),batch_first=True,padding_value=-100)
         logits=m(x[:,:-1].clamp_min(0))
         loss=torch.nn.functional.cross_entropy(logits.flatten(0,1),x[:,1:].flatten())
     else:
